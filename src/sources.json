@@ -8,6 +8,7 @@
     {"company": "Google",    "name": "Gemini アプリ リリースノート",  "url": "https://gemini.google/release-notes/", "type": "page"},
     {"company": "Google",    "name": "Google 公式ブログ（Geminiアプリ）", "url": "https://blog.google/innovation-and-ai/products/gemini-app/", "type": "page"},
     {"company": "Google",    "name": "Google DeepMind ブログ",       "url": "https://deepmind.google/blog/rss.xml", "type": "rss"},
+    {"company": "Google",    "name": "Google Workspace ブログ（製品の発表）", "url": "https://workspace.google.com/blog/product-announcements", "type": "page"},
     {"company": "Microsoft", "name": "Microsoft AIニュース",          "url": "https://news.microsoft.com/source/tag/ai/", "type": "page"},
     {"company": "Meta",      "name": "Meta AI ブログ",               "url": "https://ai.meta.com/blog/", "type": "page"},
     {"company": "xAI",       "name": "xAI ニュース",                 "url": "https://x.ai/news", "type": "page"}
