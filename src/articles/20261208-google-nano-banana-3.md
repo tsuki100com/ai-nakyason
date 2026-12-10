@@ -1,14 +1,14 @@
 ---
 title: Google、画像モデル「Nano Banana 3」を公開　Geminiで提供開始
 slug: google-nano-banana-3
-published: 2026-12-10T10:50:00+09:00
+published: 2026-12-10T10:20:00+09:00
 announced: 2026年12月8日（米国時間）
 company: Google
 tags: Nano Banana 3, Gemini
 category: 新モデル
 source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
 source_title: Nano Banana 3 brings precise creative control to your images（Google公式ブログ・2026年12月8日）
-checked: 2026年12月10日 10:40
+checked: 2026年12月10日 10:15
 description: Googleは2026年12月8日（米国時間）、画像モデル「Nano Banana 3」を発表しました。画像の中の物を1つ選んで直せる編集などが加わり、Geminiアプリで提供が始まっています。日本での提供と対象のプランをまとめます。
 x_text: Googleの新しい画像モデルNano Banana 3がGeminiで使えるように。画像の中の物を1つだけ選んで直せます
 ---

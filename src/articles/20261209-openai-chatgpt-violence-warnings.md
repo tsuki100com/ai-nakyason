@@ -1,14 +1,14 @@
 ---
 title: OpenAI、ChatGPTで暴力への警告と24時間停止を導入
 slug: openai-chatgpt-violence-warnings
-published: 2026-12-10T10:50:00+09:00
+published: 2026-12-10T10:20:00+09:00
 announced: 2026年12月9日（米国時間）
 company: OpenAI
 tags: ChatGPT
 category: 安全・規約
 source_url: https://openai.com/index/violence-interventions-in-chatgpt
 source_title: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm（OpenAI公式サイト・2026年12月9日）
-checked: 2026年12月10日 10:40
+checked: 2026年12月10日 10:15
 description: OpenAIは2026年12月9日（米国時間）、暴力への強い関心が続く会話に警告を出し、続く場合はアカウントを24時間止める対策をChatGPTに入れると発表しました。対象と日本の利用者への影響をまとめます。
 x_text: ChatGPTで暴力への関心が続く会話に警告が出るように。続く場合はアカウントが24時間使えなくなることもあります
 ---
