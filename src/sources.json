@@ -1,0 +1,15 @@
+{
+  "note": "記事の情報源にする公式発表の一覧。自動実行はこの順に読む。足すときはMMに報告する。",
+  "sources": [
+    {"company": "OpenAI",    "name": "OpenAI ニュース",              "url": "https://openai.com/news/rss.xml", "type": "rss"},
+    {"company": "OpenAI",    "name": "ChatGPT リリースノート",        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "type": "page"},
+    {"company": "Anthropic", "name": "Anthropic ニュース",           "url": "https://www.anthropic.com/news", "type": "page"},
+    {"company": "Anthropic", "name": "Claude リリースノート",         "url": "https://support.claude.com/en/articles/12138966-release-notes", "type": "page"},
+    {"company": "Google",    "name": "Gemini アプリ リリースノート",  "url": "https://gemini.google/release-notes/", "type": "page"},
+    {"company": "Google",    "name": "Google 公式ブログ（Geminiアプリ）", "url": "https://blog.google/innovation-and-ai/products/gemini-app/", "type": "page"},
+    {"company": "Google",    "name": "Google DeepMind ブログ",       "url": "https://deepmind.google/blog/rss.xml", "type": "rss"},
+    {"company": "Microsoft", "name": "Microsoft AIニュース",          "url": "https://news.microsoft.com/source/tag/ai/", "type": "page"},
+    {"company": "Meta",      "name": "Meta AI ブログ",               "url": "https://ai.meta.com/blog/", "type": "page"},
+    {"company": "xAI",       "name": "xAI ニュース",                 "url": "https://x.ai/news", "type": "page"}
+  ]
+}
