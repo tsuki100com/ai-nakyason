@@ -11,6 +11,7 @@ source_title: OpenAI and Moonshot partner to introduce earlier interventions to 
 checked: 2026年12月10日 10:15
 description: OpenAIは2026年12月9日（米国時間）、暴力への強い関心が続く会話に警告を出し、続く場合はアカウントを24時間止める対策をChatGPTに入れると発表しました。対象と日本の利用者への影響をまとめます。
 x_text: ChatGPTで暴力への関心が続く会話に警告が出るように。続く場合はアカウントが24時間使えなくなることもあります
+draft: true
 ---
 OpenAIは2026年12月9日（米国時間）、ChatGPTの安全対策を強めると発表しました。暴力に強くこだわる会話が続くと、警告を出したり会話を終えたりします。会話をまたいで続くときは、アカウントを24時間使えなくすることがあります。オンラインの安全と暴力の防止に取り組む団体Moonshotと組んで作りました。
 
