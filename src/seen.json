@@ -204,6 +204,18 @@
       "date": "2026-12-03",
       "title": "Modernizing finance for the AI era: Four lessons from Microsoft's transformation journey",
       "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "date": "2026-12-08",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "result": "記事にした（anthropic-claude-cryptanalysis-policy）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "date": "2026-12-08",
+      "title": "Claude Tag in Slack is now generally available",
+      "result": "載せない（企業向けプラン）"
     }
   ]
 }
