@@ -216,6 +216,36 @@
       "date": "2026-12-08",
       "title": "Claude Tag in Slack is now generally available",
       "result": "載せない（企業向けプラン）"
+    },
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "date": "2026-12-09",
+      "title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+      "result": "記事にした（google-gemini-agent-minis）"
+    },
+    {
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "date": "2026-12-09",
+      "title": "Bringing the Gemini agent to businesses everywhere",
+      "result": "記事にした（google-gemini-agent-minis）"
+    },
+    {
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "date": "2026-12-09",
+      "title": "Scaling the Gemini agent for every business",
+      "result": "記事にした（google-gemini-agent-minis）"
+    },
+    {
+      "url": "https://workspace.google.com/blog/ja/ai-and-machine-learning/gemini-agent-comes-standard-with-google-workspace",
+      "date": "2026-12-10",
+      "title": "Google Workspace に Gemini エージェントが標準搭載、日本の中小企業向け特別オファーを提供開始",
+      "result": "記事にした（google-gemini-agent-minis）"
+    },
+    {
+      "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent",
+      "date": "2026-12-10",
+      "title": "Google Cloud、Gemini エージェントを提供開始",
+      "result": "記事にした（google-gemini-agent-minis）"
     }
   ]
 }
