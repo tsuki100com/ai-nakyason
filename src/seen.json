@@ -246,6 +246,18 @@
       "date": "2026-12-10",
       "title": "Google Cloud、Gemini エージェントを提供開始",
       "result": "記事にした（google-gemini-agent-minis）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "date": "2026-12-08",
+      "title": "Create comics with Gemini Notebook",
+      "result": "載せない（日本向けの記載なし）"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
+      "date": "2026-12-08",
+      "title": "What a Minecraft farm can teach kids about AI",
+      "result": "載せない（教育の取り組み紹介）"
     }
   ]
 }
