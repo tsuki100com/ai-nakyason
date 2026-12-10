@@ -1,4 +1,221 @@
 {
   "note": "記事にした発表と、見て載せないと決めた発表の記録。自動実行が重ねて書かないために使う。url は公式発表のURL。",
-  "items": []
+  "items": [
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "date": "2026-12-08",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "result": "記事にした（google-nano-banana-3）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "date": "2026-12-08",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "result": "記事にした（google-nano-banana-3）"
+    },
+    {
+      "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3-gemini-app/",
+      "date": "2026-12-08",
+      "title": "Nano Banana 3 を発表：Gemini の画像作成・編集体験を一新",
+      "result": "記事にした（google-nano-banana-3）"
+    },
+    {
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "result": "記事にした（google-nano-banana-3）"
+    },
+    {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "date": "2026-12-09",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "result": "記事にした（openai-chatgpt-violence-warnings）"
+    },
+    {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "date": "2026-12-09",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09",
+      "title": "How much water and electricity does AI use?",
+      "result": "載せない（調査の報告）"
+    },
+    {
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-08",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "result": "載せない（社内の取り組み）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-08",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "result": "載せない（提携）"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-05",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-04",
+      "title": "Expanding AI access for California's public servants",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03",
+      "title": "How we measure alignment",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "2026-12-03",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "date": "2026-12-03",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "date": "2026-12-04",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/ip-allowlist-api-beta",
+      "date": "2026-12-09",
+      "title": "IP Allowlist API is now available in beta",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/explore-is-now-in-beta",
+      "date": "2026-12-09",
+      "title": "Explore is now in beta",
+      "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://claude.com/changelog/unified-claude-works-with-cmek",
+      "date": "2026-12-09",
+      "title": "Unified Claude now works with your own encryption keys",
+      "result": "載せない（企業向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "date": "2026-12-09",
+      "title": "Microsoft 365 connector write tools turning on by default",
+      "result": "載せない（企業向けの変更）"
+    },
+    {
+      "url": "https://claude.com/changelog/security-center-is-generally-available",
+      "date": "2026-12-09",
+      "title": "Security Center is now generally available",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+      "date": "2026-12-09",
+      "title": "Async tools now keep Claude working",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/centralized-management-is-generally-available",
+      "date": "2026-12-08",
+      "title": "Centralized management is now generally available",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "date": "2026-12-08",
+      "title": "Claude Tag in Slack is now generally available",
+      "result": "載せない（本数の上限）"
+    },
+    {
+      "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+      "date": "2026-12-08",
+      "title": "Intuit QuickBooks in Claude is now available",
+      "result": "載せない（米国向け提携）"
+    },
+    {
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "date": "2026-12-08",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "result": "載せない（本数の上限）"
+    },
+    {
+      "url": "https://claude.com/changelog/plugins-page-on-enterprise-plans",
+      "date": "2026-12-07",
+      "title": "The Plugins page is now available on Enterprise plans",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-tag-read-only-github-access",
+      "date": "2026-12-07",
+      "title": "Claude Tag now supports read-only GitHub access",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+      "date": "2026-12-04",
+      "title": "Inference hooks can now check uploaded files",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/manage-claude-platform-with-terraform",
+      "date": "2026-12-03",
+      "title": "Manage the Claude Platform with Terraform",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "date": "2026-12-08",
+      "title": "AI safety can't wait — We need bold action now to protect the public",
+      "result": "載せない（政策の声明）"
+    },
+    {
+      "url": "https://quantum.microsoft.com/en-us/insights/blogs/quantum-entanglement-story-hidden-in-recent-ai-breakthroughs",
+      "date": "2026-12-03",
+      "title": "The quantum entanglement story hidden in AI's recent breakthroughs",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "date": "2026-12-03",
+      "title": "A philosopher's take on AI: Responsibility must rest in human hands",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+      "date": "2026-12-03",
+      "title": "Modernizing finance for the AI era: Four lessons from Microsoft's transformation journey",
+      "result": "載せない（48時間より前）"
+    }
+  ]
 }
