@@ -1,7 +1,6 @@
-id: 20261211T112219-4c83d51b
-https://support.claude.com/sitemap.xml
-https://help.openai.com/robots.txt
-https://support.claude.com/robots.txt
-https://help.openai.com/en/sitemap.xml
-https://www.meta.com/help/search/?q=Meta+AI+app
-https://support.google.com/gemini/sitemap.xml
+id: 20261211T112308-5b9afcab
+https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac
+https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans
+https://claude.com/changelog/claude-duet-out-of-research-preview
+https://support.claude.com/ja/articles/17631495
+https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work
