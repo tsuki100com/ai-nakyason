@@ -1,3 +1,2 @@
-id: 20261211T111223-264bfd15
-https://support.claude.com/en/articles/18709048
-https://support.claude.com/ja/articles/18709048
+id: 20261211T111522-1871ee3f
+https://ai.nakyason.com/articles/anthropic-claude-duet-launch/
