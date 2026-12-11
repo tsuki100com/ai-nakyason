@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 FINAL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 STATUS: 200
-FETCHED: 2026-12-11T20:36:21+09:00
+FETCHED: 2026-12-12T06:44:43+09:00
 KIND: html
 
 ==== BODY ====
@@ -24,7 +24,56 @@ ChatGPT release notes | OpenAI Help Center
 
 Review the latest updates and release notes for ChatGPT.
 
-Updated: 11 hours ago
+Updated: 54 minutes ago
+
+# December 11, 2026
+
+## GPT-6.3 Astra in ChatGPT
+
+We’re rolling out GPT-6.3 Astra with improvements to coding, visual design, and analysis. You can ask Astra to turn a sketch into a website that works on phones and desktops, or compare two reports and explain where the evidence differs. In Codex, Astra can follow your project’s conventions and test the changes it makes.
+
+Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker. In Codex, choose the model in the app or use /model in the CLI. On Plus and Pro, GPT-6.3 Astra can replace a saved GPT-6.2 Astra selection in Work. An existing conversation may still show GPT-6.2 Astra, especially on mobile - check the model picker to see if you can switch.
+
+Read more about [models in ChatGPT](https://help.openai.com/en/articles/20001354) and [ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275).
+
+## Analyze uploaded videos with GPT-6.3 Astra
+
+With GPT-6.3 Astra, you can ask about what you see and hear in an uploaded video. Try attaching a screen recording and asking what changed on screen just before an alert sounded. Include a timestamp and check important details against the original recording. Analysis can be incomplete or inaccurate, and audio support varies by model and client.
+
+Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans. Access to audio and video analysis can differ between Work and Codex, even on the same account. In a managed workspace, access can also depend on your workspace settings.
+
+For supported file formats and troubleshooting, see [Analyze uploaded videos with Video Understanding](https://help.openai.com/articles/20001708).
+
+## Analyze uploaded audio with GPT-6.3 Astra
+
+Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans. Access to audio can differ between Work and Codex.
+
+In ChatGPT Work or Codex on the ChatGPT desktop app, start a new conversation with GPT‑6.3 Astra and attach an audio file. Try asking, “Where does background noise make the conversation hard to follow?” If two people talk over each other, ask Astra to listen to that exchange again.
+
+If you have access to Video Understanding, attach a screen recording and ask what changed on screen just before an alert sounded. Include a timestamp to help Astra find the moment. Check important details against the original recording.
+
+For supported file formats and troubleshooting, see [Analyze uploaded audio with Audio Understanding](https://help.openai.com/articles/20001743).
+
+## Advanced and Standard Voice retired in ChatGPT
+
+As previously announced, we’ve retired Advanced and Standard Voice. ChatGPT Voice now uses GPT-Live by default.
+
+How to use Voice with video
+
+Eligible subscribers can still share live video or their screen in the ChatGPT app for iOS and Android.
+
+-
+Tap Voice (the waveform icon) to start a conversation.
+
+-
+Tap the plus (+) button, then More.
+
+-
+Choose Live video to share what your camera sees, or Share screen to show what’s on your screen.
+
+If you’re using an older version of the ChatGPT app on iOS or Android, you may be prompted to update your settings or the app before starting a voice conversation.
+
+These features still use Advanced Voice. You don’t need to change your settings. [Learn more](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt).
 
 # December 10, 2026
 

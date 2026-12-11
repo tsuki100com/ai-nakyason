@@ -1,7 +1,7 @@
 URL: https://news.microsoft.com/source/tag/ai/
 FINAL: https://news.microsoft.com/source/tag/ai/
 STATUS: 200
-FETCHED: 2026-12-11T20:36:30+09:00
+FETCHED: 2026-12-12T06:44:52+09:00
 KIND: html
 
 ==== BODY ====
@@ -138,6 +138,18 @@ Microsoft AI News
 Advancements in AI are grounded in our company’s mission to help every person and organization on the planet to achieve more — from helping people be more productive to helping solve society’s most pressing problems.
 
 [
+](https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/)
+
+December 11, 2026
+
+[7 Big Questions for 2027](https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/)
+
+[AI](https://news.microsoft.com/source/topics/ai/)
+, [Digital Transformation](https://news.microsoft.com/source/topics/digital-transformation/)
+, [Innovation](https://news.microsoft.com/source/topics/innovation/)
+, [Work & Life](https://news.microsoft.com/source/topics/work-life/)
+
+[
 ](https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/)
 
 December 10, 2026
@@ -236,15 +248,6 @@ December 1, 2026
 
 [AI](https://news.microsoft.com/source/topics/ai/)
 
-[
-](https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/)
-
-December 1, 2026
-
-[AI adoption takes a culture of change, not just training](https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/)
-
-[Company News](https://news.microsoft.com/source/topics/company-news/)
-
 ## Posts pagination
 
 1
@@ -327,4 +330,4 @@ Your Privacy Choices
 [About our ads](https://choice.microsoft.com)
 
 ==== JSON-LD ====
-{"@context":"https:\/\/schema.org","@graph":[{"@type":"CollectionPage","@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/","url":"https:\/\/news.microsoft.com\/source\/tag\/ai\/","name":"AI Archives - Source","isPartOf":{"@id":"https:\/\/news.microsoft.com\/source\/#website"},"primaryImageOfPage":{"@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#primaryimage"},"image":{"@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#primaryimage"},"thumbnailUrl":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2026\/12\/Dutch-Ballet_16.jpg","breadcrumb":{"@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#breadcrumb"},"inLanguage":"en-US"},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#primaryimage","url":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2026\/12\/Dutch-Ballet_16.jpg","contentUrl":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2026\/12\/Dutch-Ballet_16.jpg","width":1920,"height":1080,"caption":"Ballet dancers perform on a brightly lit stage before an audience, with an orchestra below."},{"@type":"BreadcrumbList","@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/news.microsoft.com\/source\/"},{"@type":"ListItem","position":2,"name":"AI"}]},{"@type":"WebSite","@id":"https:\/\/news.microsoft.com\/source\/#website","url":"https:\/\/news.microsoft.com\/source\/","name":"Source","description":"","publisher":{"@id":"https:\/\/news.microsoft.com\/source\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/news.microsoft.com\/source\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/news.microsoft.com\/source\/#organization","name":"Microsoft","url":"https:\/\/news.microsoft.com\/source\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/news.microsoft.com\/source\/#\/schema\/logo\/image\/","url":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2023\/01\/Microsoft-logo.png","contentUrl":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2023\/01\/Microsoft-logo.png","width":1020,"height":961,"caption":"Microsoft"},"image":{"@id":"https:\/\/news.microsoft.com\/source\/#\/schema\/logo\/image\/"}}]}
+{"@context":"https:\/\/schema.org","@graph":[{"@type":"CollectionPage","@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/","url":"https:\/\/news.microsoft.com\/source\/tag\/ai\/","name":"AI Archives - Source","isPartOf":{"@id":"https:\/\/news.microsoft.com\/source\/#website"},"primaryImageOfPage":{"@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#primaryimage"},"image":{"@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#primaryimage"},"thumbnailUrl":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2026\/12\/01_7Qs.jpg","breadcrumb":{"@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#breadcrumb"},"inLanguage":"en-US"},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#primaryimage","url":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2026\/12\/01_7Qs.jpg","contentUrl":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2026\/12\/01_7Qs.jpg","width":1920,"height":1076,"caption":"Coral-colored numeral 7 standing on geometric coral blocks against a blue background."},{"@type":"BreadcrumbList","@id":"https:\/\/news.microsoft.com\/source\/tag\/ai\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/news.microsoft.com\/source\/"},{"@type":"ListItem","position":2,"name":"AI"}]},{"@type":"WebSite","@id":"https:\/\/news.microsoft.com\/source\/#website","url":"https:\/\/news.microsoft.com\/source\/","name":"Source","description":"","publisher":{"@id":"https:\/\/news.microsoft.com\/source\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/news.microsoft.com\/source\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/news.microsoft.com\/source\/#organization","name":"Microsoft","url":"https:\/\/news.microsoft.com\/source\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/news.microsoft.com\/source\/#\/schema\/logo\/image\/","url":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2023\/01\/Microsoft-logo.png","contentUrl":"https:\/\/news.microsoft.com\/source\/wp-content\/uploads\/2023\/01\/Microsoft-logo.png","width":1020,"height":961,"caption":"Microsoft"},"image":{"@id":"https:\/\/news.microsoft.com\/source\/#\/schema\/logo\/image\/"}}]}
