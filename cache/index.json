@@ -138,13 +138,13 @@
  },
  "https://claude.com/changelog/claude-duet-out-of-research-preview": {
   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-  "fetched": "2026-12-11T20:07:44+09:00",
+  "fetched": "2026-12-11T20:23:29+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
   "content_type": "text/html; charset=utf-8",
   "title": "Claude Duet is out of research preview | Claude by Anthropic",
   "kind": "html",
-  "chars": 24690,
+  "chars": 23687,
   "truncated": false,
   "file": "cache/6c180932356a45e0.txt"
  },
@@ -767,5 +767,53 @@
   "chars": 18958,
   "truncated": false,
   "file": "cache/0bb86f9b276c93b1.txt"
+ },
+ "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac": {
+  "url": "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac",
+  "fetched": "2026-12-11T20:23:26+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Install and use Claude Duet for Mac | Claude Help Center",
+  "kind": "html",
+  "chars": 16051,
+  "truncated": false,
+  "file": "cache/2ee3c3734a112038.txt"
+ },
+ "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans": {
+  "url": "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans",
+  "fetched": "2026-12-11T20:23:28+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Manage usage credits for paid Claude plans | Claude Help Center",
+  "kind": "html",
+  "chars": 16366,
+  "truncated": false,
+  "file": "cache/1f4b0a03f62d6057.txt"
+ },
+ "https://support.claude.com/ja/articles/17631495": {
+  "url": "https://support.claude.com/ja/articles/17631495",
+  "fetched": "2026-12-11T20:23:30+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Duetを始める | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 18496,
+  "truncated": false,
+  "file": "cache/5fec530d6d5c2761.txt"
+ },
+ "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work": {
+  "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+  "fetched": "2026-12-11T20:23:32+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+  "content_type": "text/html; charset=utf-8",
+  "title": "How do usage and length limits work? | Claude Help Center",
+  "kind": "html",
+  "chars": 13817,
+  "truncated": false,
+  "file": "cache/05aee12a3b4fe9bb.txt"
  }
 }

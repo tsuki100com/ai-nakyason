@@ -1,0 +1,1106 @@
+URL: https://support.claude.com/ja/articles/17631495
+FINAL: https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B
+STATUS: 200
+FETCHED: 2026-12-11T20:23:30+09:00
+KIND: html
+
+==== BODY ====
+Claude Duetを始める | Anthropicヘルプセンター
+(meta og:title: Claude Duetを始める | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claude](https://support.claude.com/ja/collections/4078531-claude)[機能と能力](https://support.claude.com/ja/collections/18031719-機能と能力)Claude Duetを始める
+
+# Claude Duetを始める
+
+(time:2026-12-10T19:25:46Z) 今日アップデートされました
+
+LLM 用コピー
+
+# Claude Duetを始める
+
+[Claude Duet](https://claude.com/product/claude-duet)は、人とメッセージをやり取りするようにClaudeとやり取りでき、Claudeが依頼する前に作業を開始できるアプリです。必要なことを入力または音声で伝えると、接続されたアプリで作業が開始されます。何か必要な場合はお知らせし、メール送信や支払いなどの重要なアクションの前に確認するよう設計されています。この記事では、Claude Duetの機能、アクセス方法、アプリの入手方法、および現在できないことについて説明します。
+
+Claude DuetはPro、Max、Ultra、およびTeamプランで対応国で利用できます。Enterpriseプランの場合は、アカウントチームに連絡するか、[営業チーム](https://claude.com/contact-sales)に問い合わせることで、プライベートベータアクセスをリクエストできます。Claude Duetはお客様のClaudeアカウント設定とプランの使用制限を使用します。
+
+## アクセスできるユーザー
+
+Claude Duetを使用するには、以下が必要です：
+
+-
+
+Pro、Max、Ultra、またはTeamプラン。Teamプランの場合、Claude Duetは組織で有効になっている必要があります。
+
+-
+
+対応国のClaudeアカウント。Claude Duetは153か国で利用できます。Claude Duetを使用できるかどうかは、有料プランが請求されている国によって異なります。完全なリストについては、以下の[Claude Duetにアクセスできる場所](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_8bf29e2380)を参照してください。
+
+## まだアクセスできない理由
+
+-
+
+Freeプランをご利用中です。Claude Duetには有料プランが必要です。
+
+-
+
+有料プランが英国、スイス、またはEEAで請求されています。これらの地域へのClaude Duetの提供に取り組んでいます。
+
+-
+
+Enterpriseプランをご利用中です。組織は[営業チーム](https://claude.com/contact-sales)からプライベートベータアクセスをリクエストできます。
+
+-
+
+Teamプランをご利用中で、Claude Duetがまだ組織で有効になっていません。オーナーに有効にするよう依頼してください。
+
+## Claude Duetの仕組み
+
+Claude DuetはClaudeアカウントで実行されるため、Claudeで設定したメモリ、スキル、コネクタは最初のメッセージから利用できます。クラウド内の独自のコンピュータで実行されるため、アプリを閉じた後も作業を続けることができます。
+
+-
+
+人とやり取りするようにメッセージを送信します。メッセージを入力するか、音声メッセージを録音します。メインスレッドは1か所に保持されるため、Claude Duetは前回の続きから始まります。異なるトピック用に別のチャネルを開始することもでき、同じメモリを共有します。
+
+-
+
+1日をブリーフで始めます。毎朝、1日の概要と優先事項のサマリーを含むブリーフを送信します。返信の下書きなど、最初のステップを開始することもできます。1日を通じて、接続されたアプリを数時間ごとにチェックし、作業を進め、静かになったスレッドをフォローアップします。
+
+-
+
+より大きなタスクを割り当てます。必要なことを説明すると、使用するアプリと作業にかかる労力を判断します。大規模なプロジェクトの場合、リサーチブリーフ、財務モデル、スライドデッキ、ダッシュボードなど、確認および編集できるファイルが表示されます。完成した作業はMakeタブに表示されます。
+
+-
+
+プラグインを追加します。Claude Duetは小規模ビジネスプラグインなどのプラグインをサポートし、お客様の作業に適したプラグインを提案できます。
+
+-
+
+コネクタなしでウェブサイトを使用します。コネクタがないサイトの場合、Claude Duetはクラウド内の独自のブラウザを使用します。ブラウザを制御して、ステップを自分で完了することができます。
+
+-
+
+リマインダーとルーチンを設定します。Claude Duetに何かを思い出させるか、「毎週金曜日の午後3時に、今週コミットしたことをリストアップしてください。」のようにタスクをスケジュールに従って繰り返すよう依頼します。
+
+## リクエストの例
+
+-
+
+「読む必要のないものをすべてインボックスから削除してください。」
+
+-
+
+「Stripeで未払いの請求書をチェックし、承認用のリマインダーメールの下書きを作成してください。」
+
+-
+
+「午後2時の会議の前に、この企業についてのブリーフをまとめてください。」
+
+## タスクを追跡する
+
+TasksタブはClaude Duetと共有するToDoリストです。アクティブなタスク、後で保存したタスク、履歴が1か所にあり、入力が必要なタスクは強調表示されます。タスクを追加するか、提案されたタスクを受け入れると、Claude Duetがすぐに作業を開始します。Claude Duetはタスクが完了したとき、または決定が必要なときにメインスレッドに投稿します。
+
+## アプリを入手する
+
+-
+
+[Claude Duetプロダクトページ](https://claude.com/product/claude-duet)にアクセスして、iPhone、Android、またはMac用のアプリを入手します。[claude.ai/duet](https://claude.ai/duet)でウェブ上のClaude Duetを使用することもできます。Macの場合は、[MacにClaude Duetをインストールして使用する](https://support.claude.com/en/articles/18942477)を参照してください。
+
+-
+
+Claudeアカウントでサインインします。
+
+-
+
+メール、カレンダー、毎日使用する他のアプリを接続します。Claudeに既に接続されているアプリは引き継がれます。
+
+-
+
+Claude Duetに必要なことを伝えるか、何をサポートできるかを尋ねます。
+
+## TeamプランでのClaude Duetの管理
+
+Claude Duetは2026年12月17日に対応国のTeamプランで有効になります。それまで、オーナーは早期に有効にするか、オフのままにすることができます。
+
+-
+
+Organization settings > Products > Claude Duetに移動します。
+
+-
+
+「Enable now」を選択してClaude Duetをすぐに有効にするか、「Keep disabled」を選択して12月17日以降もオフのままにします。
+
+オーナーが選択しない場合、Claude Duetは12月17日に組織で有効になります。ネットワーク出力をオフにした、または信頼できるデバイスをオンにした組織など、一部の組織は自動的に有効になりません。オーナーはいつでも設定でこれを変更できます。また、Claude Duetが各ユーザーの独自のチャット、プロジェクト、Claude Codeセッション、およびCoworkタスクで動作できるかどうかを選択することもできます。
+
+## アプリを接続する
+
+Claude DuetはGmail、Google Calendar、Google Drive、Slack、QuickBooks、HubSpot、Docusign、Calendlyなど、Claudeで接続したアプリと連携します。Claude設定でアクセスを管理できます。
+
+すべての接続は自分で開始し、いつでもアプリを切断できます。アプリを切断すると、Claude Duetはその時点からそれにアクセスできなくなりますが、既に読んだ情報はチャット、タスク、メモリに残る可能性があります。Claudeが記憶していることをリセットできます。
+
+[コネクタの使用](https://support.claude.com/en/articles/11176164)について詳しく学びます。
+
+## パートナー統合
+
+Claude Duetはいくつかのパートナーサービスとも連携します：
+
+-
+
+Stripe：Stripeアカウントで未払いの請求書をチェックし、承認用のリマインダーメールの下書きを作成します。これは[Stripeコネクタ](https://claude.com/marketplace/connectors/stripe)を使用し、Linkとは別です。
+
+-
+
+Link：Linkで購入を承認して支払います。Linkはストライプのデジタルウォレットです。[Claude DuetでStripeのLinkを使用する方法](https://support.claude.com/en/articles/17666484)について詳しく学びます。
+
+-
+
+Shop Pay：Shop Payで購入を承認して支払います。Shop PayはShopifyのウォレットです。[Claude DuetでShop Payを使用する方法](https://support.claude.com/en/articles/17666489)について詳しく学びます。
+
+Claude Duetは各購入の前に確認するよう設計されており、各購入は承認した金額まで1回使用できるワンタイムカードを使用します。LinkとShop Payは現在Claude Duetでのみ利用でき、米国のPro、Max、Ultraプランで利用できます。コネクタディレクトリではなく、Claude Duetで接続します。
+
+## 過去のチャットを検索する
+
+Claude Duetは過去のチャットを検索して以前の作業からコンテキストを取得できるため、自分自身を繰り返す必要がありません。Claude Duetチャットとクラウドのチャットを検索します。チャットを削除すると、検索から削除されます。
+
+これはClaudeと同じ[チャットを検索して参照する](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context#h_a11816bb20)設定を使用します。Claude Duetが過去のチャットを検索しないようにするには、Settings > Your Claude（または古い設定レイアウトのSettings > Memory）でチャットを検索して参照するをオフにします。
+
+## プロジェクト、Claude Code、Cowork で作業する
+
+Claude Duet はプロジェクト、Claude Code セッション、Cowork タスクで作業できます。たとえば、Claude Code セッションを開始したり、プロジェクトで更新を投稿したりするよう指示できます。セッション、タスク、またはプロジェクトにメッセージを送信する前に確認を求めるように設計されていますが、常に許可するように選択することもできます。コンピュータ上のセッションの場合、まず信頼できるデバイスにチャットを制限するよう求められることがあります。クラシック プロジェクトにはメッセージを送信できません。
+
+Claude が読み取って操作できる内容を選択するには、Claude のアクセス権を変更に移動します。
+
+-
+
+Web: 設定 > 一般
+
+-
+
+iPhone と Android: 設定
+
+-
+
+Mac: 設定 > 接続 > その他の Claude アプリ
+
+## 制限事項
+
+以下の制限に注意してください。
+
+-
+
+Pro プランと Team Standard シートでは、モデルを選択できません。Claude Duet は Claude Opus 5.5 で実行され、ジョブに必要な労力を決定します。Max プランと Ultra プラン、およびほとんどの Team Premium シートでは、Claude Fable 5.2 に切り替えるか、設定で労力レベルを選択できます。Fable とより高いレベルは、制限をより速く使用します。
+
+-
+
+設定された間隔でアカウントをチェックするため、緊急の内容をすぐに認識しない場合があります。
+
+-
+
+表示するプロジェクトを選択できます。コンピュータ上のファイルは、添付、ドラッグ、または Mac アプリで開いたファイルを除き、表示できません。Mac アプリは、許可したアプリを使用し、フォルダを読み取ることもできます。Team プランと Enterprise プランでは、所有者が最初にこれをオンにする必要があります。
+
+-
+
+他の人に電話をかけたり、テキスト メッセージを送信したりすることはできません。承認があれば、接続したアカウントからメールを送信できます。
+
+-
+
+承認があっても、有価証券の取引、アカウント間の送金、他のユーザーのアカウントへのアクセスなど、一部のアクションは禁止されています。
+
+-
+
+Slack などの一部のコネクタは、Claude Duet で機能が制限されています。
+
+-
+
+Personal Finance は Claude Duet では利用できません。
+
+Claude Duet はスレッドの誤読や緊急度の誤判断など、間違いを犯す可能性があります。確認する前に、ドラフトと承認リクエストを確認してください。
+
+## 料金と使用制限
+
+料金。Claude Duet は Pro、Max、Ultra、Team プランで追加料金なしで利用できます。
+
+使用制限。Claude Duet は、5 時間のセッション制限と週間制限を含む、プランの残りの部分と同じ使用制限を使用します。
+
+-
+
+朝のブリーフとチェックインなどのプロアクティブなバックグラウンド作業は、週間制限にカウントされますが、5 時間の制限にはカウントされません。Claude Duet は離席中も作業を続けるため、チャットのみの場合よりも週間制限に達する可能性があります。
+
+-
+
+財務モデルやスライド デッキの作成など、より大きなジョブはより多くを使用します。Claude Fable 5.2 とそれを提供するプランの高い労力レベルも同様です。
+
+-
+
+使用制限に達すると、朝のブリーフとチェックインは制限がリセットされるまで一時停止します。ルーチンを含むその他の作業は、使用クレジットがオンになっている場合のみ続行されます。Team プランでは、管理者が朝のブリーフとチェックインで使用クレジットを使用できるようにすることもできます。
+
+-
+
+使用を減らすには、朝のブリーフまたはチェックインをオフにするか、不要になったルーチンを停止するよう Claude Duet に指示するか、設定ですべてのプロアクティブなバックグラウンド作業を一時停止します。いつでも再度オンにできます。
+
+-
+
+[使用制限](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work#h_673be3815f)の詳細をご覧ください。
+
+制限のリセット。リサーチ プレビュー中にアカウントに制限リセットを追加した場合、Web または Claude Desktop の[設定 > 使用状況](https://claude.ai/settings/usage)で使用できます。各リセットは、5 時間のセッション制限と週間制限の両方を補充します。未使用の制限リセットは 2026 年 12 月 15 日に期限切れになります。[制限リセット](https://support.claude.com/en/articles/17007452-what-is-a-limit-reset)の詳細をご覧ください。
+
+## プライバシー、安全性、コントロール
+
+Claude Duet は、メール送信や支払いなどの重要なアクションの前に、実行しようとしていることを表示し、承認を待つように設計されています。すぐに承認できない場合、Claude Duet はタスクの他の部分を完了し、後で承認をあなたに戻します。数値または概要を提供する場合、その情報が役立つと考えられる場合は、どのメール、ファイル、またはスプレッドシートから取得したかを伝えます。
+
+Claude Duet はメールや Web ページなど、他の人が書いたコンテンツを読み取り、そのコンテンツには Claude Duet を誤解させることを目的とした指示が含まれる可能性があります。これはプロンプト インジェクションと呼ばれます。Claude Duet は読み取ったものを情報として扱い、あなたが求めることに基づいて行動するように構築されていますが、完全な防御はなく、これが重要なアクションの前に承認を待つように設計されている理由の 1 つです。
+
+サイトがパスワードを要求する場合、デバイス上の別のフォームに入力します。フォームはそれをブラウザに直接送信し、Claude Duet とのチャットから除外するように設計されています。サイトが人間確認を要求する場合、Claude Duet は続行方法を尋ね、制御を取得するか、キャンセルできます。
+
+## Claude Duet が最初に確認するタイミングを選択する
+
+Claude Duet があなたから決定が必要な場合、推奨事項を含むカードが表示されます。「1 回だけ許可」を選択して、単一のアクションを承認します。Claude Duet に 1 回指示して、確認なしで実行できるステップを設定することで、スタンディング ルールを設定することもできます。ルールを変更するには、Claude Duet に指示するか、設定 > ルールまたはルールと指示に移動します。より高いリスクのアクションの前に承認を求めるように設計されています。
+
+Claude Duet はメール ドラフトの保存やゲストなしのカレンダー イベントの追加など、確認なしで小さな変更を加える場合があります。ルーチンは独立して実行されるため、常に最初に確認するわけではありませんが、オート モードは重要なアクションをチェックします。Claude Duet はルーチン内でも、ルールを設定していても、支払い前に確認を求めるように設計されています。
+
+## クラウド ブラウザを制御するときに Claude が表示できる内容
+
+Claude が要求したとき、またはクラウド ブラウザが Web サイトで開いているときに、Claude Duet のブラウザを制御できます。その後、自分で入力、クリック、またはステップを完了できます。制御している間、Claude は監視していません。
+
+クラウド ブラウザの制御を返すと、Claude は中断したところから再開します。入力したが送信していないものを含むページ上のすべてのコンテンツを読み取ることができ、制御中に保存されたサインイン、カート、ドラフトなどのクッキーとサイト データを使用できます。ブラウザはパスワード、カード番号、セキュリティ コード、ワンタイム コードとして認識するフィールドを非表示にしようとしますが、Web サイトはこれらのフィールドを異なる方法で構築するため、すべてをキャッチできない場合があります。
+
+返さない場合、ブラウザ ウィンドウは Claude が続行する前に閉じるように設計されているため、Claude はページを残したままの状態では表示されません。送信していないものは、サイトが保存していない限り失われます。サインイン、カート、ドラフトなどのクッキーと保存されたサイト データはクラウド ブラウザに残り、Claude が使用できます。
+
+Claude が表示する内容を制限するには、クラウド ブラウザの制御を返す前に、必ず以下を実行してください。
+
+-
+
+購入、サブスクリプション、または契約を自分で完了またはキャンセルし、パスワード、支払い情報、ID 番号などの機密情報を保持するフォームを送信またはクリアします。
+
+-
+
+Claude が使用し続けたくないアカウントからサインアウトします。
+
+Claude がサインインのみが必要な場合は、制御を取得する代わりに、セキュアなサインイン プロンプトを使用します。そこに入力したものはチャットではなくサイトに送信されます。
+
+## バックグラウンド作業を一時停止する
+
+Claude Duet 設定で、「すべてのスケジュール済みタスクを一時停止」を選択します。これにより、スケジュール済みタスク、チェックイン、朝のブリーフが停止され、データが保持されます。
+
+## データを削除する
+
+Claude Duet データを削除するには、以下を実行します。
+
+-
+
+Claude Duet を開いて、以下に移動します。
+
+-
+
+Web: 設定 > アカウント > Claude Duet をオフにする
+
+-
+
+iPhone と Android: 設定 > Claude Duet をオフにする
+
+-
+
+Mac: 設定 > プライバシーとデータ
+
+-
+
+「データを削除」（Mac では「Claude Duet データを削除」）を選択します。
+
+-
+
+削除が完了するまで、アプリまたはページを開いたままにしておきます。
+
+-
+
+複数の組織でClaude Duetを使用している場合は、各組織でこれらの手順を繰り返してください。
+
+すべてのスケジュール済みタスクを一時停止している場合は、「Claude Duetをオフにする」をスキップしてください。
+
+Claude Duetのスケジュール済みタスクは停止しますが、プロジェクト内のスケジュール済みタスクは実行を続けます。1Password、Link、Shop Payは切断されます。Claude Duetを再度使用する場合、自動的にセットアップでき、チェックインが送信される可能性があります。
+
+その他のコネクタとClaudeアカウントに保存されたメモリは削除されません。一部のアーティファクトとファイルは保持される場合があります。
+
+Claude Duetにアクセスできなくなった場合は、claude.aiで設定 > プライバシーに移動してください。そこにオプションが表示されない場合は、[サポートにお問い合わせください](https://support.claude.com/en/articles/9015913)。
+
+## 組織のデータを削除する
+
+チームプランでは、オーナーは組織のClaude Duetデータを削除できますが、一部の規制対象組織にはこのオプションがありません。データを削除するには：
+
+-
+
+組織のClaude Duetをオフにします。
+
+-
+
+組織設定 > データとプライバシーに移動します。
+
+-
+
+Claude Duetデータを削除の横で、「データを削除」を選択します。
+
+-
+
+組織の名前を入力します。ダイアログに保持される内容が表示されます。
+
+削除は7日後に開始され、取り消すことはできません。また、Claude Duetを30日間オフのままにしておく必要があります。削除をキャンセルするには、メール内の日付までにリクエストIDを添えて[サポートにお問い合わせください](https://support.claude.com/en/articles/9015913)。
+
+## LinkおよびShop Payでの購入
+
+購入に関するサポートを受ける場所は、問題によって異なります：
+
+-
+
+注文ステータス、配送、返品、または商品の払い戻し：購入した店舗にお問い合わせください。
+
+-
+
+Link請求またはLinkアカウントの問題：Linkアプリで「ヘルプを取得」を選択するか、[Linkサポート](https://support.link.com/topics/link-agent-wallet)にアクセスしてください。
+
+-
+
+Shop Pay請求またはShop Payアカウントの問題：[Shopサポート](https://help.shop.app/en/shop/report-issue/contact-the-shop-support-team)にお問い合わせください。
+
+-
+
+Claude Duetが意図した商品、店舗、またはオプションと異なるものを選択した：お問い合わせください。[サポートを受ける方法](https://support.claude.com/en/articles/9015913-how-to-get-support)の詳細をご覧ください。
+
+## フィードバックを送信
+
+チャットから直接フィードバックを送信したり、問題を報告したりできます。Claude Duetに何が起きたかを伝えると、レポートがチームに送信されます。
+
+## Claude Duetにアクセスできる場所
+
+Claude Duetは以下の場所でアクセスできます：
+
+-
+
+アルバニア
+
+-
+
+アルジェリア
+
+-
+
+アンドラ
+
+-
+
+アンゴラ
+
+-
+
+アンティグア・バーブーダ
+
+-
+
+アルゼンチン
+
+-
+
+アルメニア
+
+-
+
+オーストラリア
+
+-
+
+アゼルバイジャン
+
+-
+
+バハマ
+
+-
+
+バーレーン
+
+-
+
+バングラデシュ
+
+-
+
+バルバドス
+
+-
+
+ベリーズ
+
+-
+
+ベナン
+
+-
+
+ブータン
+
+-
+
+ボリビア
+
+-
+
+ボスニア・ヘルツェゴビナ
+
+-
+
+ボツワナ
+
+-
+
+ブラジル
+
+-
+
+ブルネイ
+
+-
+
+ブルキナファソ
+
+-
+
+ブルンジ
+
+-
+
+カーボベルデ
+
+-
+
+カンボジア
+
+-
+
+カメルーン
+
+-
+
+カナダ
+
+-
+
+中央アフリカ共和国
+
+-
+
+チャド
+
+-
+
+チリ
+
+-
+
+コロンビア
+
+-
+
+コモロ
+
+-
+
+コンゴ（ブラザヴィル）
+
+-
+
+コンゴ民主共和国（DRC）
+
+-
+
+コスタリカ
+
+-
+
+コートジボワール
+
+-
+
+ジブチ
+
+-
+
+ドミニカ
+
+-
+
+ドミニカ共和国
+
+-
+
+エクアドル
+
+-
+
+エジプト
+
+-
+
+エルサルバドル
+
+-
+
+赤道ギニア
+
+-
+
+エリトリア
+
+-
+
+エスワティニ
+
+-
+
+エチオピア
+
+-
+
+フィジー
+
+-
+
+ガボン
+
+-
+
+ガンビア
+
+-
+
+ジョージア
+
+-
+
+ガーナ
+
+-
+
+グレナダ
+
+-
+
+グアテマラ
+
+-
+
+ギニア
+
+-
+
+ギニアビサウ
+
+-
+
+ガイアナ
+
+-
+
+ハイチ
+
+-
+
+ホンジュラス
+
+-
+
+インド
+
+-
+
+インドネシア
+
+-
+
+イラク
+
+-
+
+イスラエル
+
+-
+
+ジャマイカ
+
+-
+
+日本
+
+-
+
+ヨルダン
+
+-
+
+カザフスタン
+
+-
+
+ケニア
+
+-
+
+キリバス
+
+-
+
+クウェート
+
+-
+
+キルギスタン
+
+-
+
+ラオス
+
+-
+
+レバノン
+
+-
+
+レソト
+
+-
+
+リベリア
+
+-
+
+リビア
+
+-
+
+マダガスカル
+
+-
+
+マラウイ
+
+-
+
+マレーシア
+
+-
+
+モルディブ
+
+-
+
+マリ
+
+-
+
+マーシャル諸島
+
+-
+
+モーリタニア
+
+-
+
+モーリシャス
+
+-
+
+メキシコ
+
+-
+
+ミクロネシア
+
+-
+
+モルドバ
+
+-
+
+モナコ
+
+-
+
+モンゴル
+
+-
+
+モンテネグロ
+
+-
+
+モロッコ
+
+-
+
+モザンビーク
+
+-
+
+ナミビア
+
+-
+
+ナウル
+
+-
+
+ネパール
+
+-
+
+ニュージーランド
+
+-
+
+ニカラグア
+
+-
+
+ニジェール
+
+-
+
+ナイジェリア
+
+-
+
+北マケドニア
+
+-
+
+オマーン
+
+-
+
+パキスタン
+
+-
+
+パラオ
+
+-
+
+パレスチナ
+
+-
+
+パナマ
+
+-
+
+パプアニューギニア
+
+-
+
+パラグアイ
+
+-
+
+ペルー
+
+-
+
+フィリピン
+
+-
+
+カタール
+
+-
+
+ルワンダ
+
+-
+
+セントクリストファー・ネイビス
+
+-
+
+セントルシア
+
+-
+
+セントビンセント・グレナディーン
+
+-
+
+サモア
+
+-
+
+サンマリノ
+
+-
+
+サントメ・プリンシペ
+
+-
+
+サウジアラビア
+
+-
+
+セネガル
+
+-
+
+セルビア
+
+-
+
+セーシェル
+
+-
+
+シエラレオネ
+
+-
+
+シンガポール
+
+-
+
+ソマリア
+
+-
+
+ソロモン諸島
+
+-
+
+南アフリカ
+
+-
+
+韓国
+
+-
+
+南スーダン
+
+-
+
+スリランカ
+
+-
+
+スーダン
+
+-
+
+スリナム
+
+-
+
+台湾
+
+-
+
+タジキスタン
+
+-
+
+タンザニア
+
+-
+
+タイ
+
+-
+
+東ティモール
+
+-
+
+トーゴ
+
+-
+
+トンガ
+
+-
+
+トリニダード・トバゴ
+
+-
+
+チュニジア
+
+-
+
+トルコ
+
+-
+
+トルクメニスタン
+
+-
+
+ツバル
+
+-
+
+ウガンダ
+
+-
+
+ウクライナ（クリミア、ドネツク、ヘルソン、ルハンシク、ザポリージャ地域を除く）
+
+-
+
+アラブ首長国連邦
+
+-
+
+アメリカ合衆国
+
+-
+
+ウルグアイ
+
+-
+
+ウズベキスタン
+
+-
+
+バヌアツ
+
+-
+
+バチカン市国
+
+-
+
+ベトナム
+
+-
+
+ザンビア
+
+-
+
+ジンバブエ
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claudeを始める](https://support.claude.com/ja/articles/8114491-claudeを始める)
+
+- [Claude Cowork を始める](https://support.claude.com/ja/articles/13345190-claude-cowork-を始める)
+
+- [Claude Duetで Stripe Link を使用する方法](https://support.claude.com/ja/articles/17666484-claude-duetで-stripe-link-を使用する方法)
+
+- [Claude Duet で Shop Pay を使用する方法](https://support.claude.com/ja/articles/17666489-claude-duet-で-shop-pay-を使用する方法)
+
+- [Mac 用 Claude Duet のインストールと使用](https://support.claude.com/ja/articles/18942477-mac-用-claude-duet-のインストールと使用)
+
+このページ
+
+- [Claude Duetを始める](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_9286359551)
+
+- [アクセスできるユーザー](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_22b361062b)
+
+- [まだアクセスできない理由](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_b6cd51bb03)
+
+- [Claude Duetの仕組み](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_772aa534d2)
+
+- [リクエストの例](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_fe0e55feb6)
+
+- [タスクを追跡する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_6eeea210dc)
+
+- [アプリを入手する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_f7bdf63ca4)
+
+- [TeamプランでのClaude Duetの管理](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_c7f9c57281)
+
+- [アプリを接続する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_ce3e24b70a)
+
+- [パートナー統合](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_0af8b9aecf)
+
+- [過去のチャットを検索する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_8a86f546ca)
+
+- [プロジェクト、Claude Code、Cowork で作業する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_b19d961867)
+
+- [制限事項](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_0a25c66f1a)
+
+- [料金と使用制限](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_e4ba6bb43f)
+
+- [プライバシー、安全性、コントロール](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_ce094d5506)
+
+- [Claude Duet が最初に確認するタイミングを選択する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_a254d43bab)
+
+- [クラウド ブラウザを制御するときに Claude が表示できる内容](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_0d85cc88d8)
+
+- [バックグラウンド作業を一時停止する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_020ebf8c2d)
+
+- [データを削除する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_74900eacac)
+
+- [組織のデータを削除する](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_c49ce5386d)
+
+- [LinkおよびShop Payでの購入](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_1ddc007c34)
+
+- [フィードバックを送信](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_ab07bbc0fa)
+
+- [Claude Duetにアクセスできる場所](https://support.claude.com/ja/articles/17631495-claude-duet%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#h_8bf29e2380)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/4078531-claude","name":"Claude","position":2},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/18031719-機能と能力","name":"機能と能力","position":3},{"@type":"ListItem","name":"Claude Duetを始める","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Claude Duetを始める","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/17631495-claude-duetを始める","dateModified":"2026-12-10T19:25:46Z"}
