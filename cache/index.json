@@ -1139,5 +1139,29 @@
   "chars": 3212,
   "truncated": false,
   "file": "cache/da0a785ef362e0ec.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-gpt-6-3-astra/": {
+  "url": "https://ai.nakyason.com/articles/openai-gpt-6-3-astra/",
+  "fetched": "2026-12-12T06:56:25+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-gpt-6-3-astra/",
+  "content_type": "text/html",
+  "title": "OpenAI、GPT-6.3 Astraを公開　Plusなどでは前の約3倍使える｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5051,
+  "truncated": false,
+  "file": "cache/1163242cb18860f8.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/": {
+  "url": "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/",
+  "fetched": "2026-12-12T06:56:26+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/",
+  "content_type": "text/html",
+  "title": "OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 4702,
+  "truncated": false,
+  "file": "cache/d32dfafb893133cf.txt"
  }
 }

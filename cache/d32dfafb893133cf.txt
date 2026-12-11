@@ -1,0 +1,103 @@
+URL: https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/
+FINAL: https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/
+STATUS: 200
+FETCHED: 2026-12-12T06:56:26+09:00
+KIND: html
+
+==== BODY ====
+OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に｜なきゃそん！AIニュース
+
+(meta description: OpenAIは2026年12月11日（米国時間）、ChatGPTの「高度な音声」と「標準音声」の提供を終えました。音声の会話は音声モデルGPT-Liveが標準になります。日本語の声やプランごとの使える時間、続けて使える機能をまとめます。)
+
+(meta og:title: OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に｜なきゃそん！AIニュース)
+
+(meta og:description: OpenAIは2026年12月11日（米国時間）、ChatGPTの「高度な音声」と「標準音声」の提供を終えました。音声の会話は音声モデルGPT-Liveが標準になります。日本語の声やプランごとの使える時間、続けて使える機能をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)
+
+[ホーム](https://ai.nakyason.com/) › [終了・変更](https://ai.nakyason.com/category/change/) › OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に
+
+[終了・変更](https://ai.nakyason.com/category/change/)
+
+# OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に
+
+なきゃそん！編集部　(time:2026-12-12T06:53:00+09:00) 2026年12月12日 06:53 公開
+
+発表：2026年12月11日（米国時間）
+
+OpenAIは2026年12月11日（米国時間）、ChatGPTの「高度な音声」と「標準音声」の提供を終えました。ChatGPTの音声の会話は音声モデル「GPT-Live」が標準になります。終了は11月10日に予告されていました。
+
+## 要点
+
+- 設定の「音声」で高度な音声と標準音声を選べなくなった
+
+- 音声の会話は聞きながら話せるGPT-Liveに切り替わる
+
+- ライブ動画と画面共有はしばらく高度な音声のまま動く
+
+- カスタムGPTとの音声の会話も12月11日で終わった
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：終了に国による例外の記載なし。使える機能は地域で変わることがある。[日本語のヘルプ](https://help.openai.com/ja-jp/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt)にも同じ終了の案内がある
+
+- 日本語対応：GPT-Liveの声には日本語の「ひまり」と「りんどう」がある（[音声のヘルプ](https://help.openai.com/en/articles/20001274)による）。表示される声は地域やアカウントで変わる
+
+- 料金：追加料金の記載なし。使える時間はプランごとに決まっている
+
+- 対象のプラン：プランによる例外の記載なし
+
+- いつから：2026年12月11日から
+
+## プランごとの使える時間
+
+Chatで音声を使う時間は直前の24時間の合計で数えます。上限に届くとChatGPTから知らせが届く仕組みです。
+
+- Free：GPT-Live-1.1 Quipを制限つきで使える（制限は変わることがある）
+
+- Go：GPT-Live-1.1 Quipで3時間
+
+- Plus：GPT-Live-1.1で3時間
+
+- Pro（月100ドル）：GPT-Live-1.1で15時間
+
+- Pro（月200ドル）：GPT-Live-1.1を上限なし（不正利用を防ぐ制限はある）
+
+## 続けて使えるもの
+
+これまでの音声の会話は履歴に残ります。続きは文字でも音声でも話せます（カスタムGPTとの会話は文字だけ）。回答の読み上げも今までどおりです。
+
+iPhoneとAndroidのアプリでは対象の有料プランならライブ動画と画面共有も使えます。音声のボタンを押してから「＋」と「その他」の順に進む形です。古いアプリでは音声を始める前に更新を求められることがあります。
+
+## 情報源
+
+[ChatGPT release notes「Advanced and Standard Voice retired in ChatGPT」（OpenAIヘルプセンター・2026年12月11日）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+確認日時：2026年12月12日 06:53（日本時間）
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)#ChatGPT#GPT-Live
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=OpenAI%E3%80%81ChatGPT%E3%81%AE%E6%97%A7%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E7%B5%82%E4%BA%86%E3%80%80GPT-Live%E3%81%8C%E6%A8%99%E6%BA%96%E3%81%AB&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fopenai-chatgpt-voice-gpt-live%2F)
+
+## 会社から探す
+
+[#Anthropic2](https://ai.nakyason.com/company/anthropic/)[#Google2](https://ai.nakyason.com/company/google/)[#OpenAI2](https://ai.nakyason.com/company/openai/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/openai-gpt-6-3-astra/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-12T06:53:00+09:00) 2026年12月12日 06:53
+
+### [OpenAI、GPT-6.3 Astraを公開　Plusなどでは前の約3倍使える](https://ai.nakyason.com/articles/openai-gpt-6-3-astra/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に", "description": "OpenAIは2026年12月11日（米国時間）、ChatGPTの「高度な音声」と「標準音声」の提供を終えました。音声の会話は音声モデルGPT-Liveが標準になります。日本語の声やプランごとの使える時間、続けて使える機能をまとめます。", "datePublished": "2026-12-12T06:53:00+09:00", "dateModified": "2026-12-12T06:53:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-change.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/", "isBasedOn": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "終了・変更", "item": "https://ai.nakyason.com/category/change/"}, {"@type": "ListItem", "position": 3, "name": "OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に", "item": "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/"}]}]
