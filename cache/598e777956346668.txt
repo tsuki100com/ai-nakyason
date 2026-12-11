@@ -1,0 +1,97 @@
+URL: https://help.openai.com/ja-jp/
+FINAL: https://help.openai.com/ja-jp/
+STATUS: 200
+FETCHED: 2026-12-11T20:19:52+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI ヘルプセンター)
+
+(meta og:description: OpenAI ヘルプセンター)
+
+(meta description: OpenAI ヘルプセンター)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+[
+
+### API
+
+APIとモデルに関するよくある質問
+
+](https://help.openai.com/ja-jp/collections/3675931-api)[
+
+### ChatGPT
+
+ChatGPT についてのすべて
+
+](https://help.openai.com/ja-jp/collections/3742473-chatgpt)[
+
+### ChatGPT Business
+
+請求、ロールと権限、トラブルシューティングなど、ChatGPT Business のワークスペース管理に役立つガイドとよくある質問をご紹介します。
+
+](https://help.openai.com/ja-jp/collections/7835004-chatgpt-business)[
+
+### ChatGPT Enterprise と Edu
+
+ChatGPT Enterprise と Edu のワークスペース設定、セキュリティ、日常的な利用に関するガイドです。
+
+](https://help.openai.com/ja-jp/collections/5688074-chatgpt-enterprise-and-edu)[
+
+### ChatGPT Sites
+
+ChatGPT Sites でウェブサイトやアプリを作成、公開、管理する方法を紹介します。
+
+](https://help.openai.com/ja-jp/collections/20001370-chatgpt-sites)[
+
+### ChatGPT 広告
+
+ChatGPT 広告におけるキャンペーンの設定、作成開始、および管理の方法について説明します。
+
+](https://help.openai.com/ja-jp/collections/20001223-chatgpt-ads)[
+
+### Codex
+
+コードの作成、レビュー、リリースをより迅速に行えるよう支援する、AI コーディングエージェントの Codex について詳しくご紹介します。
+
+](https://help.openai.com/ja-jp/collections/14937394-codex)[
+
+### SSO、SCIM、ユーザー管理
+
+EnterpriseアカウントでのSSO、SCIM、ユーザー管理の設定ガイド
+
+](https://help.openai.com/ja-jp/collections/11585137-sso-scim-and-user-management)[
+
+### アカウント、ログイン、請求
+
+返金リクエスト、請求、ログインの問題
+
+](https://help.openai.com/ja-jp/collections/3943089-account-login-and-billing)[
+
+### オープンモデル (gpt-oss)
+
+当社のオープンウェイトモデル、gpt-ossに関する情報
+
+](https://help.openai.com/ja-jp/collections/14446186-open-models-gpt-oss)[
+
+### プライバシーとポリシー
+
+データのプライバシーと利用ポリシーの詳細
+
+](https://help.openai.com/ja-jp/collections/6864268-privacy-and-policies)[
+
+### 安全なサインイン
+
+接続済みアプリへのサインイン
+
+](https://help.openai.com/ja-jp/collections/13193904-secure-sign-in)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定

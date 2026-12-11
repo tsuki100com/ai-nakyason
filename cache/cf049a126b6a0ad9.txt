@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/18709048
 FINAL: https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer
 STATUS: 200
-FETCHED: 2026-12-11T20:12:32+09:00
+FETCHED: 2026-12-11T20:19:43+09:00
 KIND: html
 
 ==== BODY ====

@@ -1,0 +1,125 @@
+URL: https://support.claude.com/en/?q=Claude+Duet+credits
+FINAL: https://support.claude.com/en/?q=Claude+Duet+credits
+STATUS: 200
+FETCHED: 2026-12-11T20:19:44+09:00
+KIND: html
+
+==== BODY ====
+Search results: Claude Duet credits | Claude Help Center
+(meta og:title: Search results: Claude Duet credits | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=Claude+Duet+credits#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for Claude Duet credits
+
+- [Get started with Claude DuetYou can also use Claude Duet on the web at claude.ai/duet… Get started with Claude Duet… How Claude Duet works](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+
+- [Install and use Claude Duet for MacTo install Claude Duet for Mac:
+Download Claude Duet for Mac… On other Macs, use Claude Duet at claude.ai/duet… Use claude.ai/duet for now.
+You buy plans and usage credits on the web, not in the app](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+
+- [How to use Shop Pay with Claude DuetYou connect it in Claude Duet.
+In Claude Duet, select the Plugins icon next to your account… For problems with Claude Duet itself, tell Claude Duet what happened in the chat and it passes your report… Some sites can block Claude Duet from paying](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet)
+
+- [How to use Link by Stripe with Claude DuetYou connect it in Claude Duet.
+In Claude Duet, select the Plugins icon next to your account… Some sites can block Claude Duet from paying… Can Claude Duet buy something without asking me?](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet)
+
+- [Manage usage credits for paid Claude plansMonthly API credits don’t apply to usage credits in Claude, Claude Code, or Claude Cowork… Claude Code
+Usage credits apply to both Claude conversations and Claude Code terminal usage… To enable usage credits on your paid Claude plan:
+Navigate to Settings > Usage in your Claude account](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
+
+- [Claude Code on Console to Enterprise migrationClaude Console (API) → Claude Enterprise… Capability
+Claude Console/API
+Claude Enterprise
+Claude Code cloud sessions, including… This guide is built for teams migrating from Console-based Claude Code access to Claude Enterprise](https://support.claude.com/en/articles/14128775-claude-code-on-console-to-enterprise-migration)
+
+- [Claude Cowork and chat are one ClaudeClaude Design makes on-brand visuals and mockups, Claude Slides makes presentations, and Claude Docs… Hand Claude a whole task
+Describe the outcome you want, and Claude works through the steps on its own… Inputs Claude will need: the files, links, or apps Claude should work from](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude)
+
+- [Use Claude SecurityHow credits apply: Credits are used before your organization's committed spend or usage credits, and… Credits apply automatically to usage in the new Claude Security… After the credits are used or the offer ends, Claude Security usage is charged at direct token cost](https://support.claude.com/en/articles/14661296-use-claude-security)
+
+- [Move from standalone Claude Design to ClaudeUse Claude for Mac, Claude for Windows, or Claude Code instead… Claude Design now lives in Claude… Claude Design in Claude depends on artifacts](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)
+
+- [Use Claude MeetingsClaude Meetings is rolling out in beta on Team and Enterprise plans in Claude and Claude Desktop… Claude Meetings, now in beta, lets you add Claude to a Google Meet call as a visible participant… To build something together, say "Claude, make a doc" or "Claude, make a whiteboard."](https://support.claude.com/en/articles/18325154-use-claude-meetings)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)

@@ -1,0 +1,304 @@
+URL: https://support.google.com/gemini/answer/18961634?hl=ja
+FINAL: https://support.google.com/gemini/answer/18961634?hl=ja
+STATUS: 200
+FETCHED: 2026-12-11T20:20:01+09:00
+KIND: html
+
+==== BODY ====
+Ask Gemini to make phone calls to businesses - Gemini アプリ ヘルプ
+(meta description: You can ask Gemini to make phone calls from the web and mobile app to complete everyday tasks for you. For example, Gemini can call businesses to: Check holiday hours, product availability, service)
+[Skip to main content](https://support.google.com/gemini/answer/18961634?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/answer/18961634%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=en&help_center_link=COKphQkSLEFzayBHZW1pbmkgdG8gbWFrZSBwaG9uZSBjYWxscyB0byBidXNpbmVzc2Vz)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=en&help_center_link=COKphQkSLEFzayBHZW1pbmkgdG8gbWFrZSBwaG9uZSBjYWxscyB0byBidXNpbmVzc2Vz)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+Notification
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+リクエストしたページは現在、お客様の言語ではご利用いただけません。ページの下部で別の言語を選択できます。または、どのウェブページでも、[Google Chrome の翻訳機能](https://support.google.com/chrome/answer/173424)を使ってその場でお好みの言語に翻訳できます。
+
+# Ask Gemini to make phone calls to businesses
+
+You can ask Gemini to make phone calls from the web and mobile app to complete everyday tasks for you. For example, Gemini can call businesses to:
+
+- Check holiday hours, product availability, service quotes, and other information.
+
+- Book, confirm, and manage appointments and reservations.
+
+## What you need
+
+To use Gemini to make calls for you via web and mobile app, you must:
+
+- Be 18 or over and in the United States.
+
+- Use Gemini signed in to a personal Google Account.
+
+- Have your device language set to English. [Learn how to change the language you use to chat with Gemini](https://support.google.com/gemini/answer/15984485).
+
+## Important info about using this feature
+
+- Gemini starts every call by disclosing that it’s an AI assistant from Google calling on a recorded line on your behalf. 
+
+- Gemini can only make phone calls to US phone numbers to Google-verified US businesses.
+
+- Gemini cannot make automated calls to businesses in Louisiana, Indiana, Minnesota, and Montana due to state regulations.
+
+- In Nebraska, on Sundays and holidays, Gemini can only make calls between 1 pm and 9 pm. 
+
+- By using this feature, you accept the [Google Terms of Service](https://policies.google.com/terms) and the [Generative AI Prohibited Use Policy](https://policies.google.com/ss/generative-ai-policies).
+
+## Ask Gemini to call a business in a Gemini chat
+
+You can create a task to ask Gemini to call a business, or multiple businesses, from the Gemini mobile app or in the web app at gemini.google.com. When Gemini calls a business for you, it calls from a Google virtual number, so carrier rates and fees don’t apply.  
+
+To ask Gemini to call a business for you:
+
+- Open the Gemini mobile app or go to [gemini.google.com](https://support.google.com/gemini/answer/gemini.google.com). 
+
+- Under the new chat, select Task. 
+
+- Ask Gemini to make a call for you. Be specific about what you want to achieve, and include any necessary info, like dates, times, preferences, and alternative options.
+
+- Service quote example: Ask the nearest dry cleaner how much they charge to hem pants.
+
+- Ask about a wait list: Call [Restaurant Name] to check how long the wait is for a party of 2, and if we can put our name down on a list.  
+
+- Review Gemini’s summary of the task, including the number it will call and details it will share, like your name and contact info.
+
+- If needed, ask Gemini to update the calling task.
+
+- To start the call, select Call now or Call when open (if the business is closed).
+
+- You can also schedule the call for a later day or time.
+
+- If the business does not answer, Gemini can try again.
+
+Tip: After the call ends, you can review Gemini’s summary of the outcome and a transcript of the call in your chat history. If you leave the Gemini app or lock your device, you’ll get a notification with a link to the outcome of the call, a call summary, and call transcript. 
+
+### Monitor and manage calls
+
+- You can cancel scheduled calls. To do so, on the call card, select Cancel call. 
+
+- As Gemini places a call, an on-screen card will show each call’s progress. 
+
+- If the business asks for something that isn’t in your plan, Gemini will end the call and tell you what happened. 
+
+### About daily limits
+
+There are daily limits on the number of calls Gemini can make on your behalf. If you reach this limit, you'll need to wait until the next day to ask Gemini to make more calls.
+
+Gemini does not support certain types of calls and actions over the phone. For example:
+
+- Make emergency calls: Gemini cannot call emergency services, like 911.
+
+- Complete financial transactions: Gemini cannot make payments, complete financial transactions, or share sensitive financial information (like credit card numbers) over the phone.
+
+- Share sensitive personal information: Gemini cannot make calls that relay sensitive personal information, such as social security numbers, financial information, passwords, or health information.
+
+- Make telemarketing calls: Gemini cannot be used to sell products or services.
+
+### Block calls from Gemini
+
+If your business doesn't want to get automated calls from Gemini users, you can [opt out](https://support.google.com/business/answer/7690269).
+
+Tip: You can opt back in to let other users call your business with Gemini’s help on the same [Opt out or opt in page](https://support.google.com/business/answer/7690269).
+
+### How your data is handled
+
+Learn more about [how your data is handled when Gemini makes calls on your behalf](https://support.google.com/gemini/answer/13594961#mydata_agentic_calling).
+
+### Related resources
+
+- [Ask Gemini to handle your everyday phone calls on Pixel phones](https://support.google.com/gemini/answer/18336420)
+
+- [Get started with the Gemini mobile app ](https://support.google.com/gemini/answer/14554984)
+
+- [Make calls with the Gemini mobile app on Android](https://support.google.com/gemini/answer/15575143)
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=COKphQkSLEFzayBHZW1pbmkgdG8gbWFrZSBwaG9uZSBjYWxscyB0byBidXNpbmVzc2Vz)
+
+true
+
+## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=13194540)
+
+-
+1 of 20
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=13194540)
+
+-
+2 of 20
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=13194540)
+
+-
+3 of 20
+[Gemini モデルについて](https://support.google.com/gemini/answer/18648722?hl=ja&ref_topic=13194540)
+
+-
+4 of 20
+[Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
+
+-
+5 of 20
+[Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+-
+6 of 20
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=13194540)
+
+-
+7 of 20
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=13194540)
+
+-
+8 of 20
+[Gemini ウェブアプリを利用できる言語と国 / 地域](https://support.google.com/gemini/answer/13575153?hl=ja&ref_topic=13194540)
+
+-
+9 of 20
+[Gemini アプリでファイルを添付して分析する](https://support.google.com/gemini/answer/14903178?hl=ja&ref_topic=13194540)
+
+-
+10 of 20
+[Gemini アプリのノートブックでプロジェクトを整理する](https://support.google.com/gemini/answer/16972047?hl=ja&ref_topic=13194540)
+
+-
+11 of 20
+[Gemini アプリのスケジュール](https://support.google.com/gemini/answer/16316416?hl=ja&ref_topic=13194540)
+
+-
+12 of 20
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13194540)
+
+-
+13 of 20
+[他の AI プラットフォームから Gemini アプリにインポートする](https://support.google.com/gemini/answer/16868299?hl=ja&ref_topic=13194540)
+
+-
+14 of 20
+[生成 AI の詳細](https://support.google.com/gemini/answer/13954172?hl=ja&ref_topic=13194540)
+
+-
+15 of 20
+[生成 AI を使ってクリエイティブに学習する](https://support.google.com/gemini/answer/15216790?hl=ja&ref_topic=13194540)
+
+-
+16 of 20
+[お子様による Gemini アプリの利用をサポートする](https://support.google.com/gemini/answer/16109150?hl=ja&ref_topic=13194540)
+
+-
+17 of 20
+[Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627?hl=ja&ref_topic=13194540)
+
+-
+18 of 20
+[Windows 向け Gemini アプリを使用する](https://support.google.com/gemini/answer/18263854?hl=ja&ref_topic=13194540)
+
+-
+19 of 20
+[Gemini とのチャット エクスペリエンスをカスタマイズする](https://support.google.com/gemini/answer/18736938?hl=ja&ref_topic=13194540)
+
+-
+20 of 20
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=ja#)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+9067513070772858046
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

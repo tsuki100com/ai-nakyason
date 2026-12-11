@@ -1,0 +1,65 @@
+URL: https://help.openai.com/en/?q=Luna+Reserve
+FINAL: https://help.openai.com/en/?q=Luna+Reserve
+STATUS: 200
+FETCHED: 2026-12-11T20:19:57+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+## Search results for: Luna Reserve
+
+- [Luna Reserve in Codex and ChatGPT WorkLearn about Luna Reserve availability, usage limits, and options for returning to regular usage.](https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt-work)
+
+- [Migrating from GPT-4.x to GPT-6 LunaEvaluate GPT-6 Luna, compare cost and performance, and plan your migration from GPT-4.x.](https://help.openai.com/en/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna)
+
+- [Daybreak Blue on Amazon BedrockLearn how to apply, enroll, and verify Daybreak Blue access for one AWS account.](https://help.openai.com/en/articles/20001738-daybreak-blue-on-amazon-bedrock)
+
+- [Astra for LawLearn about Astra for Law’s legal research capabilities, access requirements, and legal plugins.](https://help.openai.com/en/articles/20001528-astra-for-law)
+
+- [Rosalind Academic PlanLearn how eligible academic labs can apply for the Rosalind Academic Plan, which offers sponsored access to GPT-Rosalind and tools for life sciences discovery.](https://help.openai.com/en/articles/20001602-rosalind-academic-plan)
+
+- [GPT-Rosalind for life sciences researchLearn about GPT-Rosalind, request access for your organization or academic lab, and get help with setup.](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research)
+
+- [Data residency and inference residency for ChatGPTLearn how ChatGPT data residency and inference residency affect storage, model processing, eligibility, and supported regions.](https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt)
+
+- [OpenAI Daybreak Trusted Access requirementsReview the eligibility and security requirements for Daybreak Blue and Red, including what individuals and organizations need to apply.](https://help.openai.com/en/articles/20001734-openai-daybreak-trusted-access-requirements)
+
+- [Prism to Codex migration guideThis guide explains how to export your LaTeX projects from Prism before it shuts down and continue working on them in Codex.](https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide)
+
+- [Where your ChatGPT Business content is storedLearn how ChatGPT Business data residency affects content storage, safety and abuse monitoring in the United States, and feature availability.](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored)
+
+- [Troubleshooting PrismLearn how to troubleshoot Prism, resolve LaTeX compilation issues, import projects, and get support.](https://help.openai.com/en/articles/20001050-troubleshooting-prism)
+
+- [OpenAI PresenceLearn what OpenAI Presence is, how managed deployments work, and what availability, safeguards, and support to expect.](https://help.openai.com/en/articles/20001405-openai-presence)
+
+- [Managing usage with GPT-6 Astra in Work and CodexUnderstand model choices, usage allowances, and Ultrafast in Work and Codex.](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex)
+
+- [OpenAI Daybreak: Set up access for your teamEnable Daybreak Blue or Red for approved ChatGPT and Codex users and API projects.](https://help.openai.com/en/articles/20001531-openai-daybreak-set-up-access-for-your-team)
+
+- [Researcher Access Program FAQAnswers to the most common questions related to OpenAI's Researcher Access Program](https://help.openai.com/en/articles/10139500-researcher-access-program-faq)
+
+- [OpenAI Daybreak - Trusted AccessLearn what Daybreak is, what it supports, and how to request access.](https://help.openai.com/en/articles/20001258-openai-daybreak-trusted-access)
+
+- [Model Release NotesReview OpenAI model releases, capability updates, retirements, and changes to the Model Spec.](https://help.openai.com/en/articles/9624314-model-release-notes)
+
+- [OpenAI Daybreak migration & org consolidation guidePrepare for Daybreak migration and configure access controls in your primary API organization and ChatGPT or Codex workspace.](https://help.openai.com/en/articles/20001532-openai-daybreak-migration-org-consolidation-guide)
+
+- [ChatGPT Free Tier FAQChatGPT is free to use. Free tier users have access to a range of chat capabilities, tools, and GPTs. The default model and available limits can change over time.](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+
+- [Getting started with Space in ChatGPTCreate and organize pages, work with ChatGPT, and collaborate on documents.](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences
