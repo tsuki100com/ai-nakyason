@@ -1,2 +1,4 @@
-id: 20261211T105115-a9c20e26
-https://ai.nakyason.com/articles/anthropic-claude-duet-launch/
+id: 20261211T105416-abaa4383
+https://blog.google/innovation-and-ai/products/gemini-app/rss/
+https://blog.google/rss/
+https://blog.google/products/gemini/rss/
