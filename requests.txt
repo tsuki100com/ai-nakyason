@@ -1,5 +1,6 @@
-id: 20261211T104536-2caa2d48
-https://claude.com/changelog/claude-duet-out-of-research-preview
-https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
-https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more
-https://claude.com/changelog/accept-artifact-invites-existing-account
+id: 20261211T104604-ce1ad37a
+https://claude.com/resources/articles/claude-duet-waitlist-lifted
+https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+https://support.claude.com/ja/articles/17631495-get-started-with-claude-duet
+https://claude.com/product/claude-duet
+https://deepmind.google/models/gemini-audio/
