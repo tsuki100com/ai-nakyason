@@ -10,7 +10,7 @@ source_url: https://claude.com/changelog/claude-duet-out-of-research-preview
 source_title: Claude Duet is out of research preview（Claudeの更新履歴・2026年12月10日）
 checked: 2026年12月11日 19:48
 description: Anthropicは2026年12月10日（米国時間）、頼まれる前に仕事を進めるアプリ「Claude Duet」の研究プレビューを終えました。日本でもPro・Max・Ultra・Teamプランなら追加料金なしで使えます。対象と注意点をまとめます。
-x_text: メールや予定を見て先回りで仕事を進める「Claude Duet」が順番待ちなしに。日本も対象で追加料金はかかりません
+x_text: メールや予定を見て返信の下書きや毎朝の要約を作る「Claude Duet」が正式公開。日本でもProなどの有料プランなら追加料金なしで使えます
 ---
 Anthropicは2026年12月10日（米国時間）、「Claude Duet」の研究プレビューを終えました。Claude Duetはメールや予定表などのアプリを見て、頼まれる前に仕事を始めるアプリです。発表では「picks up tasks without waiting to be asked」と説明しています。順番待ちはなくなり、日本を含む150を超える国のPro・Max・Ultra・Teamプランで使えるようになりました。
 
