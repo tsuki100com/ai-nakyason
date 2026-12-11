@@ -1,3 +1,3 @@
-id: 20261211T214907-7379b399
-https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt
-https://help.openai.com/ja-jp/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt
+id: 20261211T215616-2827763f
+https://ai.nakyason.com/articles/openai-gpt-6-3-astra/
+https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/
