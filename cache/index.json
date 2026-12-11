@@ -1115,5 +1115,29 @@
   "chars": 4927,
   "truncated": false,
   "file": "cache/055f053c3b07b441.txt"
+ },
+ "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt": {
+  "url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "fetched": "2026-12-12T06:49:17+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Retiring Advanced and Standard Voice in ChatGPT | OpenAI Help Center",
+  "kind": "html",
+  "chars": 5852,
+  "truncated": false,
+  "file": "cache/71285d4f01eb0510.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt": {
+  "url": "https://help.openai.com/ja-jp/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "fetched": "2026-12-12T06:49:18+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT の高度な音声と標準音声の提供終了 | OpenAI Help Center",
+  "kind": "html",
+  "chars": 3212,
+  "truncated": false,
+  "file": "cache/da0a785ef362e0ec.txt"
  }
 }

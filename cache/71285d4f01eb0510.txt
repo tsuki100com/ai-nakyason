@@ -1,0 +1,101 @@
+URL: https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt
+FINAL: https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt
+STATUS: 200
+FETCHED: 2026-12-12T06:49:17+09:00
+KIND: html
+
+==== BODY ====
+Retiring Advanced and Standard Voice in ChatGPT | OpenAI Help Center
+(meta og:title: Retiring Advanced and Standard Voice in ChatGPT | OpenAI Help Center)
+
+(meta description: Advanced and Standard Voice retired on December 11, 2026.)
+
+(meta og:description: Advanced and Standard Voice retired on December 11, 2026.)
+
+[OpenAI Support](https://help.openai.com/en)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- Retiring Advanced and Standard Voice in ChatGPT
+
+# Retiring Advanced and Standard Voice in ChatGPT
+
+Advanced and Standard Voice retired on December 11, 2026.
+
+Updated: 8 minutes ago
+
+## What changed
+
+ChatGPT Voice now uses GPT-Live by default. You can no longer select Advanced or Standard Voice in Settings > Voice.
+
+In July, we introduced GPT-Live, our latest voice model that combines natural conversation with frontier intelligence. Since then, voice usage has nearly doubled, and virtually all people using voice in ChatGPT now use GPT-Live. This change lets us simplify the voice experience and focus on improving GPT-Live.
+
+We've learned a lot from how people used both Advanced and Standard voice, and we're bringing those learnings into GPT-Live as we continue to improve areas like the depth and detail of responses, maintaining continuity across conversations, and better personalization. Our ultimate goal is to make voice a seamless part of the ChatGPT experience.
+
+We recognize that some people are accustomed to Advanced or Standard voice’s style or way of responding, and these model transitions can be challenging. Our Help Center article on [navigating model transitions](https://help.openai.com/en/articles/20001053-what-to-expect-when-models-change) offers guidance to help with the change.
+
+Eligible subscribers can still share live video or their screen on iOS and Android. These features automatically use Advanced Voice until GPT-Live supports them.
+
+## Retirement timeline
+
+-
+November 10, 2026:
+
+-
+We notified users about the retirement.
+
+-
+During the transition period:
+
+-
+You could keep using Advanced or Standard Voice until December 11.
+
+-
+December 11, 2026: 
+
+-
+We removed Advanced and Standard Voice from Settings > Voice. GPT-Live became the default for voice conversations.
+
+If you’re using an older version of the ChatGPT app on iOS or Android, you may be prompted to update your settings or the app before starting a voice conversation.
+
+## FAQ
+
+### What’s the difference between Live, Advanced, and Standard voice?
+
+Live voice is powered by [GPT-Live](https://openai.com/index/introducing-gpt-live/), our latest voice model that combines natural conversation with frontier intelligence. GPT-Live is a full-duplex voice model, meaning it can listen and speak at the same time. During conversations, GPT‑Live can show it’s paying attention with phrases like “mhmm” or “yeah”, engage in quick back-and-forth, or just stay quiet when you need a moment to think. GPT-Live can also delegate complex questions or agentic tasks to our frontier text models, allowing it to keep the conversation going while handling multiple background tasks.
+
+Advanced voice was powered by our previous turn-based voice model. It natively processed and generated audio, but the model had to wait for the user to stop speaking before responding, resulting in rigid back-and-forth.
+
+Standard voice chained three models together: a speech-to-text model to transcribe your speech, a large language model to produce a response, and a text-to-speech model to convert it back into speech. This experience enabled our original voice experience, but resulted in slow responses and loss of information across voice and text modalities.
+
+### What happens to my conversations with Advanced and Standard voice?
+
+Your conversations stay in your ChatGPT history. Chats with custom GPTs didn’t switch to GPT-Live, but you can keep typing messages while you have access to the GPT. In other chats, you can continue in text or voice. Voice now uses GPT-Live by default.
+
+### What improvements can I expect in Live voice?
+
+We've learned a lot from how people used both Advanced and Standard voice, and we're bringing those learnings into GPT-Live as we continue to improve areas like the depth and detail of responses, maintaining continuity across conversations, and better personalization. Our ultimate goal is to make voice a seamless part of the ChatGPT experience.
+
+### What happens to custom GPTs?
+
+Voice with custom GPTs ended on December 11, 2026, even if your workspace has a later retirement date for custom GPTs. If you still have access to a custom GPT, you can keep chatting with it by typing until it retires. Learn more about [custom GPT retirement and migration](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq).
+
+### What happens to live video and screen-sharing?
+
+Eligible subscribers can still share video or their screen in the ChatGPT app for iOS and Android. Tap Voice, then tap the plus (+) button and select More. Choose Live video or Share screen. Both features automatically use Advanced Voice until GPT-Live supports them. You don’t need to switch modes.
+
+### How can I export my conversations?
+
+Learn more about requesting an export of your eligible ChatGPT data [here](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data).
+
+### Will Read Aloud change on December 11?
+
+The December 11 retirement applies to Advanced and Standard voice conversations. You can still use Read Aloud to listen to written responses. We regularly update our models, so the voice you hear in Read Aloud may sound different over time.
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences
