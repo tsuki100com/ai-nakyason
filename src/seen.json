@@ -396,6 +396,66 @@
       "date": "2026-12-10",
       "title": "Claude Duet promotional credit (December offer)",
       "result": "記事にした（anthropic-claude-duet-launch）"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "title": "Introducing GPT-6.3 Astra",
+      "result": "記事にした（openai-gpt-6-3-astra）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-11-astra",
+      "date": "2026-12-11",
+      "title": "GPT-6.3 Astra in ChatGPT（リリースノート）",
+      "result": "記事にした（openai-gpt-6-3-astra）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-11-voice",
+      "date": "2026-12-11",
+      "title": "Advanced and Standard Voice retired in ChatGPT",
+      "result": "記事にした（openai-chatgpt-voice-gpt-live）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "date": "2026-12-10",
+      "title": "Hand off more to-dos with new connected apps in Gemini",
+      "result": "載せない（日本向けの記載なし）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11",
+      "title": "Easing power grid congestion",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "date": "2026-12-11",
+      "title": "Claude status page uptime now measured by successful requests",
+      "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://claude.com/changelog/project-tags-admin-api-beta",
+      "date": "2026-12-10",
+      "title": "Admin API for project tags is now available",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-10",
+      "title": "Updating the alignment and AI R&D risk assessments",
+      "result": "載せない（安全研究の報告）"
+    },
+    {
+      "url": "https://news.microsoft.com/source/features/innovation/7-big-questions-for-2027/",
+      "date": "2026-12-11",
+      "title": "7 big questions for 2027",
+      "result": "載せない（展望の記事）"
     }
   ]
 }
