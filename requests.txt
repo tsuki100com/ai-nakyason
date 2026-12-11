@@ -1,11 +1,2 @@
-id: 20261211T112432-34efc1e8
-https://support.claude.com/en/?q=Claude%20Duet
-https://support.claude.com/ja/?q=Claude%20Duet
-https://support.claude.com/sitemap.xml
-https://help.openai.com/en/?q=Luna%20Reserve
-https://help.openai.com/ja-jp?q=Luna%20Reserve
-https://support.microsoft.com/en-us/search/results?query=Copilot%20Vision
-https://support.microsoft.com/ja-jp/search/results?query=Copilot%20Vision
-https://support.google.com/gemini/?hl=ja
-https://support.google.com/gemini/?hl=en
-https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8
+id: 20261211T214432-dd854350
+sources
