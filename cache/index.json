@@ -1,1 +1,129 @@
-{}
+{
+ "https://openai.com/news/rss.xml": {
+  "url": "https://openai.com/news/rss.xml",
+  "fetched": "2026-12-11T17:46:39+09:00",
+  "status": 200,
+  "final_url": "https://openai.com/news/rss.xml",
+  "content_type": "text/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 885825,
+  "truncated": true,
+  "file": "cache/3ae57466b59239e8.txt"
+ },
+ "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
+  "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "fetched": "2026-12-11T17:46:40+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT release notes | OpenAI Help Center",
+  "kind": "html",
+  "chars": 266345,
+  "truncated": false,
+  "file": "cache/cb6abc3bd12f0986.txt"
+ },
+ "https://www.anthropic.com/news": {
+  "url": "https://www.anthropic.com/news",
+  "fetched": "2026-12-11T17:46:42+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/news",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Newsroom \\ Anthropic",
+  "kind": "html",
+  "chars": 27279,
+  "truncated": false,
+  "file": "cache/cfba690417039783.txt"
+ },
+ "https://support.claude.com/en/articles/12138966-release-notes": {
+  "url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "fetched": "2026-12-11T17:46:43+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Changelog | Claude by Anthropic",
+  "kind": "html",
+  "chars": 27993,
+  "truncated": false,
+  "file": "cache/f0a205f33a8114da.txt"
+ },
+ "https://gemini.google/release-notes/": {
+  "url": "https://gemini.google/release-notes/",
+  "fetched": "2026-12-11T17:46:44+09:00",
+  "status": 200,
+  "final_url": "https://gemini.google/release-notes/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "‎Gemini Apps’ release updates & improvements",
+  "kind": "html",
+  "chars": 151366,
+  "truncated": false,
+  "file": "cache/a85f8e193fed5cc0.txt"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-app/": {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+  "fetched": "2026-12-11T17:46:46+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Gemini App",
+  "kind": "html",
+  "chars": 11412,
+  "truncated": false,
+  "file": "cache/5e29faf203bddade.txt"
+ },
+ "https://deepmind.google/blog/rss.xml": {
+  "url": "https://deepmind.google/blog/rss.xml",
+  "fetched": "2026-12-11T17:46:47+09:00",
+  "status": 200,
+  "final_url": "https://deepmind.google/blog/rss.xml",
+  "content_type": "application/xml",
+  "kind": "xml",
+  "chars": 65462,
+  "truncated": false,
+  "file": "cache/0ea3c11e0b9290ef.txt"
+ },
+ "https://workspace.google.com/blog/product-announcements": {
+  "url": "https://workspace.google.com/blog/product-announcements",
+  "fetched": "2026-12-11T17:46:48+09:00",
+  "status": 200,
+  "final_url": "https://workspace.google.com/blog/product-announcements",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Google Workspace Blog",
+  "kind": "html",
+  "chars": 10062,
+  "truncated": false,
+  "file": "cache/535a2149aec5bd57.txt"
+ },
+ "https://news.microsoft.com/source/tag/ai/": {
+  "url": "https://news.microsoft.com/source/tag/ai/",
+  "fetched": "2026-12-11T17:46:50+09:00",
+  "status": 200,
+  "final_url": "https://news.microsoft.com/source/tag/ai/",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "AI Archives - Source",
+  "kind": "html",
+  "chars": 18339,
+  "truncated": false,
+  "file": "cache/b832bffac77eac7c.txt"
+ },
+ "https://ai.meta.com/blog/": {
+  "url": "https://ai.meta.com/blog/",
+  "fetched": "2026-12-11T17:46:51+09:00",
+  "status": 400,
+  "final_url": "https://ai.meta.com/blog/",
+  "content_type": "text/html; charset=\"utf-8\"",
+  "title": "Error",
+  "kind": "html-raw",
+  "chars": 1557,
+  "truncated": false,
+  "file": "cache/be802b85dafc9c16.txt"
+ },
+ "https://x.ai/news": {
+  "url": "https://x.ai/news",
+  "fetched": "2026-12-11T17:46:52+09:00",
+  "status": 0,
+  "final_url": "https://spacexsi.com/news",
+  "content_type": "text/html; charset=utf-8",
+  "error": "許可していないドメインへ転送された",
+  "file": "cache/d3647fce2fa7a7be.txt"
+ }
+}

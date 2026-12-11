@@ -1,0 +1,7 @@
+URL: https://x.ai/news
+FINAL: https://spacexsi.com/news
+STATUS: 0
+FETCHED: 2026-12-11T17:46:52+09:00
+KIND: 
+ERROR: 許可していないドメインへ転送された
+==== BODY ====

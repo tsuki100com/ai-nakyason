@@ -1,0 +1,324 @@
+URL: https://workspace.google.com/blog/product-announcements
+FINAL: https://workspace.google.com/blog/product-announcements
+STATUS: 200
+FETCHED: 2026-12-11T17:46:48+09:00
+KIND: html
+
+==== BODY ====
+Google Workspace Blog
+(meta og:title: Google Workspace Blog)
+
+[Jump to Content](https://workspace.google.com/blog/#content)
+
+[
+
+Workspace](https://workspace.google.com/)
+
+[Blog](https://workspace.google.com/blog)
+
+[Contact sales ](https://workspace.google.com/contact/?source=gafb-blog_channel-globalnav-en)[Get started ](https://workspace.google.com/business/signup/welcome?hl=en&source=gafb-blog_channel-globalnav-en)
+
+[
+
+Workspace](https://workspace.google.com/)
+
+[Blog](https://workspace.google.com/blog)
+
+- [Topics]
+
+- [Product Announcements](https://workspace.google.com/blog/product-announcements)
+
+- [AI and Machine Learning](https://workspace.google.com/blog/ai-machine-learning)
+
+- [Productivity and Collaboration](https://workspace.google.com/blog/productivity-collaboration)
+
+- [Identity and Security](https://workspace.google.com/blog/identity-and-security)
+
+- [Future of Work](https://workspace.google.com/blog/future-of-work)
+
+- [Hybrid Work](https://workspace.google.com/blog/hybrid-work)
+
+- [Customer Stories](https://workspace.google.com/blog/customer-stories)
+
+- [Developers and Practitioners](https://workspace.google.com/blog/developers-practitioners)
+
+- [Partners](https://workspace.google.com/blog/partners)
+
+- [Events](https://workspace.google.com/blog/events)
+
+- [Public Sector](https://workspace.google.com/blog/public-sector)
+
+- [Product News]
+
+- [Gmail](https://workspace.google.com/blog/gmail)
+
+- [Meet](https://workspace.google.com/blog/meet)
+
+- [Chat](https://workspace.google.com/blog/chat-spaces)
+
+- [Drive](https://workspace.google.com/blog/drive)
+
+- [Docs](https://workspace.google.com/blog/docs)
+
+- [Sheets](https://workspace.google.com/blog/sheets)
+
+- [Vids](https://workspace.google.com/blog/google-vids)
+
+[Contact sales ](https://workspace.google.com/contact/?source=gafb-blog_channel-globalnav-en)[Get started ](https://workspace.google.com/business/signup/welcome?hl=en&source=gafb-blog_channel-globalnav-en)
+
+#
+Product Announcements
+
+[
+
+Product Announcements
+
+Google named a Leader in the 2026–2027 IDC MarketScape for Worldwide Team Collaboration Applications
+
+By Vishnu Nath • 3-minute read
+
+](https://workspace.google.com/blog/product-announcements/google-named-a-leader-in-the-20262027-idc-marketscape-for-worldwide-team-collaboration-applications)
+
+[
+
+Product Announcements
+
+Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace
+
+By Yulie Kwon Kim • 8-minute read
+
+](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
+
+[
+
+Product Announcements
+
+December Workspace Drops: AI Inbox in Gmail, longer, sharper videos in Vids, one-prompt deck editing in Slides, and more
+
+By The Google Workspace Team • 3-minute read
+
+](https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more)
+
+[
+
+Product Announcements
+
+Built for trust and control: New AI agent protections and developer tools in Google Workspace
+
+By Yulie Kwon Kim • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace)
+
+[
+
+Product Announcements
+
+October Workspace Drops: Edit Markdown, talk to Gmail and Docs, translate meetings, and more
+
+By The Google Workspace Team • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/october-workspace-drops-edit-markdown-talk-to-gmail-and-docs-translate-meetings-and-more)
+
+[
+
+Product Announcements
+
+Google Workspace brings cutting-edge AI to regulated finance
+
+By Ben Solomon • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/google-workspace-brings-cutting-edge-ai-to-regulated-finance)
+
+[
+
+Product Announcements
+
+Bridging the gap between AI ambition and readiness: new survey data
+
+By Derek Snyder • 5-minute read
+
+](https://workspace.google.com/blog/product-announcements/bridging-the-gap-between-ai-ambition-and-readiness-new-survey-data)
+
+[
+
+Product Announcements
+
+Experience easier migration and collaboration between Google Workspace and Microsoft 365
+
+By Ashish Gupta • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/experience-easier-migration-and-collaboration-between-google-workspace-and-microsoft-365)
+
+[
+
+Product Announcements
+
+Workspace Drops: Pro-level AI image creation and editing, new ways to make your data interactive, and more AI help across your apps
+
+By The Google Workspace Team • 3-minute read
+
+](https://workspace.google.com/blog/product-announcements/september-2026-workspace-feature-drop)
+
+Load more stories
+
+### Footer Links
+
+#### Follow us
+
+- [](https://www.x.com/googleworkspace)
+
+- [](https://www.youtube.com/channel/UCBmwzQnSoj9b6HzNmFrg_yw)
+
+- [](https://www.linkedin.com/showcase/googleworkspace)
+
+- [](https://www.instagram.com/googleworkspace/)
+
+- [](https://www.facebook.com/googleworkspace/)
+
+- [](https://goo.gle/3xj0b2F)
+
+#### Included applications[Included applications](https://workspace.google.com/features/)
+
+- [Gmail](https://workspace.google.com/products/gmail/)
+
+- [Meet](https://workspace.google.com/products/meet/)
+
+- [Chat](https://workspace.google.com/products/chat/)
+
+- [Calendar](https://workspace.google.com/products/calendar/)
+
+- [Drive](https://workspace.google.com/products/drive/)
+
+- [Docs](https://workspace.google.com/products/docs/)
+
+- [Sheets](https://workspace.google.com/products/sheets/)
+
+- [Slides](https://workspace.google.com/products/slides/)
+
+- [Forms](https://workspace.google.com/products/forms/)
+
+- [Sites](https://workspace.google.com/products/sites/)
+
+- [Keep](https://workspace.google.com/products/keep/)
+
+- [Apps Script](https://workspace.google.com/products/apps-script/)
+
+#### Security and management[Security and management](https://workspace.google.com/security/)
+
+- [Admin](https://workspace.google.com/products/admin/)
+
+- [Endpoint](https://workspace.google.com/products/admin/endpoint/)
+
+- [Vault](https://workspace.google.com/products/vault/)
+
+- [Work Insights](https://workspace.google.com/products/workinsights/)
+
+#### Solutions[Solutions](https://workspace.google.com/solutions/)
+
+- [New Business](https://workspace.google.com/business/new-business/)
+
+- [Small Business](https://workspace.google.com/business/small-business/)
+
+- [Enterprise](https://workspace.google.com/enterprise/)
+
+- [Retail](https://workspace.google.com/industries/retail/)
+
+- [Manufacturing](https://workspace.google.com/industries/manufacturing/)
+
+- [Professional Services](https://workspace.google.com/industries/professional-services/)
+
+- [Technology](https://workspace.google.com/industries/technology/)
+
+- [Healthcare](https://workspace.google.com/industries/healthcare/)
+
+- [Government](https://workspace.google.com/industries/government/)
+
+- [Education](https://edu.google.com/products/workspace-for-education/education-fundamentals/)
+
+- [Nonprofits](https://www.google.com/nonprofits/)
+
+- [Artificial Intelligence](https://workspace.google.com/solutions/ai/)
+
+#### Pricing[Pricing](https://workspace.google.com/pricing.html)
+
+- [Compare pricing plans](https://workspace.google.com/pricing.html)
+
+#### Add-ons[Add-ons]
+
+- [Gemini for Workspace](https://workspace.google.com/solutions/ai/)
+
+- [Meet hardware](https://workspace.google.com/products/meet-hardware/)
+
+- [Google Voice](https://workspace.google.com/products/voice/)
+
+- [AppSheet](https://about.appsheet.com/home/)
+
+#### Resources[Resources](https://workspace.google.com/faq/)
+
+- [Working remotely](https://workspace.google.com/resources/working-remotely/)
+
+- [Security](https://workspace.google.com/security/)
+
+- [Customer Stories](https://workspace.google.com/customers/)
+
+- [FAQs](https://workspace.google.com/faq/)
+
+- [Partners](https://cloud.withgoogle.com/partners/?products=GOOGLE_WORKSPACE_PRODUCT)
+
+- [Marketplace](https://workspace.google.com/marketplace/)
+
+- [Integrations](https://workspace.google.com/integrations/)
+
+- [Training & Certification](https://workspace.google.com/training/)
+
+- [Refer Google Workspace](https://workspace.google.com/landing/partners/referral/)
+
+#### Learning and support[Learning and support](https://workspace.google.com/support/)
+
+- [Admin Help](https://support.google.com/a/#topic=29157)
+
+- [Setup and Deployment Center](https://support.google.com/a/answer/6365252)
+
+- [Learning Center for Users](https://support.google.com/a/users#topic=11499463)
+
+- [Forums for Admins](https://productforums.google.com/forum/#!forum/apps)
+
+- [Google Workspace Dashboard](https://www.google.com/appsstatus)
+
+- [What's New in Google Workspace](https://workspace.google.com/whatsnew/)
+
+- [Find a Google Workspace Partner](https://www.google.com/a/partnersearch/)
+
+- [Join the community of IT Admins](https://www.googlecloudcommunity.com/gc/Google-Workspace/ct-p/google-workspace)
+
+- [Press](https://cloud.google.com/press/)
+
+#### More from Google[More from Google]
+
+- [Google Cloud](https://cloud.google.com/)
+
+- [Google Domains](https://domains.google.com/about/?utm_source=googleappsforwork&utm_medium=referral&utm_campaign=googlepromos)
+
+- [Chrome Enterprise](https://chromeenterprise.google/)
+
+- [Google Business Solutions](https://www.google.com/services/)
+
+- [Google Ads](https://ads.google.com/home/?subid=us-en-xs-aw-z-a-dyn-accounts_wsft!o3)
+
+- [Business Messages](https://businessmessages.google/)
+
+- [Join User Studies](https://userresearch.google.com/?reserved=0&utm_source=gsuite.google.com&Q_Language=en&utm_medium=own_srch&utm_campaign=Global-GSuite&utm_term=0&utm_content=0&productTag=gafw&campaignDate=nov18&pType=bprof&referral_code=ug422768)
+
+[](https://www.google.com/)
+
+- [About Google](https://about.google/intl/en/)
+
+- [Google Products](https://about.google.com/products/)
+
+- [Privacy](https://myaccount.google.com/privacypolicy?hl=en-US)
+
+- [Terms](https://myaccount.google.com/termsofservice?hl=en-US)
+
+- [Cookies management controls](https://workspace.google.com/blog/product-announcements#)
+
+- Language‪English‬‪Deutsch‬‪Français‬‪한국어‬‪日本語‬
