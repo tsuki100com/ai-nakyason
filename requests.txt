@@ -1,14 +1,15 @@
-id: 20261211T111807-9b4500af
-https://support.claude.com/en/?q=Duet
-https://support.claude.com/ja/?q=Duet
-https://support.claude.com/en/
-https://help.openai.com/en/?q=Sora
-https://help.openai.com/ja-jp/?q=Sora
-https://help.openai.com/en/
-https://support.google.com/gemini/search?q=Gemini+agent
-https://support.google.com/gemini/search?q=Gemini+agent&hl=ja
-https://support.google.com/gemini/?hl=ja
-https://support.microsoft.com/en-us/search/results?query=Copilot+Vision
-https://support.microsoft.com/ja-jp/search/results?query=Copilot+Vision
-https://www.meta.com/help/artificial-intelligence/
-https://x.ai/legal/faq
+id: 20261211T111934-7204e608
+https://support.claude.com/en/articles/18709048
+https://support.claude.com/en/?q=Claude+Duet+credits
+https://support.claude.com/en/?q=Duet+bonus
+https://support.claude.com/en/?q=Duet+promotion
+https://support.claude.com/en/?q=Duet+pricing
+https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans
+https://help.openai.com/ja-jp/
+https://help.openai.com/ja-jp?q=Sora
+https://help.openai.com/en/?q=Luna+Reserve
+https://support.microsoft.com/en-us/microsoft-copilot/
+https://support.google.com/gemini/answer/18961634?hl=ja
+https://www.meta.com/help/artificial-intelligence/?srsltid=x
+https://support.google.com/gemini/search?q=agent&hl=ja&from_promoted_search=true
