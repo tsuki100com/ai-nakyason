@@ -1,2 +1,14 @@
-id: 20261211T111522-1871ee3f
-https://ai.nakyason.com/articles/anthropic-claude-duet-launch/
+id: 20261211T111807-9b4500af
+https://support.claude.com/en/?q=Duet
+https://support.claude.com/ja/?q=Duet
+https://support.claude.com/en/
+https://help.openai.com/en/?q=Sora
+https://help.openai.com/ja-jp/?q=Sora
+https://help.openai.com/en/
+https://support.google.com/gemini/search?q=Gemini+agent
+https://support.google.com/gemini/search?q=Gemini+agent&hl=ja
+https://support.google.com/gemini/?hl=ja
+https://support.microsoft.com/en-us/search/results?query=Copilot+Vision
+https://support.microsoft.com/ja-jp/search/results?query=Copilot+Vision
+https://www.meta.com/help/artificial-intelligence/
+https://x.ai/legal/faq
