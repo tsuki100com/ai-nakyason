@@ -1,0 +1,363 @@
+URL: https://support.google.com/gemini/answer/13695044?hl=ja
+FINAL: https://support.google.com/gemini/answer/13695044?hl=ja
+STATUS: 200
+FETCHED: 2026-12-12T06:48:48+09:00
+KIND: html
+
+==== BODY ====
+Gemini でアプリ連携を利用、管理する - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ
+(meta description: Gemini アプリは、他のアプリと連携することでリクエストを処理し、より役立つ回答を提供できます。ユーザーが許可すると、Gemini は他のアプリのコンテンツの編集や管理などの操作もサポートできるようになります。 Gemini の活用方法をご紹介します。 生産性を向上させる: Gmail のメールの要約、Google カレンダーやサードパーティ製アプリでの予定の作成、さまざまな生産性向)
+[メイン コンテンツにスキップ](https://support.google.com/gemini/answer/13695044?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/answer/13695044%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CMTwwwYSa0dlbWluaSDjgafjgqLjg5fjg6rpgKPmkLrjgpLliKnnlKjjgIHnrqHnkIbjgZnjgosgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=ja&help_center_link=CMTwwwYSa0dlbWluaSDjgafjgqLjg5fjg6rpgKPmkLrjgpLliKnnlKjjgIHnrqHnkIbjgZnjgosgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+通知
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+# Gemini でアプリ連携を利用、管理する
+
+Gemini アプリは、他のアプリと連携することでリクエストを処理し、より役立つ回答を提供できます。ユーザーが許可すると、Gemini は他のアプリのコンテンツの編集や管理などの操作もサポートできるようになります。
+
+Gemini の活用方法をご紹介します。
+
+- 生産性を向上させる: Gmail のメールの要約、Google カレンダーやサードパーティ製アプリでの予定の作成、さまざまな生産性向上アプリでのコンテンツの検索をサポートします。
+
+- メディアを検索して再生する: YouTube Music や Spotify などのお気に入りのストリーミング サービスで音楽を再生したり、対応しているギャラリー アプリで写真や動画を検索したりできます。
+
+- 日常的なタスクを効率化する: 利用可能なモバイルアプリを探したり、新しいレシピに必要な食材を購入したり、見つけたアクティビティを予約したりできます。
+
+- 連絡先とつながる: Android デバイスで、デフォルトのアプリまたは WhatsApp を使用して通話を発信したり、メッセージを送信したりできます。
+
+- デバイスを操作する: Google Home でスマートホーム デバイスを管理したり、Android デバイスのデバイス アシスト アプリを使用してアラームを設定したり、デバイスの設定を変更したりできます。
+
+詳しくは、[Gemini が連携できるアプリ](https://support.google.com/gemini/table/17434654)をご覧ください。
+
+ヒント: 特定の Google アプリを Gemini アプリに接続すると、そのアプリのデータに基づいてパーソナライズされた Gemini を体験できます。詳しくは、[アプリ連携に基づくパーソナライズ機能](https://support.google.com/gemini/answer/16598406)をご覧ください。
+
+仕事用または学校用のアカウントを使用している場合の注記: 以下の情報は、個人アカウントで Gemini Apps にアクセスしているユーザー向けです。仕事用または学校用のアカウントを使用している場合は、[Gemini のアプリ連携を仕事用または学校用の Google アカウントで使用する方法](https://support.google.com/gemini/answer/14959807)をご覧ください。
+
+## Gemini でアプリ連携を使ってみる
+
+重要: 現在のところ、Gemini in Google メッセージではアプリ連携を利用できません。
+
+- Gemini アプリにログインします。アプリ連携を利用するにはログインしている必要があります。[Gemini アプリへのログイン方法](https://support.google.com/gemini/answer/13278668)
+
+- [履歴](https://myactivity.google.com/product/gemini?utm_source=help)の設定を確認します。
+
+- [履歴] がオフになっている場合、[gemini.google.com](https://gemini.google.com)、iOS デバイス、スマートウォッチではアプリ連携を利用できません。Android デバイスでは、この設定がオフになっている場合、デバイス アシスト、電話、メッセージ、WhatsApp アプリのみを使用できます。
+
+- Gemini と接続するアプリを選択します。アプリは、[アプリ連携] の設定でいつでも接続または接続解除できます。[Gemini でアプリを接続または接続解除する方法](https://support.google.com/gemini/answer/13695044?hl=ja#turn_on_off)
+
+- Gemini は特定の Google サービスで公開されている情報を自動的に使用します。詳しくは、[Gemini とこれらの Google サービス](https://support.google.com/gemini/answer/13695044?hl=ja#google_services)をご覧ください。
+
+## Gemini のアプリ連携を利用するには
+
+重要: アプリ連携で接続したアプリの中には、Gemini アプリと自動的に連携するように設計されているものもあります。[アプリ連携] の設定で、いつでもアプリの接続を解除できます。[Gemini でアプリの接続を解除する方法](https://support.google.com/gemini/answer/13695044?hl=ja#turn_on_off)
+
+- スマートフォンまたはタブレットで、Gemini モバイルアプリ を開くか、[gemini.google.com](https://gemini.google.com) にアクセスします。
+
+- 質問またはプロンプトを入力します。
+
+- Gemini が利用するアプリを指定したい場合は、@ でメンションしてアプリを選択します。選択したアプリが接続されていない場合は、自動的に接続されるか、接続する許可を求められます。
+
+- 送信アイコン をタップします。利用できるアプリがある場合、Gemini は自動的にそのアプリを利用します。
+
+- 画面上の手順に沿って操作します。
+
+ヒント: Gemini Live の会話でも、アプリ連携で接続した一部のアプリを使用できます。[Gemini Live の会話でアプリ連携を使用する方法](https://support.google.com/gemini/answer/15274899#apps)
+
+## 利用可能なアプリとサポートされているアクションを確認する
+
+Gemini と接続できるアプリと、それらのアプリに関する情報（サポートされているアクションなど）は、[アプリ連携] の設定で確認できます。詳しくは、[[アプリ連携] の設定に表示されるアプリについて](https://support.google.com/gemini/answer/13695044?hl=ja#about_apps)をご覧ください。
+
+- スマートフォンまたはタブレットで、Gemini モバイルアプリ を開くか、[gemini.google.com](https://gemini.google.com) にアクセスします。
+
+- 上部のメニュー アイコン [ カスタマイズ] をタップします。
+
+- [カスタマイズ] が表示されない場合は、まずその他アイコン をタップします。
+
+- 上部の [コネクタ] をタップします。
+
+- [アプリ連携] ページには、利用可能なアプリ、お使いの Google アカウントの種類、現在使用している Gemini アプリが表示されます。
+
+- 接続済みアプリの詳細情報を確認するには、そのアプリをタップします。
+
+- アプリの詳細ページでは、接続済みアプリの詳細な説明、サポートされているアクションとサポートされていないアクション、プロンプトの例を確認できます。
+
+[アプリ連携で接続したアプリを確認する](https://gemini.google.com/apps)
+
+[[アプリ連携] の設定に表示されるアプリについて]
+
+[アプリ連携] の設定に表示されるアプリは、Gemini アプリ、デバイス、国などによって異なります。たとえば、Android の Gemini モバイルアプリでのみ利用できるアプリは、iOS デバイスの [アプリ連携] の設定や、[gemini.google.com](https://gemini.google.com) の Gemini ウェブアプリには表示されません。
+
+また、Gemini は特定の Google サービスで公開されている情報を自動的に使用します。[アプリ連携] の設定から Gemini によるこの公開情報の使用を変更することはできません。詳しくは、[Gemini が情報を自動的に使用する Google サービス](https://support.google.com/gemini/answer/13695044?hl=ja#google_services)をご覧ください。
+
+## Gemini と連携させるアプリを管理する
+
+重要: ユーザーデータとアプリ連携について詳しくは、Gemini Apps のプライバシー ハブをご覧ください。
+
+- [Gemini でアプリの接続を解除するとどうなりますか？](https://support.google.com/gemini/answer/13594961#data_exchange)
+
+- [Gemini のアプリ連携を利用する際のユーザーデータの取り扱い](https://support.google.com/gemini/answer/13594961#extensions)
+
+[アプリ連携] の設定で、いつでもアプリを接続または接続解除することができます。
+
+- スマートフォンまたはタブレットで、Gemini モバイルアプリ を開くか、[gemini.google.com](https://gemini.google.com) にアクセスします。
+
+- 上部のメニュー アイコン [ カスタマイズ] をタップします。
+
+- [カスタマイズ] が表示されない場合は、まずその他アイコン をタップします。
+
+- 上部の [コネクタ] をタップします。
+
+- 接続または接続解除したいアプリを探します。
+
+- アプリを接続するには、追加アイコン をタップします。
+
+- アプリの接続を解除するには、その他アイコン [ 接続を解除] をタップします。
+
+- 画面上の手順に沿って操作します。
+
+[Gemini が情報を自動的に使用する Google サービス]
+
+Gemini が公開情報を自動的に使用する Google サービスには次のようなものが含まれます。
+
+- Google 検索
+
+- [Google フライト](https://support.google.com/gemini/answer/16622256)
+
+- [Google ホテル](https://support.google.com/gemini/answer/16622256)
+
+- [Google マップ](https://support.google.com/gemini/answer/16622866)
+
+- [YouTube](https://support.google.com/gemini/answer/16622858)
+
+Gemini は、ユーザーの許可を得ることなく、これらのサービスの個人情報やコンテンツにアクセスすることはありません。
+
+Google フライト、Google ホテル、Google マップ、YouTube の公開情報を使用するには、[履歴](https://myactivity.google.com/product/gemini?utm_source=help)がオンになっている必要があります。Google 検索の公開情報は、[履歴](https://myactivity.google.com/product/gemini?utm_source=help)がオフの場合や、ログアウトしている場合でも、常に使用されます。
+
+## カスタムアプリを Gemini アプリに接続する
+
+ 
+
+個人用アプリやサードパーティ製アプリを接続するには、Model Context Protocol（MCP）サーバーをリンクします。これにより、[アプリ連携] の設定にカスタムアプリが追加されます。接続すると、チャットでカスタムアプリを使用してクイック操作やタスクスレッドを実行し、高度にカスタマイズされたワークフローを構築できます。詳しくは、[カスタムアプリを連携させる方法](https://support.google.com/gemini/answer/17209137)をご覧ください。
+
+## [][]アプリ連携の詳細
+
+重要: アプリ連携で接続できるアプリは、地域、言語、デバイス、Gemini アプリによって異なります。詳しくは、以下の記事をご覧ください。
+
+Gemini アプリが連携できるツールやサービスについては、[アプリ連携のリスト](https://support.google.com/gemini/table/17434654)をご覧ください。
+
+ヒント:
+
+- [履歴](https://myactivity.google.com/product/gemini?utm_source=help)がオフの場合でも、Gemini を使用して[電話](https://support.google.com/gemini/answer/15575143)、[メッセージ](https://support.google.com/gemini/answer/15574940)、[WhatsApp](https://support.google.com/gemini/answer/15574928) の各アプリで通話の発信やメッセージの送信を行うことができます。詳しくは、[これらのアプリを連携、連携解除する方法](https://support.google.com/gemini/answer/13695044?hl=ja#turn_on_off)をご覧ください。
+
+- Gemini Live の会話でも、アプリ連携で接続した一部のアプリを使用できます。[Gemini Live の会話でアプリ連携を使用する方法](https://support.google.com/gemini/answer/15274899#live_apps)
+
+[アプリ連携を見る](https://support.google.com/gemini/table/17434654)
+
+## ユーザーデータの取り扱いについて
+
+詳しくは、[Gemini のアプリ連携におけるユーザーデータの取り扱い](https://support.google.com/gemini/answer/13594961#data_exchange)についての説明をご覧ください。
+
+## 関連資料
+
+- [Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745)
+
+- [Gemini アプリのプライバシー ハブ](https://support.google.com/gemini/answer/13594961)
+
+- [Gemini アプリでの最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+[Android スマートフォン、Android タブレット](https://support.google.com/gemini/answer/13695044?hl=ja&co=GENIE.Platform%3DAndroid) [パソコン](https://support.google.com/gemini/answer/13695044?hl=ja&co=GENIE.Platform%3DDesktop)[iPhone と iPad](https://support.google.com/gemini/answer/13695044?hl=ja&co=GENIE.Platform%3DiOS)
+その他
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CMTwwwYSa0dlbWluaSDjgafjgqLjg5fjg6rpgKPmkLrjgpLliKnnlKjjgIHnrqHnkIbjgZnjgosgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)
+
+true
+
+## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=13194540)
+
+-
+1/20
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=13194540)
+
+-
+2/20
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=13194540)
+
+-
+3/20
+[Gemini モデルについて](https://support.google.com/gemini/answer/18648722?hl=ja&ref_topic=13194540)
+
+-
+4/20
+[Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
+
+-
+5/20
+[Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+-
+6/20
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja#)
+
+-
+7/20
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=13194540)
+
+-
+8/20
+[Gemini ウェブアプリを利用できる言語と国 / 地域](https://support.google.com/gemini/answer/13575153?hl=ja&ref_topic=13194540)
+
+-
+9/20
+[Gemini アプリでファイルを添付して分析する](https://support.google.com/gemini/answer/14903178?hl=ja&ref_topic=13194540)
+
+-
+10/20
+[Gemini アプリのノートブックでプロジェクトを整理する](https://support.google.com/gemini/answer/16972047?hl=ja&ref_topic=13194540)
+
+-
+11/20
+[Gemini アプリのスケジュール](https://support.google.com/gemini/answer/16316416?hl=ja&ref_topic=13194540)
+
+-
+12/20
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13194540)
+
+-
+13/20
+[他の AI プラットフォームから Gemini アプリにインポートする](https://support.google.com/gemini/answer/16868299?hl=ja&ref_topic=13194540)
+
+-
+14/20
+[生成 AI の詳細](https://support.google.com/gemini/answer/13954172?hl=ja&ref_topic=13194540)
+
+-
+15/20
+[生成 AI を使ってクリエイティブに学習する](https://support.google.com/gemini/answer/15216790?hl=ja&ref_topic=13194540)
+
+-
+16/20
+[お子様による Gemini アプリの利用をサポートする](https://support.google.com/gemini/answer/16109150?hl=ja&ref_topic=13194540)
+
+-
+17/20
+[Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627?hl=ja&ref_topic=13194540)
+
+-
+18/20
+[Windows 向け Gemini アプリを使用する](https://support.google.com/gemini/answer/18263854?hl=ja&ref_topic=13194540)
+
+-
+19/20
+[Gemini とのチャット エクスペリエンスをカスタマイズする](https://support.google.com/gemini/answer/18736938?hl=ja&ref_topic=13194540)
+
+-
+20/20
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=ja&ref_topic=13194540)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+417264723643664660
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

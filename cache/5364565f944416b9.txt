@@ -1,0 +1,65 @@
+URL: https://help.openai.com/en/?q=Plus%20free%20trial
+FINAL: https://help.openai.com/en/?q=Plus%20free%20trial
+STATUS: 200
+FETCHED: 2026-12-12T06:48:46+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+## Search results for: Plus free trial
+
+- [ChatGPT Go India trial renewals and continuation offersLearn what happens when your India ChatGPT Go trial ends and how to review a continuation offer.](https://help.openai.com/en/articles/20001631-chatgpt-go-india-trial-renewals-and-continuation-offers)
+
+- [ChatGPT Promotional Subscriptions/Free Trial Invites FAQUnderstand ChatGPT promotional subscriptions, free-trial invitations, referral eligibility, and offer terms.](https://help.openai.com/en/articles/8381046-chatgpt-promotional-subscriptionsfree-trial-invites-faq)
+
+- [ChatGPT Back to School offer for studentsLearn about eligibility, SheerID verification, and four free months of ChatGPT Plus through the 2026 Back to School offer.](https://help.openai.com/en/articles/20001493-chatgpt-back-to-school-offer-for-students)
+
+- [What is ChatGPT Plus?Information about our paid subscription plan, Plus.](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)
+
+- [ChatGPT Free referral campaignSelected ChatGPT Free users in India, Indonesia, and Mexico may earn temporary usage-limit increases through referrals from August 18 to September 17, 2026.](https://help.openai.com/en/articles/20001479-chatgpt-free-referral-campaign)
+
+- [ChatGPT Plus for Service Members, Veterans & Retirees - Terms of ServiceReview eligibility, verification, and offer terms for ChatGPT Plus promotions for U.S. service members, veterans, and retirees.](https://help.openai.com/en/articles/12803158-chatgpt-plus-for-service-members-veterans-retirees-terms-of-service)
+
+- [Sign up for ChatGPT BusinessLearn how to sign up for ChatGPT Business and understand the available workspace and seat options.](https://help.openai.com/en/articles/8980713-sign-up-for-chatgpt-business)
+
+- [What is ChatGPT Go?Learn about ChatGPT Go, a paid subscription plan.](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)
+
+- [ChatGPT Plus and Pro plugin credit promotionsLearn how to earn and use ChatGPT credits through eligible plugin offers on a personal Plus or Pro account.](https://help.openai.com/en/articles/20001729-chatgpt-plus-and-pro-plugin-credit-promotions)
+
+- [ChatGPT Go promotions and referralsLearn about terms, eligibility, and billing for ChatGPT Go promotions.](https://help.openai.com/en/articles/12501659-chatgpt-go-promotions-and-referrals)
+
+- [API credits benefit for eligible ChatGPT subscriptionsLearn eligibility, activation, monthly grants, API usage, billing, and subscription changes for the ChatGPT-linked API credits benefit.](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)
+
+- [ChatGPT Free Tier FAQChatGPT is free to use. Free tier users have access to a range of chat capabilities, tools, and GPTs. The default model and available limits can change over time.](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+
+- [Codex credits for Students - Terms of ServiceReview eligibility, verification, redemption, and terms for Codex credits offered to university students.](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service)
+
+- [ChatGPT iOS app: Upgrading to a paid subscriptionUpgrade to a paid ChatGPT plan on the web or in the iOS app and understand Apple subscription requirements.](https://help.openai.com/en/articles/7905739-chatgpt-ios-app-upgrading-to-a-paid-subscription)
+
+- [Paid weekly Work and Codex rate limit resetsLearn how to buy an immediate reset of your weekly rate limit for Codex and Work and how it affects your usage and next reset date.](https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets)
+
+- [Getting ChatGPT Business credits on an eligible Lenovo PCLearn how to claim promotional workspace credits on an eligible Lenovo Windows PC that came with ChatGPT preinstalled.](https://help.openai.com/en/articles/20001705-getting-chatgpt-business-credits-on-an-eligible-lenovo-pc)
+
+- [ChatGPT Plus promotions and referralsLearn about the terms for ChatGPT Plus promotions.](https://help.openai.com/en/articles/10492689-chatgpt-plus-promotions-and-referrals)
+
+- [Using Codex with your ChatGPT planLearn how to access and get started with Codex.](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)
+
+- [About ChatGPT Pro tiersInformation about our paid subscription plan, Pro.](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)
+
+- [Claiming ad credits for your ChatGPT Business workspaceLearn how ChatGPT Business workspace owners can check eligibility, claim ad credits, and track them in Ads Manager.](https://help.openai.com/en/articles/20001633-claiming-ad-credits-for-your-chatgpt-business-workspace)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

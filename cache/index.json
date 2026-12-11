@@ -1007,5 +1007,113 @@
   "chars": 3588,
   "truncated": false,
   "file": "cache/6911b4af468ea797.txt"
+ },
+ "https://help.openai.com/articles/20001274": {
+  "url": "https://help.openai.com/articles/20001274",
+  "fetched": "2026-12-12T06:48:31+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT Voice | OpenAI Help Center",
+  "kind": "html",
+  "chars": 16876,
+  "truncated": false,
+  "file": "cache/93003406ddb5013a.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001274": {
+  "url": "https://help.openai.com/ja-jp/articles/20001274",
+  "fetched": "2026-12-12T06:48:33+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001274-chatgpt-voice",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT 音声モード | OpenAI Help Center",
+  "kind": "html",
+  "chars": 9916,
+  "truncated": false,
+  "file": "cache/96b82e4eb21fb181.txt"
+ },
+ "https://help.openai.com/en/?q=Voice": {
+  "url": "https://help.openai.com/en/?q=Voice",
+  "fetched": "2026-12-12T06:48:35+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/?q=Voice",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 4654,
+  "truncated": false,
+  "file": "cache/98ee4afd2c08c91b.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001354": {
+  "url": "https://help.openai.com/ja-jp/articles/20001354",
+  "fetched": "2026-12-12T06:48:39+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001354-choosing-a-model-in-chatgpt",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT の GPT-6 とその他のモデル | OpenAI Help Center",
+  "kind": "html",
+  "chars": 10274,
+  "truncated": false,
+  "file": "cache/cd5a8788532df98b.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001708": {
+  "url": "https://help.openai.com/ja-jp/articles/20001708",
+  "fetched": "2026-12-12T06:48:41+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001708-analyze-uploaded-videos-with-video-understanding",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center",
+  "kind": "html",
+  "chars": 5626,
+  "truncated": false,
+  "file": "cache/918d4decb2352d27.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001743": {
+  "url": "https://help.openai.com/ja-jp/articles/20001743",
+  "fetched": "2026-12-12T06:48:43+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001743-analyze-uploaded-audio-with-audio-understanding",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center",
+  "kind": "html",
+  "chars": 3609,
+  "truncated": false,
+  "file": "cache/c6e0f3baa5da5186.txt"
+ },
+ "https://help.openai.com/en/?q=Plus%20free%20trial": {
+  "url": "https://help.openai.com/en/?q=Plus%20free%20trial",
+  "fetched": "2026-12-12T06:48:46+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/?q=Plus%20free%20trial",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 5165,
+  "truncated": false,
+  "file": "cache/5364565f944416b9.txt"
+ },
+ "https://support.google.com/gemini/answer/13695044?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/13695044?hl=ja",
+  "fetched": "2026-12-12T06:48:48+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/13695044?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini でアプリ連携を利用、管理する - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 12059,
+  "truncated": false,
+  "file": "cache/dea6e3cd44b91b9b.txt"
+ },
+ "https://help.openai.com/en/articles/7947663": {
+  "url": "https://help.openai.com/en/articles/7947663",
+  "fetched": "2026-12-12T06:48:49+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT and OpenAI API supported countries and territories | OpenAI Help Center",
+  "kind": "html",
+  "chars": 4927,
+  "truncated": false,
+  "file": "cache/055f053c3b07b441.txt"
  }
 }

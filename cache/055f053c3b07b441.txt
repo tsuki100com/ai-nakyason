@@ -1,0 +1,475 @@
+URL: https://help.openai.com/en/articles/7947663
+FINAL: https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories
+STATUS: 200
+FETCHED: 2026-12-12T06:48:49+09:00
+KIND: html
+
+==== BODY ====
+ChatGPT and OpenAI API supported countries and territories | OpenAI Help Center
+(meta og:title: ChatGPT and OpenAI API supported countries and territories | OpenAI Help Center)
+
+(meta description: Find where ChatGPT and the OpenAI API are supported, including guidance on the message "OpenAI's services are not available in your country.")
+
+(meta og:description: Find where ChatGPT and the OpenAI API are supported, including guidance on the message "OpenAI's services are not available in your country.")
+
+[OpenAI Support](https://help.openai.com/en)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- ChatGPT and OpenAI API supported countries and territories
+
+# ChatGPT and OpenAI API supported countries and territories
+
+Find where ChatGPT and the OpenAI API are supported, including guidance on the message "OpenAI's services are not available in your country."
+
+Updated: 10 days ago
+
+# Overview
+
+We provide below a list of the countries and territories in which we currently support access to ChatGPT on web and mobile, and to the OpenAI API.
+
+Accessing or offering access to our services outside of the countries and territories listed below may result in your account being blocked or suspended.
+
+OpenAI does not publish a separate list of countries and territories that are not supported. If a location is not included in the list below, our API is not available there.
+
+# If you receive the error "OpenAI's services are not available in your country."
+
+You may see an unsupported-country error when trying to sign up or create an API key from a location we don’t support. Check the list below to confirm whether the country or territory you’re accessing our services from is included.
+
+You can also encounter this error in a supported location—for example, after using your device in an unsupported region and returning home. These browser troubleshooting steps apply only if you’re currently in a supported country or territory:
+
+-
+Clear your browser’s cache and cookies.
+
+-
+Try a different browser or an incognito window.
+
+For more information, see our [guidance on access while traveling and unsupported-country errors](https://help.openai.com/articles/9131992).
+
+# List of supported countries
+
+Here are the countries, regions, and territories we can currently support access from:
+
+Albania
+
+Algeria
+
+Afghanistan
+
+Aland Islands
+
+Andorra
+
+Angola
+
+Antigua and Barbuda
+
+Argentina
+
+Armenia
+
+Aruba
+
+Australia
+
+Austria
+
+Azerbaijan
+
+Bahamas
+
+Bahrain
+
+Bangladesh
+
+Barbados
+
+Belgium
+
+Belize
+
+Bermuda
+
+Benin
+
+Bhutan
+
+Bolivia
+
+Bosnia and Herzegovina
+
+Botswana
+
+Brazil
+
+Brunei
+
+Bulgaria
+
+Burkina Faso
+
+Burundi
+
+Cabo Verde
+
+Cambodia
+
+Cameroon
+
+Canada
+
+Cayman Islands
+
+Central African Republic
+
+Chad
+
+Chile
+
+Colombia
+
+Comoros
+
+Congo (Brazzaville)
+
+Congo (DRC)
+
+Costa Rica
+
+Côte d'Ivoire
+
+Croatia
+
+Cyprus
+
+Czechia (Czech Republic)
+
+Denmark
+
+Djibouti
+
+Dominica
+
+Dominican Republic
+
+Ecuador
+
+Egypt
+
+El Salvador
+
+Equatorial Guinea
+
+Eritrea
+
+Estonia
+
+Eswatini (Swaziland)
+
+Ethiopia
+
+Faroe Islands
+
+Fiji
+
+Finland
+
+France
+
+French Guiana
+
+French Polynesia
+
+French Southern Territories
+
+Gabon
+
+Gambia
+
+Georgia
+
+Germany
+
+Ghana
+
+Greece
+
+Grenada
+
+Greenland
+
+Guatemala
+
+Guadeloupe
+
+Guinea
+
+Guinea-Bissau
+
+Guyana
+
+Haiti
+
+Holy See (Vatican City)
+
+Honduras
+
+Hungary
+
+Iceland
+
+India
+
+Indonesia
+
+Iraq
+
+Ireland
+
+Israel
+
+Italy
+
+Jamaica
+
+Japan
+
+Jordan
+
+Kazakhstan
+
+Kenya
+
+Kiribati
+
+Kuwait
+
+Kyrgyzstan
+
+Laos
+
+Latvia
+
+Lebanon
+
+Lesotho
+
+Liberia
+
+Libya
+
+Liechtenstein
+
+Lithuania
+
+Luxembourg
+
+Madagascar
+
+Malawi
+
+Malaysia
+
+Maldives
+
+Mali
+
+Malta
+
+Marshall Islands
+
+Martinique
+
+Mauritania
+
+Mauritius
+
+Mayotte
+
+Mexico
+
+Micronesia
+
+Moldova
+
+Monaco
+
+Mongolia
+
+Montenegro
+
+Morocco
+
+Mozambique
+
+Myanmar
+
+Namibia
+
+Nauru
+
+Nepal
+
+Netherlands
+
+New Caledonia
+
+New Zealand
+
+Nicaragua
+
+Niger
+
+Nigeria
+
+North Macedonia
+
+Norway
+
+Oman
+
+Pakistan
+
+Palau
+
+Palestine
+
+Panama
+
+Papua New Guinea
+
+Paraguay
+
+Peru
+
+Philippines
+
+Poland
+
+Portugal
+
+Qatar
+
+Réunion
+
+Romania
+
+Rwanda
+
+Saint Barthelemy
+
+Saint Helena
+
+Saint Kitts and Nevis
+
+Saint Lucia
+
+Saint Martin (French part)
+
+Saint Pierre and Miquelon
+
+Saint Vincent and the Grenadines
+
+Samoa
+
+San Marino
+
+Sao Tome and Principe
+
+Saudi Arabia
+
+Senegal
+
+Serbia
+
+Seychelles
+
+Sierra Leone
+
+Singapore
+
+Slovakia
+
+Slovenia
+
+Solomon Islands
+
+Somalia
+
+South Africa
+
+South Korea
+
+South Sudan
+
+Spain
+
+Sri Lanka
+
+Suriname
+
+Sweden
+
+Switzerland
+
+Sudan
+
+Svalbard and Jan Mayen
+
+Taiwan
+
+Tajikistan
+
+Tanzania
+
+Thailand
+
+Timor-Leste (East Timor)
+
+Togo
+
+Tonga
+
+Trinidad and Tobago
+
+Tunisia
+
+Turkey
+
+Turkmenistan
+
+Tuvalu
+
+Uganda
+
+Ukraine (with certain exceptions)
+
+United Arab Emirates
+
+United Kingdom
+
+United States of America
+
+Uruguay
+
+Uzbekistan
+
+Vanuatu
+
+Vietnam
+
+Wallis and Futuna
+
+Yemen
+
+Zambia
+
+Zimbabwe
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

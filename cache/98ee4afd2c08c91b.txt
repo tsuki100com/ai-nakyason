@@ -1,0 +1,65 @@
+URL: https://help.openai.com/en/?q=Voice
+FINAL: https://help.openai.com/en/?q=Voice
+STATUS: 200
+FETCHED: 2026-12-12T06:48:35+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+## Search results for: Voice
+
+- [ChatGPT VoiceTalk with ChatGPT in a natural, free-form voice conversation.](https://help.openai.com/en/articles/20001274-chatgpt-voice)
+
+- [Voice Dictation - FAQLearn what happens when you use dictation (the microphone icon) in ChatGPT to record an audio message.](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
+
+- [Retiring Advanced and Standard Voice in ChatGPTAdvanced and Standard Voice retired on December 11, 2026.](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt)
+
+- [Analyze uploaded audio with Audio UnderstandingLearn how to use GPT‑6.3 Astra to ask questions about an audio recording in ChatGPT Work or Codex.](https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding)
+
+- [OpenAI PresenceLearn what OpenAI Presence is, how managed deployments work, and what availability, safeguards, and support to expect.](https://help.openai.com/en/articles/20001405-openai-presence)
+
+- [Why did a dot call my business, and how can I opt out?Learn why an AI assistant may have called your business and how to opt out.](https://help.openai.com/en/articles/20001737-why-did-a-dot-call-my-business-and-how-can-i-opt-out)
+
+- [ChatGPT Work and CodexUse Chat or Work in ChatGPT, or switch to Codex for software development.](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
+
+- [ChatGPT RecordCapture and summarize meetings and voice notes with ChatGPT Record.](https://help.openai.com/en/articles/11487532-chatgpt-record)
+
+- [Audio API FAQFind answers about Audio API pricing, supported languages and file formats, uploads, and streaming.](https://help.openai.com/en/articles/7031512-audio-api-faq)
+
+- [1-800-ChatGPT - Calling and Messaging ChatGPT with your phoneLearn how to call or message ChatGPT by phone, including availability, usage limits, privacy, and troubleshooting.](https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone)
+
+- [AI phone supportLearn how OpenAI’s AI phone support works, including supported regions, service limitations, and call data handling.](https://help.openai.com/en/articles/11391933-ai-phone-support)
+
+- [Using ChatGPT in ViberLearn how ChatGPT-powered features work in Rakuten Viber, including account connection, usage limits, data use, and where to get support.](https://help.openai.com/en/articles/20001324-using-chatgpt-in-viber)
+
+- [Using ChatGPT in CarPlayUse ChatGPT in Apple CarPlay to start or resume voice conversations while you drive.](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay)
+
+- [Characteristics in ChatGPTAdjust ChatGPT characteristics to personalize response warmth, enthusiasm, formatting, and emoji use.](https://help.openai.com/en/articles/20001038-characteristics-in-chatgpt)
+
+- [ChatGPT for TeachersLearn who can use ChatGPT for Teachers, how to get started, and how to set up a school or district workspace.](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers)
+
+- [Controller Policy](https://help.openai.com/en/articles/20001728-controller-policy)
+
+- [Intelligent UI in ChatGPTIntelligent UI lets ChatGPT combine text, visuals, and interactive elements in your conversations.](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt)
+
+- [What does phone verification look like?Learn about phone verification for Codex in the ChatGPT desktop app, Codex CLI sign-in with a ChatGPT account, and first API key creation, and what to do if you cannot complete it.](https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like)
+
+- [Moving from Completions to Chat Completions in the OpenAI APILearn how to migrate from the legacy OpenAI Completions API to Chat Completions.](https://help.openai.com/en/articles/7042661-moving-from-completions-to-chat-completions-in-the-openai-api)
+
+- [Why does ChatGPT say “Context window full” or “Chat memory full”?Learn what “Context window full” and “Chat memory full” mean on the Free plan and what to try if a new chat shows the same notice.](https://help.openai.com/en/articles/20001639-why-does-chatgpt-say-context-window-full-or-chat-memory-full)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences
