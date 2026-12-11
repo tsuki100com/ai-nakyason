@@ -100,6 +100,25 @@ class Text(HTMLParser):
         return t.strip()
 
 
+def sitemap_lines(body):
+    """サイトマップ（数MBになることがある）を「更新日時<TAB>URL」の行に直す。新しい順。
+    ヘルプセンターで最近足された・直された記事を探すために使う（2026-12-11）。"""
+    rows = []
+    for m in re.finditer(r"<(url|sitemap)>(.*?)</\1>", body, re.S):
+        loc = re.search(r"<loc>\s*([^<\s]+)", m.group(2))
+        if not loc:
+            continue
+        mod = re.search(r"<lastmod>\s*([^<\s]+)", m.group(2))
+        rows.append((mod.group(1) if mod else "", html.unescape(loc.group(1))))
+    total = len(rows)
+    langs = [r for r in rows if re.match(r"https://[^/]+/(en|ja)(-[a-z]{2})?/", r[1], re.I)]
+    if langs:
+        rows = langs  # 言語別のURLがあるサイトは英語と日本語だけ残す
+    rows.sort(key=lambda r: r[0], reverse=True)
+    head = "# サイトマップを「更新日時<TAB>URL」に直したもの。新しい順。全%d件のうち%d件（英語と日本語）" % (total, len(rows))
+    return "\n".join([head] + ["%s\t%s" % r for r in rows])
+
+
 def fetch(url):
     rec = {"url": url, "fetched": datetime.now(JST).isoformat(timespec="seconds")}
     if not allowed(url):
@@ -136,7 +155,9 @@ def fetch(url):
             pass
     body = raw.decode("utf-8", "replace")
     head = body[:600].lower()
-    if "<rss" in head or "<feed" in head or "<?xml" in head or "xml" in ctype and "html" not in ctype:
+    if "<urlset" in body[:3000].lower() or "<sitemapindex" in body[:3000].lower():
+        kind, text = "sitemap", sitemap_lines(body)
+    elif "<rss" in head or "<feed" in head or "<?xml" in head or "xml" in ctype and "html" not in ctype:
         kind, text = "xml", body
     elif "json" in ctype:
         kind, text = "json", body
