@@ -1,0 +1,291 @@
+URL: https://support.claude.com/en/articles/18709048
+FINAL: https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer
+STATUS: 200
+FETCHED: 2026-12-11T20:12:32+09:00
+KIND: html
+
+==== BODY ====
+Claude Duet promotional credit (December offer) | Claude Help Center
+(meta og:title: Claude Duet promotional credit (December offer) | Claude Help Center)
+
+[Skip to main content](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#main-content)
+
+# Claude Duet promotional credit (December offer)
+
+(time:2026-12-10T18:23:54Z) Updated today
+
+Table of contents
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_aa5b06bffc)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_9192550a05)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_c702142619)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_f2340fa01e)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_d04969e31a)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_5758a54d31)
+
+From December 10, 2026 to January 8, 2027 at 11:59 PM PT, eligible Claude Duet users in supported countries get $500 USD in promotional credit each week to use in Claude Duet. It applies automatically when you open Claude Duet.
+
+## Who gets it
+
+### Countries
+
+Your paid plan must be billed in a country where Claude Duet is available. See [Where you can access Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#h_57d1b23841).
+
+-
+
+Paying on the web: we use the country on your billing address.
+
+-
+
+Paying through the App Store or Google Play: we use your store's country.
+
+-
+
+Team plans: we use the billing country on file.
+
+If we can't tell which country it is, the account isn't eligible.
+
+### Personal plans (Pro, Max, and Ultra)
+
+Accounts that have Claude Duet and a paid personal plan are included. Accounts that become eligible after the start date may be added until the offer ends.
+
+On a free trial, when the credit starts depends on where you signed up. On the web, it can start once your paid plan starts. Through the App Store or Google Play, it starts right away.
+
+If your Pro, Max, or Ultra plan started from a free gift code from Anthropic, you're not eligible until its free months end.
+
+### Team plans
+
+Members of paid Team plans are included if:
+
+-
+
+The Team is billed in a supported country
+
+-
+
+The Team has Claude Duet turned on
+
+-
+
+They have a paid seat
+
+The credit belongs to the person, not the seat. A reassigned seat doesn't carry it.
+
+Teams in free months from a promotion aren't eligible until those months end.
+
+### Who isn't included
+
+-
+
+Enterprise plans
+
+-
+
+Teams with no billing country on file, or billed by invoice or through a reseller
+
+-
+
+Team trials
+
+-
+
+Government and other public sector Teams
+
+-
+
+Accounts that have been banned
+
+-
+
+Accounts that already have the credit that started November 23, 2026: you keep that offer and don't get this one
+
+To use the credit, your plan must be active and in good standing. We may stop adding accounts, Teams, or members before the offer ends.
+
+### One credit per person
+
+Each person may use only one credit under this offer, even with more than one account. If you use it on more than one account, we may remove it from the others. Having the November 23 credit on another account doesn't count as your one credit.
+
+If you're eligible on more than one plan or Team, the credit is on the first one where it starts.
+
+## What you get
+
+$500 USD in credit each week. It starts when you open Claude Duet, and it may take a few minutes to appear. You have it once it shows in Settings > Usage on the web, so check there before you start. Your balance is there too.
+
+### The 24-hour limit
+
+To help prevent fraud and abuse, your account may have a limit of $75 USD on this credit in each 24-hour period.
+
+-
+
+We decide this automatically, and it can change
+
+-
+
+To see whether your account has the limit, go to Settings > Usage
+
+-
+
+With or without it, the $500 USD weekly amount still applies
+
+-
+
+On Team, the limit applies to each member, unless we've lifted it for you
+
+A 24-hour period starts when you first use the credit. The next one starts the first time you use the credit after that period ends. With the limit, using a full week's $500 USD usually takes seven periods, so if you start partway through your week, or skip a day, you may not be able to use it all.
+
+### Weeks and expiry
+
+-
+
+Each week runs from your own weekly reset, which you can see in Settings > Usage, so your first and last week may be shorter.
+
+-
+
+Unused credit expires at each weekly reset and doesn't roll over.
+
+-
+
+Credit from your last week expires on January 8, 2027 at 11:59 PM PT. That's January 9, 2027 at 7:59 AM UTC (4:59 PM in Japan).
+
+### Good to know
+
+-
+
+Amounts are in US dollars in every country. The credit isn't converted to your billing currency.
+
+-
+
+If you switch between Pro, Max, and Ultra, the credit you've already used still counts toward the weekly and 24-hour limits.
+
+-
+
+If we remove the November 23 credit from your personal plan, you may get this credit instead, with its 24-hour limit if your account has one. The November 23 offer's $3,500 USD total still applies to you. What you've already used counts toward that total and this offer's weekly amount.
+
+## What it covers
+
+It covers most work you do in Claude Duet, including voice calls and coding in its own tasks, at or below standard API rates.
+
+On Max, Ultra, and Team Premium seats, it also covers Claude Fable in Claude Duet. We're adding this in stages. If you don't have it yet, Claude Fable uses your plan limits, then usage credits if they're on. Claude Fable uses this credit faster.
+
+It doesn't cover these. They use your plan limits or usage credits as usual:
+
+-
+
+Claude Cowork sessions
+
+-
+
+Claude Code sessions that Claude Duet starts
+
+-
+
+Fast mode
+
+-
+
+Claude Fable on Pro and on Team Standard seats
+
+-
+
+Long context that needs usage credits
+
+## How it's used
+
+Claude Duet uses this credit first, before your plan limits. It pays for work that would otherwise count toward your plan limits, not only work charged to usage credits. Until the credit starts, Claude Duet uses your plan limits, then usage credits if they're on.
+
+When the week's credit is used up, or you reach the 24-hour limit, Claude Duet uses your plan limits. For that work, usage credits are charged only if you or your organization has turned them on and you've used up your plan's limits.
+
+This credit never turns on usage credits, and it's separate from usage credits you've bought.
+
+## What ends it early
+
+-
+
+You cancel. The credit works until your paid period ends.
+
+-
+
+Your plan is past due or paused, or you move to the free plan. The credit stops while that lasts. If you return to a paid plan on the same personal account, or the same Team returns to a paid plan, the credit works again until January 8, 2027 at 11:59 PM PT, if your account is still eligible.
+
+-
+
+You lose access to Claude Duet, including if your Team turns it off. It can take up to 13 hours to stop. If your Team turns it back on, the credit works again until January 8, 2027 at 11:59 PM PT, if your account is still eligible.
+
+-
+
+Your billing country changes to one that isn't supported. We may end the credit.
+
+-
+
+You leave the Team that your credit is on. The credit stops on that Team.
+
+-
+
+We find fraud, abuse, shared logins, or a breach of these terms. We may remove the credit from the account.
+
+## Other terms
+
+-
+
+The credit has no cash value and can't be transferred.
+
+-
+
+Anthropic may change or end this promotion at any time.
+
+-
+
+The [Promotional Credit Offer Terms](https://www.anthropic.com/legal/promotion-credit-terms) also apply. Where they differ from this article, this article applies.
+
+-
+
+The [Consumer Terms of Service](https://www.anthropic.com/legal/consumer-terms) apply on Pro, Max, and Ultra. The [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms) apply on Team.
+
+Related Articles
+
+- [
+Manage usage credits for paid Claude plans
+
+](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
+
+- [
+Claude Fable models on your plan
+
+](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan)
+
+- [
+Claude Fable 5.2 launch offers
+
+](https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers)
+
+- [
+Get started with Claude Duet
+
+](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+
+- [
+How to use Link by Stripe with Claude Duet
+
+](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet)
+
+Did this answer your question?
+Disappointed Reaction😞Neutral Reaction😐Smiley Reaction😃
+
+Table of contents
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_aa5b06bffc)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_9192550a05)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_c702142619)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_f2340fa01e)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_d04969e31a)
+
+[](https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer#h_5758a54d31)
