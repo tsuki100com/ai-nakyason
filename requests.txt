@@ -1,11 +1,10 @@
-id: 20261211T214643-bd7b469e
-https://openai.com/index/introducing-gpt-6-3-astra
-https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/
-https://help.openai.com/en/?q=GPT-6.3%20Astra
-https://help.openai.com/ja-jp?q=GPT-6.3%20Astra
-https://help.openai.com/en/articles/20001354
-https://help.openai.com/en/articles/20001275
-https://help.openai.com/articles/20001708
-https://help.openai.com/articles/20001743
-https://support.google.com/gemini/?hl=ja
-https://support.google.com/gemini/?hl=en
+id: 20261211T214821-f3ed0bef
+https://help.openai.com/articles/20001274
+https://help.openai.com/ja-jp/articles/20001274
+https://help.openai.com/en/?q=Voice
+https://help.openai.com/ja-jp/articles/20001354
+https://help.openai.com/ja-jp/articles/20001708
+https://help.openai.com/ja-jp/articles/20001743
+https://help.openai.com/en/?q=Plus%20free%20trial
+https://support.google.com/gemini/answer/13695044?hl=ja
+https://help.openai.com/en/articles/7947663
