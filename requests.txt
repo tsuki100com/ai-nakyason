@@ -1,6 +1,5 @@
-id: 20261211T110734-41eb9f32
-https://claude.com/changelog/claude-duet-out-of-research-preview
-https://support.claude.com/ja/articles/17631495-get-started-with-claude-duet
-https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
-https://www.anthropic.com/news
-https://support.claude.com/en/articles/12138966-release-notes
+id: 20261211T110820-64d81db0
+https://claude.com/resources/articles/claude-duet-waitlist-lifted
+https://claude.com/resources/articles/claude-duet
+https://claude.com/product/claude-duet
+https://claude.com/pricing
