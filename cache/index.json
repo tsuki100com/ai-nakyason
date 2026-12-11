@@ -255,5 +255,38 @@
   "chars": 4579,
   "truncated": false,
   "file": "cache/ac1f0523b1f91d04.txt"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-app/rss/": {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
+  "fetched": "2026-12-11T19:54:27+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 28145,
+  "truncated": false,
+  "file": "cache/486272b19d702b64.txt"
+ },
+ "https://blog.google/rss/": {
+  "url": "https://blog.google/rss/",
+  "fetched": "2026-12-11T19:54:28+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 29745,
+  "truncated": false,
+  "file": "cache/89b30591e642a038.txt"
+ },
+ "https://blog.google/products/gemini/rss/": {
+  "url": "https://blog.google/products/gemini/rss/",
+  "fetched": "2026-12-11T19:54:29+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 32417,
+  "truncated": false,
+  "file": "cache/efbb2f1edc37e29c.txt"
  }
 }
