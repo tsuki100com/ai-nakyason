@@ -1,0 +1,98 @@
+URL: https://support.claude.com/ja/?q=Duet
+FINAL: https://support.claude.com/ja/?q=Duet
+STATUS: 200
+FETCHED: 2026-12-11T20:18:18+09:00
+KIND: html
+
+==== BODY ====
+検索結果: Duet | Anthropicヘルプセンター
+(meta og:title: 検索結果: Duet | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=Duet#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# Duet の検索結果：9 件
+
+- [Claude Duetを始めるclaude.ai/duetでウェブ上のClaude Duetを使用することもできます。Macの場合は、MacにClaude Duetをインストールして使用するを参照してください。… Teamプランの場合、Claude Duetは組織で有効になっている必要があります。
+対応国のClaudeアカウント。Claude Duetは153か国で利用できます。… Claude Duet データを削除するには、以下を実行します。
+Claude Duet を開いて、以下に移動します。](https://support.claude.com/ja/articles/17631495-claude-duetを始める)
+
+- [Mac 用 Claude Duet のインストールと使用Claude Duet の使い始めについて詳しく学びます。
+その他の Mac では、claude.ai/duet で Claude Duet を使用してください。… Claude Duet for Mac は、Claude Duet に専用ウィンドウを提供し、スマートフォンと Web と同じアカウント、チャット、タスクを使用できます。… Claude Duet for Mac をインストールするには:
+Claude Duet for Mac をダウンロードします。](https://support.claude.com/ja/articles/18942477-mac-用-claude-duet-のインストールと使用)
+
+- [Claude Duet で Shop Pay を使用する方法Claude Duet で接続します。
+Claude Duet で、アカウントの横にある プラグイン アイコンを選択します。… Claude Duet は Shop Pay で定期的な支払いを行うことはできません。
+一部のサイトは Claude Duet による支払いをブロックできます。… Claude Duet 自体の問題については、チャットで Claude Duet に何が起こったかを伝えると、レポートが当社のチームに送信されます。](https://support.claude.com/ja/articles/17666489-claude-duet-で-shop-pay-を使用する方法)
+
+- [Claude Duetで Stripe Link を使用する方法Claude Duet で接続します。
+Claude Duet で、アカウントの横にある プラグイン アイコンを選択します。… Claude Duet は Link で定期的な支払いを行うことはできません。
+一部のサイトは Claude Duet による支払いをブロックできます。… Claude Duet は私に尋ねずに何かを購入できますか？](https://support.claude.com/ja/articles/17666484-claude-duetで-stripe-link-を使用する方法)
+
+- [Claude モバイルアプリへのアクセスを制限するClaude Duet のモバイルアプリは Claude for iOS および Android と同じように扱われるため、両方のブロックオプションもそれらをブロックします。… Anthropic からの製品更新 (Claude Duet では表示されません) およびユーザーの他のアカウントまたは組織からのもの。… ディクテーションと読み上げは、Claude Duet を含むブロックされたアプリで時々機能する場合があります。](https://support.claude.com/ja/articles/18704443-claude-モバイルアプリへのアクセスを制限する)
+
+- [Anthropicがホストするブラウザは、ユーザーに代わってウェブを閲覧する際、どのように自身を識別しますか？Claude Duetを含む一部のClaudeプロダクトは、Anthropicがホストするブラウザを使用して、ユーザーの指示に従ってタスクを完了できます。](https://support.claude.com/ja/articles/18234133-anthropicがホストするブラウザは-ユーザーに代わってウェブを閲覧する際-どのように自身を識別しますか)
+
+- [Anthropicはウェブからデータをクロールしていますか？また、サイト所有者はクローラーをブロックできますか？ClaudeがClaude-Agentを含むClaude Duetでユーザーのタスク完了に使用するAnthropicがホストするブラウザについては、Anthropicがホストするブラウザはユーザーに代わって](https://support.claude.com/ja/articles/8896518-anthropicはウェブからデータをクロールしていますか-また-サイト所有者はクローラーをブロックできますか)
+
+- [Claudeのチャット検索とメモリを使用して以前のコンテキストを構築する注：この設定は、Claude Duetが過去のチャットを検索できるかどうかも制御します。Claude Duetの使用を開始するについて詳しく学んでください。… チャット、Claude Duet、Claude Cowork全体で1つのメモリ
+チャットから記憶されたClaudeの内容は、Coworkでタスクを渡すときに利用可能であり、Coworkタスクで発生した… Claude Duetもメモリを使用して追加するため、Claudeがあなたについて知っていることは最初のメッセージから利用可能です。また、設定に表示されない作業メモも保持します。](https://support.claude.com/ja/articles/11817273-claudeのチャット検索とメモリを使用して以前のコンテキストを構築する)
+
+- [Claude で個人財務を使用するPersonal Finance は Claude Duet では利用できません。](https://support.claude.com/ja/articles/18185620-claude-で個人財務を使用する)
+
+[](https://support.claude.com/ja/)

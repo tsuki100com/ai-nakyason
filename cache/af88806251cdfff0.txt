@@ -1,0 +1,65 @@
+URL: https://help.openai.com/en/?q=Sora
+FINAL: https://help.openai.com/en/?q=Sora
+STATUS: 200
+FETCHED: 2026-12-11T20:18:21+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+## Search results for: Sora
+
+- [What to know about the Sora discontinuationUnderstand the Sora discontinuation, including content exports, data deletion, refunds, and credits.](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation)
+
+- [Luna Reserve in Codex and ChatGPT WorkLearn about Luna Reserve availability, usage limits, and options for returning to regular usage.](https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt-work)
+
+- [Single sign-on (SSO) setup for OpenAI productsConnect an identity provider, verify a domain, and configure single sign-on for eligible OpenAI products.](https://help.openai.com/en/articles/9534785-single-sign-on-sso-setup-for-openai-products)
+
+- [OpenAI PresenceLearn what OpenAI Presence is, how managed deployments work, and what availability, safeguards, and support to expect.](https://help.openai.com/en/articles/20001405-openai-presence)
+
+- [Using OpenAI models in CursorLearn how to use OpenAI models in Cursor with your own API key, the Codex IDE extension, or an AI gateway provider.](https://help.openai.com/en/articles/20001506-using-openai-models-in-cursor)
+
+- [Composer predictionsGet suggestions for your next message.](https://help.openai.com/en/articles/20001601-composer-predictions)
+
+- [Getting started with ZDR with Private Safety ProcessingSet up ZDR with PSP, validate your storage, and resolve onboarding issues.](https://help.openai.com/en/articles/20001595-getting-started-with-zdr-with-private-safety-processing)
+
+- [ChatGPT and Kakao - Announcement at if(kakao)25Learn what the ChatGPT and Kakao partnership announcement means for KakaoTalk, account access, and privacy.](https://help.openai.com/en/articles/12316469-chatgpt-and-kakao-announcement-at-ifkakao25)
+
+- [Finding your chats, projects, and files in ChatGPTLearn how to find your chats, projects, images, files, and other available content in ChatGPT.](https://help.openai.com/en/articles/10056348-finding-your-chats-projects-and-files-in-chatgpt)
+
+- [Codex SecurityFind, validate, and review potential vulnerabilities in your repositories.](https://help.openai.com/en/articles/20001107-codex-security)
+
+- [Using Codex CloudLearn how Codex Cloud runs coding tasks, keeps task files, and works with your account and workspace.](https://help.openai.com/en/articles/20001545-using-codex-cloud)
+
+- [ChatGPT for Kakao: Overview and Kakao ToolsLearn how to use ChatGPT in KakaoTalk, link your account, and access Kakao Tools.](https://help.openai.com/en/articles/12677933-chatgpt-for-kakao-overview-and-kakao-tools)
+
+- [Getting started with Space in ChatGPTCreate and organize pages, work with ChatGPT, and collaborate on documents.](https://help.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt)
+
+- [Korea consent form informationReview how OpenAI collects, uses, retains, shares, and transfers personal information under the Korea consent form.](https://help.openai.com/en/articles/10517909-korea-consent-form-information)
+
+- [ChatGPT Atlas retirementGet help with saved browser data, privacy, subscriptions, and removing ChatGPT Atlas after its retirement.](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement)
+
+- [Setting up single sign-on (SSO) for ChatGPT BusinessSet up SSO for a ChatGPT Business workspace, verify your domain, manage member access, and understand plan limits.](https://help.openai.com/en/articles/11489188-setting-up-single-sign-on-sso-for-chatgpt-business)
+
+- [Migrating from GPT-4.x to GPT-6 LunaEvaluate GPT-6 Luna, compare cost and performance, and plan your migration from GPT-4.x.](https://help.openai.com/en/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna)
+
+- [Codex credits for Students - Terms of ServiceReview eligibility, verification, redemption, and terms for Codex credits offered to university students.](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service)
+
+- [Where do I find my OpenAI API Key?Find, create, manage, and delete your OpenAI API keys while keeping them secure.](https://help.openai.com/en/articles/4936850-where-do-i-find-my-openai-api-key)
+
+- [Model Release NotesReview OpenAI model releases, capability updates, retirements, and changes to the Model Spec.](https://help.openai.com/en/articles/9624314-model-release-notes)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

@@ -1,0 +1,218 @@
+URL: https://support.microsoft.com/ja-jp/search/results?query=Copilot+Vision
+FINAL: https://support.microsoft.com/ja-jp/search/results?query=Copilot+Vision
+STATUS: 200
+FETCHED: 2026-12-11T20:18:52+09:00
+KIND: html
+
+==== BODY ====
+検索結果: 'Copilot Vision' - Microsoft サポート
+
+[メイン コンテンツへスキップ](https://support.microsoft.com/ja-jp/search/results?query=Copilot+Vision#supArticleContent)
+
+[
+
+](https://www.microsoft.com)
+[
+サポート ](https://support.microsoft.com/ja-jp)
+
+[Microsoft 365](https://www.microsoft.com/microsoft-365?ocid=cmmttvzgpuy)
+
+[Office](https://www.microsoft.com/microsoft-365/microsoft-office?ocid=cmml7tr0rib)
+
+[Microsoft 365](https://support.microsoft.com/ja-jp/microsoft-365/)
+[Outlook](https://support.microsoft.com/ja-jp/outlook/)
+[Microsoft Teams](https://support.microsoft.com/ja-jp/teams/)
+[OneDrive](https://support.microsoft.com/ja-jp/onedrive/)
+[Microsoft Copilot](https://support.microsoft.com/ja-jp/microsoft-copilot/)
+[OneNote](https://support.microsoft.com/ja-jp/onenote/)
+[Windows](https://support.microsoft.com/ja-jp/windows/)
+[さらに表示...](https://support.microsoft.com/ja-jp/all-products-list)
+
+[Surface](https://support.microsoft.com/ja-jp/surface/)
+[PC アクセサリ](https://support.microsoft.com/ja-jp/surface/accessories/pc/)
+[Xbox](https://support.xbox.com/)
+[PC ゲーム](https://support.xbox.com/help/games-apps/my-games-apps/all-about-pc-gaming)
+[HoloLens](https://docs.microsoft.com/hololens/)
+[Surface Hub](https://learn.microsoft.com/surface-hub/)
+[ハードウェアの保証](https://support.microsoft.com/ja-jp/surface/hardware-warranty/)
+
+[アカウントと請求](https://support.microsoft.com/accounts-billing/)
+
+[コミュニティ フォーラム](https://learn.microsoft.com/answers/)
+[Microsoft 365 管理者](https://portal.office.com/AdminPortal#/support)
+[開発者](https://developer.microsoft.com/)
+[教育](https://support.microsoft.com/ja-jp/education/)
+[サポート詐欺を報告する](https://www.microsoft.com/reportascam/)
+[製品の安全性](https://support.microsoft.com/ja-jp/surface/product-safety-guidelines)
+
+[
+Microsoft 365 を購入
+](https://go.microsoft.com/fwlink/?linkid=849747)
+
+[
+
+](javascript:void(0))
+
+Microsoft アカウントでサインイン
+
+サインインまたはアカウントを作成してください。
+
+こんにちは、
+
+別のアカウントを選択してください。
+
+複数のアカウントがあります
+
+サインインに使用するアカウントを選択してください。
+
+[
+
+Microsoft Copilot のビジョン機能の概要 | Microsoft Support
+
+](https://support.microsoft.com/ja-jp/microsoft-365-copilot/get-started-vision-microsoft-365-copilot)
+
+Microsoft Copilot のビジョンを使用すると、デスクトップ画面またはモバイル デバイスのカメラを共有し、共有している内容について Copilot に質問できます。
+
+[
+
+Microsoft Copilot で視覚を使用する
+
+](https://support.microsoft.com/ja-jp/microsoft-365-copilot/use-vision-microsoft-365-copilot)
+
+Microsoft Copilot のビジョン機能の使用方法について説明します。
+
+[
+
+Get started with vision in Microsoft Copilot
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-vision-microsoft-365-copilot)
+
+Vision in Microsoft Copilot lets you share your desktop screen or your mobile device's camera and ask Copilot about what you’re sharing. Copilot analyzes the visual content in real time, giving you insights, explanations, and guidance grounded in both the shared content and your work data.
+
+[
+
+Microsoft Copilot のビジョンのしくみ | Microsoft Support
+
+](https://support.microsoft.com/ja-jp/microsoft-365-copilot/how-vision-microsoft-365-works)
+
+Microsoft Copilot のビジョンを使用すると、デスクトップ画面またはモバイル カメラを共有し、共有コンテンツと作業データの両方に基づいた回答を使用して、表示されている内容について Copilot に質問できます。
+
+[
+
+Use vision in Microsoft Copilot
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/use-vision-microsoft-365-copilot)
+
+Learn how to use the vision capabilities in Microsoft Copilot.
+
+[
+
+How vision in Microsoft Copilot works
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/how-vision-microsoft-365-works)
+
+Vision in Microsoft Copilot lets you share your desktop screen or mobile camera and ask Copilot about what you’re seeing, with answers grounded in both the shared content and your work data.
+
+[
+
+Copilot Vision でスクリーン リーダーを使用する基本的なタスク ...
+
+](https://support.microsoft.com/ja-jp/accessibility/copilot/basic-tasks-using-a-screen-reader-with-copilot-vision)
+
+Copilot Vision を使用すると、音声を使用してアプリやブラウザー ウィンドウのコンテンツを操作できます。 Copilot Vision は音声応答と視覚的なハイライトを使用してガイドしますが、ユーザーの代わりに画面上のコンテンツと対話することはありません。
+
+[
+
+Basic tasks using a screen reader with Copilot Vision
+
+](https://support.microsoft.com/en-us/accessibility/copilot/basic-tasks-using-a-screen-reader-with-copilot-vision)
+
+Copilot Vision lets you use your voice to interact with content in apps and browser windows. Copilot Vision uses voice responses and visual highlights to guide you, but it doesn't interact with the content on your screen on your behalf.
+
+[
+
+Microsoft Copilot のヘルプとラーニング | Microsoft Support
+
+](https://support.microsoft.com/ja-jp/microsoft-copilot/)
+
+日常生活であなたの AI アシスタントである Microsoft Copilot を使用する方法について説明します。
+
+[
+
+Microsoft Edge で Copilot を使ってみる | Microsoft Support
+
+](https://support.microsoft.com/ja-jp/edge/copilot/getting-started-with-copilot-in-microsoft-edge)
+
+Microsoft Copilot を使用して、よりスマートかつシームレスなブラウジングを実現し、Microsoft Edge で提供するすべての機能を発見する方法について説明します。
+
+1 - 10
+
+[
+次へ
+
+](https://support.microsoft.com/ja-jp/search/results?p=1&query=copilot%20vision)
+
+[Surface Laptop Ultra](https://www.microsoft.com/ja-jp/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra)
+[Surface Pro](https://www.microsoft.com/surface/devices/surface-pro)
+[Surface Laptop](https://www.microsoft.com/surface/devices/surface-laptop)
+[Copilot を詳しく見る](https://www.microsoft.com/copilot?icid=DSM_Footer_WhatsNew_Copilot)
+[Windows での AI](https://www.microsoft.com/ja-jp/windows/ai-features?icid=DSM_Footer_WhatsNew_AIinWindows)
+[Microsoft 製品を見る](https://www.microsoft.com/ja-jp/microsoft-products-and-apps)
+[Windows 11 アプリ](https://www.microsoft.com/ja-jp/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps)
+
+[アカウント プロファイル](https://account.microsoft.com/)
+[ダウンロード センター](https://www.microsoft.com/ja-jp/download)
+[Microsoft Store サポート](https://go.microsoft.com/fwlink/?linkid=2139749)
+[返品・返金](https://support.microsoft.com/ja-jp/account-billing/アプリとゲームの払い戻しを受ける-81629012-aa4f-f48b-2394-8596f415072b?icid=DSM_Footer_MicrosoftStore_Returns)
+[ご注文履歴](https://www.microsoft.com/ja-jp/store/b/order-tracking)
+[Microsoft Store のお約束](https://www.microsoft.com/ja-jp/store/b/why-microsoft-store?icid=footer_why-msft-store?icid=DSM_Footer_MicrosoftStore_WhyBuy)
+
+[Microsoft Education](https://www.microsoft.com/ja-jp/education)
+[教育機関向けデバイス](https://www.microsoft.com/ja-jp/education/devices/overview)
+[Microsoft Teams for Education](https://www.microsoft.com/ja-jp/education/products/teams)
+[Microsoft 365 Education](https://www.microsoft.com/ja-jp/education/products/microsoft-365)
+[Office Education](https://www.microsoft.com/ja-jp/education/products/office)
+[教育者向けトレーニングおよび開発](https://education.microsoft.com/)
+[学生および保護者向けキャンペーン](https://www.microsoft.com/ja-jp/store/b/student)
+[学生向け Azure](https://azure.microsoft.com/ja-jp/free/students/)
+
+[Microsoft AI](https://www.microsoft.com/ja-jp/ai?icid=DSM_Footer_AI)
+[Microsoft Security](https://www.microsoft.com/ja-jp/security)
+[Azure](https://azure.microsoft.com/ja-jp/)
+[Dynamics 365](https://www.microsoft.com/ja-jp/dynamics-365)
+[Microsoft 365](https://www.microsoft.com/ja-jp/microsoft-365/business)
+[Microsoft Advertising](https://about.ads.microsoft.com/ja?icid=DSM_Footer_Business_MicrosoftAdvertising)
+[Microsoft Copilot](https://www.microsoft.com/copilot?icid=DSM_Footer_Business_Copilot)
+[Microsoft Teams](https://www.microsoft.com/ja-jp/microsoft-teams/group-chat-software)
+
+[Microsoft 開発者](https://developer.microsoft.com/ja-jp/)
+[Microsoft Learn](https://learn.microsoft.com/)
+[AI マーケットプレース アプリのサポート](https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98)
+[Microsoft Tech Community](https://techcommunity.microsoft.com/)
+[Microsoft Marketplace](https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98)
+[Microsoft Power Platform](https://www.microsoft.com/ja-jp/power-platform)
+[ソフトウェア会社](https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98)
+[Visual Studio](https://visualstudio.microsoft.com/)
+
+[採用情報](https://careers.microsoft.com/)
+[会社のニュース](https://news.microsoft.com/source/asia/region/japan-ja/?lang=ja&icid=DSM_Footer_Company_CompanyNews)
+[マイクロソフトにおけるプライバシー](https://www.microsoft.com/ja-jp/privacy?icid=DSM_Footer_Company_Privacy)
+[投資家](https://www.microsoft.com/investor/default.aspx)
+[アクセシビリティ](https://www.microsoft.com/ja-jp/enable/)
+
+[日本語 (日本)](https://support.microsoft.com/ja-jp/worldwide)
+
+[
+
+プライバシーに関する選択
+](https://aka.ms/yourcaliforniaprivacychoices)
+
+[コンシューマーの正常性のプライバシー](https://go.microsoft.com/fwlink/?linkid=2259814)
+
+[Microsoft に問い合わせ](https://support.microsoft.com/contactus)
+[プライバシー](https://go.microsoft.com/fwlink/?LinkId=521839)
+[特定商取引法に基づく表示](https://www.microsoft.com/ja-jp/store/b/actofspecifiedcommercialtransactions)
+[Cookie の管理](https://support.microsoft.com/ja-jp/search/results?query=Copilot+Vision#)
+[使用条件](https://go.microsoft.com/fwlink/?LinkID=206977)
+[商標](https://go.microsoft.com/fwlink/?linkid=2196228)
+[広告について](https://choice.microsoft.com/)

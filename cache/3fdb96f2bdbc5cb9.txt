@@ -1,0 +1,97 @@
+URL: https://help.openai.com/en/
+FINAL: https://help.openai.com/en/
+STATUS: 200
+FETCHED: 2026-12-11T20:18:44+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+[
+
+### Account, login and billing
+
+Refund requests, billing and login issues
+
+](https://help.openai.com/en/collections/3943089-account-login-and-billing)[
+
+### API
+
+Common questions related to our APIs and models
+
+](https://help.openai.com/en/collections/3675931-api)[
+
+### ChatGPT
+
+All things about ChatGPT
+
+](https://help.openai.com/en/collections/3742473-chatgpt)[
+
+### ChatGPT Ads
+
+Learn how to set up, launch, and manage campaigns for ChatGPT Ads.
+
+](https://help.openai.com/en/collections/20001223-chatgpt-ads)[
+
+### ChatGPT Business
+
+Guides and FAQs to help you manage your ChatGPT Business workspace, including billing, roles and permissions, and troubleshooting.
+
+](https://help.openai.com/en/collections/7835004-chatgpt-business)[
+
+### ChatGPT Enterprise and Edu
+
+Guides for workspace setup, security, and day-to-day use in ChatGPT Enterprise and Edu.
+
+](https://help.openai.com/en/collections/5688074-chatgpt-enterprise-and-edu)[
+
+### ChatGPT Sites
+
+Learn how to create, publish, and manage websites and apps with ChatGPT Sites.
+
+](https://help.openai.com/en/collections/20001370-chatgpt-sites)[
+
+### Codex
+
+Learn more about Codex, our AI coding agent that helps you write, review, and ship code faster.
+
+](https://help.openai.com/en/collections/14937394-codex)[
+
+### Open Models (gpt-oss)
+
+Information regarding our open-weight models, gpt-oss
+
+](https://help.openai.com/en/collections/14446186-open-models-gpt-oss)[
+
+### Privacy and policies
+
+Details on data privacy and usage policies
+
+](https://help.openai.com/en/collections/6864268-privacy-and-policies)[
+
+### Secure sign in
+
+Signing into connected apps
+
+](https://help.openai.com/en/collections/13193904-secure-sign-in)[
+
+### SSO, SCIM, and User Management
+
+Guides for configuring SSO, SCIM, and User Management on Enterprise Accounts
+
+](https://help.openai.com/en/collections/11585137-sso-scim-and-user-management)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

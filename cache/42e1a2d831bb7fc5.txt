@@ -1,0 +1,186 @@
+URL: https://support.claude.com/en/
+FINAL: https://support.claude.com/en/
+STATUS: 200
+FETCHED: 2026-12-11T20:18:19+09:00
+KIND: html
+
+==== BODY ====
+Home | Claude Help Center
+(meta og:title: Home | Claude Help Center)
+
+(meta og:description: Claude Help Center)
+
+(meta description: Claude Help Center)
+
+[Skip to main content](https://support.claude.com/en/#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# Search for answers or browse by topic
+Search for articles...⌘K
+
+[Get started with Claude](https://support.claude.com/en/articles/8114491-get-started-with-claude)
+
+[Usage limit best practices](https://support.claude.com/en/articles/9797557-usage-limit-best-practices)
+
+[Cancel your Pro, Max, or Ultra subscription](https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription)
+
+[Log in to your Claude account](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
+
+[Paid plan billing FAQs](https://support.claude.com/en/articles/8325618-paid-plan-billing-faqs)
+
+## Collections
+
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+Get started with Claude across everyday conversations, projects, and files.
+
+97 articles
+
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+Compare paid plans, manage your subscription, and understand usage limits.
+
+16 articles
+
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+Set up your workspace, add seats, and administer Claude across your organization.
+
+96 articles
+
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+Configure single sign-on, provisioning, and directory sync for your team.
+
+15 articles
+
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+Collaborate with Claude on shared workspaces and long-running tasks.
+
+13 articles
+
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+Use Claude in your terminal to write, review, and ship code.
+
+20 articles
+
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+Install and use the Claude desktop app on macOS and Windows.
+
+9 articles
+
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+Take Claude with you on iOS and Android.
+
+17 articles
+
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+Build with the Claude API and manage keys, usage, and billing in the Console.
+
+45 articles
+
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+Connect Claude to the tools and data sources your team already uses.
+
+19 articles
+
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+Bring Claude into your browser to work alongside any page.
+
+5 articles
+
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+Bring Claude to campus for students, faculty, and researchers.
+
+4 articles
+
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+How we handle your data, plus terms, policies, and compliance.
+
+26 articles
+
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+How Claude is built to be helpful, harmless, and honest.
+
+18 articles
+
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+Run Claude models through Amazon Bedrock.
+
+6 articles
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"WebSite","inLanguage":"en","name":"Claude Help Center","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://support.claude.com/en/search?q={search_term_string}"}},"url":"https://support.claude.com/en/"}

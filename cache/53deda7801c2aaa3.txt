@@ -1,0 +1,408 @@
+URL: https://support.google.com/gemini/?hl=ja
+FINAL: https://support.google.com/gemini/?hl=ja
+STATUS: 200
+FETCHED: 2026-12-11T20:18:49+09:00
+KIND: html
+
+==== BODY ====
+Gemini アプリ ヘルプ
+(meta description: サービスを使用する際のヒントやチュートリアル、よくある質問に対する回答を閲覧できる、Google の Gemini アプリ ヘルプセンター。)
+[メイン コンテンツにスキップ](https://support.google.com/gemini/?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=ja)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=ja)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+通知
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+[
+
+]
+#
+何をお探しですか？
+
+問題を入力してください。解決に役立つ情報を検索できます。
+
+## ヘルプトピックの閲覧
+
+### 人気の記事
+
+[Gemini アプリのプライバシー ハブ](https://support.google.com/gemini/answer/13594961?hl=ja&ref_topic=15280100)
+
+[Gemini モバイルアプリを使ってできること](https://support.google.com/gemini/answer/14579631?hl=ja&ref_topic=15280100)
+
+[Gemini モバイルアプリの利用要件](https://support.google.com/gemini/answer/14579026?hl=ja&ref_topic=15280100)
+
+[Gemini アプリの履歴を管理、削除する](https://support.google.com/gemini/answer/13278892?hl=ja&ref_topic=15280100)
+
+[Gemini in Google メッセージを使用する](https://support.google.com/gemini/answer/14599070?hl=ja&ref_topic=15280100)
+
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=15280100)
+
+[Android デバイスで Gemini アプリを管理、削除する](https://support.google.com/gemini/answer/16938321?hl=ja&ref_topic=15280100)
+
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=15280100)
+
+[Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/14554984?hl=ja&ref_topic=15280100)
+
+[Gemini アプリで画像を生成、編集する](https://support.google.com/gemini/answer/14286560?hl=ja&ref_topic=15280100)
+
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=15280100)
+
+[Gemini Live で自然に会話する](https://support.google.com/gemini/answer/15274899?hl=ja&ref_topic=15280100)
+
+[Gemini アプリの概要](https://support.google.com/gemini/answer/17216260?hl=ja&ref_topic=15280100)
+
+[プロダクトの更新情報](https://gemini.google.com/updates)
+
+### Gemini アプリを使ってみる
+
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=13194540)
+
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=13194540)
+
+[Gemini モデルについて](https://support.google.com/gemini/answer/18648722?hl=ja&ref_topic=13194540)
+
+[Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
+
+[Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=13194540)
+
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=13194540)
+
+[Gemini ウェブアプリを利用できる言語と国 / 地域](https://support.google.com/gemini/answer/13575153?hl=ja&ref_topic=13194540)
+
+[Gemini アプリでファイルを添付して分析する](https://support.google.com/gemini/answer/14903178?hl=ja&ref_topic=13194540)
+
+[Gemini アプリのノートブックでプロジェクトを整理する](https://support.google.com/gemini/answer/16972047?hl=ja&ref_topic=13194540)
+
+[Gemini アプリのスケジュール](https://support.google.com/gemini/answer/16316416?hl=ja&ref_topic=13194540)
+
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13194540)
+
+[他の AI プラットフォームから Gemini アプリにインポートする](https://support.google.com/gemini/answer/16868299?hl=ja&ref_topic=13194540)
+
+[生成 AI の詳細](https://support.google.com/gemini/answer/13954172?hl=ja&ref_topic=13194540)
+
+[生成 AI を使ってクリエイティブに学習する](https://support.google.com/gemini/answer/15216790?hl=ja&ref_topic=13194540)
+
+[お子様による Gemini アプリの利用をサポートする](https://support.google.com/gemini/answer/16109150?hl=ja&ref_topic=13194540)
+
+[Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627?hl=ja&ref_topic=13194540)
+
+[Windows 向け Gemini アプリを使用する](https://support.google.com/gemini/answer/18263854?hl=ja&ref_topic=13194540)
+
+[Gemini とのチャット エクスペリエンスをカスタマイズする](https://support.google.com/gemini/answer/18736938?hl=ja&ref_topic=13194540)
+
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=ja&ref_topic=13194540)
+
+### Gemini モバイルアプリを使用する
+
+[Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/14554984?hl=ja&ref_topic=14554810)
+
+[Gemini モバイルアプリを使ってできること](https://support.google.com/gemini/answer/14579631?hl=ja&ref_topic=14554810)
+
+[Gemini モバイルアプリの利用要件](https://support.google.com/gemini/answer/14579026?hl=ja&ref_topic=14554810)
+
+[スマートフォンがロックされているときに Gemini モバイルアプリでできること](https://support.google.com/gemini/answer/14576209?hl=ja&ref_topic=14554810)
+
+[Gemini Live で自然に会話する](https://support.google.com/gemini/answer/15274899?hl=ja&ref_topic=14554810)
+
+[Android デバイスで Gemini アプリを管理、削除する](https://support.google.com/gemini/answer/16938321?hl=ja&ref_topic=14554810)
+
+[イヤホン（ヘッドフォン）で Gemini を利用する](https://support.google.com/gemini/answer/15456140?hl=ja&ref_topic=14554810)
+
+[スクリーン アクションを使って Gemini モバイルアプリとチャットする](https://support.google.com/gemini/answer/15850607?hl=ja&ref_topic=14554810)
+
+[Gemini ウィジェットを追加する、カスタマイズする](https://support.google.com/gemini/answer/16179553?hl=ja&ref_topic=14554810)
+
+[スマートウォッチで Gemini を使用する](https://support.google.com/gemini/answer/16401122?hl=ja&ref_topic=14554810)
+
+[特定の Android アプリで複数のステップからなるタスクを処理するよう Gemini にリクエストする](https://support.google.com/gemini/answer/16940971?hl=ja&ref_topic=14554810)
+
+[メモリ容量の少ない Android デバイスで Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/17079170?hl=ja&ref_topic=14554810)
+
+[Ask Gemini to handle your everyday phone calls on your Pixel phone](https://support.google.com/gemini/answer/18336420?hl=ja&ref_topic=14554810)
+
+[Gemini Live のシンプルガイドで説明を音声で聞く](https://support.google.com/gemini/answer/18365638?hl=ja&ref_topic=14554810)
+
+### Gemini アプリで作成、学習、調査を行う
+
+[Gemini アプリで画像を生成、編集する](https://support.google.com/gemini/answer/14286560?hl=ja&ref_topic=16079905)
+
+[Canvas でドキュメントやアプリなどを作成する](https://support.google.com/gemini/answer/16047321?hl=ja&ref_topic=16079905)
+
+[Gemini アプリで動画を生成する](https://support.google.com/gemini/answer/16126339?hl=ja&ref_topic=16079905)
+
+[Gemini アプリで音楽を生成する](https://support.google.com/gemini/answer/16901237?hl=ja&ref_topic=16079905)
+
+[Gemini アプリでアバターを作成して使用する](https://support.google.com/gemini/answer/16984474?hl=ja&ref_topic=16079905)
+
+[Create & manage styles with Gemini Apps](https://support.google.com/gemini/answer/19038835?hl=ja&ref_topic=16079905)
+
+[Gemini アプリで Deep Research を利用する](https://support.google.com/gemini/answer/15719111?hl=ja&ref_topic=16079905)
+
+[Gemini アプリでクイズ、フラッシュカード、模擬試験などを作成する](https://support.google.com/gemini/answer/16275879?hl=ja&ref_topic=16079905)
+
+[Gemini アプリで音声概要を生成する](https://support.google.com/gemini/answer/16047373?hl=ja&ref_topic=16079905)
+
+[Gemini アプリでイラスト付きの storybook を作成する](https://support.google.com/gemini/answer/16434396?hl=ja&ref_topic=16079905)
+
+[Gemini アプリで学習ツールを使用する](https://support.google.com/gemini/answer/16448384?hl=ja&ref_topic=16079905)
+
+[Gemini とのチャット内で Gmail メッセージの下書きを作成する](https://support.google.com/gemini/answer/18741629?hl=ja&ref_topic=16079905)
+
+[Use Google Antigravity in the Gemini app on Mac](https://support.google.com/gemini/answer/18755601?hl=ja&ref_topic=16079905)
+
+### Gemini アプリでアプリ連携やその他の統合サービスを利用する
+
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=15157994)
+
+[Gemini アプリでアプリ連携の対応状況と要件を確認する](https://support.google.com/gemini/table/17434654?hl=ja&ref_topic=15157994)
+
+[Google Workspace アプリを Gemini Apps に接続する](https://support.google.com/gemini/answer/15229592?hl=ja&ref_topic=15157994)
+
+[GitHub レポジトリをインポートして Gemini ウェブアプリでそれについて質問する](https://support.google.com/gemini/answer/16176929?hl=ja&ref_topic=15157994)
+
+[Android の Gemini モバイルアプリを使って WhatsApp で発信する、メッセージを送信する](https://support.google.com/gemini/answer/15574928?hl=ja&ref_topic=15157994)
+
+[Android の Gemini モバイルアプリで電話をかける](https://support.google.com/gemini/answer/15575143?hl=ja&ref_topic=15157994)
+
+[Gemini モバイルアプリでスマートホーム デバイスを操作する](https://support.google.com/gemini/answer/15335456?hl=ja&ref_topic=15157994)
+
+[Gemini Apps でカレンダーの予定を作成、管理する](https://support.google.com/gemini/answer/15305236?hl=ja&ref_topic=15157994)
+
+[Connect & manage custom apps for Gemini Apps](https://support.google.com/gemini/answer/17209137?hl=ja&ref_topic=15157994)
+
+[アプリ連携とその他の統合サービス](https://support.google.com/gemini/topic/16622650?hl=ja&ref_topic=15157994)
+
+### Gemini アプリでタスク、スケジュール、スキルを管理する
+
+[Gemini アプリでタスクとワークフローを管理する](https://support.google.com/gemini/answer/17094507?hl=ja&ref_topic=17122162)
+
+[Gemini アプリでタスクを確認、管理する](https://support.google.com/gemini/answer/17094196?hl=ja&ref_topic=17122162)
+
+[Gemini でタスクのスケジュールを作成、管理する](https://support.google.com/gemini/answer/17094710?hl=ja&ref_topic=17122162)
+
+[Gemini アプリ向けのスキルを作成して管理する](https://support.google.com/gemini/answer/17094296?hl=ja&ref_topic=17122162)
+
+[Gemini アプリ向けの効果的なスキルを作成する](https://support.google.com/gemini/answer/17102773?hl=ja&ref_topic=17122162)
+
+[スキルを他のプラットフォームから Gemini アプリに移行する](https://support.google.com/gemini/answer/18977944?hl=ja&ref_topic=17122162)
+
+[メールで Gemini のタスクを割り当てて追跡する](https://support.google.com/gemini/answer/18745518?hl=ja&ref_topic=17122162)
+
+[Assign & track Gemini tasks through text message](https://support.google.com/gemini/answer/18941404?hl=ja&ref_topic=17122162)
+
+[Mac の Gemini アプリでタスクを割り当てる](https://support.google.com/gemini/answer/17208717?hl=ja&ref_topic=17122162)
+
+[Gemini アプリで Google フォトのワークフローを効率化する](https://support.google.com/gemini/answer/18116629?hl=ja&ref_topic=17122162)
+
+[Make purchases & payments with Gemini Apps](https://support.google.com/gemini/answer/18891937?hl=ja&ref_topic=17122162)
+
+[Gemini でタスクに関するブラウザとアプリの権限を管理する](https://support.google.com/gemini/answer/18766567?hl=ja&ref_topic=17122162)
+
+[Gemini Task 機能で使用するリモート コンピュータのモニタリングと管理](https://support.google.com/gemini/answer/18789153?hl=ja&ref_topic=17122162)
+
+[Gemini タスクでメモリーを管理する](https://support.google.com/gemini/answer/18920874?hl=ja&ref_topic=17122162)
+
+### Gem を作成、使用、共有する
+
+[Gemini アプリで Gem の使用を開始する](https://support.google.com/gemini/answer/15236321?hl=ja&ref_topic=16505260)
+
+[Gemini アプリで Gem を使用する](https://support.google.com/gemini/answer/15146780?hl=ja&ref_topic=16505260)
+
+[Gemini アプリで Gem を共有する](https://support.google.com/gemini/answer/16504957?hl=ja&ref_topic=16505260)
+
+[Gem からスキルへの移行について](https://support.google.com/gemini/answer/18560919?hl=ja&ref_topic=16505260)
+
+### Gemini アプリでパーソナライズをセットアップして管理する
+
+[Gemini アプリでのエクスペリエンスをパーソナライズする](https://support.google.com/gemini/answer/16598623?hl=ja&ref_topic=16597779)
+
+[Gemini との過去のチャットのメモリーを使用してパーソナライズする](https://support.google.com/gemini/answer/16598469?hl=ja&ref_topic=16597779)
+
+[Gemini が記憶するユーザーに関する情報を管理し、回答をカスタマイズする](https://support.google.com/gemini/answer/16598625?hl=ja&ref_topic=16597779)
+
+[Google アプリを接続して Gemini のエクスペリエンスをパーソナライズ](https://support.google.com/gemini/answer/16598406?hl=ja&ref_topic=16597779)
+
+[アプリ連携によるパーソナライズについて](https://support.google.com/gemini/answer/16836988?hl=ja&ref_topic=16597779)
+
+[Gemini アプリの今日のまとめを使ってみる](https://support.google.com/gemini/answer/17077455?hl=ja&ref_topic=16597779)
+
+[Gemini アプリでメモリーの要約を表示、管理する](https://support.google.com/gemini/answer/18617127?hl=ja&ref_topic=16597779)
+
+[About Topics in Gemini Apps](https://support.google.com/gemini/answer/19051152?hl=ja&ref_topic=16597779)
+
+### 仕事用または学校用の Google アカウントで Gemini アプリを利用する
+
+[仕事用または学校用の Google アカウントで Gemini アプリを利用する](https://support.google.com/gemini/answer/14620100?hl=ja&ref_topic=14960905)
+
+[仕事用または学校用の Google アカウントで Gemini と連携しているアプリを使用する](https://support.google.com/gemini/answer/14959807?hl=ja&ref_topic=14960905)
+
+### 回答の再確認、書き換え、共有など
+
+[Gemini アプリの関連ソースを表示する](https://support.google.com/gemini/answer/14143489?hl=ja&ref_topic=14262730)
+
+[Gemini アプリの回答を再生成する、書き換える](https://support.google.com/gemini/answer/14262426?hl=ja&ref_topic=14262730)
+
+[Gemini アプリでのチャットを共有する](https://support.google.com/gemini/answer/13743730?hl=ja&ref_topic=14262730)
+
+[Gemini アプリの回答をエクスポートする](https://support.google.com/gemini/answer/14184041?hl=ja&ref_topic=14262730)
+
+[Gemini アプリの回答について](https://support.google.com/gemini/answer/16279220?hl=ja&ref_topic=14262730)
+
+### 設定を変更する
+
+[Gemini アプリをダークモードで使用する](https://support.google.com/gemini/answer/13542227?hl=ja&ref_topic=13792200)
+
+[Gemini の音声を変更する](https://support.google.com/gemini/answer/15277943?hl=ja&ref_topic=13792200)
+
+[Gemini の言語設定を変更する](https://support.google.com/gemini/answer/15984485?hl=ja&ref_topic=13792200)
+
+[Gemini アプリでウォーターマークの設定を管理する](https://support.google.com/gemini/answer/17405358?hl=ja&ref_topic=13792200)
+
+[Gemini でタスクに関するブラウザとアプリの権限を管理する](https://support.google.com/gemini/answer/18766567?hl=ja&ref_topic=13792200)
+
+### 他の Google サービスで Gemini を使用する
+
+[Gemini in Chrome を使ってみる](https://support.google.com/gemini/topic/16695153?hl=ja&ref_topic=14948614)
+
+[Gemini ウェブアプリを使用して Chrome で回答を取得する](https://support.google.com/gemini/answer/14886647?hl=ja&ref_topic=14948614)
+
+[Gemini in Google メッセージを使用する](https://support.google.com/gemini/answer/14599070?hl=ja&ref_topic=14948614)
+
+[Android XR で Gemini Live を使用する](https://support.google.com/gemini/answer/16665938?hl=ja&ref_topic=14948614)
+
+[車内で Gemini と話す](https://support.google.com/gemini/answer/16735982?hl=ja&ref_topic=14948614)
+
+[Google Workspace とその他の Google サービスのスマート機能と設定について](https://support.google.com/gemini/answer/15604322?hl=ja&ref_topic=14948614)
+
+[Googlebook で Gemini を使用する](https://support.google.com/gemini/answer/18199354?hl=ja&ref_topic=14948614)
+
+[スマートグラスで Gemini Live を使用する](https://support.google.com/gemini/answer/18712213?hl=ja&ref_topic=14948614)
+
+### 問題を解決する
+
+[Android デバイスで Gemini アプリを管理、削除する](https://support.google.com/gemini/answer/16938321?hl=ja&ref_topic=13278516)
+
+[Gemini アプリのエラーコードのトラブルシューティング](https://support.google.com/gemini/answer/18647528?hl=ja&ref_topic=13278516)
+
+[Gemini アプリに関するフィードバックを送信する](https://support.google.com/gemini/answer/13275746?hl=ja&ref_topic=13278516)
+
+### プライバシーとセキュリティ
+
+[Gemini アプリのプライバシー ハブ](https://support.google.com/gemini/answer/13594961?hl=ja&ref_topic=13278591)
+
+[Gemini アプリの履歴を管理、削除する](https://support.google.com/gemini/answer/13278892?hl=ja&ref_topic=13278591)
+
+[Gemini アプリが悪意のあるコンテンツやプロンプト インジェクション攻撃からユーザーを保護する仕組み](https://support.google.com/gemini/answer/16188217?hl=ja&ref_topic=13278591)
+
+[Gemini アプリにおける Canvas の安全性とセキュリティ](https://support.google.com/gemini/answer/16419134?hl=ja&ref_topic=13278591)
+
+[Google の Gemini アプリ ユーザー ガイドライン: Google AI を安全で便利に保つ](https://support.google.com/gemini/answer/18481641?hl=ja&ref_topic=13278591)
+
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13278591)
+
+[Gemini アプリデータをダウンロードする](https://support.google.com/gemini/answer/16920332?hl=ja&ref_topic=13278591)
+
+[Google AI による肖像に関するポリシー違反を報告する](https://support.google.com/gemini/answer/16719589?hl=ja&ref_topic=13278591)
+
+[「Google ヘルプに質問する」でデータを使用、保護する方法](https://support.google.com/gemini/answer/18072786?hl=ja&ref_topic=13278591)
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/gemini/community?hl=ja)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+[ ヘルプセンターに関するフィードバックを送信 ]
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+Google アプリ
+
+メインメニュー
+
+11693669530100259827
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false

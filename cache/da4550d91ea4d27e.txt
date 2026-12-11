@@ -1,0 +1,155 @@
+URL: https://www.meta.com/help/artificial-intelligence/
+FINAL: https://www.meta.com/help/artificial-intelligence/943942350800511/
+STATUS: 200
+FETCHED: 2026-12-11T20:18:54+09:00
+KIND: html
+
+==== BODY ====
+(meta description: Learn how to start a chat with Meta AI on the app, website or Instagram.)
+
+(meta og:description: Learn how to start a chat with Meta AI on the app, website or Instagram.)
+
+How to start a chat with Meta AI | Meta Help Center | Meta
+
+[](https://www.meta.com/)
+
+[
+AI glasses
+](https://www.meta.com/ai-glasses/)
+
+[
+Meta Quest
+](https://www.meta.com/quest/)
+
+[
+Muse Charm
+](https://www.meta.com/muse-charm/)
+
+[
+Meta VR Glasses
+](https://www.meta.com/vr-glasses/)
+
+[
+Explore Meta
+](https://www.meta.com/about/)
+
+[
+Support
+](https://www.meta.com/help/)
+
+[
+
+](https://www.meta.com/bag/)
+
+[](https://www.meta.com/)
+
+[
+AI glasses
+](https://www.meta.com/ai-glasses/)
+
+[
+Meta Quest
+](https://www.meta.com/quest/)
+
+[
+Muse Charm
+](https://www.meta.com/muse-charm/)
+
+[
+Meta VR Glasses
+](https://www.meta.com/vr-glasses/)
+
+[
+Explore Meta
+](https://www.meta.com/about/)
+
+[
+Support
+](https://www.meta.com/help/)
+
+[
+
+](https://www.meta.com/bag/)
+
+Search help articles
+
+Search help articles
+
+Search
+
+[
+Meta Help Center
+](https://www.meta.com/help/)
+
+How to start a chat with Meta AI
+
+# How to start a chat with Meta AI
+
+Updated:4 weeks ago
+
+Meta AI app
+
+Desktop
+
+Mobile
+
+The Meta AI and Vibes apps and websites are not yet available everywhere. If they are available for you, some features may not yet be available in your area.
+
+If you want to ask Meta AI questions, get writing help, or generate images, learn how to start a chat on the app, website or Instagram.
+
+You can start a chat with the Meta AI assistant on the Meta AI app. Meta AI can generate responses to any questions, give you details on a photo or [generate images or animations for you](https://www.meta.com/help/artificial-intelligence/1337455336906126/), help edit your writing and more based on your prompt.
+
+When you chat with Meta AI, you can change how Meta AI responds by selecting a mode. Changing Meta AI’s mode will better match its responses to your questions.
+
+## Start a chat on the Meta AI app
+
+- Open the Meta AI app.
+
+- At the bottom, tap Ask Meta AI and type in your prompt.
+
+- Choose Meta AI’s mode by tapping the current mode in the bottom right, then tapping the mode you’d like to use. Some modes include:
+
+- Instant: Generates quicker responses, best used for everyday questions.
+
+- Thinking: Generates in-depth responses for more complex questions or reasoning.
+
+- Shopping: A dedicated shopping concierge for you based on your interests and prompt.
+
+- Tap Submit. Meta AI will generate a response for you.
+
+You can also ask Meta AI questions about a photo by tapping , then tapping Camera to take a picture or Photo library to upload a photo, then typing in or speaking your prompt. (Example: “What breed of cat is this?” or “Where can I find this hat?”)
+
+Learn more about how to [share your conversations with Meta AI](https://www.meta.com/help/artificial-intelligence/1382777929673771/).
+
+Note:
+
+- Similar to other chats, interactions with AI are subject to our [Community Standards](https://transparency.fb.com/policies/community-standards/) and [Terms of Service](https://www.facebook.com/legal/terms).
+
+- An AI’s response may be inaccurate or inappropriate and should not be used to make important decisions.
+
+- Meta uses your interactions with AIs to improve AI at Meta. If the AIs cannot answer your query, Meta shares the messages you send to AI and general information, like your region, with select partners so you can get better results. Visit our [Meta AI Terms of Service](https://www.facebook.com/legal/ai-terms) to learn more.
+
+- Meta AI uses your location information to give you more relevant responses. Your location information is based on things like the settings you've chosen on your device, or your activity across our products. Learn more about how to manage your location in the [Privacy Center](https://www.facebook.com/privacy/guide/location).
+
+- Other information from your profile such as your age and gender, and interests based on your activity across our products, such as the types of content, including ads, you view or interact with and how you interact with it, will be used to help personalize your interactions with AI. Learn more about how Meta uses this information in the [Privacy Center.](https://www.facebook.com/privacy/guide/generative-ai/?entry_point=privacy_center_home) You can also see [how information is used across your accounts](https://www.meta.com/help/accounts-center/Information-used-across-accounts/) in the same Accounts Center and export your information. Learn how to [Export a copy of your information](https://www.meta.com/help/artificial-intelligence/1314808549771571).
+
+- Depending on your prompt, the content generated may go against our Community Standards or Terms of Service of Meta's platforms. Sharing AI-generated content on our platforms that go against these standards will be treated the same as sharing other content that go against our standards. If you share generated content that goes against our standards, your content may be removed and your account may be restricted or disabled. Learn more about the Community Standards and Terms of Service on:
+
+- [Facebook, Messenger and Instagram](https://transparency.meta.com/policies/community-standards/)
+
+- [WhatsApp](https://www.whatsapp.com/legal/terms-of-service)
+
+- Depending on your region, your interactions with AI products can be used to personalize content and ads.
+
+Learn more about [how Meta uses information for generative AI models](https://www.facebook.com/privacy/genai).
+
+Share
+
+## Was this article helpful?
+
+Yes
+
+No
+
+==== JSON-LD ====
+{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.meta.com\/help\/artificial-intelligence\/943942350800511\/","url":"https:\/\/www.meta.com\/help\/artificial-intelligence\/943942350800511\/","inLanguage":"en-US","isPartOf":{"@id":"https:\/\/www.meta.com\/#\/schema\/WebSite\/Meta.com"},"publisher":{"@id":"https:\/\/www.meta.com\/#\/schema\/Organization\/Meta"},"name":"How to start a chat with Meta AI","description":"Learn how to start a chat with Meta AI on the app, website or Instagram.","dateCreated":"2024-04-18T09:00:13-07:00","dateModified":"2026-11-13T00:44:43-08:00"},{"@type":["Organization","Brand","Corporation"],"@id":"https:\/\/www.meta.com\/#\/schema\/Organization\/Meta","name":"Meta","url":"https:\/\/www.meta.com\/","sameAs":["https:\/\/www.linkedin.com\/company\/meta","https:\/\/www.instagram.com\/meta\/","https:\/\/www.facebook.com\/Meta","https:\/\/x.com\/Meta","https:\/\/en.wikipedia.org\/wiki\/Meta","https:\/\/www.youtube.com\/meta"],"legalName":"Meta Platforms, Inc.","logo":{"@id":"https:\/\/static.xx.fbcdn.net\/rsrc.php\/y9\/r\/tL_v571NdZ0.svg"}},{"@type":"ImageObject","@id":"https:\/\/static.xx.fbcdn.net\/rsrc.php\/y9\/r\/tL_v571NdZ0.svg","url":"https:\/\/static.xx.fbcdn.net\/rsrc.php\/y9\/r\/tL_v571NdZ0.svg","contentUrl":"https:\/\/static.xx.fbcdn.net\/rsrc.php\/y9\/r\/tL_v571NdZ0.svg","caption":"Meta Logo"},{"@type":"WebSite","@id":"https:\/\/www.meta.com\/#\/schema\/WebSite\/Meta.com","name":"Meta","url":"https:\/\/www.meta.com\/","publisher":{"@id":"https:\/\/www.meta.com\/#\/schema\/Organization\/Meta"},"copyrightHolder":{"@id":"https:\/\/www.meta.com\/#\/schema\/Organization\/Meta"}}]}

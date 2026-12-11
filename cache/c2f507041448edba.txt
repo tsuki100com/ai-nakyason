@@ -1,0 +1,228 @@
+URL: https://support.microsoft.com/en-us/search/results?query=Copilot+Vision
+FINAL: https://support.microsoft.com/en-us/search/results?query=Copilot+Vision
+STATUS: 200
+FETCHED: 2026-12-11T20:18:51+09:00
+KIND: html
+
+==== BODY ====
+Search results for 'Copilot Vision' - Microsoft Support
+
+[Skip to main content](https://support.microsoft.com/en-us/search/results?query=Copilot+Vision#supArticleContent)
+
+[
+
+](https://www.microsoft.com)
+[
+Support ](https://support.microsoft.com/en-us)
+
+[Microsoft 365](https://www.microsoft.com/microsoft-365?ocid=cmmttvzgpuy)
+
+[Office](https://www.microsoft.com/microsoft-365/microsoft-office?ocid=cmml7tr0rib)
+
+[Microsoft 365](https://support.microsoft.com/en-us/microsoft-365/)
+[Outlook](https://support.microsoft.com/en-us/outlook/)
+[Microsoft Teams](https://support.microsoft.com/en-us/teams/)
+[OneDrive](https://support.microsoft.com/en-us/onedrive/)
+[Microsoft Copilot](https://support.microsoft.com/en-us/microsoft-copilot/)
+[OneNote](https://support.microsoft.com/en-us/onenote/)
+[Windows](https://support.microsoft.com/en-us/windows/)
+[more ...](https://support.microsoft.com/en-us/all-products-list)
+
+[Surface](https://support.microsoft.com/en-us/surface/)
+[PC Accessories](https://support.microsoft.com/en-us/surface/accessories/pc/)
+[Xbox](https://support.xbox.com/)
+[PC Gaming](https://support.xbox.com/help/games-apps/my-games-apps/all-about-pc-gaming)
+[HoloLens](https://docs.microsoft.com/hololens/)
+[Surface Hub](https://learn.microsoft.com/surface-hub/)
+[Hardware warranties](https://support.microsoft.com/en-us/surface/hardware-warranty/)
+
+[Account & billing](https://support.microsoft.com/accounts-billing/)
+
+[Community forums](https://learn.microsoft.com/answers/)
+[Microsoft 365 Admins](https://portal.office.com/AdminPortal#/support)
+[Developer](https://developer.microsoft.com/)
+[Education](https://support.microsoft.com/en-us/education/)
+[Report a support scam](https://www.microsoft.com/reportascam/)
+[Product safety](https://support.microsoft.com/en-us/surface/product-safety-guidelines)
+
+[
+Buy Microsoft 365
+](https://go.microsoft.com/fwlink/?linkid=849747)
+
+[
+
+](javascript:void(0))
+
+Sign in with Microsoft
+
+Sign in or create an account.
+
+Hello,
+
+Select a different account.
+
+You have multiple accounts
+
+Choose the account you want to sign in with.
+
+[
+
+Get started with vision in Microsoft Copilot
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-vision-microsoft-365-copilot)
+
+This article applies to: All Microsoft Copilot experiences — personal accounts (Personal, Family, Premium, Pro), work or school accounts, and free Copilot Chat. Vision in Microsoft Copilot lets you share your desktop screen or your mobile device's camera and ask Copilot about what you’re sharing. Copilot analyzes the visual content in real time, giving you insights, explanations, and ...
+
+[
+
+Use vision in Microsoft Copilot
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/use-vision-microsoft-365-copilot)
+
+Use vision in Microsoft Copilot Share your desktop screen or mobile camera with Copilot and ask about what you’re seeing. Copilot answers through voice chat, using both what’s on your screen and your work data to help you understand and act on visual information faster. Note You need a Microsoft Copilot license to use vision.
+
+[
+
+How vision in Microsoft Copilot works
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/how-vision-microsoft-365-works)
+
+Vision in Microsoft Copilot lets you share your desktop screen or mobile camera and ask Copilot about what you’re seeing, with answers grounded in both the shared content and your work data. To start using it, see Get started with vision in Microsoft Copilot. How does vision work?
+
+[
+
+Basic tasks using a screen reader with Copilot Vision
+
+](https://support.microsoft.com/en-us/accessibility/copilot/basic-tasks-using-a-screen-reader-with-copilot-vision)
+
+Learn how to start a Copilot Vision session, ask questions, and navigate voice responses using a screen reader.
+
+[
+
+Microsoft Copilot のビジョン機能の概要 | Microsoft Support
+
+](https://support.microsoft.com/ja-jp/microsoft-365-copilot/get-started-vision-microsoft-365-copilot)
+
+Microsoft Copilot でビジョンの使用を開始する 注 ChatとCoworkが一堂に会する Copilot の新たな出発点である ホーム はまだロールアウト中であるため、Copilot アプリに表示される内容はこの記事で説明する内容とは異なる場合があります。
+
+[
+
+Create AI-generated images with the Microsoft Copilot app
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/create-ai-generated-images-with-the-microsoft-365-copilot-app)
+
+Use the Microsoft Copilot app to create AI-generated images from text descriptions, then select a style, shape, and brand colors to match your vision. Note To use this feature, you need an eligible Microsoft 365 subscription.
+
+[
+
+Accessibility tools for Microsoft Copilot
+
+](https://support.microsoft.com/en-us/accessibility/copilot/accessibility-tools-for-microsoft-copilot)
+
+More Microsoft products Use Copilot Prompt Gallery with a screen reader Basic tasks using a screen reader with Copilot Vision Use a screen reader to explore and navigate Microsoft Copilot Studio See also Microsoft Copilot help & learning Microsoft wants to provide the best possible experience for all our customers.
+
+Applies To:
+Microsoft365.com, Microsoft Office, My Office for iPhone
+
+[
+
+Access Microsoft Copilot on Windows
+
+](https://support.microsoft.com/en-us/microsoft-365-copilot/access-microsoft-365-copilot-on-windows)
+
+Learn how to use Copilot Vision on Windows. Search files with Copilot Copilot on Windows can help you find, open, and ask questions about the contents of a file on your device, including synced files from OneDrive on your device. File search supports most file types and can read .docx, .xlsx, .pptx, .txt, .pdf, and .json files.
+
+[
+
+Come funziona la visione in Microsoft Copilot
+
+](https://support.microsoft.com/it-it/microsoft-365-copilot/how-vision-microsoft-365-works)
+
+Vision è disponibile in tutte le lingue supportate da Microsoft Copilot. Alcune lingue possono essere più soggette a differenze di pronuncia o di riconoscimento. Per l'elenco completo, consulta Lingue supportate per Microsoft Copilot. Come sono state valutate le conversazioni sulla visione? Quali metriche vengono usate per misurare le ...
+
+[
+
+Introducción a la visión en Microsoft Copilot
+
+](https://support.microsoft.com/es-es/microsoft-365-copilot/get-started-vision-microsoft-365-copilot)
+
+Nota Vision está disponible con una licencia de Microsoft Copilot y una cuenta profesional, o con una suscripción de Microsoft 365 Personal, Familia o Premium y una cuenta personal de Microsoft. La visión solo está disponible durante una conversación de voz con Copilot.
+
+1 - 10
+
+[
+Next
+
+](https://support.microsoft.com/en-us/search/results?p=1&query=copilot%20vision)
+
+[Surface Laptop Ultra](https://www.microsoft.com/en-us/surface/devices/surface-laptop-ultra?icid=DSM_Footer_WhatsNew_SurfaceLaptopUltra)
+[Surface Pro](https://www.microsoft.com/surface/devices/surface-pro)
+[Surface Laptop](https://www.microsoft.com/surface/devices/surface-laptop)
+[Surface RTX Spark Dev Box](https://www.microsoft.com/en-us/surface/devices/surface-rtx-spark-dev-box?icid=DSM_Footer_WhatsNew_SurfaceRTXSparkDevBox)
+[Explore Copilot](https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_WhatsNew_Copilot)
+[Explore Microsoft products](https://www.microsoft.com/en-us/microsoft-products-and-apps)
+[Windows 11 apps](https://www.microsoft.com/en-us/windows/apps-for-windows?icid=DSM_Footer_WhatsNew_Windows11apps)
+
+[Account profile](https://account.microsoft.com/)
+[Download Center](https://www.microsoft.com/en-us/download)
+[Microsoft Store support](https://go.microsoft.com/fwlink/?linkid=2139749)
+[Returns](https://www.microsoft.com/en-us/store/b/returns)
+[Order tracking](https://www.microsoft.com/en-us/store/b/order-tracking)
+[Certified Refurbished](https://www.microsoft.com/en-us/store/b/certified-refurbished-products)
+[Why buy from Microsoft Store](https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store?icid=DSM_Footer_MicrosoftStore_WhyBuy)
+[Flexible Payments](https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc)
+
+[Microsoft in education](https://www.microsoft.com/en-us/education)
+[Devices for education](https://www.microsoft.com/en-us/education/devices/overview)
+[Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams)
+[Microsoft 365 Education](https://www.microsoft.com/en-us/education/products/microsoft-365)
+[How to buy for your school](https://www.microsoft.com/education/how-to-buy)
+[Educator training and development](https://education.microsoft.com/)
+[Deals for students and parents](https://www.microsoft.com/en-us/store/b/education)
+[AI for education](https://www.microsoft.com/en-us/education/ai-in-education)
+
+[Microsoft AI](https://www.microsoft.com/en-us/ai?icid=DSM_Footer_AI)
+[Microsoft Security](https://www.microsoft.com/en-us/security)
+[Dynamics 365](https://www.microsoft.com/en-us/dynamics-365)
+[Microsoft 365](https://www.microsoft.com/en-us/microsoft-365/business)
+[Microsoft Power Platform](https://www.microsoft.com/en-us/power-platform)
+[Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)
+[Microsoft Copilot](https://www.microsoft.com/en-us/copilot?icid=DSM_Footer_Business_Copilot)
+[Small Business](https://www.microsoft.com/en-us/store/b/business?icid=CNavBusinessStore)
+
+[Azure](https://azure.microsoft.com/en-us/)
+[Microsoft Developer](https://developer.microsoft.com/en-us/)
+[Microsoft Learn](https://learn.microsoft.com/)
+[Support for AI marketplace apps](https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98)
+[Microsoft Tech Community](https://techcommunity.microsoft.com/)
+[Microsoft Marketplace](https://marketplace.microsoft.com?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98)
+[Software companies](https://www.microsoft.com/software-development-companies?icid=DSM_Footer_SoftwareCompanies&ocid=cmm3atxvn98)
+[Visual Studio](https://visualstudio.microsoft.com/)
+
+[Careers](https://careers.microsoft.com/)
+[About Microsoft](https://www.microsoft.com/about)
+[Company news](https://news.microsoft.com/source/?icid=DSM_Footer_Company_CompanyNews)
+[Privacy at Microsoft](https://www.microsoft.com/en-us/privacy?icid=DSM_Footer_Company_Privacy)
+[Investors](https://www.microsoft.com/investor/default.aspx)
+[Diversity and inclusion](https://www.microsoft.com/en-us/diversity/default?icid=DSM_Footer_Company_Diversity)
+[Accessibility](https://www.microsoft.com/en-us/accessibility)
+[Sustainability](https://www.microsoft.com/en-us/corporate-responsibility/sustainability?icid=DSM_Footer_Sustainability)
+
+[English (United States)](https://support.microsoft.com/en-us/worldwide)
+
+[
+
+Your Privacy Choices
+](https://aka.ms/yourcaliforniaprivacychoices)
+
+[Consumer Health Privacy](https://go.microsoft.com/fwlink/?linkid=2259814)
+
+[Sitemap](https://www.microsoft.com/en-us/sitemap1.aspx)
+[Contact Microsoft](https://support.microsoft.com/contactus)
+[Privacy ](https://go.microsoft.com/fwlink/?LinkId=521839)
+[Manage cookies](https://support.microsoft.com/en-us/search/results?query=Copilot+Vision#)
+[Terms of use](https://go.microsoft.com/fwlink/?LinkID=206977)
+[Trademarks](https://go.microsoft.com/fwlink/?linkid=2196228)
+[Safety & eco](https://go.microsoft.com/fwlink/?linkid=2196227)
+[Recycling](https://www.microsoft.com/en-us/legal/compliance/recycling)
+[About our ads](https://choice.microsoft.com)

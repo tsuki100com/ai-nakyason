@@ -1,0 +1,8 @@
+URL: https://help.openai.com/ja-jp/?q=Sora
+FINAL: https://help.openai.com/ja-jp/?q=Sora
+STATUS: 504
+FETCHED: 2026-12-11T20:18:28+09:00
+KIND: html-raw
+
+==== BODY ====
+upstream request timeout
