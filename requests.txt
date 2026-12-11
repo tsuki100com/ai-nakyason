@@ -1,15 +1,7 @@
-id: 20261211T111934-7204e608
-https://support.claude.com/en/articles/18709048
-https://support.claude.com/en/?q=Claude+Duet+credits
-https://support.claude.com/en/?q=Duet+bonus
-https://support.claude.com/en/?q=Duet+promotion
-https://support.claude.com/en/?q=Duet+pricing
-https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
-https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans
-https://help.openai.com/ja-jp/
-https://help.openai.com/ja-jp?q=Sora
-https://help.openai.com/en/?q=Luna+Reserve
-https://support.microsoft.com/en-us/microsoft-copilot/
-https://support.google.com/gemini/answer/18961634?hl=ja
-https://www.meta.com/help/artificial-intelligence/?srsltid=x
-https://support.google.com/gemini/search?q=agent&hl=ja&from_promoted_search=true
+id: 20261211T112040-2ee10daa
+https://support.claude.com/en/?q=promotional+credit
+https://support.claude.com/en/?q=December+offer
+https://support.claude.com/ja/?q=特典クレジット
+https://support.claude.com/en/collections/4078531-claude
+https://support.claude.com/sitemap.xml
+https://help.openai.com/sitemap.xml
