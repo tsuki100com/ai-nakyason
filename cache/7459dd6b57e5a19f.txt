@@ -1,0 +1,123 @@
+URL: https://support.claude.com/en/?q=Claude%20Duet
+FINAL: https://support.claude.com/en/?q=Claude%20Duet
+STATUS: 200
+FETCHED: 2026-12-11T20:24:41+09:00
+KIND: html
+
+==== BODY ====
+Search results: Claude Duet | Claude Help Center
+(meta og:title: Search results: Claude Duet | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=Claude%20Duet#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for Claude Duet
+
+- [Get started with Claude DuetClaude Duet is an app where you message Claude the way you'd message a person, and Claude can start work… You can also use Claude Duet on the web at claude.ai/duet… It searches your Claude Duet chats and your chats in Claude](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
+
+- [Install and use Claude Duet for MacClaude Duet for Mac gives Claude Duet its own window with the same account, chats, and tasks as on your… To install Claude Duet for Mac:
+Download Claude Duet for Mac… On other Macs, use Claude Duet at claude.ai/duet](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+
+- [How to use Shop Pay with Claude DuetYou connect it in Claude Duet.
+In Claude Duet, select the Plugins icon next to your account… For problems with Claude Duet itself, tell Claude Duet what happened in the chat and it passes your report… Some sites can block Claude Duet from paying](https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet)
+
+- [How to use Link by Stripe with Claude DuetYou connect it in Claude Duet.
+In Claude Duet, select the Plugins icon next to your account… Some sites can block Claude Duet from paying… Can Claude Duet buy something without asking me?](https://support.claude.com/en/articles/17666484-how-to-use-link-by-stripe-with-claude-duet)
+
+- [Restrict access to Claude Mobile appsClaude Duet may show different wording… Dictation and read aloud may occasionally work in blocked apps, including Claude Duet… Duet), and ones from users' other accounts or organizations](https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps)
+
+- [How do Anthropic-hosted browsers identify themselves when they browse the web on a user's behalf?Some Claude products, including Claude Duet, can use a browser hosted by Anthropic to complete tasks… and Claude-SearchBot)… indicate that the browser is being driven by a hosted Claude agent](https://support.claude.com/en/articles/18234133-how-do-anthropic-hosted-browsers-identify-themselves-when-they-browse-the-web-on-a-user-s-behalf)
+
+- [Does Anthropic crawl data from the web, and how can site owners block the crawler?For browsers hosted by Anthropic that Claude uses to complete tasks for users, including in Claude Duet… Claude-User
+Claude-User supports Claude AI users… When individuals ask questions to Claude, it may access websites using a Claude-User agent](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler)
+
+- [Use Claude’s chat search and memory to build on previous contextOne memory across chat, Claude Duet, and Claude Cowork
+What Claude remembers from your chats is available… Note: This setting also controls whether Claude Duet can search your past chats… Learn more about getting started with Claude Duet](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+
+- [Use Personal Finance in ClaudeIt’s available on Claude, Claude Desktop, Claude for iOS, and Claude for Android, and it isn’t available… Personal Finance isn’t available in Claude Duet… If Claude says the bank is already linked](https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude)
+
+- [Claude Code on Console to Enterprise migrationClaude Console (API) → Claude Enterprise… Capability
+Claude Console/API
+Claude Enterprise
+Claude Code cloud sessions, including… This guide is built for teams migrating from Console-based Claude Code access to Claude Enterprise](https://support.claude.com/en/articles/14128775-claude-code-on-console-to-enterprise-migration)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)

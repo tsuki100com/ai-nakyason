@@ -1,0 +1,96 @@
+URL: https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8
+FINAL: https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8
+STATUS: 200
+FETCHED: 2026-12-11T20:25:22+09:00
+KIND: html
+
+==== BODY ====
+検索結果: 特典 | Anthropicヘルプセンター
+(meta og:title: 検索結果: 特典 | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# 特典 の検索結果：10 件
+
+- [特定のユーザーとチャットを共有するメールで招待することで、特定のユーザーとチャットを共有できます。これはチャットを共有するデフォルトの方法で、選択したユーザーのみにプライベートに保たれます。… オフの場合、メンバーは特定のユーザーとグループのみと共有できます。… 特定のユーザーとの共有はWeb上のclaude.aiで利用できます。共有されたチャットはどのデバイスでも開くことができます。](https://support.claude.com/ja/articles/16762496-特定のユーザーとチャットを共有する)
+
+- [チームメンバーが特定のグループのスマートレポートを実行できるようにする](https://support.claude.com/ja/articles/16948886-チームメンバーが特定のグループのスマートレポートを実行できるようにする)
+
+- [法務業務でのClaudeの使用：特権、機密性、および設定の考え方特定の設定が機密性、特権、または規制上の義務を満たすかどうかは、独自の弁護士に対する質問です。… Kovelへの引用は、弁護士の指示で使用されるエンタープライズレベルのAIが特権的である可能性があることを開いたままにしています。… 特にMorganは、当事者がAIツールに機密情報をアップロードすることを許可する保護命令言語を承認しました。](https://support.claude.com/ja/articles/15707726-法務業務でのclaudeの使用-特権-機密性-および設定の考え方)
+
+- [サイバー検証プログラムセキュリティ要件5.⁠ 特別なアクセス。… 顧客は、Anthropicが特定した不正使用を48時間以内に調査し、Anthropicと協力してそれを改善し、不正使用に関する問い合わせに7日以内に対応する必要があります。
+個人アクセス。](https://support.claude.com/ja/articles/17202708-サイバー検証プログラムセキュリティ要件)
+
+- [Claudeのパーソナライゼーション機能を理解する特定のプロジェクトに対して特定のガイダンスまたはコンテキストが必要な場合は、プロジェクト指示を使用します（有料プランのみ）。… レイアウトでは「Claudeの指示」）の下で、以下のような指示を説明します：
+あなたの好みのアプローチまたは方法
+あなたが使用する一般的な用語または概念
+あなたが遭遇する典型的… スキルはClaudeとの会話に特定の動作または機能を追加します。](https://support.claude.com/ja/articles/10185728-claudeのパーソナライゼーション機能を理解する)
+
+- [Team プランと Enterprise プランでコンピュータ使用を設定するこの記事では、管理者が組織のコンピュータ使用を有効にする方法、特定のユーザーに限定する方法、特定のアプリに制限する方法、およびデバイス管理 (MDM) で管理する方法について説明します。… コンピュータ使用を特定のユーザーに制限する (Enterprise プラン)… 特定のアプリへのコンピューター使用を制限する](https://support.claude.com/ja/articles/18483812-team-プランと-enterprise-プランでコンピュータ使用を設定する)
+
+- [Team プランと Enterprise プランで Explore を管理する権限、ラベル、特別な設定… 特定のアーティファクトを除外するには、チェックを外します。… Enterprise プランで Explore を特定のロールに制限する
+Organization artifacts in Exploreの横にある「Edit role access」を選択するか](https://support.claude.com/ja/articles/18944548-team-プランと-enterprise-プランで-explore-を管理する)
+
+- [Claude モバイルアプリへのアクセスを制限するEnterprise プランで特定のユーザーを制限する… この記事では、制限オプション、組織または特定のロールに適用する方法、およびブロックされたユーザーに表示される内容について説明します。](https://support.claude.com/ja/articles/18704443-claude-モバイルアプリへのアクセスを制限する)
+
+- [スマートレポートを始めるスマートレポートを特定のチームにスコープする… Claudeが個人的な会話を含む制限されたトピックに関連していると特定したセッションは、集計分析にのみ使用され、要約は含まれません（プライバシーガードレールを参照）。… 特定のチームまたは部門を選択します。](https://support.claude.com/ja/articles/16893491-スマートレポートを始める)
+
+- [OneLogin SSO/SCIM メールアドレスの不一致ステップ 2 — 問題の範囲を特定… 特定のユーザーを確認: Users → [User] で、Username フィールドと Email フィールドを比較します。… SCIM プロビジョニング中に Claude が記録したメールアドレスの確認が必要な特定のユーザーがいる。](https://support.claude.com/ja/articles/13917861-onelogin-sso-scim-メールアドレスの不一致)
+
+[](https://support.claude.com/ja/)

@@ -1,0 +1,65 @@
+URL: https://help.openai.com/ja-jp?q=Luna%20Reserve
+FINAL: https://help.openai.com/ja-jp?q=Luna%20Reserve
+STATUS: 200
+FETCHED: 2026-12-11T20:25:02+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI ヘルプセンター)
+
+(meta og:description: OpenAI ヘルプセンター)
+
+(meta description: OpenAI ヘルプセンター)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+## 検索結果: Luna Reserve
+
+- [Codex と ChatGPT Work の Luna ReserveLuna Reserve の提供状況、利用上限、通常の利用に戻るためのオプションについて説明します。](https://help.openai.com/ja-jp/articles/20001499-luna-reserve-in-codex-and-chatgpt-work)
+
+- [GPT-4.x から GPT-6 Luna への移行GPT-6 Luna を評価し、コストと性能を比較して、GPT-4.x からの移行を計画しましょう。](https://help.openai.com/ja-jp/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna)
+
+- [Amazon Bedrock 上の Daybreak Blue単一の AWS アカウントで Daybreak Blue の利用を申請・登録し、アクセスを確認する方法を説明します。](https://help.openai.com/ja-jp/articles/20001738-daybreak-blue-on-amazon-bedrock)
+
+- [Astra for LawAstra for Law の法務リサーチ機能、利用要件、法務プラグインについてご紹介します。](https://help.openai.com/ja-jp/articles/20001528-astra-for-law)
+
+- [Rosalind アカデミックプランGPT-Rosalind とライフサイエンスの発見を支援するツールへのアクセスを無償提供する Rosalind アカデミックプランについて、対象となる大学の研究室の申請方法をご案内します。](https://help.openai.com/ja-jp/articles/20001602-rosalind-academic-plan)
+
+- [ライフサイエンス研究向け GPT-RosalindGPT-Rosalind の概要、組織や大学の研究室向けのアクセス申請方法、セットアップのサポートについてご案内します。](https://help.openai.com/ja-jp/articles/20001193-gpt-rosalind-for-life-sciences-research)
+
+- [ChatGPT のデータレジデンシーと推論レジデンシーChatGPT のデータレジデンシーと推論レジデンシーが、ストレージ、モデル処理、対象条件、対応リージョンにどのように影響するかについて説明します。](https://help.openai.com/ja-jp/articles/9903489-data-residency-and-inference-residency-for-chatgpt)
+
+- [OpenAI Daybreak Trusted Access の利用要件Daybreak Blue と Red の利用資格とセキュリティ要件を確認できます。個人と組織の申請に必要な事項も紹介します。](https://help.openai.com/ja-jp/articles/20001734-openai-daybreak-trusted-access-requirements)
+
+- [Prism から Codex への移行ガイドこのガイドでは、Prism のサービス終了前に LaTeX プロジェクトをエクスポートし、Codex で作業を続ける方法を説明します。](https://help.openai.com/ja-jp/articles/20001615-prism-to-codex-migration-guide)
+
+- [ChatGPT Business のコンテンツ保存先ChatGPT Business のデータレジデンシーが、コンテンツの保存、米国での安全対策と不正利用の監視、機能の利用可否に与える影響をご確認ください。](https://help.openai.com/ja-jp/articles/20001418-where-your-chatgpt-business-content-is-stored)
+
+- [Prism のトラブルシューティングPrism のトラブルシューティング、LaTeX のコンパイル問題の解決、プロジェクトのインポート、サポートの利用方法をご案内します。](https://help.openai.com/ja-jp/articles/20001050-troubleshooting-prism)
+
+- [OpenAI PresenceOpenAI Presence の概要、マネージド デプロイの仕組み、想定される提供状況、セーフガード、サポートについて説明します。](https://help.openai.com/ja-jp/articles/20001405-openai-presence)
+
+- [Work と Codex での GPT-6 Astra の利用量管理Work と Codex のモデル選択、利用枠、Ultrafast について解説します。](https://help.openai.com/ja-jp/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex)
+
+- [OpenAI Daybreak：チームのアクセス設定承認済みの ChatGPT・Codex ユーザーと API プロジェクトで、Daybreak Blue または Red を有効にします。](https://help.openai.com/ja-jp/articles/20001531-openai-daybreak-set-up-access-for-your-team)
+
+- [Researcher Access Program の FAQOpenAI の Researcher Access Program に関するよくある質問への回答](https://help.openai.com/ja-jp/articles/10139500-researcher-access-program-faq)
+
+- [OpenAI Daybreak — Trusted AccessDaybreak の概要、対応する機能、アクセスの申請方法をご紹介します。](https://help.openai.com/ja-jp/articles/20001258-openai-daybreak-trusted-access)
+
+- [モデルリリースノートOpenAI のモデルリリース、機能アップデート、提供終了、Model Spec の変更をご確認ください。](https://help.openai.com/ja-jp/articles/9624314-model-release-notes)
+
+- [OpenAI Daybreak 移行・組織統合ガイドDaybreak の移行に向けて準備し、メインの API 組織と ChatGPT または Codex ワークスペースでアクセス制御を設定します。](https://help.openai.com/ja-jp/articles/20001532-openai-daybreak-migration-org-consolidation-guide)
+
+- [ChatGPT 無料版に関するよくある質問ChatGPT は無料で利用できます。無料版ユーザーは、各種チャット機能、ツール、GPT を利用できます。既定のモデルや利用上限は変更される場合があります。](https://help.openai.com/ja-jp/articles/9275245-chatgpt-free-tier-faq)
+
+- [ChatGPT Space 入門ページを作成・整理し、ChatGPT を活用しながらドキュメントを共同編集できます。](https://help.openai.com/ja-jp/articles/20001549-getting-started-with-space-in-chatgpt)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定

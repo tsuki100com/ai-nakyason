@@ -435,13 +435,13 @@
  },
  "https://support.google.com/gemini/?hl=ja": {
   "url": "https://support.google.com/gemini/?hl=ja",
-  "fetched": "2026-12-11T20:18:49+09:00",
+  "fetched": "2026-12-11T20:25:19+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/?hl=ja",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 16622,
+  "chars": 16621,
   "truncated": false,
   "file": "cache/53deda7801c2aaa3.txt"
  },
@@ -687,7 +687,7 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-11T20:22:28+09:00",
+  "fetched": "2026-12-11T20:24:44+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
@@ -815,5 +815,101 @@
   "chars": 13817,
   "truncated": false,
   "file": "cache/05aee12a3b4fe9bb.txt"
+ },
+ "https://support.claude.com/en/?q=Claude%20Duet": {
+  "url": "https://support.claude.com/en/?q=Claude%20Duet",
+  "fetched": "2026-12-11T20:24:41+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=Claude%20Duet",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: Claude Duet | Claude Help Center",
+  "kind": "html",
+  "chars": 6409,
+  "truncated": false,
+  "file": "cache/7459dd6b57e5a19f.txt"
+ },
+ "https://support.claude.com/ja/?q=Claude%20Duet": {
+  "url": "https://support.claude.com/ja/?q=Claude%20Duet",
+  "fetched": "2026-12-11T20:24:43+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/?q=Claude%20Duet",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: Claude Duet | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 5145,
+  "truncated": false,
+  "file": "cache/d85c0cfdfffc9e56.txt"
+ },
+ "https://help.openai.com/en/?q=Luna%20Reserve": {
+  "url": "https://help.openai.com/en/?q=Luna%20Reserve",
+  "fetched": "2026-12-11T20:24:46+09:00",
+  "status": 504,
+  "final_url": "https://help.openai.com/en/?q=Luna%20Reserve",
+  "content_type": "text/plain",
+  "title": "",
+  "kind": "html-raw",
+  "chars": 24,
+  "truncated": false,
+  "file": "cache/b6fd55ebf4ef3748.txt"
+ },
+ "https://help.openai.com/ja-jp?q=Luna%20Reserve": {
+  "url": "https://help.openai.com/ja-jp?q=Luna%20Reserve",
+  "fetched": "2026-12-11T20:25:02+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp?q=Luna%20Reserve",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 3913,
+  "truncated": false,
+  "file": "cache/bdb1b478fdf87a16.txt"
+ },
+ "https://support.microsoft.com/en-us/search/results?query=Copilot%20Vision": {
+  "url": "https://support.microsoft.com/en-us/search/results?query=Copilot%20Vision",
+  "fetched": "2026-12-11T20:25:16+09:00",
+  "status": 200,
+  "final_url": "https://support.microsoft.com/en-us/search/results?query=Copilot%20Vision",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results for 'Copilot Vision' - Microsoft Support",
+  "kind": "html",
+  "chars": 11282,
+  "truncated": false,
+  "file": "cache/e4bc5573a267929f.txt"
+ },
+ "https://support.microsoft.com/ja-jp/search/results?query=Copilot%20Vision": {
+  "url": "https://support.microsoft.com/ja-jp/search/results?query=Copilot%20Vision",
+  "fetched": "2026-12-11T20:25:17+09:00",
+  "status": 200,
+  "final_url": "https://support.microsoft.com/ja-jp/search/results?query=Copilot%20Vision",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: 'Copilot Vision' - Microsoft サポート",
+  "kind": "html",
+  "chars": 8874,
+  "truncated": false,
+  "file": "cache/3e36ab9c5ede3c5d.txt"
+ },
+ "https://support.google.com/gemini/?hl=en": {
+  "url": "https://support.google.com/gemini/?hl=en",
+  "fetched": "2026-12-11T20:25:21+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini Apps Help",
+  "kind": "html",
+  "chars": 18973,
+  "truncated": false,
+  "file": "cache/c2edc5659352b9ca.txt"
+ },
+ "https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8": {
+  "url": "https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8",
+  "fetched": "2026-12-11T20:25:22+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/?q=%E7%89%B9%E5%85%B8",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: 特典 | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 4035,
+  "truncated": false,
+  "file": "cache/d4940bfbb98c1683.txt"
  }
 }
