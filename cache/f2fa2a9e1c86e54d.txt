@@ -1,0 +1,771 @@
+URL: https://claude.com/changelog/accept-artifact-invites-existing-account
+FINAL: https://claude.com/changelog/accept-artifact-invites-existing-account
+STATUS: 200
+FETCHED: 2026-12-11T19:45:50+09:00
+KIND: html
+
+==== BODY ====
+Accept artifact invites with your existing Claude account | Claude by Anthropic
+(meta description: You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.)
+
+(meta og:title: Accept artifact invites with your existing Claude account)
+
+(meta og:description: You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.)
+
+[Skip to main content](https://claude.com/changelog/accept-artifact-invites-existing-account#main-content)
+
+[](https://claude.com/)
+
+Product
+
+Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+Specialized
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Design](https://claude.com/product/design)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+Models
+
+- [Mythos (including Fable)
+
+](https://www.anthropic.com/claude/mythos)
+
+- [Opus
+
+](https://www.anthropic.com/claude/opus)
+
+- [Sonnet
+
+](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku
+
+](https://www.anthropic.com/claude/haiku)
+
+[Import to Claude](https://claude.com/import-memory)
+
+[Download apps](https://claude.com/download)
+
+[Login (opens in new tab)](https://claude.ai/login)
+
+Developers
+
+Build with
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+For developers
+
+- [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Community](https://claude.com/community)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Developer blog
+
+](https://claude.dev/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
+
+[Developer docs](https://code.claude.com/docs/en/overview)
+
+[Console](https://platform.claude.com/)
+
+Enterprise
+
+Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+Use Cases
+
+- [AI Agents](https://claude.com/solutions/agents)
+
+- [Coding](https://claude.com/solutions/coding)
+
+- [Commerce](https://claude.com/solutions/commerce)
+
+Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+[Browse marketplace](https://claude.com/marketplace)
+
+[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+
+[Contact sales](https://claude.com/contact-sales)
+
+Resources
+
+Insights
+
+- [Resources](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Anthropic news
+
+](https://www.anthropic.com/news)
+
+Learn
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Courses
+
+](https://academy.claude.com/courses)
+
+- [Tutorials
+
+](https://academy.claude.com/tutorials)
+
+- [Use cases
+
+](https://academy.claude.com/use-cases)
+
+Connect
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+Pricing
+
+- [Overview](https://claude.com/pricing)
+
+- [API](https://claude.com/pricing#api)
+
+[Login](https://claude.ai/login)
+
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai)
+
+- [Changelog](https://claude.com/changelog)/
+
+- Accept artifact invites with your existing Claude account
+
+Explore here
+
+-
+
+Ask questions about this page
+
+-
+
+Copy as markdown
+
+Dec 10, 2026
+
+# Accept artifact invites with your existing Claude account
+
+You can now accept an artifact invite with your existing Claude account, even if it was sent to an email address you don't use with Claude.
+
+Product[Claude](https://claude.com/changelog?product=claude)
+
+Feature[Artifacts](https://claude.com/changelog?feature=artifacts)
+
+Account type[Individual](https://claude.com/changelog?account=individual)
+
+ShareCopy link
+
+If you're invited to an artifact at an email address you don't use with Claude, you can now accept with your existing Claude account. Just open the invite while signed in to that account. Before, you needed a Claude account with the invited address.
+
+This works for invites to artifacts whose owner is on a Pro, Max, or Ultra plan. Company domain restrictions still apply.
+
+## Earlier updates
+
+Dec 10, 2026
+
+Dec 10, 2026
+## [Claude Duet is out of research preview](https://claude.com/changelog/claude-duet-out-of-research-preview)
+
+Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.
+
+[Claude](https://claude.com/changelog?product=claude)[Claude Duet](https://claude.com/changelog?product=claude-duet)[Individual](https://claude.com/changelog?account=individual)+1
+
+Dec 9, 2026
+
+Dec 9, 2026
+## [Unified Claude now works with your own encryption keys](https://claude.com/changelog/unified-claude-works-with-cmek)
+
+Unified Claude now works with customer-managed encryption keys (CMEK).
+
+[Generally available](https://claude.com/changelog?stage=ga)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)[Claude](https://claude.com/changelog?product=claude)+3
+
+Dec 9, 2026
+## [Async tools let Claude keep working while tools run](https://claude.com/changelog/async-tools-keep-claude-working)
+
+Your app can now tell Claude a tool is still running and send the result later, so Claude can keep working while it waits.
+
+[Generally available](https://claude.com/changelog?stage=ga)[Claude Platform](https://claude.com/changelog?product=claude-developer-platform)[Claude Managed Agents](https://claude.com/changelog?product=claude-managed-agents)+2
+
+Dec 9, 2026
+## [Auto mode for custom tools in Claude Managed Agents](https://claude.com/changelog/auto-mode-for-custom-tools)
+
+Custom tools on Claude Managed Agents can now take any permission policy, auto included, in beta.
+
+[Beta](https://claude.com/changelog?stage=beta)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)[Claude Platform](https://claude.com/changelog?product=claude-developer-platform)+4
+
+Dec 9, 2026
+## [IP Allowlist API is now available in beta](https://claude.com/changelog/ip-allowlist-api-beta)
+
+Claude Enterprise and Claude Console organizations can now manage their IP allowlist with the Admin API, in beta.
+
+[Beta](https://claude.com/changelog?stage=beta)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)+6
+
+Dec 9, 2026
+## [Explore is now in beta](https://claude.com/changelog/explore-is-now-in-beta)
+
+Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.
+
+[Beta](https://claude.com/changelog?stage=beta)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+2
+
+Dec 9, 2026
+## [Manage connector requests through the APIs](https://claude.com/changelog/admins-can-now-audit-connectors)
+
+In beta, admins on Enterprise plans can now manage connector requests and list their organization's connectors with the Admin API.
+
+[Beta](https://claude.com/changelog?stage=beta)[Plugins](https://claude.com/changelog?feature=plugins)[Admin controls](https://claude.com/changelog?feature=admin-controls)+5
+
+Dec 9, 2026
+## [Security Center is now generally available](https://claude.com/changelog/security-center-is-generally-available)
+
+Security Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.
+
+[Generally available](https://claude.com/changelog?stage=ga)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)[Admin controls](https://claude.com/changelog?feature=admin-controls)+4
+
+View more
+[All updates
+
+](https://claude.com/changelog)
+
+[](https://claude.com/)
+
+© 2026 Anthropic PBC
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Design](https://claude.com/product/design)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Design](https://claude.com/product/design)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+© 2026 Anthropic PBC
+
+[](https://x.com/claudeai)[](https://www.threads.com/@claudeai)[](https://www.linkedin.com/showcase/claude/)[](https://www.youtube.com/@anthropic-ai)[](https://www.instagram.com/claudeai)
+[Add to Preferred Sources](https://www.google.com/preferences/source?q=claude.com)
+
+English
+
+- English
+
+- 日本語
+
+- Deutsch
+
+- Français
+
+- 한국어
+
+- Italiano
+
+- Español
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Accept artifact invites with your existing Claude account"}]}

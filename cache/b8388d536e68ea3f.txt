@@ -1,0 +1,354 @@
+URL: https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more
+FINAL: https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more
+STATUS: 200
+FETCHED: 2026-12-11T19:45:49+09:00
+KIND: html
+
+==== BODY ====
+December Workspace Drops: AI Inbox, skills, Vids and Slides | Google Workspace Blog
+(meta description: Discover December 2026 Google Workspace Drops: AI Inbox in Gmail, custom Workspace skills, 15-second AI videos, full-deck Slides editing, and more.)
+
+(meta og:title: December Workspace Drops: AI Inbox, skills, Vids and Slides | Google Workspace Blog)
+
+(meta og:description: Discover December 2026 Google Workspace Drops: AI Inbox in Gmail, custom Workspace skills, 15-second AI videos, full-deck Slides editing, and more.)
+
+[Jump to Content](https://workspace.google.com/blog/product-announcements/#content)
+
+[
+
+Workspace](https://workspace.google.com/)
+
+[Blog](https://workspace.google.com/blog)
+
+[Contact sales ](https://workspace.google.com/contact/?source=gafb-blog_article-globalnav-en)[Get started ](https://workspace.google.com/business/signup/welcome?hl=en&source=gafb-blog_article-globalnav-en)
+
+[
+
+Workspace](https://workspace.google.com/)
+
+[Blog](https://workspace.google.com/blog)
+
+- [Topics]
+
+- [Product Announcements](https://workspace.google.com/blog/product-announcements)
+
+- [AI and Machine Learning](https://workspace.google.com/blog/ai-machine-learning)
+
+- [Productivity and Collaboration](https://workspace.google.com/blog/productivity-collaboration)
+
+- [Identity and Security](https://workspace.google.com/blog/identity-and-security)
+
+- [Future of Work](https://workspace.google.com/blog/future-of-work)
+
+- [Hybrid Work](https://workspace.google.com/blog/hybrid-work)
+
+- [Customer Stories](https://workspace.google.com/blog/customer-stories)
+
+- [Developers and Practitioners](https://workspace.google.com/blog/developers-practitioners)
+
+- [Partners](https://workspace.google.com/blog/partners)
+
+- [Events](https://workspace.google.com/blog/events)
+
+- [Public Sector](https://workspace.google.com/blog/public-sector)
+
+- [Product News]
+
+- [Gmail](https://workspace.google.com/blog/gmail)
+
+- [Meet](https://workspace.google.com/blog/meet)
+
+- [Chat](https://workspace.google.com/blog/chat-spaces)
+
+- [Drive](https://workspace.google.com/blog/drive)
+
+- [Docs](https://workspace.google.com/blog/docs)
+
+- [Sheets](https://workspace.google.com/blog/sheets)
+
+- [Vids](https://workspace.google.com/blog/google-vids)
+
+[Contact sales ](https://workspace.google.com/contact/?source=gafb-blog_article-globalnav-en)[Get started ](https://workspace.google.com/business/signup/welcome?hl=en&source=gafb-blog_article-globalnav-en)
+
+Product Announcements
+
+#
+December Workspace Drops: AI Inbox in Gmail, longer, sharper videos in Vids, one-prompt deck editing in Slides, and more
+
+December 2, 2026
+
+- [](https://x.com/intent/tweet?text=December%20Workspace%20Drops:%20AI%20Inbox%20in%20Gmail,%20longer,%20sharper%20videos%20in%20Vids,%20one-prompt%20deck%20editing%20in%20Slides,%20and%20more%20@GoogleWorkspace&url=https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more)
+
+- [](https://www.linkedin.com/shareArticle?mini=true&url=https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more&title=December%20Workspace%20Drops:%20AI%20Inbox%20in%20Gmail,%20longer,%20sharper%20videos%20in%20Vids,%20one-prompt%20deck%20editing%20in%20Slides,%20and%20more)
+
+- [](https://www.facebook.com/sharer/sharer.php?caption=December%20Workspace%20Drops:%20AI%20Inbox%20in%20Gmail,%20longer,%20sharper%20videos%20in%20Vids,%20one-prompt%20deck%20editing%20in%20Slides,%20and%20more&u=https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more)
+
+- [](mailto:?subject=December%20Workspace%20Drops:%20AI%20Inbox%20in%20Gmail,%20longer,%20sharper%20videos%20in%20Vids,%20one-prompt%20deck%20editing%20in%20Slides,%20and%20more&body=Check%20out%20this%20article%20on%20the%20Cloud%20Blog:%0A%0ADecember%20Workspace%20Drops:%20AI%20Inbox%20in%20Gmail,%20longer,%20sharper%20videos%20in%20Vids,%20one-prompt%20deck%20editing%20in%20Slides,%20and%20more%0A%0ADiscover%20December%202026%20Google%20Workspace%20Drops:%20AI%20Inbox%20in%20Gmail,%20custom%20Workspace%20skills,%2015-second%20AI%20videos,%20full-deck%20Slides%20editing,%20and%20more.%0A%0Ahttps://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more)
+
+The Google Workspace Team
+
+Try Google Workspace at No Cost
+
+Get a business email, all the storage you need, video conferencing, and more.
+[SIGN UP ](https://workspace.google.com/business/signup/welcome?source=gafb-blog_article-body-en)
+
+Between sifting through packed inboxes, perfecting decks, or creating quality videos on tight deadlines, daily busywork adds up fast. In this month’s Workspace Drops, we’re sharing new updates across Google Workspace to keep your work moving:
+
+- AI Inbox in [Gmail](http://mail.google.com/) is now available to Google Workspace Plus, Standard, and Starter business plans. We've introduced powerful new capabilities, including real-time updates and our new "Bundled for you" section.
+
+- More realistic, longer AI videos in [Google Vids](http://vids.new/), now up to 15 seconds long.
+
+- Full-deck editing with Gemini in [Google Slides](http://slides.new/) to update layouts, talking points, and brand formatting across an entire presentation from one prompt.
+
+- Automated meeting recaps in [Google Chat](http://chat.google.com/) to turn live discussions into instant follow-ups without hunting for notes.
+
+- Migration of encrypted Microsoft 365 emails and sensitivity labels to help your IT teams move protected emails into Workspace while staying compliant with regulations.
+
+## Cut through inbox noise with AI Inbox in Gmail
+
+[AI Inbox](https://workspaceupdates.googleblog.com/2026/10/gmails-ai-inbox-is-rolling-out-to-paid-Workspace-users.html) is now available to Google Workspace Plus, Standard, and Starter business plans in the U.S. (English only) across web and mobile apps. We've introduced powerful new capabilities, including real-time updates and our new "Bundled for you" section. This feature automatically groups recent messages into personalized categories (such as Newsletters, Promotions, Calendar Updates, and Document Shares), allowing you to archive them in a single click to effortlessly maintain a clean inbox. [Learn more](https://support.google.com/mail/answer/16845247?hl=en).
+
+AI Inbox in Gmail highlights Suggested to-dos and Topics to catch up on in a dedicated left-panel view.
+
+## Unlock richer visual storytelling in Vids and Slides
+
+Create longer, more realistic AI videos in Vids: Built with[ Gemini Omni 1.2 Flash](https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/), Vids now generates AI video clips up to 15 seconds with greater speaking realism and improved image reference quality. Google Workspace customers, as well as anyone with a Google account, can create up to three clips a month at no additional cost at[ vids.new](https://vids.new/) (with[ SynthID](https://deepmind.google/technologies/synthid/) watermarking), with higher limits available through the AI Expanded Access add-on for Workspace and Google AI plans. Learn more.
+
+Generate 15-second AI videos in Google Vids.
+
+Edit entire presentations from a single prompt in Google Slides: Preparing for an executive business review shouldn’t mean hours of slide-by-slide rework. With Gemini in Slides, you can now [update specific slides or reshape an entire deck](https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html) all at once. Ground your prompt in Drive files to tailor talking points for leadership, distill text-heavy slides into a crisp summary, or align every slide to your brand template. Every slide stays natively editable, backed by a summary of changes, undo capability, and version history, so you stay in control throughout. [Learn more](https://support.google.com/docs/answer/16961475?hl=en).
+
+Use one prompt in Google Slides to reformat layouts, rewrite talking points, and enforce brand consistency across an entire deck.
+
+## Keep momentum going after meetings in Chat
+
+Turn meetings into instant follow-ups with automated recaps in Chat: Even the most impactful meetings can lose momentum when the call is over. After a Google Meet call using “Take notes for me,” Gemini now [automatically posts a recap card](https://workspaceupdates.googleblog.com/2026/10/follow-through-on-your-meeting-tasks-with-meeting-recaps-in-Google-Chat.html) into the associated discussion in Chat. Recaps include a summary, key decisions, assigned next steps, and links to full notes, transcripts, and recordings. Recaps arrive silently without adding unread messages for you to sift through, and can be deleted from the thread without affecting the saved notes doc in Drive. [Learn more](https://support.google.com/chat/answer/17140251).
+
+Automated meeting recaps appear silently in Google Chat after a call, with key decisions, action items, and links to full notes.
+
+## Admin and security spotlight: Keep encryption and sensitivity labels intact when migrating from Microsoft 365
+
+Move encrypted Microsoft 365 emails with Workspace [data import](https://workspaceupdates.googleblog.com/2026/04/introducing-data-import-easier-faster-and-higher-fidelity-migration-to-Google-Workspace-at-no-additional-tool-cost.html#:~:text=Ease%20of%20use%3A%20A%20turnkey,from%20parallelization%20and%20improved%20algorithms.&text=Data%20import%20and%20the%20migration,within%20Google%20Workspace%20Admin%20console.): Your IT teams can migrate Microsoft Information Protection (MIP)-encrypted emails from Exchange Online to Gmail without altering your source data, and can opt to decrypt them automatically during the move.
+
+Preserve Microsoft sensitivity labels automatically during migration: You can map sensitivity labels from Microsoft Purview Information Protection to Workspace classification labels. This allows data import to automatically apply labels to emails during migration, so your Workspace data loss prevention (DLP) rules apply from day one. [Learn more about migrating from Microsoft 365](https://workspace.google.com/blog/product-announcements/experience-easier-migration-and-collaboration-between-google-workspace-and-microsoft-365).
+
+Preserve Microsoft sensitivity labels automatically in Workspace
+
+### Get started today
+
+These updates are rolling out to Google Workspace customers now. [Learn more about unlocking the power of generative AI with Workspace](https://workspace.google.com/blog/). Want to chat about these features or show off what you’ve built? Join our [Workspace Discord](http://discord.gg/google-workspace) community.
+
+Posted in
+
+- [Product Announcements](https://workspace.google.com/blog/product-announcements)
+
+- [AI and Machine Learning](https://workspace.google.com/blog/ai-and-machine-learning)
+
+- [Productivity and Collaboration](https://workspace.google.com/blog/productivity-collaboration)
+
+Related articles
+
+[
+
+Product Announcements
+
+### Google named a Leader in the 2026–2027 IDC MarketScape for Worldwide Team Collaboration Applications
+
+By Vishnu Nath • 3-minute read
+
+](https://workspace.google.com/blog/product-announcements/google-named-a-leader-in-the-20262027-idc-marketscape-for-worldwide-team-collaboration-applications)
+
+[
+
+Product Announcements
+
+### Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace
+
+By Yulie Kwon Kim • 8-minute read
+
+](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
+
+[
+
+Product Announcements
+
+### Built for trust and control: New AI agent protections and developer tools in Google Workspace
+
+By Yulie Kwon Kim • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace)
+
+[
+
+Product Announcements
+
+### October Workspace Drops: Edit Markdown, talk to Gmail and Docs, translate meetings, and more
+
+By The Google Workspace Team • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/october-workspace-drops-edit-markdown-talk-to-gmail-and-docs-translate-meetings-and-more)
+
+### Footer Links
+
+#### Follow us
+
+- [](https://www.x.com/googleworkspace)
+
+- [](https://www.youtube.com/channel/UCBmwzQnSoj9b6HzNmFrg_yw)
+
+- [](https://www.linkedin.com/showcase/googleworkspace)
+
+- [](https://www.instagram.com/googleworkspace/)
+
+- [](https://www.facebook.com/googleworkspace/)
+
+- [](https://goo.gle/3xj0b2F)
+
+#### Included applications[Included applications](https://workspace.google.com/features/)
+
+- [Gmail](https://workspace.google.com/products/gmail/)
+
+- [Meet](https://workspace.google.com/products/meet/)
+
+- [Chat](https://workspace.google.com/products/chat/)
+
+- [Calendar](https://workspace.google.com/products/calendar/)
+
+- [Drive](https://workspace.google.com/products/drive/)
+
+- [Docs](https://workspace.google.com/products/docs/)
+
+- [Sheets](https://workspace.google.com/products/sheets/)
+
+- [Slides](https://workspace.google.com/products/slides/)
+
+- [Forms](https://workspace.google.com/products/forms/)
+
+- [Sites](https://workspace.google.com/products/sites/)
+
+- [Keep](https://workspace.google.com/products/keep/)
+
+- [Apps Script](https://workspace.google.com/products/apps-script/)
+
+#### Security and management[Security and management](https://workspace.google.com/security/)
+
+- [Admin](https://workspace.google.com/products/admin/)
+
+- [Endpoint](https://workspace.google.com/products/admin/endpoint/)
+
+- [Vault](https://workspace.google.com/products/vault/)
+
+- [Work Insights](https://workspace.google.com/products/workinsights/)
+
+#### Solutions[Solutions](https://workspace.google.com/solutions/)
+
+- [New Business](https://workspace.google.com/business/new-business/)
+
+- [Small Business](https://workspace.google.com/business/small-business/)
+
+- [Enterprise](https://workspace.google.com/enterprise/)
+
+- [Retail](https://workspace.google.com/industries/retail/)
+
+- [Manufacturing](https://workspace.google.com/industries/manufacturing/)
+
+- [Professional Services](https://workspace.google.com/industries/professional-services/)
+
+- [Technology](https://workspace.google.com/industries/technology/)
+
+- [Healthcare](https://workspace.google.com/industries/healthcare/)
+
+- [Government](https://workspace.google.com/industries/government/)
+
+- [Education](https://edu.google.com/products/workspace-for-education/education-fundamentals/)
+
+- [Nonprofits](https://www.google.com/nonprofits/)
+
+- [Artificial Intelligence](https://workspace.google.com/solutions/ai/)
+
+#### Pricing[Pricing](https://workspace.google.com/pricing.html)
+
+- [Compare pricing plans](https://workspace.google.com/pricing.html)
+
+#### Add-ons[Add-ons]
+
+- [Gemini for Workspace](https://workspace.google.com/solutions/ai/)
+
+- [Meet hardware](https://workspace.google.com/products/meet-hardware/)
+
+- [Google Voice](https://workspace.google.com/products/voice/)
+
+- [AppSheet](https://about.appsheet.com/home/)
+
+#### Resources[Resources](https://workspace.google.com/faq/)
+
+- [Working remotely](https://workspace.google.com/resources/working-remotely/)
+
+- [Security](https://workspace.google.com/security/)
+
+- [Customer Stories](https://workspace.google.com/customers/)
+
+- [FAQs](https://workspace.google.com/faq/)
+
+- [Partners](https://cloud.withgoogle.com/partners/?products=GOOGLE_WORKSPACE_PRODUCT)
+
+- [Marketplace](https://workspace.google.com/marketplace/)
+
+- [Integrations](https://workspace.google.com/integrations/)
+
+- [Training & Certification](https://workspace.google.com/training/)
+
+- [Refer Google Workspace](https://workspace.google.com/landing/partners/referral/)
+
+#### Learning and support[Learning and support](https://workspace.google.com/support/)
+
+- [Admin Help](https://support.google.com/a/#topic=29157)
+
+- [Setup and Deployment Center](https://support.google.com/a/answer/6365252)
+
+- [Learning Center for Users](https://support.google.com/a/users#topic=11499463)
+
+- [Forums for Admins](https://productforums.google.com/forum/#!forum/apps)
+
+- [Google Workspace Dashboard](https://www.google.com/appsstatus)
+
+- [What's New in Google Workspace](https://workspace.google.com/whatsnew/)
+
+- [Find a Google Workspace Partner](https://www.google.com/a/partnersearch/)
+
+- [Join the community of IT Admins](https://www.googlecloudcommunity.com/gc/Google-Workspace/ct-p/google-workspace)
+
+- [Press](https://cloud.google.com/press/)
+
+#### More from Google[More from Google]
+
+- [Google Cloud](https://cloud.google.com/)
+
+- [Google Domains](https://domains.google.com/about/?utm_source=googleappsforwork&utm_medium=referral&utm_campaign=googlepromos)
+
+- [Chrome Enterprise](https://chromeenterprise.google/)
+
+- [Google Business Solutions](https://www.google.com/services/)
+
+- [Google Ads](https://ads.google.com/home/?subid=us-en-xs-aw-z-a-dyn-accounts_wsft!o3)
+
+- [Business Messages](https://businessmessages.google/)
+
+- [Join User Studies](https://userresearch.google.com/?reserved=0&utm_source=gsuite.google.com&Q_Language=en&utm_medium=own_srch&utm_campaign=Global-GSuite&utm_term=0&utm_content=0&productTag=gafw&campaignDate=nov18&pType=bprof&referral_code=ug422768)
+
+[](https://www.google.com/)
+
+- [About Google](https://about.google/intl/en/)
+
+- [Google Products](https://about.google.com/products/)
+
+- [Privacy](https://myaccount.google.com/privacypolicy?hl=en-US)
+
+- [Terms](https://myaccount.google.com/termsofservice?hl=en-US)
+
+- [Cookies management controls](https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more#)
+
+- Language‪English‬‪Deutsch‬‪Français‬‪한국어‬‪日本語‬
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more","headline":"December Workspace Drops: AI Inbox, skills, Vids and Slides","description":"Discover December 2026 Google Workspace Drops: AI Inbox in Gmail, custom Workspace skills, 15-second AI videos, full-deck Slides editing, and more.","image":"https://storage.googleapis.com/gweb-cloudblog-publish/images/GWS_Image_Repository_Workspace_Drops_Blog_.max-2600x2600.png","author":[{"@type":"Person","name":"The Google Workspace Team ","url":""}],"datePublished":"2026-12-03","publisher":{"@type":"Organization","name":"Google Cloud","logo":{"@type":"ImageObject","url":"https://www.gstatic.com/cgc/google-cloud-logo.svg"}},"url":"https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more","keywords":["Product Announcements","AI and Machine Learning","Productivity and Collaboration"],"timeRequired":"PT3M"}

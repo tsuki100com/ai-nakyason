@@ -1,0 +1,1444 @@
+URL: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
+FINAL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+STATUS: 200
+FETCHED: 2026-12-11T19:45:47+09:00
+KIND: html
+
+==== BODY ====
+Gemini Transcribe 1: Higher-accuracy AI speech-to-text
+
+(meta description: Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.)
+
+(meta og:title: Accurate, robust transcription for real-world audio)
+
+(meta og:description: Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.)
+
+(meta article:published_time: 2026-12-10)
+
+Skip to main content
+
+[
+
+](https://blog.google/)
+
+Accurate, robust transcription for real-world audio
+
+-
+
+Innovation & AI
+
+-
+
+Products & platforms
+
+-
+
+Company news
+
+-
+[Feed](https://blog.google/feed)
+
+Newsletter
+
+Back
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+-
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+-
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+-
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+-
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+Back
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+-
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+-
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+-
+[
+YouTube blog
+
+](https://blog.youtube)
+
+Back
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+
+](https://blog.google/authors/)
+
+-
+[
+See all
+
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+-
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+Innovation & AI
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+-
+
+Products & platforms
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+[
+YouTube blog
+
+](https://blog.youtube)
+
+-
+
+Company news
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+](https://blog.google/authors/)
+
+-
+[See all
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[See all
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+[
+Feed
+](https://blog.google/feed)
+
+Accurate, robust transcription for real-world audio
+
+[
+
+Share
+
+]
+
+[
+
+x.com
+
+](https://twitter.com/intent/tweet?text=Accurate%2C%20robust%20transcription%20for%20real-world%20audio%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+[
+
+Facebook
+
+](https://www.facebook.com/sharer/sharer.php?caption=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+[
+
+LinkedIn
+
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/&title=Accurate%2C%20robust%20transcription%20for%20real-world%20audio)
+
+[
+
+Mail
+
+](mailto:?subject=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&body=Check out this article on the Keyword:%0A%0AAccurate%2C%20robust%20transcription%20for%20real-world%20audio%0A%0AGemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+Copy link
+
+[]
+
+Preferences
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+Dark mode
+
+Links
+
+-
+
+[
+Images](https://blog.google/image-library/)
+
+-
+[
+
+RSS feed](https://blog.google/rss/)
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Accurate%2C%20robust%20transcription%20for%20real-world%20audio%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/&title=Accurate%2C%20robust%20transcription%20for%20real-world%20audio)
+
+-
+[
+
+Mail
+](mailto:?subject=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&body=Check out this article on the Keyword:%0A%0AAccurate%2C%20robust%20transcription%20for%20real-world%20audio%0A%0AGemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+
+Copy link
+
+Newsletter
+
+Breadcrumb
+
+-
+
+[
+Home
+](https://blog.google/)
+
+-
+
+[
+Innovation & AI
+](https://blog.google/innovation-and-ai/)
+
+-
+
+[
+Models & research
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+[
+Gemini Models
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+# Accurate, robust transcription for real-world audio
+
+Dec 10, 2026
+
+|
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Accurate%2C%20robust%20transcription%20for%20real-world%20audio%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/&title=Accurate%2C%20robust%20transcription%20for%20real-world%20audio)
+
+-
+[
+
+Mail
+](mailto:?subject=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&body=Check out this article on the Keyword:%0A%0AAccurate%2C%20robust%20transcription%20for%20real-world%20audio%0A%0AGemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+
+Copy link
+
+Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products.
+
+Parisa Haghani
+
+Principal Software Engineer
+
+Anton Beckerman
+
+Research Product Manager
+
+Share
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Accurate%2C%20robust%20transcription%20for%20real-world%20audio%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/&title=Accurate%2C%20robust%20transcription%20for%20real-world%20audio)
+
+-
+[
+
+Mail
+](mailto:?subject=Accurate%2C%20robust%20transcription%20for%20real-world%20audio&body=Check out this article on the Keyword:%0A%0AAccurate%2C%20robust%20transcription%20for%20real-world%20audio%0A%0AGemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+-
+
+Copy link
+
+Read AI-generated summary
+
+We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio. Both models deliver higher accuracy across dozens of languages, handle background noise on phone calls, and let you add up to 1,000 custom terms to capture specialized vocabulary correctly. Developers and businesses can start building with both models today through Google AI Studio and the Gemini API.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+- We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1 to deliver accurate speech transcription for real-world audio.
+
+- Gemini Transcribe Live 1 handles real-time streaming across 88 languages for voice agents and noisy phone calls.
+
+- Gemini Transcribe 1 processes pre-recorded audio up to eight hours long with timestamps and multi-speaker separation.
+
+- Developers and business customers can access both new audio models today in Google AI Studio and Gemini.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+We launched two new speech-to-text models, Gemini Transcribe Live 1 and Gemini Transcribe 1, to turn speech into clear text. They capture live phone calls through background noise, transcribe recordings up to eight hours long, and accurately spell specialized terms like medicine names. Developers and businesses can use them to create accurate captions, separate different speakers, and build helpful voice agents. You'll see these updates rolling out in the Gemini app and on YouTube.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+####
+Explore other styles:
+
+-
+
+General summary
+
+-
+
+Bullet points
+
+-
+
+Basic explainer
+
+Today we're announcing Gemini Transcribe Live 1 and Gemini Transcribe 1, building on our previously released [transcription models.](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/) These are our first [Gemini Audio](https://deepmind.google/models/gemini-audio/) models to use a new naming system, marking a new era of audio models as our research in this area continues to accelerate. Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows:
+
+- Gemini Transcribe Live 1: Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics.
+
+- Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.
+
+## Higher precision across real-world audio
+
+Transcription quality shows up in the details: a pharmaceutical drug name spelled correctly, an account number captured in the right order, or a reply understood through background noise. Across external benchmarks, both Gemini Transcribe Live 1 and Gemini Transcribe 1 deliver clear accuracy gains over our [previous transcription models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/), in both streaming and on pre-recorded audio use-cases.
+
+On [Voice Arena](https://voicearena.com/entity-bench), Gemini Transcribe Live 1 ranks #1 for streaming on both word error rate (WER) and entity accuracy, staying accurate even through background chatter, and #3 for pre-recorded audio. Both models also deliver major accuracy gains on Artificial Analysis over their predecessors, Gemini 3.5 Transcribe Live and Gemini 3.5 Transcribe. On [Artificial Analysis](https://artificialanalysis.ai/speech-to-text/streaming), Gemini Transcribe Live 1 reaches a 2.6% streaming WER (#3 overall) and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%.
+
+Gemini Transcribe Live 1 also holds up under everyday background noise. On the Simple Voice Queries ([SVQ](https://huggingface.co/datasets/google/mseb_svq)) streaming benchmark across 12 locales, it leads across competitors and outperforms our previous transcription model, Gemini 3.5 Transcribe Live, across real-world audio conditions, staying close to its clean-speech accuracy.
+
+## Consistent accuracy across languages and accents
+
+Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages. On Voice Arena, Gemini Transcribe Live 1 achieves top performance in WER and entity accuracy across all seven evaluated accents. On FLEURS, both models deliver consistently low word error rates across 25 major languages, with 19 below 5% WER/CER.
+
+They also automatically identify and return the language tags of the spoken audio so that downstream applications can skip manual language selection, automatically route calls, pick regional formatting, and trigger regional compliance workflows.
+
+## Real-time voice agents on noisy phone lines
+
+Contact and live support centers are where live speech-to-text gets put to the test: compressed 8kHz phone audio, background chatter, and callers who answer with a quick "yes" or few words. Gemini Transcribe Live 1 can keep up with rapid voice-agent turn-taking on noisy phone lines without cutting speakers off early. It also accurately captures alphanumeric account codes as they are spoken out.
+
+Watch Gemini Transcribe Live 1 handle noisy 8kHz phone audio, background chatter, and rapid voice-agent turn-taking.
+
+## Up to 8-hour transcription with word-level timestamps
+
+Meetings, earnings calls, and podcasts often run for hours. Gemini Transcribe 1 can handle continuous audio up to 8 hours long without losing track of the recording, processing pre-recorded audio ~30% faster than Gemini 3.5 Transcribe. Word-level timestamps let teams build synced captions, subtitle alignment, and compliance review tools out of the box.
+
+Transcribe a 6 hour 37 minute recording in one request, with word-level timestamps and accurate entities. Gemini Transcribe 1 supports recordings up to 8 hours long.
+
+## Custom vocabulary for contextual biasing for up to 1,000 terms
+
+In domains like finance, legal, and customer support, one misspelled term can change the meaning of a record, whether it's a medication name, a ticker symbol, or a legal citation. With custom vocabulary biasing, teams can pass up to 1,000 domain-specific terms in a single request, so both Gemini Transcribe Live 1 and Gemini Transcribe 1 spell them correctly when they're spoken and leave them out when they're not.
+
+Spell complex pharmaceutical drug names accurately using a custom medical glossary (up to 1,000 terms supported) in Gemini Transcribe 1.
+
+## Upgraded multi-speaker recognition for up to 8 speakers
+
+Accurately separating different speakers is essential for transcribing videos. For recordings under 15 minutes, Gemini Transcribe 1 can separate up to 8 speakers cleanly in a single request.
+
+Cleanly attribute turns across up to 8 speakers with word-level timestamps.
+
+## Early results from partners, developers, and enterprises
+
+Whether you are building a new cascaded voice agent or scaling high-volume contact center and media transcription pipelines, Gemini Transcribe 1 and Gemini Transcribe Live 1 fit directly into existing production stacks on [Google AI Studio](https://aistudio.google.com/) and [Gemini for business](https://cloud.google.com/ai). Real-time voice platforms like Pipecat, Agora, LiveKit, and Stream are already integrating Gemini Transcribe Live 1, so teams can drop streaming transcription directly into voice agents, telephony pipelines, and web apps:
+
+Early access teams are already putting Gemini Transcribe 1 and Gemini Transcribe Live 1 to work across multilingual speech therapy, audiobook quality control, contact centers, and real-time voice-agent captions:
+
+### Start using our latest transcription models
+
+Gemini Transcribe Live 1 and Gemini Transcribe 1 are rolling out starting today:
+
+- For Developers: Available today via the [Gemini API](https://ai.google.dev/gemini-api/docs/audio) and [Google AI Studio](https://aistudio.google.com/).
+
+- For Enterprises: Generally available in [Gemini for business](https://cloud.google.com/ai) via [API](https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1) and the [console](https://console.cloud.google.com/agent-platform/studio/multimodal-live?model=gemini-transcribe-live-1).
+
+- For Consumers: Available today in the [Gemini app](https://gemini.google/about/) and on [YouTube](https://www.youtube.com/) for automatic captions on all videos, including Shorts, and rolling out on [Chrome](https://www.google.com/chrome/) and [Google Antigravity](https://antigravity.google/).
+
+##
+Get the latest news from Google in your inbox
+
+Sign up for our newsletters with product updates, event information, special offers, and more.
+
+Done. Just one step more.
+
+Check your inbox to confirm your subscription.
+
+You can also subscribe with a different email address.
+
+Your information will be used in accordance with [Google's privacy policy.](https://policies.google.com/privacy) You may opt out at any time.
+
+Posted in:
+
+-
+
+[
+Gemini models
+](https://blog.google/products-and-platforms/products/gemini/)
+
+-
+
+[
+Developer tools
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Google Cloud
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+##
+Related stories
+
+[
+
+Developer tools
+
+###
+Try your Google AI Ultra plan in eligible coding agents
+
+By
+
+Seth Odoom
+
+&
+Evan Otero
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+
+[
+
+A message from our CEO
+
+###
+Bringing the Gemini agent to businesses everywhere
+
+By
+
+Sundar Pichai
+
+](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
+
+[
+
+Gemini models
+
+###
+Nano Banana 3 brings precise creative control to your images
+
+By
+
+Bea Alessio
+
+&
+Nicole Segaran
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+
+[
+
+Google Labs
+
+###
+Bringing Nano Banana 3 to Google Flow
+
+By
+
+News from Google Team
+
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/)
+
+[
+
+Developer tools
+
+###
+Join Google and Kaggle’s new AI Evaluation Intensive
+
+By
+
+Anant Nawalgaria
+
+&
+Frank Guan
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
+
+[
+
+Developer tools
+
+###
+Introducing mid-conversation instructions in the Gemini API
+
+By
+
+Trey Nguyen
+
+&
+Daniel Kyme
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
+
+[
+
+](https://www.google.com)
+
+-
+
+Privacy
+
+-
+
+Terms
+
+-
+
+Help
+
+-
+
+More of Google
+
+Google Products
+
+About the Blog
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+==== JSON-LD ====
+{
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "mainEntityOfPage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "headline": "Accurate, robust transcription for real\u002Dworld audio",
+        "datePublished": "2026-12-10T17:00:00+00:00",
+        "dateModified": "2026-12-10T17:08:28.498147+00:00",
+        "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+        "author": {
+            "@type": "Person",
+            "name": "Parisa Haghani"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
+                "width": "200",
+                "height": "200"
+            }
+        },
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+            "width": "1440",
+            "height": "810"
+        }
+    }

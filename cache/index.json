@@ -135,5 +135,53 @@
   "status": 0,
   "error": "許可していないドメイン",
   "file": "cache/166d9d911dbbe419.txt"
+ },
+ "https://claude.com/changelog/claude-duet-out-of-research-preview": {
+  "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+  "fetched": "2026-12-11T19:45:46+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Duet is out of research preview | Claude by Anthropic",
+  "kind": "html",
+  "chars": 24690,
+  "truncated": false,
+  "file": "cache/6c180932356a45e0.txt"
+ },
+ "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
+  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "fetched": "2026-12-11T19:45:47+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text",
+  "kind": "html",
+  "chars": 28903,
+  "truncated": false,
+  "file": "cache/1bfd07aab824218a.txt"
+ },
+ "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more": {
+  "url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+  "fetched": "2026-12-11T19:45:49+09:00",
+  "status": 200,
+  "final_url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+  "content_type": "text/html; charset=utf-8",
+  "title": "December Workspace Drops: AI Inbox, skills, Vids and Slides | Google Workspace Blog",
+  "kind": "html",
+  "chars": 19128,
+  "truncated": false,
+  "file": "cache/b8388d536e68ea3f.txt"
+ },
+ "https://claude.com/changelog/accept-artifact-invites-existing-account": {
+  "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+  "fetched": "2026-12-11T19:45:50+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Accept artifact invites with your existing Claude account | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22209,
+  "truncated": false,
+  "file": "cache/f2fa2a9e1c86e54d.txt"
  }
 }
