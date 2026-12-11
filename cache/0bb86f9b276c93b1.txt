@@ -1,0 +1,408 @@
+URL: https://support.google.com/gemini/sitemap.xml
+FINAL: https://support.google.com/gemini/
+STATUS: 200
+FETCHED: 2026-12-11T20:22:34+09:00
+KIND: html
+
+==== BODY ====
+Gemini Apps Help
+(meta description: Official Gemini Apps Help Center where you can find tips and tutorials on using Gemini Apps and other answers to frequently asked questions.)
+[Skip to main content](https://support.google.com/gemini/#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Apps Help](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+[
+
+]
+#
+How can we help you?
+
+Describe your issue to find information that might help you.
+
+## Browse help topics
+
+### Popular articles
+
+[Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en&ref_topic=15280100)
+
+[What you can do with your Gemini mobile app](https://support.google.com/gemini/answer/14579631?hl=en&ref_topic=15280100)
+
+[Gemini mobile app availability](https://support.google.com/gemini/answer/14579026?hl=en&ref_topic=15280100)
+
+[Manage & delete your history in Gemini Apps](https://support.google.com/gemini/answer/13278892?hl=en&ref_topic=15280100)
+
+[Use Gemini in Google Messages](https://support.google.com/gemini/answer/14599070?hl=en&ref_topic=15280100)
+
+[What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en&ref_topic=15280100)
+
+[Manage or delete the Gemini app on your Android device](https://support.google.com/gemini/answer/16938321?hl=en&ref_topic=15280100)
+
+[Use Gemini Apps](https://support.google.com/gemini/answer/13275745?hl=en&ref_topic=15280100)
+
+[Get started with the Gemini mobile app](https://support.google.com/gemini/answer/14554984?hl=en&ref_topic=15280100)
+
+[Generate & edit images with Gemini Apps](https://support.google.com/gemini/answer/14286560?hl=en&ref_topic=15280100)
+
+[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=15280100)
+
+[Talk naturally with Gemini Live](https://support.google.com/gemini/answer/15274899?hl=en&ref_topic=15280100)
+
+[An overview of the Gemini app](https://support.google.com/gemini/answer/17216260?hl=en&ref_topic=15280100)
+
+[Product updates](https://gemini.google.com/updates)
+
+### Get started with Gemini Apps
+
+[Use Gemini Apps](https://support.google.com/gemini/answer/13275745?hl=en&ref_topic=13194540)
+
+[What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en&ref_topic=13194540)
+
+[About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en&ref_topic=13194540)
+
+[Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en&ref_topic=13194540)
+
+[Find & manage your recent chats in Gemini Apps](https://support.google.com/gemini/answer/13666746?hl=en&ref_topic=13194540)
+
+[Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=13194540)
+
+[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=13194540)
+
+[Where you can use the Gemini web app](https://support.google.com/gemini/answer/13575153?hl=en&ref_topic=13194540)
+
+[Attach & analyze files in Gemini Apps](https://support.google.com/gemini/answer/14903178?hl=en&ref_topic=13194540)
+
+[Organize your projects with notebooks in Gemini Apps](https://support.google.com/gemini/answer/16972047?hl=en&ref_topic=13194540)
+
+[Schedules in Gemini Apps](https://support.google.com/gemini/answer/16316416?hl=en&ref_topic=13194540)
+
+[Verify AI-generated images, videos, and audio](https://support.google.com/gemini/answer/16722517?hl=en&ref_topic=13194540)
+
+[Import from other AI platforms to Gemini Apps](https://support.google.com/gemini/answer/16868299?hl=en&ref_topic=13194540)
+
+[Learn about generative AI](https://support.google.com/gemini/answer/13954172?hl=en&ref_topic=13194540)
+
+[Learn in creative ways with generative AI](https://support.google.com/gemini/answer/15216790?hl=en&ref_topic=13194540)
+
+[Guide your child's Gemini Apps experience](https://support.google.com/gemini/answer/16109150?hl=en&ref_topic=13194540)
+
+[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en&ref_topic=13194540)
+
+[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en&ref_topic=13194540)
+
+[Customize your Gemini chats experience](https://support.google.com/gemini/answer/18736938?hl=en&ref_topic=13194540)
+
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=en&ref_topic=13194540)
+
+### Use the Gemini mobile app
+
+[Get started with the Gemini mobile app](https://support.google.com/gemini/answer/14554984?hl=en&ref_topic=14554810)
+
+[What you can do with your Gemini mobile app](https://support.google.com/gemini/answer/14579631?hl=en&ref_topic=14554810)
+
+[Gemini mobile app availability](https://support.google.com/gemini/answer/14579026?hl=en&ref_topic=14554810)
+
+[How your Gemini mobile app can help when your phone is locked](https://support.google.com/gemini/answer/14576209?hl=en&ref_topic=14554810)
+
+[Talk naturally with Gemini Live](https://support.google.com/gemini/answer/15274899?hl=en&ref_topic=14554810)
+
+[Manage or delete the Gemini app on your Android device](https://support.google.com/gemini/answer/16938321?hl=en&ref_topic=14554810)
+
+[Use Gemini on your headphones](https://support.google.com/gemini/answer/15456140?hl=en&ref_topic=14554810)
+
+[Use screen actions to chat with the Gemini mobile app](https://support.google.com/gemini/answer/15850607?hl=en&ref_topic=14554810)
+
+[Add & customize your Gemini widget](https://support.google.com/gemini/answer/16179553?hl=en&ref_topic=14554810)
+
+[Use Gemini on your smartwatch](https://support.google.com/gemini/answer/16401122?hl=en&ref_topic=14554810)
+
+[Ask Gemini to handle your multi-step tasks in select Android apps](https://support.google.com/gemini/answer/16940971?hl=en&ref_topic=14554810)
+
+[Get Started with the Gemini mobile app on lower-memory Android devices](https://support.google.com/gemini/answer/17079170?hl=en&ref_topic=14554810)
+
+[Ask Gemini to handle your everyday phone calls on your Pixel phone](https://support.google.com/gemini/answer/18336420?hl=en&ref_topic=14554810)
+
+[Get audio descriptions with Guided Vision in Gemini Live](https://support.google.com/gemini/answer/18365638?hl=en&ref_topic=14554810)
+
+### Create, learn & research with Gemini Apps
+
+[Generate & edit images with Gemini Apps](https://support.google.com/gemini/answer/14286560?hl=en&ref_topic=16079905)
+
+[Create docs, apps & more with Canvas](https://support.google.com/gemini/answer/16047321?hl=en&ref_topic=16079905)
+
+[Generate videos with Gemini Apps](https://support.google.com/gemini/answer/16126339?hl=en&ref_topic=16079905)
+
+[Generate music with Gemini Apps](https://support.google.com/gemini/answer/16901237?hl=en&ref_topic=16079905)
+
+[Create and use an avatar in Gemini Apps](https://support.google.com/gemini/answer/16984474?hl=en&ref_topic=16079905)
+
+[Create & manage styles with Gemini Apps](https://support.google.com/gemini/answer/19038835?hl=en&ref_topic=16079905)
+
+[Use Deep Research in Gemini Apps](https://support.google.com/gemini/answer/15719111?hl=en&ref_topic=16079905)
+
+[Create quizzes, flashcards, practice tests & more in Gemini Apps](https://support.google.com/gemini/answer/16275879?hl=en&ref_topic=16079905)
+
+[Generate Audio Overviews in Gemini Apps](https://support.google.com/gemini/answer/16047373?hl=en&ref_topic=16079905)
+
+[Create an illustrated storybook in Gemini Apps](https://support.google.com/gemini/answer/16434396?hl=en&ref_topic=16079905)
+
+[Use learning tools in Gemini Apps](https://support.google.com/gemini/answer/16448384?hl=en&ref_topic=16079905)
+
+[Draft Gmail messages in Gemini chats](https://support.google.com/gemini/answer/18741629?hl=en&ref_topic=16079905)
+
+[Use Google Antigravity in the Gemini app on Mac](https://support.google.com/gemini/answer/18755601?hl=en&ref_topic=16079905)
+
+### Use Connected Apps & other integrated services in Gemini Apps
+
+[Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=15157994)
+
+[Check the availability & requirements of Connected Apps in Gemini Apps](https://support.google.com/gemini/table/17434654?hl=en&ref_topic=15157994)
+
+[Connect the Google Workspace app to Gemini Apps](https://support.google.com/gemini/answer/15229592?hl=en&ref_topic=15157994)
+
+[Import a GitHub repository & ask about it in the Gemini web app](https://support.google.com/gemini/answer/16176929?hl=en&ref_topic=15157994)
+
+[Make calls & send messages on WhatsApp with the Gemini mobile app on Android](https://support.google.com/gemini/answer/15574928?hl=en&ref_topic=15157994)
+
+[Make calls with the Gemini mobile app on Android](https://support.google.com/gemini/answer/15575143?hl=en&ref_topic=15157994)
+
+[Control your smart home devices with the Gemini mobile app](https://support.google.com/gemini/answer/15335456?hl=en&ref_topic=15157994)
+
+[Create & manage your calendar events with Gemini Apps](https://support.google.com/gemini/answer/15305236?hl=en&ref_topic=15157994)
+
+[Connect & manage custom apps for Gemini Apps](https://support.google.com/gemini/answer/17209137?hl=en&ref_topic=15157994)
+
+[Explore more Connected Apps & other integrated services](https://support.google.com/gemini/topic/16622650?hl=en&ref_topic=15157994)
+
+### Manage your tasks, schedules & skills in Gemini Apps
+
+[Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507?hl=en&ref_topic=17122162)
+
+[Find & manage your tasks in Gemini Apps](https://support.google.com/gemini/answer/17094196?hl=en&ref_topic=17122162)
+
+[Create & manage schedules for tasks in Gemini](https://support.google.com/gemini/answer/17094710?hl=en&ref_topic=17122162)
+
+[Create & manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296?hl=en&ref_topic=17122162)
+
+[Write effective skills for Gemini Apps](https://support.google.com/gemini/answer/17102773?hl=en&ref_topic=17122162)
+
+[Transfer skills from other platforms to Gemini Apps](https://support.google.com/gemini/answer/18977944?hl=en&ref_topic=17122162)
+
+[Assign & track Gemini tasks through email](https://support.google.com/gemini/answer/18745518?hl=en&ref_topic=17122162)
+
+[Assign & track Gemini tasks through text message](https://support.google.com/gemini/answer/18941404?hl=en&ref_topic=17122162)
+
+[Assign tasks in the Gemini app on Mac](https://support.google.com/gemini/answer/17208717?hl=en&ref_topic=17122162)
+
+[Streamline your Google Photos workflows in Gemini Apps](https://support.google.com/gemini/answer/18116629?hl=en&ref_topic=17122162)
+
+[Make purchases & payments with Gemini Apps](https://support.google.com/gemini/answer/18891937?hl=en&ref_topic=17122162)
+
+[Manage browser & app permissions for tasks in Gemini](https://support.google.com/gemini/answer/18766567?hl=en&ref_topic=17122162)
+
+[Monitor & manage the remote computer for tasks in Gemini](https://support.google.com/gemini/answer/18789153?hl=en&ref_topic=17122162)
+
+[Manage Memory in Gemini tasks](https://support.google.com/gemini/answer/18920874?hl=en&ref_topic=17122162)
+
+### Create, use, & share Gems
+
+[Get started with Gems in Gemini Apps](https://support.google.com/gemini/answer/15236321?hl=en&ref_topic=16505260)
+
+[Use Gems in Gemini Apps](https://support.google.com/gemini/answer/15146780?hl=en&ref_topic=16505260)
+
+[Share a Gem from Gemini Apps](https://support.google.com/gemini/answer/16504957?hl=en&ref_topic=16505260)
+
+[About the transition from Gems to skills](https://support.google.com/gemini/answer/18560919?hl=en&ref_topic=16505260)
+
+### Set up & control personalization in Gemini Apps
+
+[Get personalization in Gemini Apps](https://support.google.com/gemini/answer/16598623?hl=en&ref_topic=16597779)
+
+[Get personalization with memory of your past Gemini chats](https://support.google.com/gemini/answer/16598469?hl=en&ref_topic=16597779)
+
+[Manage what Gemini remembers about you and customize responses](https://support.google.com/gemini/answer/16598625?hl=en&ref_topic=16597779)
+
+[Connect your Google apps to personalize your Gemini experience](https://support.google.com/gemini/answer/16598406?hl=en&ref_topic=16597779)
+
+[About personalization with Connected Apps](https://support.google.com/gemini/answer/16836988?hl=en&ref_topic=16597779)
+
+[Get started with your daily brief in Gemini Apps](https://support.google.com/gemini/answer/17077455?hl=en&ref_topic=16597779)
+
+[View & manage your memory summary in Gemini Apps](https://support.google.com/gemini/answer/18617127?hl=en&ref_topic=16597779)
+
+[About Topics in Gemini Apps](https://support.google.com/gemini/answer/19051152?hl=en&ref_topic=16597779)
+
+### Use Gemini Apps with a work or school Google Account
+
+[Use Gemini Apps with a work or school Google Account](https://support.google.com/gemini/answer/14620100?hl=en&ref_topic=14960905)
+
+[Use apps connected to Gemini with a work or school Google Account](https://support.google.com/gemini/answer/14959807?hl=en&ref_topic=14960905)
+
+### Double-check, modify, or share responses & more
+
+[View related sources from Gemini Apps](https://support.google.com/gemini/answer/14143489?hl=en&ref_topic=14262730)
+
+[Regenerate or modify responses from Gemini Apps](https://support.google.com/gemini/answer/14262426?hl=en&ref_topic=14262730)
+
+[Share your chats from Gemini Apps](https://support.google.com/gemini/answer/13743730?hl=en&ref_topic=14262730)
+
+[Export responses from Gemini Apps](https://support.google.com/gemini/answer/14184041?hl=en&ref_topic=14262730)
+
+[Learn about responses from Gemini Apps](https://support.google.com/gemini/answer/16279220?hl=en&ref_topic=14262730)
+
+### Change your settings
+
+[Use Dark theme in Gemini Apps](https://support.google.com/gemini/answer/13542227?hl=en&ref_topic=13792200)
+
+[Change Gemini’s voice](https://support.google.com/gemini/answer/15277943?hl=en&ref_topic=13792200)
+
+[Change Gemini's language](https://support.google.com/gemini/answer/15984485?hl=en&ref_topic=13792200)
+
+[Manage watermark settings in Gemini Apps](https://support.google.com/gemini/answer/17405358?hl=en&ref_topic=13792200)
+
+[Manage browser & app permissions for tasks in Gemini](https://support.google.com/gemini/answer/18766567?hl=en&ref_topic=13792200)
+
+### Use Gemini in other Google products
+
+[Get started with Gemini in Chrome](https://support.google.com/gemini/topic/16695153?hl=en&ref_topic=14948614)
+
+[Use the Gemini web app to get answers in Chrome](https://support.google.com/gemini/answer/14886647?hl=en&ref_topic=14948614)
+
+[Use Gemini in Google Messages](https://support.google.com/gemini/answer/14599070?hl=en&ref_topic=14948614)
+
+[Use Gemini Live on Android XR](https://support.google.com/gemini/answer/16665938?hl=en&ref_topic=14948614)
+
+[Chat with Gemini in your car](https://support.google.com/gemini/answer/16735982?hl=en&ref_topic=14948614)
+
+[Learn about smart features & controls for Google Workspace & other Google products](https://support.google.com/gemini/answer/15604322?hl=en&ref_topic=14948614)
+
+[Use Gemini on your Googlebook](https://support.google.com/gemini/answer/18199354?hl=en&ref_topic=14948614)
+
+[Use Gemini Live on intelligent eyewear](https://support.google.com/gemini/answer/18712213?hl=en&ref_topic=14948614)
+
+### Fix a problem
+
+[Manage or delete the Gemini app on your Android device](https://support.google.com/gemini/answer/16938321?hl=en&ref_topic=13278516)
+
+[Troubleshoot error codes in Gemini Apps](https://support.google.com/gemini/answer/18647528?hl=en&ref_topic=13278516)
+
+[Send feedback or report a problem with Gemini Apps](https://support.google.com/gemini/answer/13275746?hl=en&ref_topic=13278516)
+
+### Privacy & security
+
+[Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en&ref_topic=13278591)
+
+[Manage & delete your history in Gemini Apps](https://support.google.com/gemini/answer/13278892?hl=en&ref_topic=13278591)
+
+[How Gemini Apps help protect users from malicious content & prompt injection](https://support.google.com/gemini/answer/16188217?hl=en&ref_topic=13278591)
+
+[Canvas safety & security in Gemini Apps](https://support.google.com/gemini/answer/16419134?hl=en&ref_topic=13278591)
+
+[Google's Gemini Apps User Guidelines: Keeping Google AI Safe and Helpful](https://support.google.com/gemini/answer/18481641?hl=en&ref_topic=13278591)
+
+[Verify AI-generated images, videos, and audio](https://support.google.com/gemini/answer/16722517?hl=en&ref_topic=13278591)
+
+[Download your Gemini Apps data](https://support.google.com/gemini/answer/16920332?hl=en&ref_topic=13278591)
+
+[Report Google AI policy violations that involve your likeness](https://support.google.com/gemini/answer/16719589?hl=en&ref_topic=13278591)
+
+[How Ask Google Help uses and protects your data](https://support.google.com/gemini/answer/18072786?hl=en&ref_topic=13278591)
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+[ Send feedback about our Help Center ]
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Google apps
+
+Main menu
+
+13989322308287779207
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false

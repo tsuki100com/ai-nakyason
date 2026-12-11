@@ -687,13 +687,13 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-11T20:21:03+09:00",
+  "fetched": "2026-12-11T20:22:28+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
-  "kind": "xml",
-  "chars": 9479503,
-  "truncated": true,
+  "kind": "sitemap",
+  "chars": 85992,
+  "truncated": false,
   "file": "cache/1364d2d90ec8c258.txt"
  },
  "https://help.openai.com/sitemap.xml": {
@@ -707,5 +707,65 @@
   "chars": 27410,
   "truncated": false,
   "file": "cache/89e07813692a25e9.txt"
+ },
+ "https://help.openai.com/robots.txt": {
+  "url": "https://help.openai.com/robots.txt",
+  "fetched": "2026-12-11T20:22:29+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/robots.txt",
+  "content_type": "text/plain; charset=UTF-8",
+  "title": "",
+  "kind": "html-raw",
+  "chars": 76,
+  "truncated": false,
+  "file": "cache/29f7c761a35ec675.txt"
+ },
+ "https://support.claude.com/robots.txt": {
+  "url": "https://support.claude.com/robots.txt",
+  "fetched": "2026-12-11T20:22:30+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/robots.txt",
+  "content_type": "text/plain; charset=utf-8",
+  "title": "",
+  "kind": "html-raw",
+  "chars": 159,
+  "truncated": false,
+  "file": "cache/5f80074a8a59fd12.txt"
+ },
+ "https://help.openai.com/en/sitemap.xml": {
+  "url": "https://help.openai.com/en/sitemap.xml",
+  "fetched": "2026-12-11T20:22:31+09:00",
+  "status": 404,
+  "final_url": "https://help.openai.com/en/sitemap.xml",
+  "content_type": "text/html; charset=utf-8",
+  "title": "",
+  "kind": "html-raw",
+  "chars": 28739,
+  "truncated": false,
+  "file": "cache/8eaab392466aa57a.txt"
+ },
+ "https://www.meta.com/help/search/?q=Meta+AI+app": {
+  "url": "https://www.meta.com/help/search/?q=Meta+AI+app",
+  "fetched": "2026-12-11T20:22:32+09:00",
+  "status": 200,
+  "final_url": "https://www.meta.com/help/search/?q=Meta+AI+app",
+  "content_type": "text/html; charset=\"utf-8\"",
+  "title": "Search results | Meta Help Center",
+  "kind": "html",
+  "chars": 15984,
+  "truncated": false,
+  "file": "cache/1237abd40c4f11dd.txt"
+ },
+ "https://support.google.com/gemini/sitemap.xml": {
+  "url": "https://support.google.com/gemini/sitemap.xml",
+  "fetched": "2026-12-11T20:22:34+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini Apps Help",
+  "kind": "html",
+  "chars": 18958,
+  "truncated": false,
+  "file": "cache/0bb86f9b276c93b1.txt"
  }
 }

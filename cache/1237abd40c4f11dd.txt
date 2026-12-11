@@ -1,0 +1,446 @@
+URL: https://www.meta.com/help/search/?q=Meta+AI+app
+FINAL: https://www.meta.com/help/search/?q=Meta+AI+app
+STATUS: 200
+FETCHED: 2026-12-11T20:22:32+09:00
+KIND: html
+
+==== BODY ====
+Search results | Meta Help Center
+
+[](https://www.meta.com/)
+
+Meta Quest
+
+Ray-Ban Meta
+
+Apps and games
+
+[About Meta](https://www.meta.com/about/)
+
+Support
+
+[](https://www.meta.com/bag/)
+
+Search help articles
+
+Search
+
+## Issue type
+
+Filter Search results
+
+All
+
+Meta Quest
+
+Meta Portal
+
+AI glasses
+
+Orders and returns
+
+Meta accounts
+
+Others
+
+## Content type
+
+Content type
+
+Community Forum
+
+Support Articles
+
+Quick Fixes
+
+Self-Serve Solution
+
+Videos
+
+# 10 results found
+
+Filter
+
+Videos
+
+Community Forum - Quest[
+
+Ingrity
+
+…
+
+Nov 11, 2025 - My Instagram account has been disabled without any mistake. Please return it. I had very important chats in that account.
+](https://communityforums.atmeta.com/questions-and-discussions-26/ingrity-173591)
+
+Community Forum - Quest[
+
+Meta Quest 3s
+
+…
+
+Jul 11, 2025 - Hi hoping to get some help in relation to a meta quest 3s. Screen is currently black and will only light up when power cable connected and fully charged. If the power drops or power cable removed it will go completely dark again. I have tried factory reset, ensured all updates are done and have tried with a new charger. Only purchased at Christmas, would warranty be an option to fix/replace. Any help or advice would be greatly appreciated. Thanke    
+](https://communityforums.atmeta.com/other-troubleshooting-14/meta-quest-3s-170742)
+
+Community Forum - Quest[
+
+Shared Mode via Meta Horizon Managed Services (HMS) Error: "contains Insight SDK"
+
+…
+
+Jan 7, 2026 - Hello, We have exactly the same problem as described here https://communityforums.atmeta.com/discussions/dev-unity/xr-build-upload-fails-auto-update-due-to-insight-sdk-warning-unity-6000--oculus-/1338471 and here https://communityforums.atmeta.com/discussions/dev-general/deploying-passthrough-app-in-shared-mode-without-insight-sdk-blocking-hms-horizo/1334603 We cannot deploy  APKs via HMS due to the error “Shared mode: contains Insight SDK.” The problem exists only in shared mode not in single user mode. Even simple demo scenes in Unity without  other SDK's cause this problem.  Is this a Oculus XR Plugin / Open XR plugin Bug? We would be grateful for any advice on how to solve this problem so that we can use "Horizon Managed Services" for our apps. Regards
+](https://communityforums.atmeta.com/questions-and-discussions-26/shared-mode-via-meta-horizon-managed-services-hms-error-contains-insight-sdk-173478)
+
+Community Forum - Quest[
+
+Refund
+
+…
+
+Aug 22, 2025 - I bought hard bullet, but didnt want it anymore so I tried to refund it, but it said I cant even tho i played it for an hour, less than 2 weeks, and havent refunded 5 games in the past 30 days, also i cant seem to find the text to meta agent in the website, PLS HELP!!!!
+](https://communityforums.atmeta.com/games-apps-13/refund-170649)
+
+Community Forum - Quest[
+
+Meta3 Critical bugs and technical inquiries
+
+…
+
+Nov 19, 2025 - Hello, We are currently developing a military PC VR simulation We are building a UE5-based simulation environment where the physical world and virtual simulation map must be precisely aligned. During development, we encountered several critical technical issues and would like to request your support. This is a simulation video we are making. https://youtube.com/shorts/01MnXlDY9Lk?si=JYbkpQ3iBNEAtmIR Removal of Double-Tap Passthrough Option in Quest OS v81+ Our device is updated to Quest OS V83. Previously, the Passthrough menu included a setting to toggle Passthrough by double-tapping the headset. However, this option seems to have been removed starting from v81. During playing:   When user fire the Gas Gun, the physical recoil sometimes hits the headset   This accidentally user the Double-Tap Passthrough, switching the view unexpectedly   This is a critical issue during live, high-focus simulation sessions Questions: - Was this removal intentional or is it a known bug? - Is there any method to fully disable Double-Tap Passthrough detection at the system level? - Can this feature be controlled via Enterprise Device Manager, developer settings, or through an API? We urgently require a way to prevent unintended passthrough switching during weapon operation. Controller Tracking Instability When Mounted on a Real Gas Gun We are attaching the right Meta Quest 3 controller to a real gas-powered training rifle (Gas Gun) to simulate firearm operation. However, we are experiencing severe instability: - In-game controller movement becomes more shaky than the real physical recoil - The controller occasionally “loses tracking” or disappears momentarily and then snaps back - This issue did not occur with Vive systems (Vive Trackers or Vive Controllers) - We suspect the IMU (accelerometer/gyroscope) fusion may overreact to physical shocks Questions: - Is there any way to reduce IMU influence or increase optical (IR/SLAM) tracking weight in the sensor fusion algorithm? - Are there recommended settings for high-impact environments (firearm recoil, vibration, sudden acceleration)? - Does Meta provide any industrial or enterprise-level tracking stability configuration for controllers? - Any recommended hardware mounting guidelines for shock-prone environments? Marker-based Spatial Alignment During PC VR Mode (Front Camera Access) Our current system aligns the real physical environment with the virtual simulation map using the initial starting position. We would like to confirm the following: - In PC VR (wired or wireless streaming mode), is it possible to access the Quest 3 front camera feed to detect fiducial markers (e.g., QR codes, ArUco markers, or custom markers)? - If direct camera access is not supported, does Meta provide any API or feature that enables marker-based spatial correction, room alignment, or external tracking integration? - Is there an enterprise/SDK feature that allows real-time camera-based alignment similar to systems like Vive LBE, Lighthouse, or OptiTrack? This capability is essential for achieving accurate real-world to virtual-world spatial registration. To adopt Meta Quest 3 as the standard device for this national project, we kindly request technical support, clarification on the above issues, and any available guidance or enterprise solutions. We can provide additional logs, test videos, calibration data, or system architecture if needed. Thank you very much for your assistance.
+](https://communityforums.atmeta.com/other-troubleshooting-14/meta3-critical-bugs-and-technical-inquiries-174681)
+
+Support article[
+
+How to remove a profile from a Meta Quest headset
+
+…
+
+Nov 19, 2026 - Learn how the main profile and owner of a Meta Quest headset can remove a profile in the Meta Horizon app, or remove all profiles with a factory reset.
+](https://www.meta.com/help/quest/459217018486700/)
+
+Support article[
+
+How to change your Meta Account password
+
+…
+
+Dec 8, 2026 -
+You can change your Meta Account password even if you don't remember it.
+](https://www.meta.com/help/quest/939149123499916/)
+
+Support article[
+
+Learn about Dolby Atmos and Dolby Digital on Meta Quest
+
+…
+
+Nov 6, 2026 - Dolby Atmos and Dolby Digital 5.1/7.1 surround sound offer immersive audio so you hear from every direction.
+](https://www.meta.com/help/quest/8246459995480865/)
+
+Support article[
+
+How to factory reset your Meta Quest
+
+…
+
+Nov 6, 2026 - A factory reset erases all account information, downloaded games and content from your Meta Quest.
+
+](https://www.meta.com/help/quest/149134797159340/)
+
+### Still need help?
+Tell us what you need support with and we’ll find the best solution for you.
+
+[
+
+Get support
+
+](https://www.meta.com/help/support/)
+
+[](https://www.facebook.com/Meta)[](https://www.threads.net/@meta)[](https://www.instagram.com/meta/)[](https://twitter.com/Meta)[](https://www.youtube.com/meta)
+
+Meta Store
+
+Meta Store
+
+[Meta Glasses](https://www.meta.com/ai-glasses/meta-glasses/)
+
+[Ray-Ban Meta glasses](https://www.meta.com/ai-glasses/ray-ban-meta/)
+
+[Oakley Meta glasses](https://www.meta.com/ai-glasses/oakley-meta/)
+
+[Meta Ray-Ban Display](https://www.meta.com/ai-glasses/meta-ray-ban-display/)
+
+[Compare glasses](https://www.meta.com/ai-glasses/compare/)
+
+[AI glasses accessories](https://www.meta.com/ai-glasses/accessories/)
+
+[AI glasses guides](https://www.meta.com/ai-glasses/learn/)
+
+[Meta Lab](https://www.meta.com/meta-lab/)
+
+[Meta Quest](https://www.meta.com/quest/)
+
+[Meta Quest accessories](https://www.meta.com/quest/accessories/)
+
+[Apps and games](https://www.meta.com/experiences/)
+
+[Meta Gift Card](https://www.meta.com/gift-cards/)
+
+[Refurbished Meta Quest 3](https://www.meta.com/refurbished/quest-3/)
+
+[Refurbished Meta Quest 3S](https://www.meta.com/refurbished/quest-3s/)
+
+[Refurbished Ray-Ban Meta glasses](https://www.meta.com/refurbished/ai-glasses/)
+
+[More from Ray-Ban](https://rayban.com/)
+
+[Meta Quest: Play now. Pay later.](https://www.meta.com/quest/play-now-pay-later/)
+
+[Meta Warranty Plus](https://www.meta.com/warranty-plus/)
+
+[Meta Quest referrals](https://www.meta.com/quest/referrals/)
+
+[Education discount](https://www.meta.com/purchase-program/education/)
+
+[AI glasses bulk order inquiry](https://www.meta.com/ai-glasses/bulk-order/)
+
+[Blog](https://www.meta.com/blog/)
+
+Store support and legal
+
+Store support and legal
+
+[Meta Help Center](https://www.meta.com/help/)
+
+[Order status](https://www.meta.com/order/find/)
+
+[Returns](https://www.meta.com/returns/)
+
+[Find a product demo](https://www.meta.com/demo/)
+
+[Find a store](https://www.meta.com/retailers/)
+
+[Legal](https://www.meta.com/legal/)
+
+[Terms of sale](https://www.meta.com/legal/terms-of-sale/)
+
+[Meta Quest safety center](https://www.meta.com/quest/safety-center/)
+
+Community
+
+Community
+
+[Creators](https://creators.atmeta.com/)
+
+[Developers](https://developers.meta.com/)
+
+[Businesses](https://www.facebook.com/business)
+
+[Non-profits](https://www.facebook.com/government-nonprofits/best-practices/nonprofits/)
+
+[Download SDKs](https://developers.meta.com/horizon/downloads/unity/)
+
+[Made for Meta partner program](https://www.meta.com/made-for-meta/)
+
+[VR for Good](https://www.meta.com/community/vr-for-good/)
+
+Our actions
+
+Our actions
+
+[Data and privacy](https://www.meta.com/actions/protecting-privacy-and-security/)
+
+[Responsible business practices](https://www.meta.com/actions/responsible-business-practices/)
+
+[Accessibility](https://www.meta.com/accessibility/)
+
+[Elections](https://www.meta.com/actions/preparing-for-elections-with-meta/)
+
+About us
+
+About us
+
+[About Meta](https://www.meta.com/about/)
+
+[Company Info](https://www.meta.com/about/company-info/)
+
+[Careers](https://metacareers.com/)
+
+[Media gallery](https://www.meta.com/media-gallery/)
+
+[Brand resources](https://www.meta.com/brand/resources/)
+
+[For investors](https://investor.atmeta.com/home/default.aspx)
+
+[Newsroom](https://about.fb.com/news/)
+
+Site terms and policies
+
+Site terms and policies
+
+[Community standards](https://transparency.meta.com/policies/community-standards/)
+
+[Privacy policy](https://www.meta.com/legal/privacy-policy/)
+
+[Terms](https://www.facebook.com/terms.php/)
+
+[Cookie policy](https://www.facebook.com/privacy/policies/cookies/)
+
+App support
+
+App support
+
+[Facebook Help Center](https://www.facebook.com/help?ref=about.facebook.com)
+
+[Messenger Help Center](https://www.facebook.com/help/messenger-app/?ref=about.facebook.com)
+
+[Instagram Help Center](https://help.instagram.com/)
+
+[WhatsApp Help Center](https://faq.whatsapp.com/)
+
+[Workplace Help Center](https://www.facebook.com/help/work?ref=about.facebook.com)
+
+[Meta Verified](https://www.meta.com/meta-verified/)
+
+[Meta Account (Single Login)](https://www.meta.com/account/)
+
+Meta Store
+
+[Meta Glasses](https://www.meta.com/ai-glasses/meta-glasses/)
+
+[Ray-Ban Meta glasses](https://www.meta.com/ai-glasses/ray-ban-meta/)
+
+[Oakley Meta glasses](https://www.meta.com/ai-glasses/oakley-meta/)
+
+[Meta Ray-Ban Display](https://www.meta.com/ai-glasses/meta-ray-ban-display/)
+
+[Compare glasses](https://www.meta.com/ai-glasses/compare/)
+
+[AI glasses accessories](https://www.meta.com/ai-glasses/accessories/)
+
+[AI glasses guides](https://www.meta.com/ai-glasses/learn/)
+
+[Meta Lab](https://www.meta.com/meta-lab/)
+
+[Meta Quest](https://www.meta.com/quest/)
+
+[Meta Quest accessories](https://www.meta.com/quest/accessories/)
+
+[Apps and games](https://www.meta.com/experiences/)
+
+[Meta Gift Card](https://www.meta.com/gift-cards/)
+
+[Refurbished Meta Quest 3](https://www.meta.com/refurbished/quest-3/)
+
+[Refurbished Meta Quest 3S](https://www.meta.com/refurbished/quest-3s/)
+
+[Refurbished Ray-Ban Meta glasses](https://www.meta.com/refurbished/ai-glasses/)
+
+[More from Ray-Ban](https://rayban.com/)
+
+[Meta Quest: Play now. Pay later.](https://www.meta.com/quest/play-now-pay-later/)
+
+[Meta Warranty Plus](https://www.meta.com/warranty-plus/)
+
+[Meta Quest referrals](https://www.meta.com/quest/referrals/)
+
+[Education discount](https://www.meta.com/purchase-program/education/)
+
+[AI glasses bulk order inquiry](https://www.meta.com/ai-glasses/bulk-order/)
+
+[Blog](https://www.meta.com/blog/)
+
+Store support and legal
+
+[Meta Help Center](https://www.meta.com/help/)
+
+[Order status](https://www.meta.com/order/find/)
+
+[Returns](https://www.meta.com/returns/)
+
+[Find a product demo](https://www.meta.com/demo/)
+
+[Find a store](https://www.meta.com/retailers/)
+
+[Legal](https://www.meta.com/legal/)
+
+[Terms of sale](https://www.meta.com/legal/terms-of-sale/)
+
+[Meta Quest safety center](https://www.meta.com/quest/safety-center/)
+
+Community
+
+[Creators](https://creators.atmeta.com/)
+
+[Developers](https://developers.meta.com/)
+
+[Businesses](https://www.facebook.com/business)
+
+[Non-profits](https://www.facebook.com/government-nonprofits/best-practices/nonprofits/)
+
+[Download SDKs](https://developers.meta.com/horizon/downloads/unity/)
+
+[Made for Meta partner program](https://www.meta.com/made-for-meta/)
+
+[VR for Good](https://www.meta.com/community/vr-for-good/)
+
+Our actions
+
+[Data and privacy](https://www.meta.com/actions/protecting-privacy-and-security/)
+
+[Responsible business practices](https://www.meta.com/actions/responsible-business-practices/)
+
+[Accessibility](https://www.meta.com/accessibility/)
+
+[Elections](https://www.meta.com/actions/preparing-for-elections-with-meta/)
+
+About us
+
+[About Meta](https://www.meta.com/about/)
+
+[Company Info](https://www.meta.com/about/company-info/)
+
+[Careers](https://metacareers.com/)
+
+[Media gallery](https://www.meta.com/media-gallery/)
+
+[Brand resources](https://www.meta.com/brand/resources/)
+
+[For investors](https://investor.atmeta.com/home/default.aspx)
+
+[Newsroom](https://about.fb.com/news/)
+
+Site terms and policies
+
+[Community standards](https://transparency.meta.com/policies/community-standards/)
+
+[Privacy policy](https://www.meta.com/legal/privacy-policy/)
+
+[Terms](https://www.facebook.com/terms.php/)
+
+[Cookie policy](https://www.facebook.com/privacy/policies/cookies/)
+
+App support
+
+[Facebook Help Center](https://www.facebook.com/help?ref=about.facebook.com)
+
+[Messenger Help Center](https://www.facebook.com/help/messenger-app/?ref=about.facebook.com)
+
+[Instagram Help Center](https://help.instagram.com/)
+
+[WhatsApp Help Center](https://faq.whatsapp.com/)
+
+[Workplace Help Center](https://www.facebook.com/help/work?ref=about.facebook.com)
+
+[Meta Verified](https://www.meta.com/meta-verified/)
+
+[Meta Account (Single Login)](https://www.meta.com/account/)
+
+English (US)
+
+Parents: [Important Guidance & Safety Warnings](https://www.meta.com/quest/parent-info/) for children’s use.
+
+For additional details on our AI Glasses and Meta Quest products and services, please visit the product pages and review the related [legal disclosures](https://www.meta.com/legal/disclosures/). See details for our [current promotions](https://www.meta.com/legal/promotional-terms/).
+
+OPTIONAL FINANCING is subject to eligibility and lender terms. For details on current financing offers, see [current offers](https://www.meta.com/legal/promotional-terms/) and [Financing Disclosures](https://www.meta.com/legal/disclosures/).
+
+©2026 Meta.

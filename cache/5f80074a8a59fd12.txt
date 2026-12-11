@@ -1,0 +1,13 @@
+URL: https://support.claude.com/robots.txt
+FINAL: https://support.claude.com/robots.txt
+STATUS: 200
+FETCHED: 2026-12-11T20:22:30+09:00
+KIND: html-raw
+
+==== BODY ====
+User-agent: *
+Disallow: /not-authorized
+Disallow: /not-found
+Disallow: /[helpCenterIdentifier]/
+Crawl-delay: 1
+Sitemap: https://support.claude.com/sitemap.xml
