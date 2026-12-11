@@ -1,21 +1,207 @@
 URL: https://ai.meta.com/blog/
 FINAL: https://ai.meta.com/blog/
-STATUS: 400
-FETCHED: 2026-12-11T17:46:51+09:00
-KIND: html-raw
+STATUS: 200
+FETCHED: 2026-12-11T17:48:39+09:00
+KIND: html
 
 ==== BODY ====
-<!DOCTYPE html><html lang="en" id="facebook"><head><title>Error</title><meta charset="utf-8" /><meta http-equiv="Cache-Control" content="no-cache" /><meta name="robots" content="noindex,nofollow" /><style nonce="MyXVIqIo">html, body { color: #333; font-family: 'Lucida Grande', 'Tahoma', 'Verdana', 'Arial', sans-serif; margin: 0; padding: 0; text-align: center;}
-#header { height: 30px; padding-bottom: 10px; padding-top: 10px; text-align: center;}
-#icon { width: 30px;}
-.core { margin: auto; padding: 1em 0; text-align: left; width: 904px;}
-h1 { font-size: 18px;}
-p { font-size: 13px;}
-.footer { border-top: 1px solid #ddd; color: #777; float: left; font-size: 11px; padding: 5px 8px 6px 0; width: 904px;}</style></head><body><div id="header"><a href="//www.facebook.com/"><img id="icon" src="//static.facebook.com/images/logos/facebook_2x.png" alt="Facebook" /></a></div><div class="core"><h1>Sorry, something went wrong.</h1><p>We&#039;re working on getting this fixed as soon as we can.</p><p><a id="back" href="//www.facebook.com/">Go back</a></p><div class="footer"> Meta &#169; 2026 &#183; <a href="//www.facebook.com/help/?ref=href052">Help</a></div></div><script nonce="MyXVIqIo">
-              document.getElementById("back").onclick = function() {
-                if (history.length > 1) {
-                  history.back();
-                  return false;
-                }
-              };
-            </script></body></html><!-- @codegen-command : phps GenerateErrorPages --><!-- @generated SignedSource<<8e3855435fb0b52da6c5df4d28181b6c>> -->
+AI at Meta Blog
+(meta description: Stay up to date on the latest artificial intelligence news from Meta.)
+
+(meta og:title: AI at Meta Blog)
+
+(meta description: Stay up to date on the latest artificial intelligence news from Meta.)
+
+(meta og:description: Stay up to date on the latest artificial intelligence news from Meta.)
+
+[](https://ai.meta.com/blog/#)
+
+- [Products](https://ai.meta.com/blog/#)
+
+- [AI Research](https://ai.meta.com/blog/#)
+
+- [Resources](https://ai.meta.com/blog/#)
+
+- [About](https://ai.meta.com/blog/#)
+
+- [AI Developers](https://developer.meta.com/ai/?utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_AI-developers_07242026&utm_content=nav_AI-developers)
+
+- [Try Muse](https://applink.muse.ai/?pt=10684&pid=ai_meta_site&utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_try-muse_09082026&utm_content=nav_try-muse_09082026&ct=nav_try-muse_09082026&referrer=utm_source%3Dai_meta_site%26utm_medium%3Dweb%26utm_campaign%3Dnav_try-muse_09082026%26utm_content%3Dnav_try-muse_09082026)
+
+- [](https://ai.meta.com/)
+
+The latest AI news from Meta
+
+[
+FEATURED
+
+](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)
+
+Research
+
+[Introducing Muse Spark 1.1 ](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)
+
+July 9, 2026
+
+Latest News
+
+[
+
+](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/)
+
+Open Source
+
+[Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics](https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/)
+
+Jul 27, 2026
+
+[
+
+](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)
+
+Open Source
+
+[How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)
+
+Jul 21, 2026
+
+[
+FEATURED
+
+](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/)
+
+Research
+
+[Introducing Muse Image and Muse Video](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/)
+
+Jul 7, 2026
+
+[
+
+](https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/)
+
+Research
+
+[From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery](https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/)
+
+Jun 29, 2026
+
+[Meta AI](https://ai.meta.com/meta-ai/assistant/)
+
+[Assistant](https://ai.meta.com/meta-ai/assistant/)
+
+[Media Generation](https://ai.meta.com/meta-ai/media-generation/)
+
+[Muse](https://ai.meta.com/muse/)
+
+[Agent](https://ai.meta.com/muse/)
+
+[AI agents explained](https://ai.meta.com/muse/what-are-ai-agents/)
+
+[What is agentic AI](https://ai.meta.com/muse/what-is-agentic-ai/)
+
+[Agentic AI examples](https://ai.meta.com/muse/agentic-ai-examples/)
+
+[AI Research](https://ai.meta.com/research/)
+
+[Overview](https://ai.meta.com/research/)
+
+[Projects](https://ai.meta.com/research/#projects)
+
+[Resources & tools](https://ai.meta.com/resources/)
+
+[Publications](https://ai.meta.com/results/?content_types%5B0%5D=publication)
+
+[GitHub](https://github.com/facebookresearch/)
+
+Resources
+
+[Blog](https://ai.meta.com/blog/)
+
+[Learning Hub](https://meta.ai/learn/)
+
+[Demos](https://aidemos.meta.com/)
+
+[About](https://ai.meta.com/about/)
+
+[Overview](https://ai.meta.com/about/)
+
+[Open Source](https://ai.meta.com/opensourceai/)
+
+[Careers](https://www.metacareers.com/jobs/?is_leadership=0&sub_teams[0]=Artificial%20Intelligence&is_in_page=0)
+
+[
+
+](https://www.facebook.com/aiatmeta/)
+
+[
+
+](https://twitter.com/aiatmeta/)
+
+[
+
+](https://www.linkedin.com/showcase/aiatmeta)
+
+[
+
+](https://www.youtube.com/@aiatmeta)
+
+Meta AI
+
+[Meta AI](https://ai.meta.com/meta-ai/assistant/)[Assistant](https://ai.meta.com/meta-ai/assistant/)[Media Generation](https://ai.meta.com/meta-ai/media-generation/)
+
+Muse
+
+[Muse](https://ai.meta.com/muse/)[Agent](https://ai.meta.com/muse/)[AI agents explained](https://ai.meta.com/muse/what-are-ai-agents/)[What is agentic AI](https://ai.meta.com/muse/what-is-agentic-ai/)[Agentic AI examples](https://ai.meta.com/muse/agentic-ai-examples/)
+
+AI Research
+
+[AI Research](https://ai.meta.com/research/)[Overview](https://ai.meta.com/research/)[Projects](https://ai.meta.com/research/#projects)[Resources & tools](https://ai.meta.com/resources/)[Publications](https://ai.meta.com/results/?content_types%5B0%5D=publication)[GitHub](https://github.com/facebookresearch/)
+
+Resources
+
+[Blog](https://ai.meta.com/blog/)[Learning Hub](https://meta.ai/learn/)[Demos](https://aidemos.meta.com/)
+
+About
+
+[About](https://ai.meta.com/about/)[Overview](https://ai.meta.com/about/)[Open Source](https://ai.meta.com/opensourceai/)[Careers](https://www.metacareers.com/jobs/?is_leadership=0&sub_teams[0]=Artificial%20Intelligence&is_in_page=0)
+
+[
+
+](https://www.facebook.com/aiatmeta/)
+
+[
+
+](https://twitter.com/aiatmeta/)
+
+[
+
+](https://www.linkedin.com/showcase/aiatmeta)
+
+[
+
+](https://www.youtube.com/@aiatmeta)
+
+[Privacy Policy](https://www.facebook.com/about/privacy/)
+
+[Terms](https://www.facebook.com/policies/)
+
+[Cookies](https://www.facebook.com/policies/cookies/)
+
+Meta © 2026
+
+[
+
+](https://www.facebook.com/aiatmeta/)
+
+[
+
+](https://twitter.com/aiatmeta/)
+
+[
+
+](https://www.linkedin.com/showcase/aiatmeta)
+
+[
+
+](https://www.youtube.com/@aiatmeta)

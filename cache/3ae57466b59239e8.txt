@@ -1,7 +1,7 @@
 URL: https://openai.com/news/rss.xml
 FINAL: https://openai.com/news/rss.xml
 STATUS: 200
-FETCHED: 2026-12-11T17:46:39+09:00
+FETCHED: 2026-12-11T17:48:28+09:00
 KIND: xml
 
 ==== BODY ====
