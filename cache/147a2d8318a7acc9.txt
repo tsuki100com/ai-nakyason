@@ -1,0 +1,7 @@
+URL: https://support.claude.com/ja/?q=特典クレジット
+FINAL: https://support.claude.com/ja/?q=特典クレジット
+STATUS: 400
+FETCHED: 2026-12-11T20:21:00+09:00
+KIND: html-raw
+
+==== BODY ====

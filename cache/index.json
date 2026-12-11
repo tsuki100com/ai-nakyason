@@ -636,5 +636,76 @@
   "chars": 2362,
   "truncated": false,
   "file": "cache/f136e761e8195e32.txt"
+ },
+ "https://support.claude.com/en/?q=promotional+credit": {
+  "url": "https://support.claude.com/en/?q=promotional+credit",
+  "fetched": "2026-12-11T20:20:57+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=promotional+credit",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: promotional credit | Claude Help Center",
+  "kind": "html",
+  "chars": 6192,
+  "truncated": false,
+  "file": "cache/e9a1c408216642ae.txt"
+ },
+ "https://support.claude.com/en/?q=December+offer": {
+  "url": "https://support.claude.com/en/?q=December+offer",
+  "fetched": "2026-12-11T20:20:59+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=December+offer",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: December offer | Claude Help Center",
+  "kind": "html",
+  "chars": 6304,
+  "truncated": false,
+  "file": "cache/810d95709ecfd067.txt"
+ },
+ "https://support.claude.com/ja/?q=特典クレジット": {
+  "url": "https://support.claude.com/ja/?q=特典クレジット",
+  "fetched": "2026-12-11T20:21:00+09:00",
+  "status": 400,
+  "final_url": "https://support.claude.com/ja/?q=特典クレジット",
+  "content_type": "",
+  "title": "",
+  "kind": "html-raw",
+  "chars": 0,
+  "truncated": false,
+  "file": "cache/147a2d8318a7acc9.txt"
+ },
+ "https://support.claude.com/en/collections/4078531-claude": {
+  "url": "https://support.claude.com/en/collections/4078531-claude",
+  "fetched": "2026-12-11T20:21:01+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/collections/4078531-claude",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude | Claude Help Center",
+  "kind": "html",
+  "chars": 4261,
+  "truncated": false,
+  "file": "cache/82c13f842aefe663.txt"
+ },
+ "https://support.claude.com/sitemap.xml": {
+  "url": "https://support.claude.com/sitemap.xml",
+  "fetched": "2026-12-11T20:21:03+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/sitemap.xml",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 9479503,
+  "truncated": true,
+  "file": "cache/1364d2d90ec8c258.txt"
+ },
+ "https://help.openai.com/sitemap.xml": {
+  "url": "https://help.openai.com/sitemap.xml",
+  "fetched": "2026-12-11T20:21:05+09:00",
+  "status": 404,
+  "final_url": "https://help.openai.com/sitemap.xml",
+  "content_type": "text/html; charset=utf-8",
+  "title": "",
+  "kind": "html-raw",
+  "chars": 27410,
+  "truncated": false,
+  "file": "cache/89e07813692a25e9.txt"
  }
 }

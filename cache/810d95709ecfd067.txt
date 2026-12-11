@@ -1,0 +1,119 @@
+URL: https://support.claude.com/en/?q=December+offer
+FINAL: https://support.claude.com/en/?q=December+offer
+STATUS: 200
+FETCHED: 2026-12-11T20:20:59+09:00
+KIND: html
+
+==== BODY ====
+Search results: December offer | Claude Help Center
+(meta og:title: Search results: December offer | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=December+offer#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for December offer
+
+- [Offer linked billing in your platformThis article explains how to offer linked billing, which lets your customers link their own Claude Console](https://support.claude.com/en/articles/18467110-offer-linked-billing-in-your-platform)
+
+- [Use Claude SecurityFull launch offer terms below.
+Does the launch offer also apply to the old experience?
+No… When it ends: The offer ends at the end of the day on December 31, 2026 (UTC), even if your two months… Claude Security launch offer terms](https://support.claude.com/en/articles/14661296-use-claude-security)
+
+- [Claude Sonnet 4.6 is leaving the model selector and model listIn Claude Code
+Until December 17, 2026, you can still select Sonnet 4.6 in the model list in Claude… Starting December 17, Sonnet 4.6 no longer appears in the model list… As of December 8, 2026, chats move to Sonnet 5.5 or your default model as you continue them](https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector-and-model-list)
+
+- [Set up separate workspaces to offer zero data retention to your customersIf you build a product on Claude and offer zero data retention (ZDR) on certain Covered Models to your](https://support.claude.com/en/articles/18938217-set-up-separate-workspaces-to-offer-zero-data-retention-to-your-customers)
+
+- [Set up the Microsoft 365 connectorComing on or after December 9, 2026: changes to write tools… Both limits end on or after December 9, 2026… See Coming on or after December 9, 2026: changes to write tools below.
+3](https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector)
+
+- [Turn on the new version of projects for your Team or Enterprise organizationIn eligible Team organizations, the new version starts turning on by default December 17, 2026, unless… On Team plans, Projects starts turning on by default December 17, 2026… Click "Keep disabled" before December 17, 2026](https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization)
+
+- [Restrict access to Claude Mobile appsStarting December 9, 2026, existing restrictions also cover Claude in mobile browsers… setting is No restriction, except for organizations that enable HIPAA for the first time starting December… Organizations that enabled HIPAA before December 2, 2026 start with No restriction](https://support.claude.com/en/articles/18704443-restrict-access-to-claude-mobile-apps)
+
+- [HIPAA-ready Enterprise plansWe offer a HIPAA-ready version of Claude that is available for organizations on Enterprise plans that… If your organization signed a BAA for Claude API usage before December 2, 2025, that agreement only covers… BAAs signed after December 2, 2025 can cover both API usage and the Enterprise plan under a single agreement](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans)
+
+- [Manage Claude in Academy for your organizationStarting December 10, 2026 it turns on by default for organizations that haven't chosen a setting, even… To keep it off, click "Keep disabled" before December 10, 2026](https://support.claude.com/en/articles/18692342-manage-claude-in-academy-for-your-organization)
+
+- [Manage usage credits for paid Claude plansGenerally, usage credits purchased on or after December 7, 2026 expire 12 months after the purchase date… Credits purchased before December 7, 2026 don't expire… Generally, usage credits purchased on or after December 7, 2026 expire 12 months after purchase](https://support.claude.com/en/articles/12429409-manage-usage-credits-for-paid-claude-plans)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
