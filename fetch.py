@@ -10,8 +10,10 @@ from urllib.parse import urljoin, urlparse
 JST = timezone(timedelta(hours=9))
 ALLOW = ["openai.com", "anthropic.com", "claude.com", "gemini.google", "blog.google",
          "deepmind.google", "google.com", "googleblog.com", "ai.google", "google.dev",
-         "microsoft.com", "meta.com", "fb.com", "x.ai", "nakyason.com"]
-UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+         "microsoft.com", "meta.com", "fb.com", "x.ai", "spacexsi.com", "nakyason.com"]
+# spacexsi.com：x.ai/news の転送先（2026-12-11確認）
+# 正直に名乗る。読み取りを拒むサイトは読まない（ブラウザのふりで通さない）
+UA = "nakyason-ai-news/1.0 (+https://ai.nakyason.com/policy/)"
 MAX_TEXT = 400_000
 KEEP_HOURS = 72
 
