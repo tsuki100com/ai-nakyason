@@ -1,0 +1,65 @@
+URL: https://help.openai.com/ja-jp?q=GPT-6.3%20Astra
+FINAL: https://help.openai.com/ja-jp?q=GPT-6.3%20Astra
+STATUS: 200
+FETCHED: 2026-12-12T06:46:58+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI ヘルプセンター)
+
+(meta og:description: OpenAI ヘルプセンター)
+
+(meta description: OpenAI ヘルプセンター)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+## 検索結果: GPT-6.3 Astra
+
+- [GPT-4.x から GPT-6 Luna への移行GPT-6 Luna を評価し、コストと性能を比較して、GPT-4.x からの移行を計画しましょう。](https://help.openai.com/ja-jp/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna)
+
+- [Astra for LawAstra for Law の法務リサーチ機能、利用要件、法務プラグインについてご紹介します。](https://help.openai.com/ja-jp/articles/20001528-astra-for-law)
+
+- [ChatGPT Business のモデルと制限ChatGPT Business で利用できるモデルと、現在のモデルの選択肢や利用上限を確認する方法について説明します。](https://help.openai.com/ja-jp/articles/12003714-chatgpt-business-models-and-limits)
+
+- [GPTのトラブルシューティングパフォーマンス、設定、共有、ワークスペースポリシーに関する一般的なGPTの問題を診断します。](https://help.openai.com/ja-jp/articles/11325361-troubleshooting-gpts)
+
+- [ChatGPT Enterprise と Edu のモデルと利用上限用途に最適なモデルを確認できます。](https://help.openai.com/ja-jp/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits)
+
+- [ChatGPT の GPTChatGPT の GPTとは何か、含められる要素、利用・作成できる人、そしてプライバシー、ワークスペース、GPT Storeとの関わりを学びます。](https://help.openai.com/ja-jp/articles/8554407-gpts-in-chatgpt)
+
+- [ChatGPT 無料版に関するよくある質問ChatGPT は無料で利用できます。無料版ユーザーは、各種チャット機能、ツール、GPT を利用できます。既定のモデルや利用上限は変更される場合があります。](https://help.openai.com/ja-jp/articles/9275245-chatgpt-free-tier-faq)
+
+- [ChatGPT リリースノートChatGPT の最新の更新情報とリリースノートをご確認ください。](https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes)
+
+- [ChatGPT の GPT-6 とその他のモデルChatGPT でのモデルと思考レベルの選び方、インテリジェント UI の使い方、利用可否と利用上限について説明します。](https://help.openai.com/ja-jp/articles/20001354-choosing-a-model-in-chatgpt)
+
+- [ライフサイエンス研究向け GPT-RosalindGPT-Rosalind の概要、組織や大学の研究室向けのアクセス申請方法、セットアップのサポートについてご案内します。](https://help.openai.com/ja-jp/articles/20001193-gpt-rosalind-for-life-sciences-research)
+
+- [Work と Codex での GPT-6 Astra の利用量管理Work と Codex のモデル選択、利用枠、Ultrafast について解説します。](https://help.openai.com/ja-jp/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex)
+
+- [Codex と ChatGPT Work の Luna ReserveLuna Reserve の提供状況、利用上限、通常の利用に戻るためのオプションについて説明します。](https://help.openai.com/ja-jp/articles/20001499-luna-reserve-in-codex-and-chatgpt-work)
+
+- [ChatGPT のインテリジェント UIインテリジェント UI により、ChatGPT は会話の中でテキスト、ビジュアル、インタラクティブな要素を組み合わせて回答できます。](https://help.openai.com/ja-jp/articles/20001598-intelligent-ui-in-chatgpt)
+
+- [GPT のアクションを設定するアクションを使って GPT を外部 API に接続する方法（設定、認証、スキーマ構成を含む）。](https://help.openai.com/ja-jp/articles/9442513-configuring-actions-in-gpts)
+
+- [モデルリリースノートOpenAI のモデルリリース、機能アップデート、提供終了、Model Spec の変更をご確認ください。](https://help.openai.com/ja-jp/articles/9624314-model-release-notes)
+
+- [GPT の作成と編集ChatGPT で GPT を作成できるユーザーと、GPT の設定、テスト、更新、管理の方法を説明します。](https://help.openai.com/ja-jp/articles/8554397-creating-and-editing-gpts)
+
+- [OpenAI オープンウェイトモデル（gpt-oss）OpenAI のオープンウェイトモデル（gpt-oss）の概要とサポート窓口をご紹介します。](https://help.openai.com/ja-jp/articles/11870455-openai-open-weight-models-gpt-oss)
+
+- [GPT の共有と公開GPT をワークスペース、特定のユーザー、またはリンクで共有する方法と、GPT Store に公開するために必要な要件について説明します。](https://help.openai.com/ja-jp/articles/8798878-sharing-and-publishing-gpts)
+
+- [カスタム GPT の提供終了と移行に関する FAQカスタム GPT の提供終了に向けた準備、作成した GPT の移行方法、他の人が作成した GPT を使用している場合の変更点について説明します。](https://help.openai.com/ja-jp/articles/20001519-custom-gpt-retirement-and-migration-faq)
+
+- [ChatGPT Business リリースノートChatGPT Business プランの最新機能とアップデートをご確認ください。](https://help.openai.com/ja-jp/articles/11391654-chatgpt-business-release-notes)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定

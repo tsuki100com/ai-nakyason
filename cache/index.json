@@ -435,13 +435,13 @@
  },
  "https://support.google.com/gemini/?hl=ja": {
   "url": "https://support.google.com/gemini/?hl=ja",
-  "fetched": "2026-12-11T20:25:19+09:00",
+  "fetched": "2026-12-12T06:47:07+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/?hl=ja",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 16621,
+  "chars": 16622,
   "truncated": false,
   "file": "cache/53deda7801c2aaa3.txt"
  },
@@ -890,13 +890,13 @@
  },
  "https://support.google.com/gemini/?hl=en": {
   "url": "https://support.google.com/gemini/?hl=en",
-  "fetched": "2026-12-11T20:25:21+09:00",
+  "fetched": "2026-12-12T06:47:08+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/?hl=en",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini Apps Help",
   "kind": "html",
-  "chars": 18973,
+  "chars": 18974,
   "truncated": false,
   "file": "cache/c2edc5659352b9ca.txt"
  },
@@ -911,5 +911,101 @@
   "chars": 4035,
   "truncated": false,
   "file": "cache/d4940bfbb98c1683.txt"
+ },
+ "https://openai.com/index/introducing-gpt-6-3-astra": {
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "fetched": "2026-12-12T06:46:54+09:00",
+  "status": 200,
+  "final_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Introducing GPT‑6.3 Astra | OpenAI",
+  "kind": "html",
+  "chars": 21810,
+  "truncated": false,
+  "file": "cache/a0beaac744c1327e.txt"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/": {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+  "fetched": "2026-12-12T06:46:55+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Hand off more to-dos with new connected apps in Gemini.",
+  "kind": "html",
+  "chars": 15930,
+  "truncated": false,
+  "file": "cache/e734ce7f69971218.txt"
+ },
+ "https://help.openai.com/en/?q=GPT-6.3%20Astra": {
+  "url": "https://help.openai.com/en/?q=GPT-6.3%20Astra",
+  "fetched": "2026-12-12T06:46:56+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/?q=GPT-6.3%20Astra",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 4695,
+  "truncated": false,
+  "file": "cache/a7f89c994d4a7363.txt"
+ },
+ "https://help.openai.com/ja-jp?q=GPT-6.3%20Astra": {
+  "url": "https://help.openai.com/ja-jp?q=GPT-6.3%20Astra",
+  "fetched": "2026-12-12T06:46:58+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp?q=GPT-6.3%20Astra",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 3614,
+  "truncated": false,
+  "file": "cache/6c79b3e5ed749f78.txt"
+ },
+ "https://help.openai.com/en/articles/20001354": {
+  "url": "https://help.openai.com/en/articles/20001354",
+  "fetched": "2026-12-12T06:47:00+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Choosing a model in ChatGPT | OpenAI Help Center",
+  "kind": "html",
+  "chars": 18760,
+  "truncated": false,
+  "file": "cache/e655372f15a5ba74.txt"
+ },
+ "https://help.openai.com/en/articles/20001275": {
+  "url": "https://help.openai.com/en/articles/20001275",
+  "fetched": "2026-12-12T06:47:01+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT Work and Codex | OpenAI Help Center",
+  "kind": "html",
+  "chars": 25748,
+  "truncated": false,
+  "file": "cache/04c09bf65e54119d.txt"
+ },
+ "https://help.openai.com/articles/20001708": {
+  "url": "https://help.openai.com/articles/20001708",
+  "fetched": "2026-12-12T06:47:03+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Analyze uploaded videos with Video Understanding | OpenAI Help Center",
+  "kind": "html",
+  "chars": 5605,
+  "truncated": false,
+  "file": "cache/954474e55ec607e9.txt"
+ },
+ "https://help.openai.com/articles/20001743": {
+  "url": "https://help.openai.com/articles/20001743",
+  "fetched": "2026-12-12T06:47:05+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Analyze uploaded audio with Audio Understanding | OpenAI Help Center",
+  "kind": "html",
+  "chars": 3588,
+  "truncated": false,
+  "file": "cache/6911b4af468ea797.txt"
  }
 }

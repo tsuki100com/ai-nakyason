@@ -1,0 +1,89 @@
+URL: https://help.openai.com/articles/20001743
+FINAL: https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding
+STATUS: 200
+FETCHED: 2026-12-12T06:47:05+09:00
+KIND: html
+
+==== BODY ====
+Analyze uploaded audio with Audio Understanding | OpenAI Help Center
+(meta og:title: Analyze uploaded audio with Audio Understanding | OpenAI Help Center)
+
+(meta description: Learn how to use GPT‑6.3 Astra to ask questions about an audio recording in ChatGPT Work or Codex.)
+
+(meta og:description: Learn how to use GPT‑6.3 Astra to ask questions about an audio recording in ChatGPT Work or Codex.)
+
+[OpenAI Support](https://help.openai.com/en)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- [File uploads](https://help.openai.com/en/collections/8475809-file-uploads)
+
+- Analyze uploaded audio with Audio Understanding
+
+# Analyze uploaded audio with Audio Understanding
+
+Learn how to use GPT‑6.3 Astra to ask questions about an audio recording in ChatGPT Work or Codex.
+
+Updated: 56 minutes ago
+
+# Overview
+
+With Audio Understanding, you can attach a recording and ask about what you hear. For example, you can find where background noise makes speech hard to follow, ask when a sound starts, or compare two parts of a clip.
+
+## Availability
+
+Audio Understanding with GPT‑6.3 Astra is eligible for Plus, Pro, Business, and Enterprise users in ChatGPT Work and Codex. Access may differ between Work and Codex, even on the same account. If you use a managed workspace, check which models and features are available to you.
+
+# Analyze a recording
+
+-
+Start a new conversation in Work or Codex and select GPT‑6.3 Astra.
+
+-
+Attach a supported audio file that you have permission to share.
+
+-
+Ask what you want to know about the recording. If you know where it happens, include a timestamp or a short time range.
+
+-
+Check important details against the original recording. If the answer misses something, ask about a shorter section
+
+Try asking about a specific sound or moment:
+
+-
+“Where does background noise make the speaker hard to hear?”
+
+-
+“What sounds are audible between 00:20 and 00:35?”
+
+-
+“When do the two speakers start talking over each other?”
+
+# Understand the limits
+
+Answers can miss quiet sounds or overlapping speech, and estimates about timing or who is speaking can be inaccurate. Verify important details by listening to the original recording.
+
+In Work or Codex, select GPT‑6.3 Astra if it’s available, attach your recording, and ask for a transcript. In Chat, GPT‑6 at Instant can transcribe recordings up to 6 minutes long where available. See [Uploading files and audio to ChatGPT](https://help.openai.com/articles/8555545) for supported file formats, upload limits, and transcription requirements.
+
+# Troubleshoot audio analysis
+
+-
+The file won’t attach. Check the supported audio formats and make sure the recording plays in another app. Try exporting the clip as a WAV file and attaching it again.
+
+-
+The file attaches, but Astra can’t analyze it. Confirm that GPT‑6.3 Astra is selected and audio analysis is available in your app and workspace. If the attachment expired, upload it again. If only one clip fails, try attaching a shorter excerpt.
+
+-
+The answer misses a sound or gets the timing wrong. Ask about a narrower time range and check the answer against the recording.
+
+# Data controls
+
+For general account controls and information about how files are managed, see the [Data Controls FAQ](https://help.openai.com/articles/7730893) and [Chat and file retention in ChatGPT](https://help.openai.com/articles/8983778).
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

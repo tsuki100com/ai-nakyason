@@ -1,0 +1,276 @@
+URL: https://help.openai.com/en/articles/20001354
+FINAL: https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt
+STATUS: 200
+FETCHED: 2026-12-12T06:47:00+09:00
+KIND: html
+
+==== BODY ====
+Choosing a model in ChatGPT | OpenAI Help Center
+(meta og:title: Choosing a model in ChatGPT | OpenAI Help Center)
+
+(meta description: Learn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and understand availability and usage limits.)
+
+(meta og:description: Learn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and understand availability and usage limits.)
+
+[OpenAI Support](https://help.openai.com/en)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- Choosing a model in ChatGPT
+
+# Choosing a model in ChatGPT
+
+Learn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and understand availability and usage limits.
+
+Updated: 3 hours ago
+
+# Overview
+
+When you open ChatGPT, you can type a question in the message box and send it right away. ChatGPT has already selected a model, the AI that answers your question or carries out your task.
+
+Where you start depends on what you want to do. Suppose you’re organizing a workshop.
+
+In Chat, ask a question or talk through a decision. Paste in two venue offers and ask, “Which venue costs less for 40 people?”
+
+In Work, turn the comparison into a presentation. Share the offers and your budget, and ask for a slide deck you can show your team. If you don’t have Work, you can ask Chat for a slide-by-slide outline.
+
+In Codex, fix a problem in your code. If the registration form accepts too many bookings, open the project and ask Codex to find the cause and test a fix.
+
+Learn more about [Chat, Work, and Codex](https://help.openai.com/articles/20001275).
+
+To change your model or thinking level, go to Chat on Free and Go, Chat on Plus and Pro, Chat in a workspace, or Work and Codex.
+
+# How to read a model name
+
+In GPT-6.1 Terra, 6.1 is the version and Terra is the model name.
+
+Two models can also share a version number, as GPT-6.2 Astra and GPT-6.2 Sol do. Use these descriptions as a guide. Capabilities vary by version.
+
+-
+Astra is designed for demanding projects, such as analyzing several reports or debugging code across files.
+
+-
+Sol balances speed and reasoning. It’s useful when a question takes several steps to answer.
+
+-
+Terra is a general-purpose model for everyday work. You can use it to write a summary or interpret a screenshot.
+
+-
+Luna is designed for quick answers to everyday questions.
+
+# Choose a model & reasoning level in Chat
+
+In Chat, a thinking level controls how much time the model can spend on your question. You can give it more time for a follow-up without switching models.
+
+Your plan determines which choices you have. Instant gives you a quick reply. Medium, High, and Extra High give the model progressively more time to think.
+
+On Free and Go, you can ask ChatGPT to think longer for one message. The model picker is a menu for choosing a model or thinking level. You’ll find it on Plus and Pro and in managed workspaces that allow model selection.
+
+## Match Chat picker labels to models
+
+On Plus, Pro, or a workspace plan, match the label you see in Chat to the examples below. Your app, plan, and workspace settings determine which options appear. On Free and Go, see Thinking levels by plan below.
+
+ChatGPT Pro is a subscription. GPT-6 Pro is a model. Eligible workspaces can include Pro models without a personal Pro subscription.
+
+To select GPT-6.3 Astra, use Work or Codex.
+
+Picker labelModel in ChatWho can use itWhat to expect
+
+GPT-6.2GPT-6.2 SolPlus, Pro, Business, and eligible Enterprise accountsThis version of GPT-6.2 Sol is designed for conversation. Try it for detailed instructions or web searches.
+
+GPT-6GPT-6 SolPlus, Pro, and eligible workspacesChoose a thinking level from Instant through Extra High, depending on your plan.
+
+6 Pro or Pro under GPT-6GPT-6 Pro, powered by GPT-6 AstraPro and workspaces with Pro model accessUse GPT-6 Pro for a demanding task, such as comparing several proposals.
+
+GPT-5.6 SolGPT-5.6 SolPlus, Pro, and eligible workspacesUse it for complex tasks such as reviewing code or analyzing research.
+
+Pro under GPT-5.6 SolGPT-5.6 Sol ProPro and workspaces with access to this modelUse it for more demanding or longer tasks in the GPT-5.6 family.
+
+For example, if you see 6.1 next to High, 6.1 is the model version and High is the thinking level. The same picker can show 6 Pro for GPT-6 Pro.
+
+For charts, diagrams, and interactive answers in Chat, learn how [Intelligent UI](https://help.openai.com/articles/20001598) works.
+
+If you subscribed on the web, open Settings > Billing to [check your plan](https://help.openai.com/articles/9039756).
+
+## Thinking levels by plan
+
+### Free and Go
+
+Free and Go use GPT-6 Luna by default in Chat. You can give GPT-6 Luna more time to think for one message without choosing a different model.
+
+On the web, select Think in the message box. On mobile, open the + menu and select Think harder. Then send your question, such as “How would the cost change if 10 more people came?”
+
+### Plus and Pro
+
+On Plus, open the picker and choose Instant for a quick reply, Medium to compare two offers, or High to include travel and catering. Plus doesn’t include Pro models in Chat.
+
+On Pro, you have the same choices plus Extra High for more complex comparisons. You can also choose a Pro model for a demanding task. Pro models have a separate message limit.
+
+### Business, Enterprise, and Edu
+
+Business, Enterprise, and Edu workspaces can offer Instant, Medium, High, and Extra High. Pro models require separate access. Check [Business access by seat](https://help.openai.com/articles/12003714) or [Enterprise and Edu access by role](https://help.openai.com/articles/11165333).
+
+## Use the Chat picker on Plus, Pro, and workspace plans
+
+On iOS and Android, open a conversation in Chat. Use the picker in the message box to choose a thinking level. If the picker shows only thinking levels or options like 6 Pro, go to Settings > General. If you see Model, select it to view the available versions and choose one.
+
+Some versions of the app let you switch models directly in Chat. If you see an arrow beside the model name above the slider, select the name to open Select model. If neither control appears, you can use the options shown in your chat.
+
+On the web, follow these steps:
+
+-
+In the message box, select your current thinking level.
+
+-
+If you see a slider, select the label or arrow above it to see the available models.
+
+-
+Choose from the models shown or keep the current one. Select a thinking level and send your message.
+
+Enterprise workspaces may show an earlier picker. The screenshot shows High as an example. Your plan and workspace determine which levels appear. On Free and Go, use Think or Think harder instead.
+
+## GPT-5.6 in Chat
+
+If your picker lists GPT-5.6 Sol, you can use it for coding, research, science, cybersecurity, computer use, and design. It’s unavailable on Free and Go or when you’re signed out. You can’t select GPT-5.6 Terra or GPT-5.6 Luna in Chat. Check the [retirement plans and exceptions for GPT-5.6 Sol](https://help.openai.com/articles/9624314).
+
+## Find a Pro model in Chat
+
+GPT-6.2 in Chat offers Instant and Thinking. There’s no GPT-6.2 Pro option. On a ChatGPT Pro plan or in a workspace with Pro model access, look for these options in the Chat picker.
+
+-
+If you see 6 Pro alongside the thinking levels, select it to use GPT-6 Pro. You can do this even if the other levels show a different version.
+
+-
+If you see Pro under GPT-6, select Pro to use GPT-6 Pro.
+
+-
+If GPT-5.6 Sol includes a Pro option, select it to use GPT-5.6 Sol Pro for longer tasks.
+
+# Choose a model & reasoning level in Work or Codex
+
+GPT-6.3 Astra is an option in Work and Codex for eligible Plus, Pro, Business, Enterprise, and Edu accounts. You may also see it in [ChatGPT for Healthcare](https://help.openai.com/articles/20001046). In a self-serve [ChatGPT for Academic Researchers](https://help.openai.com/articles/20001406) workspace, access to GPT-6.3 Astra can vary by award. To use it, open the model list and select GPT-6.3 Astra. In Chat, 6 Pro selects GPT-6 Pro.
+
+The message box shows the model selected for this conversation. You can still see GPT-6.2 Astra there when GPT-6.3 Astra is already in the list, especially on mobile. Select the new model to switch.
+
+If GPT-6.3 Astra is missing from the list, check the [app requirements](https://help.openai.com/en/articles/20001275) and confirm that you’re using the right account and workspace. Access rolls out in stages. Work and Codex can get access at different times. Enterprise and Edu owners can [check access by role](https://help.openai.com/articles/11750701).
+
+## Use the picker in Work or Codex
+
+A reasoning level controls how much time the model spends working through your task. You can keep the suggested level or choose another one.
+
+Work. If you see separate Chat and Work views, switch to Work. If they share a view, stay there. Open the model picker in the message box.
+
+Codex. [Get started with Codex](https://help.openai.com/articles/11369540) and open the project that contains your code. In the desktop app, open the model selector in the message box. If you use the command-line interface (CLI), follow the [Codex CLI model instructions](https://learn.chatgpt.com/docs/models?surface=cli). If you sign in to the CLI with ChatGPT, use version 0.177.1 or later for GPT-6.3 Astra.
+
+In Work or desktop Codex, select the model name or arrow above the slider if one appears. If you see the Power slider in the desktop app, select Advanced. Choose a model and a reasoning level. For example, to interpret a screenshot, select GPT-6.1 Terra. For earlier versions, check GPT-5.6 in Work and Codex.
+
+Higher reasoning levels can use your [Work and Codex allowance](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) faster. Using Astra here doesn’t count as a Pro message in Chat.
+
+## Reasoning levels in Work and Codex
+
+Your plan determines which models you can use. Each model supports its own set of levels. In Work, Default shows a selection of model and level combinations. Select a model by name to see all its levels.
+
+For quick tasks, try Light (Low in the Codex CLI). Use Medium for more planning or High and Extra High for tasks with several steps. On supported models, Max gives one task more time. Ultra splits complex work among agents that can work in parallel.
+
+ChatGPT planReasoning options in Work and Codex
+
+Free and GoIn desktop Codex, GPT-6 Luna supports reasoning levels up to Max as access rolls out. Luna doesn’t support Ultra. Work on the web and mobile isn’t included on these plans.
+
+Plus and ProIn the separate Work view, the Default slider can show GPT-6.3 Astra at Light or Medium on Plus. On Pro, it can also show Extra High. Select GPT-6.3 Astra by name to check for Max on either plan or Ultra on Pro.
+
+Business, Enterprise, and EduYour seat and role determine which models appear. In the separate Work view, the Default slider can show GPT-6.3 Astra at Light or Medium on Business Standard. On Business Premium, Enterprise, and Edu, it can also show Extra High. Select a model by name to check for other levels, such as High, Max, or Ultra.
+
+In the desktop app, go to Settings > General. If you see Available reasoning levels, choose which levels to show. A model may support fewer levels than you see in Settings. In the Codex CLI, enter /model and select More reasoning… to check [supported reasoning levels](https://learn.chatgpt.com/docs/models#pick-a-reasoning-effort).
+
+## Saved choices and existing Work chats
+
+New chats. On Plus and Pro, new chats in the separate Work view can start with GPT-6.3 Astra if you haven’t saved a model. When the picker defaults to GPT-6.3 Astra, the reasoning level is Light on Plus and Medium on Pro. On Business and Enterprise, new chats in that view start with GPT-6.2 Sol and Medium reasoning unless you’ve saved a model or your admin has set a default.
+
+Saved choices. Work can replace a saved GPT-6 Astra or GPT-6.2 Astra selection with GPT-6.3 Astra at the same reasoning level where supported. A saved Sol selection stays on Sol.
+
+Existing chats. A Sol chat stays on Sol unless you change models. On Plus, Pro, and Business, an older Work chat using GPT-6 Astra or GPT-6.2 Astra may switch to GPT-6.3 Astra automatically when you reopen it. On mobile, you may need to switch manually. On Enterprise, Edu, and ChatGPT for Healthcare, you choose whether to switch an existing Astra chat. Your workspace settings determine which models you can use. If you select Try it in an Astra chat, check the reasoning level before continuing.
+
+## GPT-5.6 in Work and Codex
+
+In Work, Plus, Pro, Business, and Enterprise users can choose from the GPT-5.6 models enabled for their accounts. Sol handles complex analysis, Terra balances speed, cost, and capability, and Luna is the fastest and lowest-cost model in this family.
+
+In Codex, most users can no longer select GPT-5.6 Sol or Terra for new tasks. Check the [replacement models](https://learn.chatgpt.com/docs/models) and [retirement exceptions for Sol and Terra](https://help.openai.com/articles/9624314) before continuing an older task.
+
+GPT-5.6 requires version 26.707.30751 or later of the ChatGPT desktop app in Codex mode, or version 0.144.0 or later of the Codex CLI. Other models may require newer versions.
+
+### Regions and API access for GPT-5.6
+
+GPT-5.6 follows the [supported countries and territories for ChatGPT](https://help.openai.com/articles/7947663) and the [OpenAI API](https://help.openai.com/articles/5347006), including the European Economic Area, Switzerland, the United Kingdom, and the United Arab Emirates. Availability depends on the product and plan.
+
+Developers can also use GPT-5.6 Sol, Terra, and Luna through the OpenAI API. The country where you use a product can differ from where it processes your request. Check [ChatGPT data and inference residency](https://help.openai.com/articles/9903489) or [API data residency](https://developers.openai.com/api/docs/guides/your-data#data-residency).
+
+# Usage limits and credits
+
+## Included usage in Work and Codex
+
+On Plus and Pro, you get about 3× as much included usage with GPT-6.3 Astra as with GPT-6.2 Astra on the same plan at Standard speed. This also applies to Business seats that include Work and Codex usage.
+
+Your overall plan limits and paid credit rates stay the same. The number of tasks you can complete depends on their complexity. This comparison doesn’t apply to Enterprise, Edu, or the API.
+
+## Everyday chats and tools
+
+The [Free plan guide](https://help.openai.com/articles/9275245) and [Go plan guide](https://help.openai.com/articles/11989085) explain the allowances for everyday text chats. File uploads, image generation, voice, data analysis, and other tools have separate limits.
+
+## Thinking limits and resets
+
+If you reach a thinking limit, ChatGPT may continue with another available model. You can also choose a different model or wait for your allowance to reset. ChatGPT shows the reset time when available. Limits on [ChatGPT Plus](https://help.openai.com/articles/6950777) can vary with demand.
+
+A model may be temporarily unavailable when you reach its limit. Reaching a usage limit doesn’t change your subscription or mean your account has been restricted. OpenAI Support is unable to reset ChatGPT or Codex usage limits.
+
+## GPT-6 Pro and GPT-5.6 Sol Pro limits
+
+Pro models have message limits even with a ChatGPT Pro subscription. Check the [Pro plan guide](https://help.openai.com/articles/9793128) for current allowances and reset times.
+
+-
+Pro 100. GPT-6 Pro and GPT-5.6 Sol Pro share an allowance. Switching between them won’t give you more messages.
+
+-
+Pro 200. If you reach the GPT-6 Pro limit, ChatGPT switches to GPT-5.6 Thinking at Medium. If your picker offers GPT-5.6 Sol Pro, you can use it while you have messages left in both its own allowance and the combined allowance.
+
+-
+Pro 500. You can reach a Pro model limit in Chat even if you have usage left in Work and Codex.
+
+## Workspace limits and credits
+
+On Business Standard and Premium, GPT-6 Pro and GPT-5.6 Sol Pro share an included allowance. Check [Business limits by seat](https://help.openai.com/articles/12003714) or [Enterprise and Edu limits and billing](https://help.openai.com/articles/11165333) for the rules in your workspace.
+
+On a personal plan, check Settings > Usage for your balance and reset times. In a workspace, ask your admin whether tasks can use paid credits after you use your included allowance. Your agreement determines whether the [credit rate card](https://help.openai.com/articles/11481834) or [Enterprise token-based rate card](https://help.openai.com/articles/20001415) applies.
+
+## Usage safeguards
+
+Usage must follow the [Terms of Use](https://openai.com/policies/terms-of-use/). OpenAI uses safeguards to help prevent misuse, which may occasionally result in a temporary usage restriction. ChatGPT notifies you if this happens.
+
+## GPT-5.6 safeguards
+
+GPT-5.6 includes protections trained into the model, along with real-time checks and monitoring. Some higher-risk biological and cybersecurity requests may be refused or require additional checks. These safeguards can occasionally affect legitimate requests.
+
+# FAQ
+
+## Why can’t I find GPT-6.3 Astra?
+
+Open the full model list in Work or Codex. A conversation can still show GPT-6.2 Astra after you gain access to GPT-6.3 Astra. On mobile, you may need to select the new model yourself.
+
+Confirm that you’re using the same account and workspace in both places and check the [app requirements](https://help.openai.com/articles/20001275). If you use a managed workspace, ask your admin to check your model access. If your workspace requires models to process requests in the United Arab Emirates, you can’t use GPT-6.3 Astra in Work or Codex.
+
+## Why can’t I find GPT-6 or GPT-5.6 Sol in Chat?
+
+The models you can choose depend on your plan and workspace. On iOS and Android, check Settings > General for Model if you see only thinking levels in Chat. If a model is missing, check that you’re signed in to the right account and workspace. GPT-5.6 Sol is unavailable on Free and Go and when you’re signed out.
+
+## Where is the Higher intelligence setting?
+
+In Business, go to Settings > General. With Higher intelligence turned on, ChatGPT can use additional thinking automatically while Instant is selected. This can count toward your reasoning allowance.
+
+On Plus and Pro, Higher intelligence isn’t available on the web. Use the thinking-level control in the message box instead.
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

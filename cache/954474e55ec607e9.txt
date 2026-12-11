@@ -1,0 +1,104 @@
+URL: https://help.openai.com/articles/20001708
+FINAL: https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding
+STATUS: 200
+FETCHED: 2026-12-12T06:47:03+09:00
+KIND: html
+
+==== BODY ====
+Analyze uploaded videos with Video Understanding | OpenAI Help Center
+(meta og:title: Analyze uploaded videos with Video Understanding | OpenAI Help Center)
+
+(meta description: Learn how to analyze uploaded videos in ChatGPT Work and Codex with GPT‑6.3 Astra.)
+
+(meta og:description: Learn how to analyze uploaded videos in ChatGPT Work and Codex with GPT‑6.3 Astra.)
+
+[OpenAI Support](https://help.openai.com/en)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- [File uploads](https://help.openai.com/en/collections/8475809-file-uploads)
+
+- Analyze uploaded videos with Video Understanding
+
+# Analyze uploaded videos with Video Understanding
+
+Learn how to analyze uploaded videos in ChatGPT Work and Codex with GPT‑6.3 Astra.
+
+Updated: 3 hours ago
+
+# Overview
+
+Attach a video in GPT‑6.3 Astra Work or Codex and ask what happens in it. You can ask it to summarize a clip, find when something happens, or take a closer look at a specific part of the recording. Video Understanding works with video files you attach to a conversation.
+
+## Availability
+
+Video Understanding is built into GPT‑6.3 Astra Work and Codex for users on Plus, Pro, Business, and Enterprise plans. If you use a managed workspace, your workspace settings can also affect access. If you can attach a video, check whether your app and selected model also support video analysis. To ask about speech or other sounds in a video, select GPT‑6.3 Astra where audio and video analysis is available. Access can differ between Work and Codex, even on the same account.
+
+Video Understanding is unavailable in Temporary Chat, including personalized temporary chats, and while Lockdown Mode applies. You can still attach files that your workspace allows.
+
+# Analyze a video
+
+You can ask what happens in a clip, compare what is seen and heard, or review a recorded interface or animation. You can ask follow-up questions about a specific time interval.
+
+-
+Attach an MP4 or WebM video that you have permission to share. The file can be up to 512 MB.
+
+-
+Ask what you want to know about the clip.
+
+-
+Check important details against the original recording. If the answer misses something, ask about a shorter time range.
+
+Examples include:
+
+-
+“Summarize what happens and include timestamps for the key moments.”
+
+-
+“What changes on screen between 00:10 and 00:20?”
+
+-
+“What is said from 00:30 to 00:45, and what is visible at the same time?”
+
+ChatGPT Work or Codex can inspect selected frames and revisit parts of a video. Answers, timestamps, speech recognition, and speaker identification can be incomplete or inaccurate.
+
+Audio understanding depends on the selected model and the client handling the video. A video without an audio track can still be analyzed visually. A response can mention a timestamp even if the model didn’t receive the audio for that part of the video. Requesting more detail about a time interval does not guarantee that small text, rapid motion, or every visual detail will be recognized.
+
+# Understand the limits
+
+Video Understanding may inspect only parts of a recording. It can miss brief events, fast motion, or small text. Timestamps, transcriptions, and speaker labels may be inaccurate. A video without an audio track can still be analyzed visually.
+
+Video Understanding can use only files your request is authorized to access. Video Understanding is unavailable in Temporary Chat and Lockdown Mode, and it cannot analyze Enterprise Key Management (EKM)-encrypted source files.
+
+For general account and workspace controls, see [Data controls](https://help.openai.com/articles/7730893) and [chat and file retention](https://help.openai.com/articles/8983778). Live video and screen sharing in [ChatGPT Voice](https://help.openai.com/articles/20001274) use a separate workflow.
+
+# Troubleshoot video analysis
+
+-
+The video won’t attach. Check that it’s an MP4 or WebM video and that the size is up to 512 MB. If the upload fails, try a shorter clip and check the [file upload troubleshooting steps](https://help.openai.com/articles/8555545).
+
+-
+Video analysis is unavailable. Check that you’re using an eligible paid account in a supported app and workspace. If you use a managed workspace, ask your admin whether it’s available to you.
+
+-
+The video attaches but analysis doesn’t start. Check whether your app, model, account, and workspace support video analysis. If the issue persists, try a short clip in a supported format to see whether it affects other videos.
+
+-
+The answer doesn’t use audio. If a video has no audio track, visual analysis can still work. If it has audio but the response does not use it, check whether audio is supported by the selected model and client. Try asking about a specific time range.
+
+-
+The response misses a detail. Refer to the relevant timestamps and compare the result with the original clip. Do not assume the whole clip was analyzed.
+
+# Safety and data controls
+
+OpenAI uses automated systems and user reports to identify content that may be harmful or violate its [Usage Policies](https://openai.com/policies/usage-policies/). Learn [how OpenAI identifies and responds to problematic content](https://help.openai.com/articles/8940831).
+
+For general account and workspace controls, review the [Data Controls FAQ](https://help.openai.com/articles/7730893) and [chat and file retention policies](https://help.openai.com/articles/8983778).
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

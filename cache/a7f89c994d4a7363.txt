@@ -1,0 +1,65 @@
+URL: https://help.openai.com/en/?q=GPT-6.3%20Astra
+FINAL: https://help.openai.com/en/?q=GPT-6.3%20Astra
+STATUS: 200
+FETCHED: 2026-12-12T06:46:56+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+## Search results for: GPT-6.3 Astra
+
+- [Migrating from GPT-4.x to GPT-6 LunaEvaluate GPT-6 Luna, compare cost and performance, and plan your migration from GPT-4.x.](https://help.openai.com/en/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna)
+
+- [Astra for LawLearn about Astra for Law’s legal research capabilities, access requirements, and legal plugins.](https://help.openai.com/en/articles/20001528-astra-for-law)
+
+- [ChatGPT Business models and limitsLearn which models are available in ChatGPT Business and where to check current model options and usage limits.](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)
+
+- [Troubleshooting GPTsDiagnose common GPT issues related to performance, configuration, sharing, and workspace policies.](https://help.openai.com/en/articles/11325361-troubleshooting-gpts)
+
+- [ChatGPT Enterprise and Edu models and limitsUnderstand which models are best suited for your tasks.](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits)
+
+- [GPTs in ChatGPTLearn what GPTs are in ChatGPT, what they can include, who can use and build them, and how they interact with privacy, workspaces, and the GPT Store.](https://help.openai.com/en/articles/8554407-gpts-in-chatgpt)
+
+- [ChatGPT Free Tier FAQChatGPT is free to use. Free tier users have access to a range of chat capabilities, tools, and GPTs. The default model and available limits can change over time.](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+
+- [ChatGPT release notesReview the latest updates and release notes for ChatGPT.](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+- [Choosing a model in ChatGPTLearn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and understand availability and usage limits.](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt)
+
+- [GPT-Rosalind for life sciences researchLearn about GPT-Rosalind, request access for your organization or academic lab, and get help with setup.](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research)
+
+- [Managing usage with GPT-6 Astra in Work and CodexUnderstand model choices, usage allowances, and Ultrafast in Work and Codex.](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-work-and-codex)
+
+- [Luna Reserve in Codex and ChatGPT WorkLearn about Luna Reserve availability, usage limits, and options for returning to regular usage.](https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt-work)
+
+- [Intelligent UI in ChatGPTIntelligent UI lets ChatGPT combine text, visuals, and interactive elements in your conversations.](https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt)
+
+- [Configuring actions in GPTsHow to connect your GPT to external APIs using actions, including setup, authentication, and schema configuration.](https://help.openai.com/en/articles/9442513-configuring-actions-in-gpts)
+
+- [Model Release NotesReview OpenAI model releases, capability updates, retirements, and changes to the Model Spec.](https://help.openai.com/en/articles/9624314-model-release-notes)
+
+- [Creating and editing GPTsLearn who can create GPTs and how to configure, test, update, and manage GPTs in ChatGPT.](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts)
+
+- [OpenAI open-weight models (gpt-oss)Learn about OpenAI’s open‑weight models (gpt-oss) and where to get support.](https://help.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss)
+
+- [Sharing and publishing GPTsHow to share a GPT with your workspace, specific users, or by link, and what’s required to publish it to the GPT Store.](https://help.openai.com/en/articles/8798878-sharing-and-publishing-gpts)
+
+- [Custom GPT retirement and migration FAQLearn how to prepare for custom GPT retirement, migrate a GPT you created, and find out what changes if you use someone else's GPT.](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)
+
+- [ChatGPT Business release notesReview the latest features and updates for the ChatGPT Business plan.](https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

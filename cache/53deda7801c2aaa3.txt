@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/?hl=ja
 FINAL: https://support.google.com/gemini/?hl=ja
 STATUS: 200
-FETCHED: 2026-12-11T20:25:19+09:00
+FETCHED: 2026-12-12T06:47:07+09:00
 KIND: html
 
 ==== BODY ====
@@ -381,7 +381,7 @@ Google アプリ
 
 メインメニュー
 
-8882490607310485945
+15761295452829034280
 
 true
 
