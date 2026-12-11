@@ -1,0 +1,37 @@
+{
+  "note": "記事を書く前に、開発元のヘルプセンターで製品名の関連記事（特典・キャンペーン・料金・対象のプラン・対象の国・期限）を探すための一覧。{q} には製品名を Python の urllib.parse.quote(製品名, safe='') で変換して入れる（日本語をそのまま入れると読めない）。どれも 2026-12-11 に fetch の枝の ask.py で読めることを確かめた。自動実行はこのファイルを直さない。",
+  "help": [
+    {
+      "company": "OpenAI",
+      "search": ["https://help.openai.com/en/?q={q}", "https://help.openai.com/ja-jp?q={q}"],
+      "memo": "検索結果は「## Search results for:」の下に記事の題名・説明・URLが並ぶ。製品名と関係のない記事も混ざるので題名で選ぶ。日本語版は記事のURLの /en/ を /ja-jp/ に替える。検索ページは HTTP 504 で読めないことがある（2026-12-11に2回）。そのときは1回だけ頼み直す"
+    },
+    {
+      "company": "Anthropic",
+      "search": ["https://support.claude.com/en/?q={q}", "https://support.claude.com/ja/?q={q}"],
+      "sitemap": "https://support.claude.com/sitemap.xml",
+      "memo": "検索結果は10件まで。サイトマップは保存ファイルが「更新日時<TAB>URL」の行（新しい順・英語と日本語だけ）になっているので、英語のURLを製品名（小文字・ハイフンつなぎ。例 claude-duet）で grep する。日本語版は記事のURLの /en/ を /ja/ に替える"
+    },
+    {
+      "company": "Google",
+      "search": [],
+      "list": ["https://support.google.com/gemini/?hl=ja", "https://support.google.com/gemini/?hl=en"],
+      "memo": "ヘルプの検索ページは結果が保存ファイルに出ない（あとから読み込む作り）。代わりにヘルプのトップにある記事の一覧（題名とURL）から、製品名や機能名を含む記事を選ぶ。日本語版は記事のURLに ?hl=ja を付ける"
+    },
+    {
+      "company": "Microsoft",
+      "search": ["https://support.microsoft.com/en-us/search/results?query={q}", "https://support.microsoft.com/ja-jp/search/results?query={q}"],
+      "memo": "検索結果はメニューのリンクのあとに、題名のリンクと説明が並ぶ。ほかの言語の記事も混ざるので en-us と ja-jp のURLだけ使う"
+    },
+    {
+      "company": "Meta",
+      "search": [],
+      "memo": "ヘルプの検索ページは結果が保存ファイルに出ない。探さない。発表の原文の中にヘルプ記事へのリンクがあれば読む"
+    },
+    {
+      "company": "xAI",
+      "search": [],
+      "memo": "ヘルプセンターがない。探さない。発表の原文の中に公式のFAQへのリンクがあれば読む"
+    }
+  ]
+}
