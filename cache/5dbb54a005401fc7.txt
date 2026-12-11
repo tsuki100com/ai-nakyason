@@ -1,0 +1,907 @@
+URL: https://claude.com/product/claude-duet
+FINAL: https://claude.com/product/claude-duet
+STATUS: 200
+FETCHED: 2026-12-11T19:46:18+09:00
+KIND: html
+
+==== BODY ====
+Claude Duet | Proactive AI agent for work
+(meta description: Claude Duet is a proactive AI agent for professionals. It comes to you first, picks up tasks before you ask, and keeps work moving while you’re away.)
+
+(meta og:title: Claude Duet | Proactive AI agent for work)
+
+(meta og:description: Claude Duet is a proactive AI agent for professionals. It comes to you first, picks up tasks before you ask, and keeps work moving while you’re away.)
+
+[Skip to main content](https://claude.com/product/claude-duet#main-content)
+
+Learn more
+
+Get the full story on Claude Duet
+
+See how it works and what we’ve improved since research preview.
+[Read the announcement](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
+
+[](https://claude.com/)
+
+Product
+
+Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+More from Claude
+
+- Specialized
+
+- Capabilities
+
+- Extensions
+
+- Models
+
+Product announcement
+
+[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Design](https://claude.com/product/design)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+- [Mythos (including Fable)
+
+](https://www.anthropic.com/claude/mythos)
+
+- [Opus
+
+](https://www.anthropic.com/claude/opus)
+
+- [Sonnet
+
+](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku
+
+](https://www.anthropic.com/claude/haiku)
+
+[Import to Claude](https://claude.com/import-memory)
+
+[Download apps](https://claude.com/download)
+
+[Login (opens in new tab)](https://claude.ai/login)
+
+Developers
+
+Build with
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+For developers
+
+- Docs and reference
+
+- Learn and community
+
+Featured story
+
+[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
+
+- [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Community](https://claude.com/community)
+
+- [Developer blog
+
+](https://claude.dev/)
+
+[Developer docs](https://code.claude.com/docs/en/overview)
+
+[Console](https://platform.claude.com/)
+
+Enterprise
+
+Products
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+Solutions
+
+- Use Cases
+
+- Departments
+
+- Industries
+
+Featured story
+
+[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
+
+- [AI Agents](https://claude.com/solutions/agents)
+
+- [Coding](https://claude.com/solutions/coding)
+
+- [Commerce](https://claude.com/solutions/commerce)
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+[Browse marketplace](https://claude.com/marketplace)
+
+[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+
+[Contact sales](https://claude.com/contact-sales)
+
+Resources
+
+Insights
+
+- [Resources](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Anthropic news
+
+](https://www.anthropic.com/news)
+
+Go further
+
+- Learn
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+- [Marketplace](https://claude.com/marketplace)
+
+Featured article
+
+[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Courses
+
+](https://academy.claude.com/courses)
+
+- [Tutorials
+
+](https://academy.claude.com/tutorials)
+
+- [Use cases
+
+](https://academy.claude.com/use-cases)
+
+Pricing
+
+Plans
+
+- [Individual](https://claude.com/pricing)
+
+- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
+
+- [API](https://claude.com/pricing#api)
+
+Help choosing
+
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
+
+[Login](https://claude.ai/login)
+
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai)
+
+- [Product](https://claude.com/product/overview)/
+
+- Claude Duet
+
+Explore here
+
+-
+
+Ask questions about this page
+
+-
+
+Copy as markdown
+
+# Claude Duet
+
+Make room for your best work
+
+Claude Duet comes to you first and picks up tasks before you ask. Give it a bigger goal, and it keeps work moving while you’re away, then tells you when something needs a decision.
+
+[Get the mobile app](https://claude.com/download)[Download for macOS](https://claude.com/download#desktop)
+
+Included with Pro, Max, Ultra, and Team plans. Enterprises can request private beta access. [See where it’s available](https://claude.com/product/claude-duet#get)
+
+-
+8:30 AM
+
+## Start each day a step ahead
+
+Each morning, Claude sends a brief with priorities, quick decisions, and prep for each meeting: the pre-read, the latest from Slack, and who’s in the room. It flags what’s urgent and knows what can wait, so you can get ahead of your day.
+
+-
+11:05 AM
+
+## Keep work moving while you’re away
+
+When you’re focused on what needs you, in meetings, or away from your desk, Claude works through tasks that have piled up. It can find transcripts, conduct deep research, and update docs, so your follow-ups are done by the time you’re out of meetings.
+
+-
+1:50 PM
+
+## Know what needs you, and when
+
+After a full morning, Claude tells you what’s time-sensitive or relevant across the chats and channels you’re in—even when you weren’t tagged. If you said you’d send an update and didn’t get to it, it reminds you and drafts it in your email or chat app, ready to review and send.
+
+-
+4:10 PM
+
+## Turn ideas into a first draft
+
+Talk through your goals, and Claude breaks them down into tasks. It can create whiteboards for brainstorms, model financials in a spreadsheet, or prototype a new site, so there’s a first pass to review when you sit down.
+
+## Stay in charge of what goes out
+
+Hand over important or sensitive work without giving up control. You can step in at any point.
+
+-
+### Approve before important actions
+
+Claude Duet is designed to check with you before actions like sending a sensitive message or making a payment. There are times it won’t always ask, for example when it runs a task you’ve scheduled.
+
+-
+### Set your own rules once
+
+Tell Claude once what it can do without asking. It’s still designed to check with you before higher-risk actions.
+
+-
+### See what it’s doing
+
+You can see what Claude is working on, and steer it at any point along the way. Take over its browser to finish a step yourself.
+
+Core capabilities
+
+## More to keep your day yours
+
+### Start with context
+
+Claude Duet uses memory, skills, and connectors from your Claude account, so it starts with context from the very first message.
+
+### Put it to work on long tasks
+
+Hand over a goal or a project and close the app. Claude keeps working on it, then tells you when it’s ready for review.
+
+### Coordinate all your Claude work
+
+Claude Duet works across your chats, projects, and coding sessions, to surface what matters most so you can keep work moving.
+
+### Let Claude handle the clicking
+
+Claude Duet uses its own computer in the cloud to get work done. With your permission, it can switch to your Chrome browser and navigate sites you’re signed into.
+
+### Organize work into channels
+
+Channels keep each work stream in its own place. Instead of burying updates in a single thread, channels keep discussions focused and easy to find later.
+
+### Teach it how you work
+
+Give feedback like you would to a colleague. With persistent memory, Claude remembers it from one conversation to the next and applies it to the next artifact it creates.
+
+## Works with 15,000+ tools
+
+[Explore connectors](https://claude.com/marketplace/connectors-plugins)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Customer testimonials
+
+## In good company
+
+“Claude Duet is the closest thing I’ve had to a chief of staff who never clocks out. It reads everything, flags what needs me, and does the prep before I ask. The time savings are nice, but the real change is coverage. I can follow far more of the business than one person could and still know what’s moving.”
+
+Curtis Salinas, Head of Business Technology, Harvey
+
+“With Claude Duet, I have a clear picture of what needs me, and in what order, instead of a pile of contracts and negotiations all competing for my attention. Claude Duet helps me execute and multiply my powers across the org, so I can focus on the most important work.”
+
+Sidharth Uberoi, Head of Legal, Rillet
+
+“Follow-ups that used to slip through the cracks now get picked up, and I walk into meetings with the context I’d never have had time to pull together myself. Claude Duet also allows me to find gaps and redundancies to ensure we’re secure and scalable.”
+
+Gazi Ruhel, Senior Manager, Systems Engineering, Snyk
+
+## When to use Claude Duet and the Claude app
+
+Claude DuetClaude
+
+Best forClaude Duet Keeping your day and work movingClaude Thinking hard about one thing, right now
+
+How it startsClaude Duet Claude proactively comes to you with briefs, follow-ups, and updatesClaude You bring a task to Claude and work through it together
+
+How it’s organizedClaude Duet Channels for running conversations that Claude keeps organizedClaude Chats and projects for focused, deep work
+
+What’s the sameBoth surfaces use the same memory, skills, connectors, and artifacts
+
+## Get started with Claude Duet
+
+Included with Pro, Max, Ultra, and Team plans. Enterprises can request the private beta through our sales team. Available in more than 150 countries.
+
+[Download Claude Duet](https://claude.com/download)[Download for macOS](https://claude.com/download#desktop)
+
+## FAQ
+
+### What is Claude Duet?
+
+Claude Duet is a proactive AI agent for work. It sends you a brief each morning, prepares you for meetings, catches what you might have missed, and starts first drafts of the work you hand over. You give it a goal, and it figures out next steps and tells you when something needs a decision, like a chief of staff would. Claude Duet runs on Claude Opus 5.5 by default, our model known for good judgment.
+
+### How is Claude Duet different from the Claude app?
+
+In the Claude app, you open a chat and ask. In Claude Duet, Claude messages you first, in one continuous thread it keeps organized. Hand over tasks or goals, and it keeps working while you’re away. Claude Duet is its own app, and it uses the same memory, skills, and connectors as your Claude account.
+
+### Which plans include Claude Duet?
+
+Claude Duet is included with Pro, Max, Ultra, and Team plans. It uses your plan’s limits, including for proactive work. Enterprises can request the private beta through our [sales team](https://claude.com/contact-sales).
+
+### Where is Claude Duet available?
+
+You can use Claude Duet on iOS, Android, desktop on Mac, and the web at claude.ai/duet. It’s available in more than 150 countries. Learn more in our [Help Center](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
+
+### What can Claude Duet see and do in my apps?
+
+Claude Duet works in the apps you connect, like your email, calendar, chat, and files, and it can browse the web. It can read and search your apps, draft in them, and create docs, spreadsheets, slides, and prototypes for you to review. You choose [which apps to connect](https://claude.com/marketplace/connectors-plugins), and you can disconnect one at any time.
+
+### Will Claude Duet act without checking with me?
+
+Claude Duet is designed to check with you before actions like sending a sensitive message or making a payment. There are times it won’t always ask, for example when it runs a task you’ve scheduled. Routine steps, like reading, searching, and drafting, happen without a prompt so the work keeps moving.
+
+### Can I use Claude Duet on an Enterprise plan?
+
+Enterprises can request to join the private beta. Contact our [sales team](https://claude.com/contact-sales) and tell us about your organization, and we’ll follow up with next steps.
+
+## Work has a new rhythm
+
+Get started with Claude Duet.
+
+[Get the mobile app](https://claude.com/download)[Download for macOS](https://claude.com/download#desktop)
+
+[](https://claude.com/)
+
+© 2026 Anthropic PBC
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Design](https://claude.com/product/design)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Design](https://claude.com/product/design)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+© 2026 Anthropic PBC
+
+[](https://x.com/claudeai)[](https://www.threads.com/@claudeai)[](https://www.linkedin.com/showcase/claude/)[](https://www.youtube.com/@anthropic-ai)[](https://www.instagram.com/claudeai)
+[Add to Preferred Sources](https://www.google.com/preferences/source?q=claude.com)
+
+English
+
+- English
+
+- 日本語
+
+- Deutsch
+
+- Français
+
+- 한국어
+
+- Italiano
+
+- Español
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product","item":"https://claude.com/product/overview"},{"@type":"ListItem","position":2,"name":"Claude Duet"}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Claude Duet?","acceptedAnswer":{"@type":"Answer","text":"Claude Duet is a proactive AI agent for work. It sends you a brief each morning, prepares you for meetings, catches what you might have missed, and starts first drafts of the work you hand over. You give it a goal, and it figures out next steps and tells you when something needs a decision, like a chief of staff would. Claude Duet runs on Claude Opus 5.5 by default, our model known for good judgment."}},{"@type":"Question","name":"How is Claude Duet different from the Claude app?","acceptedAnswer":{"@type":"Answer","text":"In the Claude app, you open a chat and ask. In Claude Duet, Claude messages you first, in one continuous thread it keeps organized. Hand over tasks or goals, and it keeps working while you’re away. Claude Duet is its own app, and it uses the same memory, skills, and connectors as your Claude account."}},{"@type":"Question","name":"Which plans include Claude Duet?","acceptedAnswer":{"@type":"Answer","text":"Claude Duet is included with Pro, Max, Ultra, and Team plans. It uses your plan’s limits, including for proactive work. Enterprises can request the private beta through our sales team."}},{"@type":"Question","name":"Where is Claude Duet available?","acceptedAnswer":{"@type":"Answer","text":"You can use Claude Duet on iOS, Android, desktop on Mac, and the web at claude.ai/duet. It’s available in more than 150 countries. Learn more in our Help Center."}},{"@type":"Question","name":"What can Claude Duet see and do in my apps?","acceptedAnswer":{"@type":"Answer","text":"Claude Duet works in the apps you connect, like your email, calendar, chat, and files, and it can browse the web. It can read and search your apps, draft in them, and create docs, spreadsheets, slides, and prototypes for you to review. You choose which apps to connect, and you can disconnect one at any time."}},{"@type":"Question","name":"Will Claude Duet act without checking with me?","acceptedAnswer":{"@type":"Answer","text":"Claude Duet is designed to check with you before actions like sending a sensitive message or making a payment. There are times it won’t always ask, for example when it runs a task you’ve scheduled. Routine steps, like reading, searching, and drafting, happen without a prompt so the work keeps moving."}},{"@type":"Question","name":"Can I use Claude Duet on an Enterprise plan?","acceptedAnswer":{"@type":"Answer","text":"Enterprises can request to join the private beta. Contact our sales team and tell us about your organization, and we’ll follow up with next steps."}}]}
