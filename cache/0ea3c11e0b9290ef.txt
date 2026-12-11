@@ -1,7 +1,7 @@
 URL: https://deepmind.google/blog/rss.xml
 FINAL: https://deepmind.google/blog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-11T17:48:35+09:00
+FETCHED: 2026-12-11T19:44:43+09:00
 KIND: xml
 
 ==== BODY ====

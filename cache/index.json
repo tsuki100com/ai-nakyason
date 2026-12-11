@@ -1,7 +1,7 @@
 {
  "https://openai.com/news/rss.xml": {
   "url": "https://openai.com/news/rss.xml",
-  "fetched": "2026-12-11T17:48:28+09:00",
+  "fetched": "2026-12-11T19:44:35+09:00",
   "status": 200,
   "final_url": "https://openai.com/news/rss.xml",
   "content_type": "text/xml; charset=utf-8",
@@ -12,19 +12,19 @@
  },
  "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-  "fetched": "2026-12-11T17:48:29+09:00",
+  "fetched": "2026-12-11T19:44:36+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "content_type": "text/html; charset=utf-8",
   "title": "ChatGPT release notes | OpenAI Help Center",
   "kind": "html",
-  "chars": 266345,
+  "chars": 266346,
   "truncated": false,
   "file": "cache/cb6abc3bd12f0986.txt"
  },
  "https://www.anthropic.com/news": {
   "url": "https://www.anthropic.com/news",
-  "fetched": "2026-12-11T17:48:31+09:00",
+  "fetched": "2026-12-11T19:44:38+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/news",
   "content_type": "text/html; charset=utf-8",
@@ -36,19 +36,19 @@
  },
  "https://support.claude.com/en/articles/12138966-release-notes": {
   "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "fetched": "2026-12-11T17:48:32+09:00",
+  "fetched": "2026-12-11T19:44:39+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog",
   "content_type": "text/html; charset=utf-8",
   "title": "Changelog | Claude by Anthropic",
   "kind": "html",
-  "chars": 27993,
+  "chars": 26990,
   "truncated": false,
   "file": "cache/f0a205f33a8114da.txt"
  },
  "https://gemini.google/release-notes/": {
   "url": "https://gemini.google/release-notes/",
-  "fetched": "2026-12-11T17:48:33+09:00",
+  "fetched": "2026-12-11T19:44:40+09:00",
   "status": 200,
   "final_url": "https://gemini.google/release-notes/",
   "content_type": "text/html; charset=utf-8",
@@ -60,7 +60,7 @@
  },
  "https://blog.google/innovation-and-ai/products/gemini-app/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/",
-  "fetched": "2026-12-11T17:48:34+09:00",
+  "fetched": "2026-12-11T19:44:42+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/",
   "content_type": "text/html; charset=utf-8",
@@ -72,7 +72,7 @@
  },
  "https://deepmind.google/blog/rss.xml": {
   "url": "https://deepmind.google/blog/rss.xml",
-  "fetched": "2026-12-11T17:48:35+09:00",
+  "fetched": "2026-12-11T19:44:43+09:00",
   "status": 200,
   "final_url": "https://deepmind.google/blog/rss.xml",
   "content_type": "application/xml",
@@ -83,7 +83,7 @@
  },
  "https://workspace.google.com/blog/product-announcements": {
   "url": "https://workspace.google.com/blog/product-announcements",
-  "fetched": "2026-12-11T17:48:36+09:00",
+  "fetched": "2026-12-11T19:44:44+09:00",
   "status": 200,
   "final_url": "https://workspace.google.com/blog/product-announcements",
   "content_type": "text/html; charset=utf-8",
@@ -95,7 +95,7 @@
  },
  "https://news.microsoft.com/source/tag/ai/": {
   "url": "https://news.microsoft.com/source/tag/ai/",
-  "fetched": "2026-12-11T17:48:38+09:00",
+  "fetched": "2026-12-11T19:44:46+09:00",
   "status": 200,
   "final_url": "https://news.microsoft.com/source/tag/ai/",
   "content_type": "text/html; charset=UTF-8",
@@ -107,7 +107,7 @@
  },
  "https://ai.meta.com/blog/": {
   "url": "https://ai.meta.com/blog/",
-  "fetched": "2026-12-11T17:48:39+09:00",
+  "fetched": "2026-12-11T19:44:47+09:00",
   "status": 200,
   "final_url": "https://ai.meta.com/blog/",
   "content_type": "text/html; charset=\"utf-8\"",
@@ -119,7 +119,7 @@
  },
  "https://x.ai/news": {
   "url": "https://x.ai/news",
-  "fetched": "2026-12-11T17:48:42+09:00",
+  "fetched": "2026-12-11T19:44:50+09:00",
   "status": 200,
   "final_url": "https://spacexsi.com/news",
   "content_type": "text/html; charset=utf-8",

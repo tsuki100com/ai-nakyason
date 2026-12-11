@@ -1,7 +1,7 @@
 URL: https://blog.google/innovation-and-ai/products/gemini-app/
 FINAL: https://blog.google/innovation-and-ai/products/gemini-app/
 STATUS: 200
-FETCHED: 2026-12-11T17:48:34+09:00
+FETCHED: 2026-12-11T19:44:42+09:00
 KIND: html
 
 ==== BODY ====
