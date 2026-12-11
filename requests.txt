@@ -1,6 +1,2 @@
-id: 20261211T104604-ce1ad37a
-https://claude.com/resources/articles/claude-duet-waitlist-lifted
-https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
-https://support.claude.com/ja/articles/17631495-get-started-with-claude-duet
-https://claude.com/product/claude-duet
-https://deepmind.google/models/gemini-audio/
+id: 20261211T105115-a9c20e26
+https://ai.nakyason.com/articles/anthropic-claude-duet-launch/
