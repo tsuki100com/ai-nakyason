@@ -186,13 +186,13 @@
  },
  "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-  "fetched": "2026-12-11T19:46:14+09:00",
+  "fetched": "2026-12-11T20:08:29+09:00",
   "status": 200,
   "final_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
   "content_type": "text/html; charset=utf-8",
   "title": "Work has a new rhythm with Claude Duet | Claude by Anthropic",
   "kind": "html",
-  "chars": 31990,
+  "chars": 32993,
   "truncated": false,
   "file": "cache/84b41e3b58a690ab.txt"
  },
@@ -222,13 +222,13 @@
  },
  "https://claude.com/product/claude-duet": {
   "url": "https://claude.com/product/claude-duet",
-  "fetched": "2026-12-11T19:46:18+09:00",
+  "fetched": "2026-12-11T20:08:31+09:00",
   "status": 200,
   "final_url": "https://claude.com/product/claude-duet",
   "content_type": "text/html; charset=utf-8",
   "title": "Claude Duet | Proactive AI agent for work",
   "kind": "html",
-  "chars": 29412,
+  "chars": 28409,
   "truncated": false,
   "file": "cache/5dbb54a005401fc7.txt"
  },
@@ -288,5 +288,29 @@
   "chars": 32417,
   "truncated": false,
   "file": "cache/efbb2f1edc37e29c.txt"
+ },
+ "https://claude.com/resources/articles/claude-duet": {
+  "url": "https://claude.com/resources/articles/claude-duet",
+  "fetched": "2026-12-11T20:08:30+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/resources/articles/claude-duet",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Introducing Claude Duet | Claude by Anthropic",
+  "kind": "html",
+  "chars": 31540,
+  "truncated": false,
+  "file": "cache/292e35e33e7becf5.txt"
+ },
+ "https://claude.com/pricing": {
+  "url": "https://claude.com/pricing",
+  "fetched": "2026-12-11T20:08:33+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/pricing",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Plans & pricing | Claude by Anthropic",
+  "kind": "html",
+  "chars": 50360,
+  "truncated": false,
+  "file": "cache/eb3bbaf1174cb257.txt"
  }
 }
