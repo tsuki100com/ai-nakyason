@@ -258,6 +258,138 @@
       "date": "2026-12-08",
       "title": "What a Minecraft farm can teach kids about AI",
       "result": "載せない（教育の取り組み紹介）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "date": "2026-12-10",
+      "title": "Claude Duet is out of research preview",
+      "result": "記事にした（anthropic-claude-duet-launch）"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "date": "2026-12-10",
+      "title": "Claude Duet is out of research preview（ブログ）",
+      "result": "記事にした（anthropic-claude-duet-launch）"
+    },
+    {
+      "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+      "date": "2026-12-10",
+      "title": "Accept artifact invites with your existing Claude account",
+      "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://claude.com/changelog/auto-mode-for-custom-tools",
+      "date": "2026-12-09",
+      "title": "Auto mode for custom tools in Claude Managed Agents",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/admins-can-now-audit-connectors",
+      "date": "2026-12-09",
+      "title": "Manage connector requests through the APIs",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/compliance-api-sensitivity-labels-beta",
+      "date": "2026-12-09",
+      "title": "Compliance API now shows Microsoft Purview sensitivity labels in beta",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-10",
+      "title": "Accurate, robust transcription for real-world audio",
+      "result": "載せない（日本向けの記載なし）"
+    },
+    {
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "date": "2026-12-10",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-10-shop",
+      "date": "2026-12-10",
+      "title": "Shop your ChatGPT Images Designs and Merchandise",
+      "result": "載せない（米国のみ）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-09-health",
+      "date": "2026-12-09",
+      "title": "Connect your lab results and find healthcare appointments in ChatGPT",
+      "result": "載せない（米国のみ）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-08-email-dot",
+      "date": "2026-12-08",
+      "title": "Email your dot",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "date": "2026-12-10",
+      "title": "Investing in San Francisco",
+      "result": "載せない（地域の投資）"
+    },
+    {
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "date": "2026-12-10",
+      "title": "Honoring human rights defenders",
+      "result": "載せない（社会貢献）"
+    },
+    {
+      "url": "https://openai.com/policies/au-privacy-information",
+      "date": "2026-12-10",
+      "title": "Additional privacy information for Australian users",
+      "result": "載せない（豪州向け）"
+    },
+    {
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10",
+      "title": "Reconstructing molecular structures with AI",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+      "date": "2026-12-10",
+      "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+      "date": "2026-12-02",
+      "title": "December Workspace Drops",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02",
+      "title": "Bringing dots to more people in ChatGPT",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "date": "2026-12-02",
+      "title": "The demand for frontier intelligence",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "date": "2026-12-02",
+      "title": "OpenAI and Salesforce expand partnership",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "date": "2026-12-02",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "result": "載せない（48時間より前）"
     }
   ]
 }
