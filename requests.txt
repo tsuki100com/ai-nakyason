@@ -1,4 +1,6 @@
-id: 20261211T105416-abaa4383
-https://blog.google/innovation-and-ai/products/gemini-app/rss/
-https://blog.google/rss/
-https://blog.google/products/gemini/rss/
+id: 20261211T110734-41eb9f32
+https://claude.com/changelog/claude-duet-out-of-research-preview
+https://support.claude.com/ja/articles/17631495-get-started-with-claude-duet
+https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+https://www.anthropic.com/news
+https://support.claude.com/en/articles/12138966-release-notes
