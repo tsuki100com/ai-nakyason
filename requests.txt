@@ -1,7 +1,7 @@
-id: 20261211T112040-2ee10daa
-https://support.claude.com/en/?q=promotional+credit
-https://support.claude.com/en/?q=December+offer
-https://support.claude.com/ja/?q=特典クレジット
-https://support.claude.com/en/collections/4078531-claude
+id: 20261211T112219-4c83d51b
 https://support.claude.com/sitemap.xml
-https://help.openai.com/sitemap.xml
+https://help.openai.com/robots.txt
+https://support.claude.com/robots.txt
+https://help.openai.com/en/sitemap.xml
+https://www.meta.com/help/search/?q=Meta+AI+app
+https://support.google.com/gemini/sitemap.xml
