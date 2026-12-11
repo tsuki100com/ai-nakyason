@@ -1,0 +1,43 @@
+name: fetch-sources
+# 情報源と公式ページを読んで fetch の枝の cache/ に保存する。
+# Claudeの自動実行がWebページを直接開かずに済むようにするため（2026-12-11 MM決定）。
+on:
+  schedule:
+    - cron: '5 21,3,10 * * *'   # 日本時間 6:05・12:05・19:05（自動実行の前の控え）
+  push:
+    branches: [fetch]
+    paths: [requests.txt]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fetch-sources
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fetch
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: _main
+          sparse-checkout: src/sources.json
+          sparse-checkout-cone-mode: false
+      - name: 読む
+        run: python3 fetch.py --sources _main/src/sources.json --mode "${{ github.event_name }}"
+      - name: 保存する
+        run: |
+          rm -rf _main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A cache
+          git commit -q -m "読み取りの保存 [skip ci]" || exit 0
+          for i in 1 2 3; do
+            git push -q origin HEAD:fetch && exit 0
+            git pull -q --rebase origin fetch
+          done
+          exit 1
