@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 FINAL: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
 STATUS: 200
-FETCHED: 2026-12-11T19:46:15+09:00
+FETCHED: 2026-12-11T20:07:46+09:00
 KIND: html
 
 ==== BODY ====
