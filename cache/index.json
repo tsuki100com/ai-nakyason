@@ -246,13 +246,13 @@
  },
  "https://ai.nakyason.com/articles/anthropic-claude-duet-launch/": {
   "url": "https://ai.nakyason.com/articles/anthropic-claude-duet-launch/",
-  "fetched": "2026-12-11T19:51:25+09:00",
+  "fetched": "2026-12-11T20:15:33+09:00",
   "status": 200,
   "final_url": "https://ai.nakyason.com/articles/anthropic-claude-duet-launch/",
   "content_type": "text/html",
-  "title": "Anthropic、Claude Duetを正式提供　日本も追加料金なし｜なきゃそん！AIニュース",
+  "title": "Anthropic、Claude Duetを正式提供　1月8日まで週500ドル分の特典｜なきゃそん！AIニュース",
   "kind": "html",
-  "chars": 4579,
+  "chars": 5379,
   "truncated": false,
   "file": "cache/ac1f0523b1f91d04.txt"
  },
