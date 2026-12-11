@@ -1,10 +1,3 @@
-id: 20261211T214821-f3ed0bef
-https://help.openai.com/articles/20001274
-https://help.openai.com/ja-jp/articles/20001274
-https://help.openai.com/en/?q=Voice
-https://help.openai.com/ja-jp/articles/20001354
-https://help.openai.com/ja-jp/articles/20001708
-https://help.openai.com/ja-jp/articles/20001743
-https://help.openai.com/en/?q=Plus%20free%20trial
-https://support.google.com/gemini/answer/13695044?hl=ja
-https://help.openai.com/en/articles/7947663
+id: 20261211T214907-7379b399
+https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt
+https://help.openai.com/ja-jp/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt
