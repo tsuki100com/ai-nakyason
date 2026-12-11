@@ -1,5 +1,3 @@
-id: 20261211T110820-64d81db0
-https://claude.com/resources/articles/claude-duet-waitlist-lifted
-https://claude.com/resources/articles/claude-duet
-https://claude.com/product/claude-duet
-https://claude.com/pricing
+id: 20261211T111223-264bfd15
+https://support.claude.com/en/articles/18709048
+https://support.claude.com/ja/articles/18709048
