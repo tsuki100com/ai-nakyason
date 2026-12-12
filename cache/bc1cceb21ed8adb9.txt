@@ -1,0 +1,385 @@
+URL: https://support.google.com/websearch/answer/16329036?hl=en
+FINAL: https://support.google.com/websearch/answer/16329036?hl=en
+STATUS: 200
+FETCHED: 2026-12-12T12:49:57+09:00
+KIND: html
+
+==== BODY ====
+Have a real-time conversation with Live in Search - Android phone & tablet - Google Search Help
+(meta description: Important: We’re currently updating settings for Google Search services, which include Search, Maps, Shopping, Flights, Hotels, Translate and News. The settings described in this article are being)
+[Skip to main content](https://support.google.com/websearch/answer/16329036?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Search Help](https://support.google.com/websearch)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/websearch/answer/16329036%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/websearch/?hl=en)[
+- Community
+](https://support.google.com/websearch/community?hl=en&help_center_link=CMzS5AcSTkhhdmUgYSByZWFsLXRpbWUgY29udmVyc2F0aW9uIHdpdGggTGl2ZSBpbiBTZWFyY2ggLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)[
+- Google Search
+](https://www.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/websearch/?hl=en)
+
+- [Community](https://support.google.com/websearch/community?hl=en&help_center_link=CMzS5AcSTkhhdmUgYSByZWFsLXRpbWUgY29udmVyc2F0aW9uIHdpdGggTGl2ZSBpbiBTZWFyY2ggLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)
+
+- [Improve your Google Account](https://support.google.com/websearch/announcements/15914790)
+
+[Google Search](https://www.google.com/)
+
+# Have a real-time conversation with Live in Search
+
+Important: We’re currently updating settings for Google Search services, which include Search, Maps, Shopping, Flights, Hotels, Translate and News. The settings described in this article are being updated so may not match your current experience. [Learn more about the new Search services settings](https://support.google.com/websearch/answer/17025248).
+
+With Search Live, you can have back-and-forth voice conversations with Search and use your camera to show Search what you see. You'll hear helpful AI-generated audio responses and you can easily follow up with another question, with helpful web links on your screen to keep exploring. The Live experience works in the background, so you can seamlessly continue the conversation while in another app. And if you want to revisit a Search Live response, pick up where you left off by heading to your AI Mode history.
+
+Important: AI responses may include mistakes. [Learn about generative AI and its limitations](https://support.google.com/websearch/answer/13954172).
+
+## What you need
+
+- This feature is available to users in all regions and languages where AI Mode is [available](https://support.google.com/websearch?p=aimodeavailability).
+
+- For the best experience, enable [history](https://myactivity.google.com/search-services/settings) and [personalization](https://www.google.com/search-personalization/). Without this setting enabled, you can still access AI Mode but can't pick up where you left off with previous searches.
+
+## Get started with Search Live
+
+Important:
+
+- This experience is available only in the Google app on Android and iOS.
+
+- Make sure your Microphone permissions for the Google app are turned on to use Search Live on AI Mode.
+
+- [Respect others’ privacy](https://policies.google.com/terms/generative-ai/use-policy) and ask permission before recording or including them in a Search Live conversation.
+
+- [Learn how data helps Google develop generative AI in Search](https://support.google.com/websearch/answer/16011537#generative%20AI_in_search).
+
+- On your Android phone, open the Google app .
+
+- Below the Search bar, tap Live .
+
+- If you’re a first-time user, follow the on-screen instructions.
+
+- Start your conversation with Search Live:
+
+- To mute your mic, tap Mute . This turns off the mic.
+
+- To resume your Search Live interaction, tap Unmute .
+
+- To interrupt Search Live when it's speaking, tap Wave . You can interrupt it anytime to add more details, ask a follow-up question, or change the topic of the conversation.
+
+- To turn your camera on, tap Video . [Learn more about Search Live with Camera](https://support.google.com/websearch/answer/16329036#camera_during_live).
+
+- To end your conversation, tap Exit .
+
+- You can switch from typing in AI Mode to continuing with a Live conversation anytime, tap Live .
+
+- You can also start a Search Live interaction with the camera on directly from Google Lens by tapping Live .
+
+## []Activate your camera during a Live conversation
+
+When you’re talking with Search Live, you can turn on your camera to show Search what you see and ask about it.
+
+- To activate your camera, tap Video .
+
+- To stop sharing your camera, tap Video .
+
+You can also enter Search Live through Google Lens, with your camera turned on automatically.
+
+- Open Google Lens .
+
+- Below the shutter button, tap on the Live mode .
+
+[When your camera automatically turns off]
+
+The camera automatically turns off if:
+
+- You leave the Google app and start using Search Live in the background. The camera doesn’t automatically turn back on when you return to the app. [Learn more about using Search Live in the background](https://support.google.com/websearch/answer/16329036#searchlive_background).
+
+- Your screen locks. The camera doesn’t automatically turn back on when you unlock your screen. Tap Video to turn on the camera.
+
+## Turn Search Live settings on or off
+
+- Below the Search bar, tap Live .
+
+- At the top of your screen, tap .
+
+- Tap Settings .
+
+- Turn Continue in background on to allow Search Live conversations in the background.
+
+- Tip: If this setting is turned off, your Live conversation will end immediately when you swipe up or lock your screen.
+
+## []Use Search Live in the background
+
+Important: You cannot share your camera when using Search Live in the background.
+
+You can use your phone and other apps or lock your screen while you’re talking with Search Live.
+
+[To have a Live conversation in the background, when using another app]
+
+- From the bottom of your screen, swipe up.
+
+- To access Search Live mic and session controls, check notification from the Google app at the top of your screen or in your notification history.
+
+[To mute your mic]
+
+- Tap Mute mic in the Search Live notification.
+
+- If your device is locked, expand Search Live notification to access mic controls.
+
+[To interrupt a Search Live conversation]
+
+- Tap Wave to interrupt.
+
+[To end a Search Live conversation]
+
+To end a conversation that continues while the app is running in the background,
+
+- Tap End session in the Search Live notification.
+
+- If your device is locked, expand Search Live notification and tap End session.
+
+[To go back to Search Live in fullscreen]
+
+- Tap the Search Live notification at the top of your screen.
+
+- You can also swipe down from the top of your screen and tap Search Live notification.
+
+- If your device is locked, tap Search Live notification and then unlock your phone.
+
+Important: To talk to Search Live in the background or while your device is locked, you must turn on notifications for Search Live on your device.
+
+- On your Android phone, open your device’s Settings app.
+
+- Tap Notifications App notifications Google.
+
+- If it's off, turn on All Google Notifications.
+
+- If it’s off, scroll to the Other section and turn on Search Live.
+
+## Turn on/off Live Captions
+
+To read responses as text while talking to Search Live, turn on Live Captions.
+
+- At the top of your screen, tap menu.
+
+- Tap Settings .
+
+- Turn on/off the Live Captions.
+
+## Manage your Search Live transcripts on AI Mode
+
+[ View & delete transcripts from your Live conversation]
+
+- You can view your Search Live transcripts in AI Mode history in the Google App:
+
+- Tap the Transcript in Live to end your conversation and view your most recent Search Live transcript as an AI Mode thread.
+
+- To view past Search Live transcripts, tap AI Mode history at the upper right corner of AI Mode.
+
+- You can delete Search Live transcripts saved in your account anytime. From AI Mode history , select what you want to delete:
+
+- A specific thread: Tap next to the AI Mode thread.
+
+- All your AI Mode history: Tap Delete all .
+
+- You can also go to [your Search History page](https://myactivity.google.com/product/search) of My Activity and tap to delete the AI Mode activity saved in your account.
+
+- Tip: Access your Search History directly from a Live conversation by tapping the three-dot menu at the top right of your screen, then tapping Search History .
+
+[What happens when you delete your AI Mode history]
+
+- If you delete searches from AI Mode history, they may still appear in My Activity for some time. These items will be auto-deleted in less than 24 hours. You can manually delete these searches from My Activity.
+
+- When your search begins with an AI Overview and you choose to "Dive deeper in AI Mode," you might see two entries in your Search history for that interaction. The first entry represents your original search query, and the second reflects the transition to AI Mode for follow-up questions. When you delete this search from AI Mode history, it’ll still appear in your Search history. To completely delete this specific search, you’ll also have to delete it from your [Search history](https://support.google.com/websearch/answer/6096136).
+
+## Share feedback
+
+Your feedback helps us improve Search Live and AI Mode. Here's how to share feedback:
+
+- During a Live conversation, tap the three-dot menu at the top right of your screen and then “Share feedback.”
+
+- To help us understand your feedback, you can add more details in the text field, which is recommended.
+
+- If you’re viewing your Live conversation transcript, you can also rate any AI Mode response using the thumbs up and thumbs down icons.
+
+- Click if you found the AI Mode response helpful. To tell us more, click Share more feedback and choose the category that best describes the reason for your feedback. You can add more details in the text field, which is recommended.
+
+- Click if you found the AI Mode response unhelpful, inaccurate, or otherwise problematic. To tell us more, choose the category that best describes your issue. You can add more details in the text field, which is recommended.
+
+- To send your feedback, click Submit. The feedback you submit includes your conversation transcript and its search results.
+
+## Related resources
+
+- ["AI Mode" in Search Labs](https://support.google.com/websearch/answer/16296315)
+
+- [Learn about Generative AI](https://support.google.com/websearch/answer/13954172)
+
+- [Find information in faster & easier ways with AI Overviews in Google Search](https://support.google.com/websearch/answer/14901683)
+
+## Was this helpful?
+
+How can we improve it?
+
+YesNo
+
+Submit
+
+[Android phone & tablet](https://support.google.com/websearch/answer/16329036?hl=en&co=GENIE.Platform%3DAndroid) [iPhone & iPad](https://support.google.com/websearch/answer/16329036?hl=en&co=GENIE.Platform%3DiOS)
+More
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/websearch/community?hl=en&help_center_link=CMzS5AcSTkhhdmUgYSByZWFsLXRpbWUgY29udmVyc2F0aW9uIHdpdGggTGl2ZSBpbiBTZWFyY2ggLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)
+
+true
+
+## [Help](https://support.google.com/websearch?hl=en#topic=16011146)
+
+-
+1 of 16
+[Find information in faster & easier ways with AI Overviews in Google Search](https://support.google.com/websearch/answer/14901683?hl=en&ref_topic=16011146)
+
+-
+2 of 16
+[Get AI-powered responses with AI Mode in Google Search](https://support.google.com/websearch/answer/16011537?hl=en&ref_topic=16011146)
+
+-
+3 of 16
+[Have a real-time conversation with Live in Search](https://support.google.com/websearch/answer/16329036?hl=en#)
+
+-
+4 of 16
+[Enhance learning with Learn About](https://support.google.com/websearch/answer/15662709?hl=en&ref_topic=16011146)
+
+-
+5 of 16
+[How to check pricing for local businesses with AI in Google Search](https://support.google.com/websearch/answer/16421135?hl=en&ref_topic=16011146)
+
+-
+6 of 16
+[Share your AI-powered responses from Google Search](https://support.google.com/websearch/answer/16517651?hl=en&ref_topic=16011146)
+
+-
+7 of 16
+[Create and edit images in Google Search](https://support.google.com/websearch/answer/16649374?hl=en&ref_topic=16011146)
+
+-
+8 of 16
+[Make purchases and manage orders directly from AI Mode in Google Search](https://support.google.com/websearch/answer/16833721?hl=en&ref_topic=16011146)
+
+-
+9 of 16
+[Connect your Google content apps to get a Search services experience that's tailored to you](https://support.google.com/websearch/answer/16859283?hl=en&ref_topic=16011146)
+
+-
+10 of 16
+[Get started with the Google app for desktop](https://support.google.com/websearch/answer/16577498?hl=en&ref_topic=16011146)
+
+-
+11 of 16
+[Use AI Mode to check local availability and pricing](https://support.google.com/websearch/answer/17104441?hl=en&ref_topic=16011146)
+
+-
+12 of 16
+[How AI Mode in Search personalizes responses for you](https://support.google.com/websearch/answer/17212611?hl=en&ref_topic=16011146)
+
+-
+13 of 16
+[Get started with notebooks in AI Mode](https://support.google.com/websearch/answer/17499802?hl=en&ref_topic=16011146)
+
+-
+14 of 16
+[Generate files in Google Search](https://support.google.com/websearch/answer/17586477?hl=en&ref_topic=16011146)
+
+-
+15 of 16
+[Use temporary threads in AI Mode](https://support.google.com/websearch/answer/18752729?hl=en&ref_topic=16011146)
+
+-
+16 of 16
+[Stay updated on what matters to you with AI Mode](https://support.google.com/websearch/answer/18808852?hl=en&ref_topic=16011146)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language català‎dansk‎Deutsch‎eesti‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎Gaeilge‎galego‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Malti‎Melayu‎Nederlands‎norsk‎polski‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏اردو‏العربية‏فارسیमराठी‎हिन्दी‎বাংলা‎ગુજરાતી‎தமிழ்‎తెలుగు‎ಕನ್ನಡ‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+1353801798012472404
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+100334
+
+false
+
+false
+
+false
+
+false
+
+false

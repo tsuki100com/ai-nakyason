@@ -1343,5 +1343,29 @@
   "chars": 2536,
   "truncated": false,
   "file": "cache/a528de29a267f9cd.txt"
+ },
+ "https://support.google.com/websearch/answer/16329036?hl=ja": {
+  "url": "https://support.google.com/websearch/answer/16329036?hl=ja",
+  "fetched": "2026-12-12T12:49:55+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/websearch/answer/16329036?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "検索 Live とリアルタイムで会話する - Android スマートフォン、Android タブレット - Google 検索 ヘルプ",
+  "kind": "html",
+  "chars": 10684,
+  "truncated": false,
+  "file": "cache/0c9e52bc5b90c660.txt"
+ },
+ "https://support.google.com/websearch/answer/16329036?hl=en": {
+  "url": "https://support.google.com/websearch/answer/16329036?hl=en",
+  "fetched": "2026-12-12T12:49:57+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/websearch/answer/16329036?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Have a real-time conversation with Live in Search - Android phone & tablet - Google Search Help",
+  "kind": "html",
+  "chars": 14806,
+  "truncated": false,
+  "file": "cache/bc1cceb21ed8adb9.txt"
  }
 }

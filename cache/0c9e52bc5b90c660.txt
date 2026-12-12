@@ -1,0 +1,387 @@
+URL: https://support.google.com/websearch/answer/16329036?hl=ja
+FINAL: https://support.google.com/websearch/answer/16329036?hl=ja
+STATUS: 200
+FETCHED: 2026-12-12T12:49:55+09:00
+KIND: html
+
+==== BODY ====
+検索 Live とリアルタイムで会話する - Android スマートフォン、Android タブレット - Google 検索 ヘルプ
+(meta description: 重要: 現在、Google 検索サービス（検索、マップ、ショッピング、フライト、ホテル、翻訳、ニュースなど）の設定を更新しています。この記事で説明する設定は更新中のため、現在の画面と一致しない場合があります。詳しくは、新しい検索サービスの設定をご覧ください。 検索 Live)
+[メイン コンテンツにスキップ](https://support.google.com/websearch/answer/16329036?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Google 検索 ヘルプ](https://support.google.com/websearch)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/websearch/answer/16329036%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/websearch/?hl=ja)[
+- コミュニティ
+](https://support.google.com/websearch/community?hl=ja&help_center_link=CMzS5AcSauaknOe0oiBMaXZlIOOBqOODquOCouODq-OCv-OCpOODoOOBp-S8muipseOBmeOCiyAtIEFuZHJvaWQg44K544Oe44O844OI44OV44Kp44Oz44CBQW5kcm9pZCDjgr_jg5bjg6zjg4Pjg4g)[
+- Google 検索
+](https://www.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/websearch/?hl=ja)
+
+- [コミュニティ](https://support.google.com/websearch/community?hl=ja&help_center_link=CMzS5AcSauaknOe0oiBMaXZlIOOBqOODquOCouODq-OCv-OCpOODoOOBp-S8muipseOBmeOCiyAtIEFuZHJvaWQg44K544Oe44O844OI44OV44Kp44Oz44CBQW5kcm9pZCDjgr_jg5bjg6zjg4Pjg4g)
+
+- [Google アカウントの改善](https://support.google.com/websearch/announcements/15914790)
+
+[Google 検索](https://www.google.com/)
+
+# 検索 Live とリアルタイムで会話する
+
+重要: 現在、Google 検索サービス（検索、マップ、ショッピング、フライト、ホテル、翻訳、ニュースなど）の設定を更新しています。この記事で説明する設定は更新中のため、現在の画面と一致しない場合があります。詳しくは、新しい[検索サービスの設定](https://support.google.com/websearch/answer/17025248)をご覧ください。
+
+検索 Live では、Google 検索と音声で会話したり、自分が見ているものをカメラで映して Google 検索に示したりできます。AI が生成した有益な回答を音声で聞いて、次の質問を簡単に続けられます。画面には役立つウェブリンクが表示されるので、そこからさらに詳しく調べることができます。検索 Live はバックグラウンドで動作するため、別のアプリを使用しながら会話をシームレスに続けられます。また、検索 Live の回答をもう一度確認したい場合は、AI モードの検索履歴に移動して、中断したところから再開できます。
+
+重要: AI の回答には間違いが含まれている場合があります。[生成 AI とその限界](https://support.google.com/websearch/answer/13954172)についてご確認ください。
+
+## 要件
+
+- この機能は、AI モードが[利用可能](https://support.google.com/websearch?p=aimodeavailability)なすべての地域と言語のユーザーにご利用いただけます。
+
+- 快適にご利用いただくには、[履歴](https://myactivity.google.com/search-services/settings)と[パーソナライズされたおすすめ表示](https://www.google.com/search-personalization/)を有効にしてください。この設定を有効にしていなくても AI モードにアクセスできますが、前回中断したところから検索を再開することはできません。
+
+## 検索 Live を使ってみる
+
+重要:
+
+- この機能は、Android と iOS の Google アプリ でのみご利用いただけます。
+
+- AI モードで検索 Live を使用するには、Google アプリのマイク へのアクセス許可をオンにしてください。
+
+- [他者のプライバシーを尊重](https://policies.google.com/terms/generative-ai/use-policy)し、検索 Live の会話に参加してもらったり録音したりする前には許可を得てください。
+
+- [Google 検索における生成 AI の開発にデータが役立つ仕組み](https://support.google.com/websearch/answer/16011537#generative%20AI_in_search)
+
+- Android スマートフォンで Google アプリ を開きます。
+
+- 検索バーの下にある Live アイコン をタップします。
+
+- 初めて使用する場合は、画面上の手順に沿って操作します。
+
+- 検索 Live で会話を開始します。
+
+- マイクをミュートするには、ミュート アイコン をタップします。これによりマイクがオフになります。
+
+- 検索 Live の会話を再開するには、ミュート解除アイコン をタップします。
+
+- 検索 Live の回答の読み上げを中断するには、手を振るアイコン をタップします。回答をいつでも中断して、詳細情報を追加したり、フォローアップの質問をしたり、トピックを変えたりできます。
+
+- カメラをオンにするには、動画アイコン をタップします。詳しくは、[検索 Live 中にカメラを起動する](https://support.google.com/websearch/answer/16329036#camera_during_live)をご覧ください。
+
+- 会話を終了するには、終了アイコン をタップします。
+
+- AI モード のタイプ入力から切り替えて Live 会話を続けるには、Live アイコン をタップします。
+
+- Google レンズから直接 Live アイコン をタップして、カメラがオンのまま検索 Live の会話を開始することもできます。
+
+## []Live 会話中にカメラを起動する
+
+検索 Live の会話中にカメラをオンにし、自分が見ているものを映して Google 検索に質問できます。
+
+- カメラを起動するには、動画アイコン をタップします。
+
+- カメラを停止するには、動画アイコン をタップします。
+
+Google レンズから検索 Live に入ることもできます。この場合、カメラは自動的にオンになります。
+
+- Google レンズ を開きます。
+
+- シャッター ボタンの下にある Live モード をタップします。
+
+[カメラが自動的にオフになるタイミング]
+
+カメラは、以下の状況で自動的にオフになります。
+
+- Google アプリを離れて、バックグラウンドで検索 Live の使用を開始した場合。アプリに戻っても、カメラが自動でオンに戻ることはありません。詳しくは、[バックグラウンドで検索 Live を使用する](https://support.google.com/websearch/answer/16329036#searchlive_background)をご覧ください。
+
+- 画面がロックされた場合。画面のロックを解除しても、カメラが自動でオンに戻ることはありません。動画アイコン をタップしてカメラをオンにします。
+
+## 検索 Live の設定をオンまたはオフにする
+
+- 検索バーの下にある Live アイコン をタップします。
+
+- 画面の上部にある をタップします。
+
+- 設定アイコン をタップします。
+
+- [バックグラウンドで続行] をオンにして、バックグラウンドでの検索 Live の会話を許可します。
+
+- ヒント: この設定がオフになっている場合、画面を上にスワイプするか画面をロックすると、Live の会話はすぐに終了します。
+
+## []バックグラウンドで検索 Live を使用する
+
+重要: バックグラウンドで検索 Live を使用している場合、カメラを共有することはできません。
+
+検索 Live で会話している間も、スマートフォンや他のアプリを使用したり、画面をロックしたりできます。
+
+[別のアプリの使用時にバックグラウンドで Live 会話を行うには]
+
+- 画面を下から上にスワイプします。
+
+- 検索 Live のマイクとセッションのコントロールにアクセスするには、画面上部または通知履歴に表示される Google アプリの通知を確認します。
+
+[マイクをミュートするには]
+
+- 検索 Live の通知で [マイクをミュート] をタップします。
+
+- デバイスがロックされている場合は、検索 Live の通知を開いてマイク コントロールにアクセスします。
+
+[検索 Live の会話を中断するには]
+
+- 中断するには手を振るアイコン をタップします。
+
+[検索 Live の会話を終了するには]
+
+バックグラウンドでのアプリ実行中に継続している会話を終了するには、
+
+- 検索 Live の通知で [セッションを終了] をタップします。
+
+- デバイスがロックされている場合は、検索 Live の通知を開き、[セッションを終了] をタップします。
+
+[検索 Live を全画面表示に戻すには]
+
+- 画面上部の検索 Live の通知をタップします。
+
+- 画面上部から下にスワイプして、検索 Live の通知をタップすることもできます。
+
+- デバイスがロックされている場合は、検索 Live の通知をタップしてからスマートフォンのロックを解除します。
+
+重要: バックグラウンドでの実行中またはデバイスのロック中に検索 Live に話しかけるには、デバイスで検索 Live の通知をオンにする必要があります。
+
+- Android スマートフォンで、デバイスの設定アプリを開きます。
+
+- [通知] [アプリの通知] [Google] をタップします。
+
+- オフになっている場合は、[Google のすべての通知] をオンにします。
+
+- オフになっている場合は、[その他] までスクロールして、[検索 Live] をオンにします。
+
+## 自動字幕起こしをオンまたはオフにする
+
+検索 Live との会話中に回答をテキストで読むには、[自動字幕起こし] をオンにします。
+
+- 画面の上部にある をタップします。
+
+- 設定アイコン をタップします。
+
+- [自動字幕起こし] をオンまたはオフにします。
+
+## AI モードで検索 Live の文字起こしを管理する
+
+[Live 会話の文字起こしを表示、削除する]
+
+- 検索 Live の文字起こしは、Google アプリの AI モードの検索履歴で確認できます。
+
+- Live の文字起こしアイコン をタップすると会話が終了し、直近の検索 Live の文字起こしが AI モードのスレッドとして表示されます。
+
+- 過去の検索 Live の文字起こしを表示するには、AI モードの右上にある AI モードの検索履歴アイコン をタップします。
+
+- アカウントに保存されている検索 Live の文字起こしはいつでも削除できます。AI モードの検索履歴 で、削除する内容を選択します。
+
+- 特定のスレッド: AI モードのスレッドの横にある をタップします。
+
+- AI モードのすべての検索履歴: 「すべて削除」アイコン をタップします。
+
+- マイ アクティビティの [[検索履歴] ページ](https://myactivity.google.com/product/search)に移動し、 をタップして、アカウントに保存されている AI モードのアクティビティを削除することもできます。
+
+- ヒント: Live 会話から検索履歴に直接アクセスするには、画面の右上にあるその他メニュー アイコン をタップし、検索履歴アイコン をタップします。
+
+[AI モードの検索履歴を削除した場合]
+
+- AI モードの検索履歴を削除しても、しばらくの間 [マイ アクティビティ] に表示されることがあります。これらの検索履歴は 24 時間以内に自動的に削除されますが、[マイ アクティビティ] から手動で削除することもできます。
+
+- AI による概要から検索を開始し、[AI モードでさらに詳しく] を選択すると、そのインタラクションの検索履歴に 2 つのエントリが表示されることがあります。最初のエントリは元の検索クエリを表し、2 番目のエントリはフォローアップの質問を行うために AI モードに移行したことを表します。AI モードの検索履歴からこの検索内容を削除しても、検索履歴には引き続き表示されます。その検索内容を完全に削除するには、[検索履歴](https://support.google.com/websearch/answer/6096136)からも削除する必要があります。
+
+## フィードバックを共有
+
+お寄せいただいたフィードバックは、検索 Live と AI モードの改良に活用させていただきます。フィードバックをお送りいただく方法は次のとおりです。
+
+- Live 会話中に、画面の右上にあるその他メニュー、[フィードバックを共有] の順にタップします。
+
+- フィードバックの内容を Google が正確に把握できるよう、テキスト フィールドにできるだけ詳細な情報を追加してください（推奨）。
+
+- Live 会話の文字起こしを表示している場合は、高評価アイコン と低評価アイコン を使用して AI モードの回答を評価することもできます。
+
+- AI モードの回答が役に立ったと思われる場合は、 をクリックします。詳細な内容を記載していただく場合は、[その他のフィードバックを共有] をクリックして、フィードバックの理由に最も当てはまるカテゴリを選択します。テキスト フィールドに詳細情報を追加できます（推奨）。
+
+- AI モードの回答が役に立たない、不正確である、またはその他の問題があると思われる場合は、 をクリックします。詳細な内容を記載していただく場合は、問題の内容に最も当てはまるカテゴリを選択します。テキスト フィールドに詳細情報を追加できます（推奨）。
+
+- フィードバックを送信するには、[送信] をクリックします。送信されるフィードバックには、会話の文字起こしとその検索結果が含まれます。
+
+## 関連リソース
+
+- [Search Labs の「AI モード」](https://support.google.com/websearch/answer/16296315)
+
+- [生成 AI の詳細](https://support.google.com/websearch/answer/13954172)
+
+- [Google 検索の AI による概要で、情報をすばやく簡単に見つける](https://support.google.com/websearch/answer/14901683)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+## この情報は役に立ちましたか？
+
+改善できる点がありましたらお聞かせください。
+
+はいいいえ
+
+送信
+
+[Android スマートフォン、Android タブレット](https://support.google.com/websearch/answer/16329036?hl=ja&co=GENIE.Platform%3DAndroid) [iPhone と iPad](https://support.google.com/websearch/answer/16329036?hl=ja&co=GENIE.Platform%3DiOS)
+その他
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/websearch/community?hl=ja&help_center_link=CMzS5AcSauaknOe0oiBMaXZlIOOBqOODquOCouODq-OCv-OCpOODoOOBp-S8muipseOBmeOCiyAtIEFuZHJvaWQg44K544Oe44O844OI44OV44Kp44Oz44CBQW5kcm9pZCDjgr_jg5bjg6zjg4Pjg4g)
+
+true
+
+## [ヘルプ](https://support.google.com/websearch?hl=ja#topic=16011146)
+
+-
+1/16
+[Google 検索の AI による概要で、情報をすばやく簡単に見つける](https://support.google.com/websearch/answer/14901683?hl=ja&ref_topic=16011146)
+
+-
+2/16
+[Google 検索の AI モードで AI による回答を取得する](https://support.google.com/websearch/answer/16011537?hl=ja&ref_topic=16011146)
+
+-
+3/16
+[検索 Live とリアルタイムで会話する](https://support.google.com/websearch/answer/16329036?hl=ja#)
+
+-
+4/16
+[Learn About で学習体験を向上させる](https://support.google.com/websearch/answer/15662709?hl=ja&ref_topic=16011146)
+
+-
+5/16
+[Google 検索で AI を使用してローカル ビジネスの料金を確認する方法](https://support.google.com/websearch/answer/16421135?hl=ja&ref_topic=16011146)
+
+-
+6/16
+[Google 検索の AI による回答を共有する](https://support.google.com/websearch/answer/16517651?hl=ja&ref_topic=16011146)
+
+-
+7/16
+[Google 検索で画像を作成、編集する](https://support.google.com/websearch/answer/16649374?hl=ja&ref_topic=16011146)
+
+-
+8/16
+[Google 検索の AI モードから直接購入と注文の管理を行う](https://support.google.com/websearch/answer/16833721?hl=ja&ref_topic=16011146)
+
+-
+9/16
+[Google コンテンツ アプリを接続して、パーソナライズされた検索サービス エクスペリエンスを実現する](https://support.google.com/websearch/answer/16859283?hl=ja&ref_topic=16011146)
+
+-
+10/16
+[パソコン用 Google アプリを使ってみる](https://support.google.com/websearch/answer/16577498?hl=ja&ref_topic=16011146)
+
+-
+11/16
+[AI モードを使用してローカルの在庫状況と価格を確認する](https://support.google.com/websearch/answer/17104441?hl=ja&ref_topic=16011146)
+
+-
+12/16
+[検索の AI モードで回答がパーソナライズされる仕組み](https://support.google.com/websearch/answer/17212611?hl=ja&ref_topic=16011146)
+
+-
+13/16
+[AI モードでノートブックを使ってみる](https://support.google.com/websearch/answer/17499802?hl=ja&ref_topic=16011146)
+
+-
+14/16
+[Google 検索でファイルを生成する](https://support.google.com/websearch/answer/17586477?hl=ja&ref_topic=16011146)
+
+-
+15/16
+[AI モードで一時的なスレッドを使用する](https://support.google.com/websearch/answer/18752729?hl=ja&ref_topic=16011146)
+
+-
+16/16
+[AI モードで重要な最新情報を受け取る](https://support.google.com/websearch/answer/18808852?hl=ja&ref_topic=16011146)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 català‎dansk‎Deutsch‎eesti‎English‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎Gaeilge‎galego‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Malti‎Melayu‎Nederlands‎norsk‎polski‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏اردو‏العربية‏فارسیमराठी‎हिन्दी‎বাংলা‎ગુજરાતી‎தமிழ்‎తెలుగు‎ಕನ್ನಡ‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+17368238877750317593
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+100334
+
+false
+
+false
+
+false
+
+false
+
+false
