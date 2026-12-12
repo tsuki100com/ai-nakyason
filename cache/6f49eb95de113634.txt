@@ -1,0 +1,1159 @@
+URL: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+FINAL: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+STATUS: 200
+FETCHED: 2026-12-12T12:47:16+09:00
+KIND: html
+
+==== BODY ====
+Playground expands to 30+ new countries
+
+(meta description: Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.)
+
+(meta og:title: Playground is expanding to more countries and languages around the world.)
+
+(meta og:description: Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.)
+
+(meta article:published_time: 2026-12-10)
+
+Skip to main content
+
+[
+
+](https://blog.google/)
+
+-
+
+Innovation & AI
+
+-
+
+Products & platforms
+
+-
+
+Company news
+
+-
+[Feed](https://blog.google/feed)
+
+Newsletter
+
+Back
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+-
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+-
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+-
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+-
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+Back
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+-
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+-
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+-
+[
+YouTube blog
+
+](https://blog.youtube)
+
+Back
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+
+](https://blog.google/authors/)
+
+-
+[
+See all
+
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+-
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+Innovation & AI
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+-
+
+Products & platforms
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+[
+YouTube blog
+
+](https://blog.youtube)
+
+-
+
+Company news
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+](https://blog.google/authors/)
+
+-
+[See all
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[See all
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+[
+Feed
+](https://blog.google/feed)
+
+[]
+
+Preferences
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+Dark mode
+
+Links
+
+-
+
+[
+Images](https://blog.google/image-library/)
+
+-
+[
+
+RSS feed](https://blog.google/rss/)
+
+Newsletter
+
+Breadcrumb
+
+-
+
+[
+Home
+](https://blog.google/)
+
+-
+
+[
+Innovation & AI
+](https://blog.google/innovation-and-ai/)
+
+-
+
+[
+Technology
+](https://blog.google/innovation-and-ai/technology/)
+
+-
+
+[
+AI
+](https://blog.google/innovation-and-ai/technology/ai/)
+
+# Playground is expanding to more countries and languages around the world.
+
+Dec 10, 2026
+
+Since launching [Playground](https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/) in the U.S. this October, we’ve watched our community build games out of pure imagination — from quirky cat RPGs to chaotic pie-stacking competitions — all without touching a line of code.
+
+Starting today, Playground is expanding to more than 30 new countries, including India, Canada, Argentina, Chile, Switzerland, South Africa, and more, with support for more than 40 languages. Whether you want to jump straight into community hits on Explore or bring your own wild concept to life, building a game is now as simple as describing it.
+
+Once your game is ready, you can share it instantly with friends via a link, battle for the top spot on leaderboards, or publish it to the global community. And because Playground is entirely browser-based, you can play and create seamlessly on mobile and desktop.
+
+- Start creating: [playground.google](https://playground.google/)
+
+- See supported countries: [Help Center](https://playground.google/helpcenter)
+
+- Connect with fellow makers: Join us on [Discord](https://discord.com/invite/googlelabs) and [X (@tryplayground)](https://x.com/tryplayground)
+
+Posted in:
+
+-
+
+[
+AI
+](https://blog.google/innovation-and-ai/technology/ai/)
+
+##
+Related stories
+
+[
+
+AI
+
+###
+New updates to SynthID Detector
+
+](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
+
+[
+
+Search
+
+###
+Search Live adds new visual responses for your voice conversations.
+
+By
+
+Tejas Mehta
+
+](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)
+
+[
+
+Global Network
+
+###
+Our work with the Farm Bureau to support U.S. farmers
+
+By
+
+Daniel Nibarger
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/)
+
+[
+
+Developer tools
+
+###
+Try your Google AI Ultra plan in eligible coding agents
+
+By
+
+Seth Odoom
+
+&
+Evan Otero
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+
+[
+
+](https://www.google.com)
+
+-
+
+Privacy
+
+-
+
+Terms
+
+-
+
+Help
+
+-
+
+More of Google
+
+Google Products
+
+About the Blog
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+==== JSON-LD ====
+{
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "mainEntityOfPage": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+        "headline": "Playground is expanding to more countries and languages around the world.",
+        "datePublished": "2026-12-10T17:00:00+00:00",
+        "dateModified": "2026-12-10T17:00:00.638292+00:00",
+        "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what&#x27;s new.",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261202-2024",
+                "width": "200",
+                "height": "200"
+            }
+        },
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-1440x810.png",
+            "width": "1440",
+            "height": "810"
+        }
+  }

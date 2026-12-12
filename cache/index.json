@@ -1163,5 +1163,65 @@
   "chars": 4702,
   "truncated": false,
   "file": "cache/d32dfafb893133cf.txt"
+ },
+ "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": {
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "fetched": "2026-12-12T12:47:12+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search Live adds visual responses to voice conversations",
+  "kind": "html",
+  "chars": 15820,
+  "truncated": false,
+  "file": "cache/e3583bb0345f9a3d.txt"
+ },
+ "https://claude.com/changelog/dispatch-is-now-retired": {
+  "url": "https://claude.com/changelog/dispatch-is-now-retired",
+  "fetched": "2026-12-12T12:47:13+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/dispatch-is-now-retired",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Dispatch in Claude Cowork is now retired | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23087,
+  "truncated": false,
+  "file": "cache/579c3cf5448671a8.txt"
+ },
+ "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/": {
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "fetched": "2026-12-12T12:47:15+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "How to create Skills in Gemini in Chrome",
+  "kind": "html",
+  "chars": 22967,
+  "truncated": false,
+  "file": "cache/e44053f237fe47c1.txt"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "fetched": "2026-12-12T12:47:16+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Playground expands to 30+ new countries",
+  "kind": "html",
+  "chars": 15265,
+  "truncated": false,
+  "file": "cache/6f49eb95de113634.txt"
+ },
+ "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "fetched": "2026-12-12T12:47:17+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "SynthID Detector adds C2PA content credentials",
+  "kind": "html",
+  "chars": 14508,
+  "truncated": false,
+  "file": "cache/d6611e3edd57f223.txt"
  }
 }
