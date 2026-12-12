@@ -1,6 +1,12 @@
-id: 20261212T034702-75892212
-https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-https://claude.com/changelog/dispatch-is-now-retired
-https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
-https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
-https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+id: 20261212T034736-edba166e
+https://support.google.com/websearch/answer/16011537?hl=en
+https://support.google.com/websearch/answer/16011537?hl=ja
+https://blog.google/products-and-platforms/products/search/search-live-global-expansion/
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork
+https://support.claude.com/ja/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork
+https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile
+https://support.claude.com/ja/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile
+https://support.claude.com/en/?q=Dispatch
+https://support.claude.com/ja/?q=Dispatch
+https://support.claude.com/sitemap.xml
