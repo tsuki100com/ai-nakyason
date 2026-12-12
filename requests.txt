@@ -1,3 +1,2 @@
-id: 20261211T215616-2827763f
-https://ai.nakyason.com/articles/openai-gpt-6-3-astra/
-https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/
+id: 20261212T034426-51996625
+sources
