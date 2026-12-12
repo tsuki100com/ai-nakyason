@@ -456,6 +456,24 @@
       "date": "2026-12-11",
       "title": "7 big questions for 2027",
       "result": "載せない（展望の記事）"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "date": "2026-12-10",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "result": "記事にした（google-search-live-visual-responses）"
+    },
+    {
+      "url": "https://claude.com/changelog/dispatch-is-now-retired",
+      "date": "2026-12-11",
+      "title": "Dispatch in Claude Cowork is now retired",
+      "result": "記事にした（anthropic-claude-cowork-dispatch-retired）"
+    },
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/google-named-a-leader-in-the-20262027-idc-marketscape-for-worldwide-team-collaboration-applications",
+      "date": "不明",
+      "title": "Google named a Leader in the 2026–2027 IDC MarketScape for Worldwide Team Collaboration Applications",
+      "result": "載せない（受賞の告知）"
     }
   ]
 }
