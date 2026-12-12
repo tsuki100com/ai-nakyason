@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-12T07:10:10+09:00
+FETCHED: 2026-12-12T12:44:46+09:00
 KIND: html
 
 ==== BODY ====
@@ -32,13 +32,23 @@ Products
 
 - [Claude Tag](https://claude.com/product/tag)
 
-Specialized
+More from Claude
+
+- Specialized
+
+- Capabilities
+
+- Extensions
+
+- Models
+
+Product announcement
+
+[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
 
 - [Claude Security](https://claude.com/product/claude-security)
 
 - [Claude Science](https://claude.com/product/claude-science)
-
-Capabilities
 
 - [Artifacts](https://claude.com/features/artifacts)
 
@@ -50,15 +60,11 @@ Capabilities
 
 - [Skills](https://claude.com/skills)
 
-Extensions
-
 - [Claude in Chrome](https://claude.com/claude-in-chrome)
 
 - [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 
 - [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
-
-Models
 
 - [Mythos (including Fable)
 
@@ -98,7 +104,23 @@ Build with
 
 For developers
 
+- Docs and reference
+
+- Learn and community
+
+Featured story
+
+[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
+
 - [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
 
 - [Claude Academy
 
@@ -106,17 +128,9 @@ For developers
 
 - [Community](https://claude.com/community)
 
-- [Cookbooks
-
-](https://platform.claude.com/cookbook/)
-
 - [Developer blog
 
 ](https://claude.dev/)
-
-- [Platform Docs
-
-](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -124,7 +138,7 @@ For developers
 
 Enterprise
 
-Enterprise
+Products
 
 - [Overview](https://claude.com/solutions/enterprise)
 
@@ -134,15 +148,23 @@ Enterprise
 
 - [Claude Ship](https://claude.com/product/claude-ship)
 
-Use Cases
+Solutions
+
+- Use Cases
+
+- Departments
+
+- Industries
+
+Featured story
+
+[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
 
 - [AI Agents](https://claude.com/solutions/agents)
 
 - [Coding](https://claude.com/solutions/coding)
 
 - [Commerce](https://claude.com/solutions/commerce)
-
-Departments
 
 - [Customer support](https://claude.com/solutions/customer-support)
 
@@ -151,8 +173,6 @@ Departments
 - [Legal](https://claude.com/solutions/legal)
 
 - [Sales](https://claude.com/solutions/sales)
-
-Industries
 
 - [Financial advisors](https://claude.com/solutions/financial-advisors)
 
@@ -174,7 +194,7 @@ Industries
 
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -192,13 +212,25 @@ Insights
 
 - [Customer stories](https://claude.com/customers)
 
-- [Marketplace](https://claude.com/marketplace)
-
 - [Anthropic news
 
 ](https://www.anthropic.com/news)
 
-Learn
+Go further
+
+- Learn
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+- [Marketplace](https://claude.com/marketplace)
+
+Featured article
+
+[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
 
 - [Claude Academy
 
@@ -216,19 +248,19 @@ Learn
 
 ](https://academy.claude.com/use-cases)
 
-Connect
-
-- [Events
-
-](https://www.anthropic.com/events)
-
-- [Community](https://claude.com/community)
-
 Pricing
 
-- [Overview](https://claude.com/pricing)
+Plans
+
+- [Individual](https://claude.com/pricing)
+
+- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
 
 - [API](https://claude.com/pricing#api)
+
+Help choosing
+
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
 
 [Login](https://claude.ai/login)
 
@@ -544,6 +576,8 @@ Admins running Claude Desktop on a third-party cloud can now see usage by Cowork
 
 - [Developer blog](https://claude.dev)
 
+- [Changelog](https://claude.com/changelog)
+
 - [Community](https://claude.com/community)
 
 - [Console](https://platform.claude.com/docs/en/home)
@@ -747,6 +781,8 @@ Admins running Claude Desktop on a third-party cloud can now see usage by Cowork
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
