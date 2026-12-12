@@ -1,3 +1,2 @@
-id: 20261212T035712-2c3464db
-https://ai.nakyason.com/articles/google-search-live-visual-responses/
-https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/
+id: 20261212T104432-47ebdc90
+sources
