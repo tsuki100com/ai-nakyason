@@ -1,0 +1,117 @@
+URL: https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/
+FINAL: https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/
+STATUS: 200
+FETCHED: 2026-12-12T12:57:23+09:00
+KIND: html
+
+==== BODY ====
+Anthropic、CoworkのDispatchを終了　保存は通知から30日以上｜なきゃそん！AIニュース
+
+(meta description: Anthropicは2026年12月11日（米国時間）、Claude Coworkの機能「Dispatch」を全員向けに終了しました。スマホから送る指示は届かなくなります。メモリやチャットを保存する手順と、プランごとの違いをまとめます。)
+
+(meta og:title: Anthropic、CoworkのDispatchを終了　保存は通知から30日以上｜なきゃそん！AIニュース)
+
+(meta og:description: Anthropicは2026年12月11日（米国時間）、Claude Coworkの機能「Dispatch」を全員向けに終了しました。スマホから送る指示は届かなくなります。メモリやチャットを保存する手順と、プランごとの違いをまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)
+
+[ホーム](https://ai.nakyason.com/) › [終了・変更](https://ai.nakyason.com/category/change/) › Anthropic、CoworkのDispatchを終了　保存は通知から30日以上
+
+[終了・変更](https://ai.nakyason.com/category/change/)
+
+# Anthropic、CoworkのDispatchを終了　保存は通知から30日以上
+
+なきゃそん！編集部　(time:2026-12-12T12:53:00+09:00) 2026年12月12日 12:53 公開
+
+発表：2026年12月11日（米国時間）
+
+Anthropicは2026年12月11日（米国時間）にClaude Coworkの「Dispatch」を終了しました。Dispatchはスマホから指示を送り、パソコンのClaudeに作業させる限定ベータの機能です。
+
+## 要点
+
+- Dispatchへの指示の送信と新しいスマホの登録ができなくなった
+
+- Dispatchで作った予定のタスクはパソコンで動かなくなった
+
+- メモリとチャットの保存は終了の通知から30日以上できる
+
+- スマホからの作業はクラウドのCoworkかプロジェクトで続ける
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：終了は全員が対象で国による例外の記載なし
+
+- 日本語対応：保存と移行の手順は[日本語のヘルプ](https://support.claude.com/ja/articles/13947068)で読める
+
+- 料金：発表に記載なし
+
+- 対象のプラン：保存のしかたがプランで違う
+
+- いつから：2026年12月11日（米国時間）から。保存の項目は終了の通知から30日以上残る
+
+## データの保存のしかた
+
+Dispatchで使っていたパソコンでデスクトップアプリを開きます。「設定」の「デスクトップアプリ」にある案内のカードから保存を選ぶ形です。保存されるのはメモリとチャットの履歴と予定のタスクの一覧です。チャットの履歴がある人はスマホのDispatchのタブがしばらく読むだけの画面で残ります。
+
+- プロジェクトにコピー：ProとMaxとUltraで使える。「Claude Dispatch」という非公開のプロジェクトができる
+
+- ファイルをダウンロード：全プランで使える。zipファイルで保存される
+
+- TeamとEnterpriseとFree：ダウンロードだけ。ゼロデータ保持などの制限があるアカウントも同じ
+
+- HIPAAの設定がある組織：どちらも使えない
+
+## 次に使う機能
+
+スマホからの作業の頼み先はクラウドのCoworkか、プロジェクト（ベータ）です。クラウドのCoworkはパソコンの電源が切れていても作業を続けます。ただしパソコンのファイルやアプリを使う作業ではデスクトップアプリを開いておく必要があります（[Coworkのヘルプ](https://support.claude.com/ja/articles/15520349)）。
+
+プロジェクトの新しい版は順番に提供中で、使えるのは対象のプランだけです。Claude CodeのRemote Controlは影響を受けません。
+
+## 情報源
+
+[Dispatch in Claude Cowork is now retired（Claude 更新履歴・2026年12月11日）](https://claude.com/changelog/dispatch-is-now-retired)
+
+確認日時：2026年12月12日 12:53（日本時間）
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)#Claude#Claude Cowork#Dispatch
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Anthropic%E3%80%81Cowork%E3%81%AEDispatch%E3%82%92%E7%B5%82%E4%BA%86%E3%80%80%E4%BF%9D%E5%AD%98%E3%81%AF%E9%80%9A%E7%9F%A5%E3%81%8B%E3%82%8930%E6%97%A5%E4%BB%A5%E4%B8%8A&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fanthropic-claude-cowork-dispatch-retired%2F)
+
+## 会社から探す
+
+[#Anthropic3](https://ai.nakyason.com/company/anthropic/)[#Google3](https://ai.nakyason.com/company/google/)[#OpenAI2](https://ai.nakyason.com/company/openai/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/)
+
+[終了・変更](https://ai.nakyason.com/category/change/)(time:2026-12-12T06:53:00+09:00) 2026年12月12日 06:53
+
+### [OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に](https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-duet-launch/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-11T19:48:00+09:00) 2026年12月11日 19:48
+
+### [Anthropic、Claude Duetを正式提供　1月8日まで週500ドル分の特典](https://ai.nakyason.com/articles/anthropic-claude-duet-launch/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-cryptanalysis-policy/)
+
+[安全・規約](https://ai.nakyason.com/category/safety/)(time:2026-12-10T12:56:00+09:00) 2026年12月10日 12:56
+
+### [Anthropic、暗号を破る手法の開発にClaude使用を禁止　規約改定](https://ai.nakyason.com/articles/anthropic-claude-cryptanalysis-policy/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Anthropic、CoworkのDispatchを終了　保存は通知から30日以上", "description": "Anthropicは2026年12月11日（米国時間）、Claude Coworkの機能「Dispatch」を全員向けに終了しました。スマホから送る指示は届かなくなります。メモリやチャットを保存する手順と、プランごとの違いをまとめます。", "datePublished": "2026-12-12T12:53:00+09:00", "dateModified": "2026-12-12T12:53:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-change.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/", "isBasedOn": "https://claude.com/changelog/dispatch-is-now-retired"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "終了・変更", "item": "https://ai.nakyason.com/category/change/"}, {"@type": "ListItem", "position": 3, "name": "Anthropic、CoworkのDispatchを終了　保存は通知から30日以上", "item": "https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/"}]}]

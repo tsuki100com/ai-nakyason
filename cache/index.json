@@ -1367,5 +1367,29 @@
   "chars": 14806,
   "truncated": false,
   "file": "cache/bc1cceb21ed8adb9.txt"
+ },
+ "https://ai.nakyason.com/articles/google-search-live-visual-responses/": {
+  "url": "https://ai.nakyason.com/articles/google-search-live-visual-responses/",
+  "fetched": "2026-12-12T12:57:22+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-search-live-visual-responses/",
+  "content_type": "text/html",
+  "title": "Google、検索Liveの音声会話に画面表示を追加　日本でも利用可｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5543,
+  "truncated": false,
+  "file": "cache/cf5a7c3e688fa006.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/",
+  "fetched": "2026-12-12T12:57:23+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/",
+  "content_type": "text/html",
+  "title": "Anthropic、CoworkのDispatchを終了　保存は通知から30日以上｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5455,
+  "truncated": false,
+  "file": "cache/8a5f1b7cc59ca6db.txt"
  }
 }
