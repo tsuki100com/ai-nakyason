@@ -1,3 +1,3 @@
-id: 20261212T034946-edd5b339
-https://support.google.com/websearch/answer/16329036?hl=ja
-https://support.google.com/websearch/answer/16329036?hl=en
+id: 20261212T035712-2c3464db
+https://ai.nakyason.com/articles/google-search-live-visual-responses/
+https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/
