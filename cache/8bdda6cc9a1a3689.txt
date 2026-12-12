@@ -1,0 +1,113 @@
+URL: https://support.claude.com/en/?q=Dispatch
+FINAL: https://support.claude.com/en/?q=Dispatch
+STATUS: 200
+FETCHED: 2026-12-12T12:47:56+09:00
+KIND: html
+
+==== BODY ====
+Search results: Dispatch | Claude Help Center
+(meta og:title: Search results: Dispatch | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=Dispatch#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 4 results for Dispatch
+
+- [What happened to Dispatch in Claude CoworkFor at least 30 days after your notice appeared in Dispatch, you can copy your Dispatch data to a project… To copy or download Dispatch data:
+Open Claude Desktop on the computer you used with Dispatch,… What stops when Dispatch turns off](https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork)
+
+- [Unified Claude Coverage for HIPAA customersbecomes unavailable
+No setting turns these on after you apply:
+Cowork in the cloud, and Dispatch… setting turns these on:
+Web fetch, including in cloud sessions
+Cowork in the cloud, and Dispatch](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
+
+- [Business Associate Agreements (BAA) for Commercial Customerswith the HIPAA configuration applied to Claude Code (local mode) and Cowork (local mode)
+Dispatch… use a linked computer's files, apps, and browser
+Not available
+Not available
+Dispatch](https://support.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers)
+
+- [Claude Code power user tipsCode review agents
+When a PR opens, Claude can dispatch a team of agents that each focus on a different](https://support.claude.com/en/articles/14554000-claude-code-power-user-tips)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)

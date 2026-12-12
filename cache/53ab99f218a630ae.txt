@@ -1,0 +1,1379 @@
+URL: https://blog.google/products-and-platforms/products/search/search-live-global-expansion/
+FINAL: https://blog.google/products-and-platforms/products/search/search-live-global-expansion/
+STATUS: 200
+FETCHED: 2026-12-12T12:47:48+09:00
+KIND: html
+
+==== BODY ====
+Google Search Live expands globally
+
+(meta description: We’re expanding Search Live globally, to all languages and locations where AI Mode is available.)
+
+(meta og:title: Search Live is expanding globally)
+
+(meta og:description: We’re expanding Search Live globally, to all languages and locations where AI Mode is available.)
+
+(meta article:published_time: 2026-03-26)
+
+Skip to main content
+
+[
+
+](https://blog.google/)
+
+Search Live is expanding globally
+
+-
+
+Innovation & AI
+
+-
+
+Products & platforms
+
+-
+
+Company news
+
+-
+[Feed](https://blog.google/feed)
+
+Newsletter
+
+Back
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+-
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+-
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+-
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+-
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+Back
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+-
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+-
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+-
+[
+YouTube blog
+
+](https://blog.youtube)
+
+Back
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+
+](https://blog.google/authors/)
+
+-
+[
+See all
+
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+-
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+Innovation & AI
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+-
+
+Products & platforms
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+[
+YouTube blog
+
+](https://blog.youtube)
+
+-
+
+Company news
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+](https://blog.google/authors/)
+
+-
+[See all
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[See all
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+[
+Feed
+](https://blog.google/feed)
+
+Search Live is expanding globally
+
+[
+
+Share
+
+]
+
+[
+
+x.com
+
+](https://twitter.com/intent/tweet?text=Search%20Live%20is%20expanding%20globally%20%40google&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+[
+
+Facebook
+
+](https://www.facebook.com/sharer/sharer.php?caption=Search%20Live%20is%20expanding%20globally&u=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+[
+
+LinkedIn
+
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/&title=Search%20Live%20is%20expanding%20globally)
+
+[
+
+Mail
+
+](mailto:?subject=Search%20Live%20is%20expanding%20globally&body=Check out this article on the Keyword:%0A%0ASearch%20Live%20is%20expanding%20globally%0A%0AWe’re expanding Search Live globally, to all languages and locations where AI Mode is available.%0A%0Ahttps://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+Copy link
+
+[]
+
+Preferences
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+Dark mode
+
+Links
+
+-
+
+[
+Images](https://blog.google/image-library/)
+
+-
+[
+
+RSS feed](https://blog.google/rss/)
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Search%20Live%20is%20expanding%20globally%20%40google&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Search%20Live%20is%20expanding%20globally&u=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/&title=Search%20Live%20is%20expanding%20globally)
+
+-
+[
+
+Mail
+](mailto:?subject=Search%20Live%20is%20expanding%20globally&body=Check out this article on the Keyword:%0A%0ASearch%20Live%20is%20expanding%20globally%0A%0AWe’re expanding Search Live globally, to all languages and locations where AI Mode is available.%0A%0Ahttps://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+
+Copy link
+
+Newsletter
+
+Breadcrumb
+
+-
+
+[
+Home
+](https://blog.google/)
+
+-
+
+[
+Products & Platforms
+](https://blog.google/products-and-platforms/)
+
+-
+
+[
+Products
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+[
+Search
+](https://blog.google/products-and-platforms/products/search/)
+
+# Search Live is expanding globally
+
+Mar 26, 2026
+
+|
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Search%20Live%20is%20expanding%20globally%20%40google&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Search%20Live%20is%20expanding%20globally&u=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/&title=Search%20Live%20is%20expanding%20globally)
+
+-
+[
+
+Mail
+](mailto:?subject=Search%20Live%20is%20expanding%20globally&body=Check out this article on the Keyword:%0A%0ASearch%20Live%20is%20expanding%20globally%0A%0AWe’re expanding Search Live globally, to all languages and locations where AI Mode is available.%0A%0Ahttps://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+
+Copy link
+
+When you go Live with Search, you can have an interactive, multimodal conversation in AI Mode.
+
+Liza Ma
+
+Director, Product Management, Search
+
+Share
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Search%20Live%20is%20expanding%20globally%20%40google&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Search%20Live%20is%20expanding%20globally&u=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/products-and-platforms/products/search/search-live-global-expansion/&title=Search%20Live%20is%20expanding%20globally)
+
+-
+[
+
+Mail
+](mailto:?subject=Search%20Live%20is%20expanding%20globally&body=Check out this article on the Keyword:%0A%0ASearch%20Live%20is%20expanding%20globally%0A%0AWe’re expanding Search Live globally, to all languages and locations where AI Mode is available.%0A%0Ahttps://blog.google/products-and-platforms/products/search/search-live-global-expansion/)
+
+-
+
+Copy link
+
+Your browser does not support the audio element.
+
+Listen to article
+
+[[duration]] minutes
+
+This content is generated by Google AI. Generative AI is experimental
+
+Voice
+
+Speed
+
+Voice
+
+Speed
+0.75X
+1X
+1.5X
+2X
+
+Read AI-generated summary
+
+Search Live is now available in all languages and locations where AI Mode is offered. Use voice and camera to have interactive conversations with Search in over 200 countries. Simply open the Google app on Android or iOS and tap the Live icon under the Search bar to get started.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+- "Search Live is expanding globally" so more people can use voice and camera in Search.
+
+- Search Live is now available in all languages and locations where AI Mode is offered.
+
+- Gemini 3.1 Flash Live powers natural multilingual conversations in over 200 regions.
+
+- Use the Google app to ask questions aloud or show your camera for real-time help.
+
+- Access Search Live through Google Lens to chat about what you see in the world.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+Google Search Live is now available in more countries and languages. It lets people have conversations with Search using voice and the camera. A new AI model makes these conversations sound more natural. People can ask questions out loud or show Search something with their camera to get help.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+####
+Explore other styles:
+
+-
+
+General summary
+
+-
+
+Bullet points
+
+-
+
+Basic explainer
+
+Today, we’re expanding [Search Live](https://blog.google/products-and-platforms/products/search/search-live-tips/) globally to all [languages and locations](https://support.google.com/websearch/answer/16011537?hl=en&co=GENIE.Platform%3DAndroid#:~:text=in%20Search.-,AI%20Mode%20availability,-AI%20Mode%20is) where AI Mode is available. Now, people in more than 200 countries and territories can have interactive conversations with Search in AI Mode, using both voice and camera.
+
+This expansion is enabled by our new audio and voice model, [Gemini 3.1 Flash Live](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live), which delivers even more natural and intuitive conversations. The new model is also inherently multilingual, which means that people around the world can now speak with Search in their preferred language.
+
+## Bringing Search Live to more people
+
+Search Live is designed for those moments when you need real-time help, and typing out a query just won’t cut it. To go Live with Search, simply open the Google app on [Android](https://play.google.com/store/apps/details?id=com.google.android.googlequicksearchbox&hl=en_US&pli=1) or [iOS](https://apps.apple.com/us/app/google/id284815942) and tap the Live icon under the Search bar. From there, you can ask your question out loud to get a helpful audio response, then continue the conversation with follow-up questions or dive deeper with helpful web links.
+
+If you want to ask about something in front of you, like how to install a new shelving unit, you can enable your camera to add visual context. This way, Search can see what your camera sees and offer helpful suggestions, plus links to more information on the web.
+
+You can also access Search Live if you’re already pointing your camera with [Google Lens](https://search.google/ways-to-search/lens/) — just tap the Live option at the bottom of the screen to have a real-time, back-and-forth conversation about what you see in the real world.
+
+We’re always working to make Search more helpful, and we're excited to see how people around the world use Search Live to learn, explore and get things done.
+
+Posted in:
+
+-
+
+[
+Search
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+AI
+](https://blog.google/innovation-and-ai/technology/ai/)
+
+##
+Related stories
+
+[
+
+AI
+
+###
+New updates to SynthID Detector
+
+](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
+
+[
+
+AI
+
+###
+Playground is expanding to more countries and languages around the world.
+
+](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)
+
+[
+
+Search
+
+###
+Search Live adds new visual responses for your voice conversations.
+
+By
+
+Tejas Mehta
+
+](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)
+
+[
+
+Global Network
+
+###
+Our work with the Farm Bureau to support U.S. farmers
+
+By
+
+Daniel Nibarger
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/)
+
+[
+
+Developer tools
+
+###
+Try your Google AI Ultra plan in eligible coding agents
+
+By
+
+Seth Odoom
+
+&
+Evan Otero
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
+
+[
+
+Google Research
+
+###
+We’re co-designing an AI research assistant for policymakers.
+
+](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)
+
+[
+
+](https://www.google.com)
+
+-
+
+Privacy
+
+-
+
+Terms
+
+-
+
+Help
+
+-
+
+More of Google
+
+Google Products
+
+About the Blog
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+==== JSON-LD ====
+{
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "mainEntityOfPage": "https://blog.google/products-and-platforms/products/search/search-live-global-expansion/",
+        "headline": "Search Live is expanding globally",
+        "datePublished": "2026-03-26T15:00:00+00:00",
+        "dateModified": "2026-03-27T19:40:15.574834+00:00",
+        "description": "We’re expanding Search Live globally, to all languages and locations where AI Mode is available.",
+        "author": {
+            "@type": "Person",
+            "name": "Liza Ma"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
+                "width": "200",
+                "height": "200"
+            }
+        },
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Live_global_expansion_-_social_sharing.width-1300.png",
+            "width": "1440",
+            "height": "810"
+        },
+        "speakable": {
+            "@type": "SpeakableSpecification"
+        }
+    }

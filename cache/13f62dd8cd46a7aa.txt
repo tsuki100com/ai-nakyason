@@ -1,0 +1,194 @@
+URL: https://support.claude.com/ja/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork
+FINAL: https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B
+STATUS: 200
+FETCHED: 2026-12-12T12:47:52+09:00
+KIND: html
+
+==== BODY ====
+Claude CoworkでのDispatchはどうなったのか | Anthropicヘルプセンター
+(meta og:title: Claude CoworkでのDispatchはどうなったのか | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)Claude CoworkでのDispatchはどうなったのか
+
+# Claude CoworkでのDispatchはどうなったのか
+
+(time:2026-12-10T19:51:05Z) 昨日アップデートされました
+
+LLM 用コピー
+
+Dispatchは、携帯電話からClaudeにメッセージを送信し、コンピュータで作業させることができる限定ベータ機能でした。Dispatchは廃止されました。この記事では、Dispatchのメモリとチャットを保持する方法、何が停止したか、次にどこで作業するかについて説明します。
+
+## メモリとチャットを保持する
+
+Dispatchに通知が表示されてから少なくとも30日間、プランと組織の制限に応じて、Dispatchデータをプロジェクトにコピーしたり、ダウンロードしたり、その両方を行ったりできます。どちらのオプションもDispatch内のデータを変更または削除せず、メモリとチャットは移動を選択しない限り移動しません。
+
+Dispatchデータをコピーまたはダウンロードするには：
+
+-
+
+Dispatchで使用していたコンピュータでClaude Desktopを開き、同じClaudeアカウントにサインインします。
+
+-
+
+設定 > デスクトップアプリに移動し、Dispatchが廃止されますカードを見つけます。
+
+-
+
+「プロジェクトにコピー」または「ファイルをダウンロード」をクリックします。
+
+どちらのオプションも同じ3つのものを保持します：Dispatchメモリ、チャット履歴、スケジュール済みタスクのリスト。
+
+-
+
+プロジェクトにコピー（Pro、Max、Ultraプラン）：「Claude Dispatch」という名前のプライベートプロジェクトを作成します。これにより、コンピュータからのデータがClaudeアカウントにアップロードされます。新しいバージョンのプロジェクトをあらかじめ用意する必要はありません。コピーするとそれが有効になり、数分かかる場合があります。
+
+-
+
+ファイルをダウンロード（すべてのプラン、HIPAA設定が適用されている組織を除く）：Downloadsフォルダにzipファイルを保存します。
+
+Team、Enterprise、Freeプラン、およびゼロデータ保持またはその他のコンプライアンス制限があるアカウントでは、「ファイルをダウンロード」のみが利用可能です。HIPAA設定が適用されている組織はどちらのオプションも使用できません。
+
+どちらのオプションも通知が表示されてから少なくとも30日間、設定 > デスクトップアプリに留まります。
+
+## プロジェクトにコピーするとどうなるか
+
+-
+
+メモリ：設定、進行中の作業、Claudeが保持していたメモはプロジェクトのメモリとライブラリにコピーされます。100 KBを超えるメモはライブラリのみに移動します。
+
+-
+
+チャット履歴：チャット履歴はプロジェクトのライブラリにClaudeが読み取れるファイルとして追加されるため、中断したところから続行できます。非常に長いチャットは最新のメッセージを保持し、コピー時は20 MiB、ダウンロード時は64 MiBまでです。
+
+-
+
+スケジュール済みタスク：各タスクが何をするか、いつ実行されるか、どのフォルダを使用するかをリストするファイル。1回限りのタスクはリストされません。ファイルはリストのみなので、タスクは実行されません。
+
+## データが保存される場所
+
+これらのオプションが削除された後、コンピュータ上のDispatchファイルはそこに残りますが、Claude Desktopからコピーまたはダウンロードすることはできません。
+
+それらを見つけるには、macOSで~/Library/Application Support/Claudeを開くか、Linuxで~/.config/Claudeを開き、local-agent-mode-sessionsフォルダを開きます。Windowsでは、local-agent-mode-sessionsを検索します。そのフォルダ内で、アカウントIDで名前が付けられたフォルダを開き、次に組織IDで名前が付けられたフォルダを開き、agentを開きます。メモリメモはmemoryにあり、チャットログはlocal_ditto_で始まるフォルダ内の生ファイルです。ファイルを移動または削除する代わりにコピーしてください。スケジュール済みタスクのリストは通常、このフォルダにはありません。
+
+## Dispatchがオフになるときに停止すること
+
+-
+
+Dispatchにメッセージを送信したり、新しい電話をペアリングしたりすることはできません。
+
+-
+
+Dispatch通知は停止します。
+
+-
+
+Dispatchで作成したスケジュール済みタスクがまだコンピュータ上にある場合、アカウントのDispatchがオフになるときに実行が停止します。既にクラウドに移動したタスクは実行を続けるため、新しいタスクを設定する前にスケジュール済みタスクを確認してください。詳細は[Claude Coworkで定期的なタスクをスケジュール](https://support.claude.com/en/articles/13854387)を参照してください。
+
+-
+
+DispatchはClaude DesktopまたはWebに表示されなくなります。
+
+-
+
+Claude Mobileでは、チャット履歴がある場合、Dispatchタブは読み取り専用になります。今のところ過去のチャットをそこで読むことができるため、保持したいものを保存してください。
+
+## 次に作業する場所
+
+-
+
+プロジェクト（ベータ）：新しいバージョンのプロジェクトは段階的にロールアウトされています。プロジェクトがある場合は、プロジェクトを開始して作業を続行します。携帯電話からClaudeにメッセージを送信でき、Claudeはコンピュータがオンで接続されている間、コンピュータ上のファイルで作業できます。ファイルを使用するには、コンピュータ上のフォルダを接続し、Claudeにそこでスレッドを実行するよう依頼します。詳細は[プロジェクトとは何ですか？](https://support.claude.com/en/articles/9517075-what-are-projects#h_e9fb2a161e)を参照してください。
+
+-
+
+クラウドでのCowork：Web、Claude Desktop、またはClaude Mobileでタスクを開始すると、Claudeはコンピュータがオフの場合でも作業を続けます。各タスクは独自のセッションです。コンピュータ上のファイル、アプリ、またはブラウザを使用するタスクには、Claude Desktopを開く必要があります。Claude Mobileでタスクを開始する場合、「デバイス」の下でコンピュータを選択でき、Claudeはフォルダを使用する前に確認を求めます。コンピュータはClaude Desktopを開いた状態でオンになっている必要があります。TeamおよびEnterpriseプランでは、コンピュータアクセス（リモートコントロールとも呼ばれます）も組織に対して有効にする必要があります。HIPAA設定が適用されている組織はクラウドでのCoworkを使用できません。詳細は[Web、デスクトップ、モバイルでClaude Coworkを使用](https://support.claude.com/en/articles/15520349)を参照してください。
+
+-
+
+Claude Code：Claude CodeのRemote Controlはこの変更の影響を受けません。
+
+注：ProjectsとCoworkはDispatchの機能と完全には一致しません。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claude Coworkを始める](https://support.claude.com/ja/articles/13345190-claude-coworkを始める)
+
+- [Claude Coworkで定期的なタスクをスケジュール設定する](https://support.claude.com/ja/articles/13854387-claude-coworkで定期的なタスクをスケジュール設定する)
+
+- [Claudeに Cowork でコンピュータを使用させる](https://support.claude.com/ja/articles/14128542-claudeに-cowork-でコンピュータを使用させる)
+
+- [Claude Coworkをウェブ、デスクトップ、モバイルで使用](https://support.claude.com/ja/articles/15520349-claude-coworkをウェブ-デスクトップ-モバイルで使用)
+
+このページ
+
+- [メモリとチャットを保持する](https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B#h_97dd95bd9a)
+
+- [プロジェクトにコピーするとどうなるか](https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B#h_004ec0c549)
+
+- [データが保存される場所](https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B#h_3a497ae4a1)
+
+- [Dispatchがオフになるときに停止すること](https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B#h_9b7897ff47)
+
+- [次に作業する場所](https://support.claude.com/ja/articles/13947068-claude-cowork%E3%81%A7%E3%81%AEdispatch%E3%81%AF%E3%81%A9%E3%81%86%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%AE%E3%81%8B#h_64f0a4e6ae)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/19667525-claude-cowork","name":"Claude Cowork","position":2},{"@type":"ListItem","name":"Claude CoworkでのDispatchはどうなったのか","position":3}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Claude CoworkでのDispatchはどうなったのか","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/13947068-claude-coworkでのdispatchはどうなったのか","dateModified":"2026-12-10T19:51:05Z"}

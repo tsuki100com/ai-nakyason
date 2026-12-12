@@ -1,0 +1,90 @@
+URL: https://support.claude.com/ja/?q=Dispatch
+FINAL: https://support.claude.com/ja/?q=Dispatch
+STATUS: 200
+FETCHED: 2026-12-12T12:47:58+09:00
+KIND: html
+
+==== BODY ====
+検索結果: Dispatch | Anthropicヘルプセンター
+(meta og:title: 検索結果: Dispatch | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=Dispatch#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# Dispatch の検索結果：3 件
+
+- [Claude CoworkでのDispatchはどうなったのかDispatchは、携帯電話からClaudeにメッセージを送信し、コンピュータで作業させることができる限定ベータ機能でした。Dispatchは廃止されました。… Dispatchにメッセージを送信したり、新しい電話をペアリングしたりすることはできません。
+Dispatch通知は停止します。… Dispatchで作成したスケジュール済みタスクがまだコンピュータ上にある場合、アカウントのDispatchがオフになるときに実行が停止します。](https://support.claude.com/ja/articles/13947068-claude-coworkでのdispatchはどうなったのか)
+
+- [HIPAA顧客向けの統合Claude対応利用不可になるもの
+適用後、これらをオンにする設定はありません:
+クラウド内のCoworkおよびDispatch
+Claude Code Review、Claude Security… または研究プレビュー機能
+利用不可
+これらをオンにする設定はありません：
+ウェブフェッチ（クラウドセッション内を含む）
+クラウド内のCowork、およびDispatch](https://support.claude.com/ja/articles/17318731-hipaa顧客向けの統合claude対応)
+
+- [商用顧客向けビジネス・アソシエイト契約（BAA）Anthropicの業務提携契約(BAA)の対象外です
+Claude Code(ローカルモード)およびCowork(ローカルモード)に適用されたHIPAA設定では利用できません
+Dispatch… で実行されるセッションおよびスケジュール済みタスクがリンクされたコンピューターのファイル、アプリ、ブラウザーを使用できるようにします）
+利用不可
+利用不可
+Dispatch](https://support.claude.com/ja/articles/8114513-商用顧客向けビジネス-アソシエイト契約-baa)
+
+[](https://support.claude.com/ja/)

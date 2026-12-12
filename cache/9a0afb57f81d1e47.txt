@@ -1,0 +1,376 @@
+URL: https://support.claude.com/ja/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile
+FINAL: https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8
+STATUS: 200
+FETCHED: 2026-12-12T12:47:55+09:00
+KIND: html
+
+==== BODY ====
+Claude Coworkをウェブ、デスクトップ、モバイルで使用 | Anthropicヘルプセンター
+(meta og:title: Claude Coworkをウェブ、デスクトップ、モバイルで使用 | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)Claude Coworkをウェブ、デスクトップ、モバイルで使用
+
+# Claude Coworkをウェブ、デスクトップ、モバイルで使用
+
+(time:2026-12-10T19:56:10Z) 昨日アップデートされました
+
+LLM 用コピー
+
+Claude Coworkはデスクトップ、ウェブ、モバイル、およびChrome拡張機能のClaudeサイドパネルで利用できます。セッションとファイルはClaudeアカウントに保存され、どのデバイスからでもアクセスできます。この記事では、Coworkセッションを開始する方法と、各プラットフォームで利用可能な機能について説明します。
+
+## 利用可能性
+
+Claude Coworkは有料プラン（Pro、Max、Ultra、Team、Enterprise）で利用できます：
+
+-
+
+Claude Desktop for macOS、Windows、Linux（ベータ版）：すべての有料プラン。claude.com/downloadでダウンロードまたは更新してください。
+
+-
+
+ウェブおよびClaude Mobile：Pro、Max、Ultra、Teamプラン（Teamはベータ版）、およびオーナーが有効にしたEnterpriseプラン。
+
+-
+
+Chrome拡張機能のClaudeサイドパネル：すべての有料プラン。Enterpriseプランでは、オーナーがClaudeのChrome拡張機能とクラウド内のCoworkを有効にする必要があります。[Claude in Chrome管理者コントロール](https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls#h_bdb63199e1)を参照してください。
+
+チャットとCoworkを組み合わせた新しいClaudeエクスペリエンスは、Pro、Max、Ultraプランで利用できます。TeamおよびEnterpriseプランでは、チャットとCowork統合がオンになっている場所で利用できます。メッセージボックスに「チャット」と「Cowork」のオプションが表示されなくなった場合は、新しいエクスペリエンスを使用しており、この記事の一部の手順が異なる場合があります。詳細は[Claude Coworkとチャットは1つのClaude](https://support.claude.com/en/articles/16761823)を参照してください。
+
+## Coworkセッションを開始
+
+デスクトップ、ウェブ、モバイルでは、チャットとCoworkが同じホームを共有しているため、両方を同じ場所から開始します。メッセージボックスを見つけ、左下隅の「Cowork」を選択し、タスクを説明してください。通常の会話に戻るには、「チャット」を選択してください。
+
+新しいClaudeエクスペリエンスを使用している場合、選択する「Cowork」オプションはありません。任意の会話でタスクを説明すると、Claudeが対応します。
+
+Chromeサイドパネルは異なる方法で機能します。サイドパネルを開くと、チャットとCoworkを切り替えるセレクタなしで、直接Coworkセッションが開始されます。
+
+-
+
+ウェブ：[claude.ai](https://claude.ai)にアクセスし、「ホーム」タブを見つけてください。
+
+-
+
+モバイル：最新バージョンのClaude for iOSまたはClaude for Androidを開いてください。メッセージボックスにCoworkオプションが表示されない場合は、アプリを更新してください。
+
+-
+
+デスクトップ：最新バージョンのClaude Desktopアプリを開いてください。メッセージボックスにCoworkオプションが表示されない場合は、アプリを更新してください。デスクトップは完全なCoworkエクスペリエンスであり、Claudeはローカルファイルとブラウザも使用できます。
+
+-
+
+Chrome：Chromeツールバーのクラウドアイコンをクリックしてサイドパネルを開きます。サイドパネルはCoworkセッションを開始するため、最初に「Cowork」を選択する必要はありません。
+
+注：メモリを使用または追加せずにタスクを実行するには、タスクを開始する前に「+」メニューで「メモリ」をオフにしてください。
+
+## クラウド内のCoworkの仕組み
+
+クラウド内のCoworkを使用する場合、Claudeの処理はあなたのコンピュータではなくAnthropicのサーバー上で実行され、セッションとファイルはClaudeアカウントに保存されます。これにより、Coworkができることが変わります：
+
+-
+
+作業はバックグラウンドで続行されます。ラップトップを閉じてもClaudeは動き続けます。
+
+-
+
+スケジュール済みタスクはデバイスがオンラインでなくても実行されます。
+
+-
+
+同じセッションとファイルがデスクトップ、ウェブ、モバイルで利用できます。
+
+-
+
+Pro、Max、Ultraプランでは、新しいセッションはすべてのプラットフォームでクラウドで実行されます。2026年10月6日前にコンピュータで開始したタスクはそこに留まり、完了できます。
+
+Pro、Max、Ultraプランでは、タスクが実行される場所を選択する設定はありません。
+
+クラウドとローカルセッションの分離方法と各セッションがアクセスできるものの詳細については、[Claude Coworkアーキテクチャ概要](https://support.claude.com/en/articles/14479288)を参照してください。安全性ガイダンスについては、[Claude Coworkを安全に使用](https://support.claude.com/en/articles/13364135)を参照してください。
+
+## 2026年10月6日のPro、Max、Ultraプランの変更点
+
+2026年10月6日、Pro、Max、Ultraプランの新しいCoworkタスクはクラウドで実行されます。[設定 > 一般](https://claude.ai/settings/general)のコンピュータのみで実行オプションは削除されました。Coworkをコンピュータのみで実行するように設定されていた場合、デスクトップアプリを次に開いたときにクラウドに移動され、通知が表示されます。セットアップは不要で、戻すことはできません。
+
+コンピュータで既に開始したタスクはそこに留まり、完了するまで作業を続けることができます。各タスクには、このコンピュータのみで実行されることを示すバナーが表示されます。
+
+フォルダはコンピュータに留まります。Claudeは、デスクトップアプリを通じて接続したフォルダのみにアクセスでき、アプリが開いている間のみです。タスクがクラウド内のファイルを必要とする場合、Claudeはそのファイルのコピーのみを取得します。セッションを削除すると、Claudeが取得したコピーも削除されます。これは当社の[データ保持ポリシー](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)に従っています。会話がClaudeの改善に使用されるかどうかは、[設定 > プライバシー](https://claude.ai/settings/data-privacy-controls)のAIモデルの改善に協力設定に従います。
+
+コンピュータで作成したスケジュール済みタスクは自動的にクラウドに移動されます。新しいスケジュール済みタスクはクラウドで実行されます。[Claude Coworkで定期的なタスクをスケジュール](https://support.claude.com/en/articles/13854387)を参照してください。
+
+### タスクをコンピュータで実行したい場合
+
+コンピュータのみで実行する新しいタスクの場合は、デスクトップアプリでClaude Codeを使用してください。コンピュータで実行され、フォルダと履歴をそこに保持します。[Claude Codeデスクトップを取得](https://claude.com/download)。Coworkタスクを持ち運ぶには：
+
+-
+
+タスクを開き、「タスクデータをダウンロード」を選択してください。
+
+-
+
+ダウンロードを解凍し、Claude Codeでフォルダを開いてください。
+
+-
+
+/port-task-dataを実行してコンテキストを引き継いでください。
+
+すべてのコピーを保持するには、デスクトップホームのカードで「Coworkデータをエクスポート」を選択してください。
+
+仕事と自宅でClaudeを使用し、分離したい場合は、各用途に別のアカウントを使用してください。共有ログインはサポートされていません。
+
+## 各プラットフォームで利用可能な機能
+
+各プラットフォームで使用できる機能は次のとおりです：
+
+機能
+
+デスクトップ
+
+ウェブ
+
+モバイル
+
+タスクを開始、操作、確認
+
+✅
+
+✅
+
+✅
+
+別のプラットフォームで開始したセッションを再開
+
+✅
+
+✅
+
+✅
+
+コネクタ
+
+✅
+
+✅
+
+✅
+
+スキルとプラグイン
+
+✅
+
+✅
+
+✅
+
+Claudeが作成したファイルをプレビュー
+
+✅
+
+✅
+
+✅
+
+スケジュール済みタスク
+
+✅
+
+✅
+
+✅
+
+プロジェクト
+
+✅
+
+✅
+
+✅
+
+ライブアーティファクト（2026年8月19日より前に作成）
+
+✅
+
+アーティファクト（2026年8月19日以降に作成）
+
+✅
+
+✅
+
+ローカルファイルアクセス
+
+✅
+
+✅*
+
+✅*
+
+ブラウザ使用
+
+✅
+
+✅*
+
+✅*
+
+コンピュータ使用
+
+✅
+
+✅*
+
+✅*
+
+表に関するいくつかの注記：
+
+-
+
+*ローカルファイルアクセス、ローカルコネクタ、ブラウザ使用、コンピュータ使用は、WebおよびモバイルからClaudeデスクトップアプリを通じて機能します。クラウドセッションは、デスクトップアプリがそのコンピュータで開いている間のみ、コンピュータに接続したフォルダ内のファイルを読み書きできます。アプリが閉じられると、セッションは実行され続けますが、ローカルファイルにアクセスできなくなります。
+
+-
+
+プロジェクトはすべてのサーフェスで利用できます。プロジェクトからチャットまたはCoworkセッションを開始でき、Claudeはプロジェクトの知識をコンテキストとして使用します。ローカルフォルダに関連付けられたプロジェクトはデスクトップ上のCoworkセッションのみをサポートし、Coworkはプロジェクトの内容を変更しないため、保持したいものはすべてプロジェクト自体に追加してください。詳細については、[Claude Coworkでプロジェクトを使用してタスクを整理する](https://support.claude.com/en/articles/14116274)および[Claude CoworkでライブアーティファクトをUse](https://support.claude.com/en/articles/14729249)を参照してください。
+
+-
+
+2026年8月19日以降に作成されたアーティファクトはデスクトップアプリとWebで利用できます。その前に作成されたライブアーティファクトはデスクトップアプリのみで利用できます。詳細については、[Claude Coworkでアーティファクトを使用する](https://support.claude.com/en/articles/14729249)を参照してください。
+
+-
+
+ローカルMCPサーバーを含むローカルコネクタとプラグインはデスクトップアプリを通じてのみ機能します。
+
+-
+
+スケジュール済みタスクはクラウドで実行されるため、コンピュータを起動したままにする必要がなくなります。詳細については、[Claude Coworkで定期的なタスクをスケジュールする](https://support.claude.com/en/articles/13854387)を参照してください。
+
+-
+
+コンピュータ使用はPro、Max、Ultraプランで利用できます。TeamおよびEnterpriseプランでは、コンピュータ使用はベータ版であり、組織に段階的にロールアウトされています。「Cowork」オプションで開始されたタスクでは機能しません。所有者がオンにすると、新しいClaudeエクスペリエンスで機能します。詳細については、[ClaudeにコンピュータをCoworkで使用させる](https://support.claude.com/en/articles/14128542)を参照してください。
+
+## デスクトップアプリが必要なもの
+
+一部の機能はコンピュータ上のものにアクセスするため、セッションがクラウドで実行されている場合でも、マシン上でClaudeデスクトップアプリを開く必要があります：
+
+-
+
+ローカルファイルアクセス。Claudeはコンピュータに接続したフォルダ内のファイルを読み書きします。クラウド内のセッションはこれらのファイルにアクセスできるのは、デスクトップアプリが開いている間のみ、接続したフォルダのみ、および既に設定した権限でのみです。
+
+-
+
+ローカルコネクタ。これらのコネクタを使用するプラグインが含まれます。
+
+-
+
+ブラウザ使用。デスクトップでは、Claudeはデフォルトではクラウドデスクトップアプリに組み込まれたブラウザを使用するか、優先ブラウザの場合はChromeのClaudeを通じて独自のChromeブラウザを使用します。デスクトップアプリがオンラインの場合、組み込みブラウザはCoworkのWebまたはモバイルでも利用できます。デスクトップで開始されたセッションは、デスクトップアプリが開いたままの状態でWebまたはモバイルから操作できます。Chromeサイドパネルでは、Claudeはデスクトップアプリなしで開いているタブを読むことができます。Claudeがタスクの一部としてブラウザを操作する場合でも、デスクトップアプリを開く必要があります。詳細については、[Claude Coworkで組み込みブラウザを使用する](https://support.claude.com/en/articles/16607400)を参照してください。
+
+-
+
+コンピュータの使用。 Claudeはあなたの画面を直接クリック、入力、ナビゲートします。
+
+## サーフェス間を移動
+
+クラウドでCoworkを使用する場合、セッションはアカウントに従うため、タスクの途中でサーフェスを切り替えることができます：
+
+-
+
+任意のサーフェスでタスクを開始します。
+
+-
+
+別のサーフェスから同じセッションを開いて、進捗を確認したり、Claudeの質問に答えたり、作業をリダイレクトしたりします。
+
+-
+
+どこにいても完成した出力を取得します。
+
+例えば、ダッシュボードを見ながらChrome サイドパネルでタスクを開始し、デスクトップで取得してダウンロードしたファイルを操作します。
+
+Claudeがタスクを完了するか入力が必要な場合、電話に通知が届きます。開始するには、[Claude Coworkを始める](https://support.claude.com/en/articles/13345190)を参照してください。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claude Coworkを始める](https://support.claude.com/ja/articles/13345190-claude-coworkを始める)
+
+- [Claude Coworkを安全に使用する](https://support.claude.com/ja/articles/13364135-claude-coworkを安全に使用する)
+
+- [Team プランと Enterprise プランで Claude Cowork を使用する](https://support.claude.com/ja/articles/13455879-team-プランと-enterprise-プランで-claude-cowork-を使用する)
+
+- [Claude Coworkでプロジェクトを使用してタスクを整理する](https://support.claude.com/ja/articles/14116274-claude-coworkでプロジェクトを使用してタスクを整理する)
+
+- [Claudeに Cowork でコンピュータを使用させる](https://support.claude.com/ja/articles/14128542-claudeに-cowork-でコンピュータを使用させる)
+
+このページ
+
+- [利用可能性](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_afe4069168)
+
+- [Coworkセッションを開始](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_7c90f22e98)
+
+- [クラウド内のCoworkの仕組み](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_fd499216c4)
+
+- [2026年10月6日のPro、Max、Ultraプランの変更点](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_e0fc5c2387)
+
+- [各プラットフォームで利用可能な機能](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_0cd7577355)
+
+- [デスクトップアプリが必要なもの](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_85f457cbcf)
+
+- [サーフェス間を移動](https://support.claude.com/ja/articles/15520349-claude-cowork%E3%82%92%E3%82%A6%E3%82%A7%E3%83%96-%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97-%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB%E3%81%A7%E4%BD%BF%E7%94%A8#h_6137afbac7)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/19667525-claude-cowork","name":"Claude Cowork","position":2},{"@type":"ListItem","name":"Claude Coworkをウェブ、デスクトップ、モバイルで使用","position":3}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Claude Coworkをウェブ、デスクトップ、モバイルで使用","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/15520349-claude-coworkをウェブ-デスクトップ-モバイルで使用","dateModified":"2026-12-10T19:56:10Z"}
