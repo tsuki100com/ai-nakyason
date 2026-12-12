@@ -1,2 +1,6 @@
-id: 20261212T034426-51996625
-sources
+id: 20261212T034702-75892212
+https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+https://claude.com/changelog/dispatch-is-now-retired
+https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/
+https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
