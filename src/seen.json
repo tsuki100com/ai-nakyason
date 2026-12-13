@@ -474,6 +474,18 @@
       "date": "不明",
       "title": "Google named a Leader in the 2026–2027 IDC MarketScape for Worldwide Team Collaboration Applications",
       "result": "載せない（受賞の告知）"
+    },
+    {
+      "url": "https://claude.com/changelog/workload-authorization-grant-beta",
+      "date": "2026-12-08",
+      "title": "Workload Authorization Grant is now available in beta",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta",
+      "date": "2026-12-08",
+      "title": "Cowork usage tags are now in beta on third-party clouds",
+      "result": "載せない（48時間より前）"
     }
   ]
 }
