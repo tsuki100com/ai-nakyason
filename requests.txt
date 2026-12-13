@@ -1,2 +1,5 @@
-id: 20261213T034423-a7c70376
-sources
+id: 20261213T034641-cdcd9a45
+https://blog.google/rss/
+https://blog.google/technology/google-labs/rss/
+https://workspaceupdates.googleblog.com/feeds/posts/default
+https://blog.google/products-and-platforms/products/gemini/rss/
