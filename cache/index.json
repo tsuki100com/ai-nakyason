@@ -269,12 +269,12 @@
  },
  "https://blog.google/rss/": {
   "url": "https://blog.google/rss/",
-  "fetched": "2026-12-11T19:54:28+09:00",
+  "fetched": "2026-12-13T12:46:50+09:00",
   "status": 200,
   "final_url": "https://blog.google/rss/",
   "content_type": "application/xml; charset=utf-8",
   "kind": "xml",
-  "chars": 29745,
+  "chars": 30025,
   "truncated": false,
   "file": "cache/89b30591e642a038.txt"
  },
@@ -1391,5 +1391,36 @@
   "chars": 5455,
   "truncated": false,
   "file": "cache/8a5f1b7cc59ca6db.txt"
+ },
+ "https://blog.google/technology/google-labs/rss/": {
+  "url": "https://blog.google/technology/google-labs/rss/",
+  "fetched": "2026-12-13T12:46:51+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 29213,
+  "truncated": false,
+  "file": "cache/aa8470f2e081fe0b.txt"
+ },
+ "https://workspaceupdates.googleblog.com/feeds/posts/default": {
+  "url": "https://workspaceupdates.googleblog.com/feeds/posts/default",
+  "fetched": "2026-12-13T12:46:52+09:00",
+  "status": 0,
+  "final_url": "http://feeds.feedburner.com/GoogleAppsUpdates",
+  "content_type": "text/html; charset=UTF-8",
+  "error": "許可していないドメインへ転送された",
+  "file": "cache/f495faacd5b5bce1.txt"
+ },
+ "https://blog.google/products-and-platforms/products/gemini/rss/": {
+  "url": "https://blog.google/products-and-platforms/products/gemini/rss/",
+  "fetched": "2026-12-13T12:46:54+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 32775,
+  "truncated": false,
+  "file": "cache/cbb0ae0f227dddb6.txt"
  }
 }
