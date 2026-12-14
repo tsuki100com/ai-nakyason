@@ -797,5 +797,41 @@
   "chars": 10058,
   "truncated": false,
   "file": "cache/62eadb8d0f74a1b4.txt"
+ },
+ "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios": {
+  "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios",
+  "fetched": "2026-12-15T08:46:02+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Make your own Home Screen widgets with Claude for iOS | Claude Help Center",
+  "kind": "html",
+  "chars": 18275,
+  "truncated": false,
+  "file": "cache/161feba84f4c2d89.txt"
+ },
+ "https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android": {
+  "url": "https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android",
+  "fetched": "2026-12-15T08:46:04+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Make your own home screen widgets with Claude for Android | Claude Help Center",
+  "kind": "html",
+  "chars": 17540,
+  "truncated": false,
+  "file": "cache/bd9c687b2fe711d3.txt"
+ },
+ "https://support.claude.com/ja/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios": {
+  "url": "https://support.claude.com/ja/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios",
+  "fetched": "2026-12-15T08:46:05+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/18999074-claude-for-ios%E3%81%A7%E3%83%9B%E3%83%BC%E3%83%A0%E7%94%BB%E9%9D%A2%E3%82%A6%E3%82%A3%E3%82%B8%E3%82%A7%E3%83%83%E3%83%88%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude for iOSでホーム画面ウィジェットを作成する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 13976,
+  "truncated": false,
+  "file": "cache/f5a6810dd51989f8.txt"
  }
 }
