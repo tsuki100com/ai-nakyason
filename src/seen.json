@@ -486,6 +486,24 @@
       "date": "2026-12-08",
       "title": "Cowork usage tags are now in beta on third-party clouds",
       "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "date": "2026-12-13",
+      "title": "Ask about your VS Code terminal",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/also-shipped-december-7-2026",
+      "date": "2026-12-12",
+      "title": "Also shipped this week: December 7–11",
+      "result": "載せない（開発者・管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/new-menu-in-organization-settings",
+      "date": "2026-12-10",
+      "title": "Organization settings has a new menu",
+      "result": "載せない（48時間より前）"
     }
   ]
 }
