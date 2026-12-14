@@ -174,30 +174,6 @@
   "truncated": false,
   "file": "cache/c2edc5659352b9ca.txt"
  },
- "https://ai.nakyason.com/articles/openai-gpt-6-3-astra/": {
-  "url": "https://ai.nakyason.com/articles/openai-gpt-6-3-astra/",
-  "fetched": "2026-12-12T06:56:25+09:00",
-  "status": 200,
-  "final_url": "https://ai.nakyason.com/articles/openai-gpt-6-3-astra/",
-  "content_type": "text/html",
-  "title": "OpenAI、GPT-6.3 Astraを公開　Plusなどでは前の約3倍使える｜なきゃそん！AIニュース",
-  "kind": "html",
-  "chars": 5051,
-  "truncated": false,
-  "file": "cache/1163242cb18860f8.txt"
- },
- "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/": {
-  "url": "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/",
-  "fetched": "2026-12-12T06:56:26+09:00",
-  "status": 200,
-  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/",
-  "content_type": "text/html",
-  "title": "OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に｜なきゃそん！AIニュース",
-  "kind": "html",
-  "chars": 4702,
-  "truncated": false,
-  "file": "cache/d32dfafb893133cf.txt"
- },
  "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": {
   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
   "fetched": "2026-12-12T12:47:12+09:00",
@@ -725,5 +701,29 @@
   "chars": 19395,
   "truncated": false,
   "file": "cache/a8bfcd268d9726b5.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/": {
+  "url": "https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/",
+  "fetched": "2026-12-15T06:56:40+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/",
+  "content_type": "text/html",
+  "title": "OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5678,
+  "truncated": false,
+  "file": "cache/9a74d260b024632d.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-live-agent-upgrade/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-live-agent-upgrade/",
+  "fetched": "2026-12-15T06:56:41+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-live-agent-upgrade/",
+  "content_type": "text/html",
+  "title": "Google、Gemini Liveで用事を任せる機能　日本も無料で対象｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5737,
+  "truncated": false,
+  "file": "cache/da9ef2bf1d8b923b.txt"
  }
 }

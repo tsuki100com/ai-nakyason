@@ -1,0 +1,111 @@
+URL: https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/
+FINAL: https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/
+STATUS: 200
+FETCHED: 2026-12-15T06:56:40+09:00
+KIND: html
+
+==== BODY ====
+OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通｜なきゃそん！AIニュース
+
+(meta description: OpenAIは2026年12月14日（米国時間）、ChatGPTの「Chat」と「Work」のタブをなくして1つの会話にまとめました。PlusやProなどの使える量はCodexと共通の枠になります。日本での提供、枠の数え方、自動の切り替えの止め方をまとめます。)
+
+(meta og:title: OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通｜なきゃそん！AIニュース)
+
+(meta og:description: OpenAIは2026年12月14日（米国時間）、ChatGPTの「Chat」と「Work」のタブをなくして1つの会話にまとめました。PlusやProなどの使える量はCodexと共通の枠になります。日本での提供、枠の数え方、自動の切り替えの止め方をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [終了・変更](https://ai.nakyason.com/category/change/) › OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通
+
+[終了・変更](https://ai.nakyason.com/category/change/)
+
+# OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通
+
+なきゃそん！編集部　(time:2026-12-15T06:53:00+09:00) 2026年12月15日 06:53 公開
+
+発表：2026年12月14日（米国時間）
+
+OpenAIは2026年12月14日（米国時間）、ChatGPTのChatとWorkのタブを1つの会話にまとめました。簡単な質問からスライドやWebサイトづくりまで同じ会話で頼めます。あわせてChatGPTとCodexの使える量が共通の枠になりました。
+
+## 要点
+
+- ChatとWorkのタブを廃止して質問も作業も1つの会話で頼める
+
+- 複雑な頼みごとではChatGPTが深く考える段階に自動で切り替えるか提案する
+
+- ChatGPTとCodexの使える量が共通の枠になった
+
+- Instantでの文字のチャットは上限がなく枠も減らない
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。[ヘルプ](https://help.openai.com/en/articles/20001733)はPlus・Pro・Businessの利用者に世界で順に提供すると説明
+
+- 日本語対応：発表に記載なし
+
+- 料金：料金の変更は発表に記載なし。枠を使い切ったら回復を待つかプランを上げる
+
+- 対象のプラン：Plus・Pro・Business。Enterpriseは今後数週間でベータとして提供
+
+- いつから：2026年12月14日（米国時間）から順に。OpenAIの[公式Xの投稿](https://x.com/ChatGPT/status/2132537083780825269)ではProが先でPlusとBusinessは同じ週の後半から
+
+## 使える量の数え方
+
+Instantでの文字のチャットは上限がなく共通の枠も減りません。深く考える段階や上位のモデル・音声・画像の生成とCodexの利用は共通の枠から引かれます。ディープリサーチはInstantでも枠を使うことがあります。
+
+PlusとBusiness Standardは5時間ごとと1週間ごとの両方の枠が必要です。ProとBusiness Premiumは1週間ごとの枠だけです。残りの量は設定の「Usage」で確かめられます。細かい条件の説明は今のところ[英語版のヘルプ](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)だけです。
+
+## 深く考える段階への切り替え
+
+メッセージ欄のモデル名を選ぶとスライダーで考える深さを選べます。Medium以上を選んだ場合はスライドやWebサイトの作成と内蔵のブラウザでの操作も使えるようになりました。
+
+複雑な頼みごとではInstantから自動で深く考える段階に切り替えるか、切り替えを提案します。止めるには設定の「General」で「Automatic Higher intelligence」をオフにします。
+
+## 情報源
+
+[ChatGPT release notes「Chat and Work are now in one place」（OpenAIヘルプセンター・2026年12月14日）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+確認日時：2026年12月15日 06:53（日本時間）
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)#ChatGPT#Codex
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=OpenAI%E3%80%81ChatGPT%E3%81%AEChat%E3%81%A8Work%E3%82%921%E3%81%A4%E3%81%AB%E3%80%80%E4%BD%BF%E3%81%88%E3%82%8B%E9%87%8F%E3%81%AFCodex%E3%81%A8%E5%85%B1%E9%80%9A&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fopenai-chatgpt-chat-work-unified%2F)
+
+## 会社から探す
+
+[#Google4](https://ai.nakyason.com/company/google/)[#Anthropic3](https://ai.nakyason.com/company/anthropic/)[#OpenAI3](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/)
+
+[終了・変更](https://ai.nakyason.com/category/change/)(time:2026-12-12T12:53:00+09:00) 2026年12月12日 12:53
+
+### [Anthropic、CoworkのDispatchを終了　保存は通知から30日以上](https://ai.nakyason.com/articles/anthropic-claude-cowork-dispatch-retired/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/)
+
+[終了・変更](https://ai.nakyason.com/category/change/)(time:2026-12-12T06:53:00+09:00) 2026年12月12日 06:53
+
+### [OpenAI、ChatGPTの旧音声モードを終了　GPT-Liveが標準に](https://ai.nakyason.com/articles/openai-chatgpt-voice-gpt-live/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/openai-gpt-6-3-astra/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-12T06:53:00+09:00) 2026年12月12日 06:53
+
+### [OpenAI、GPT-6.3 Astraを公開　Plusなどでは前の約3倍使える](https://ai.nakyason.com/articles/openai-gpt-6-3-astra/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通", "description": "OpenAIは2026年12月14日（米国時間）、ChatGPTの「Chat」と「Work」のタブをなくして1つの会話にまとめました。PlusやProなどの使える量はCodexと共通の枠になります。日本での提供、枠の数え方、自動の切り替えの止め方をまとめます。", "datePublished": "2026-12-15T06:53:00+09:00", "dateModified": "2026-12-15T06:53:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-change.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/", "isBasedOn": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "終了・変更", "item": "https://ai.nakyason.com/category/change/"}, {"@type": "ListItem", "position": 3, "name": "OpenAI、ChatGPTのChatとWorkを1つに　使える量はCodexと共通", "item": "https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/"}]}]
