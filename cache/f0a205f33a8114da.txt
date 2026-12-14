@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-14T07:08:59+09:00
+FETCHED: 2026-12-14T12:44:41+09:00
 KIND: html
 
 ==== BODY ====
@@ -312,6 +312,24 @@ Get updates by RSS](https://claude.com/changelog/rss.xml)
 
 Copy link
 
+Dec 13, 2026
+
+Dec 13, 2026
+## [Ask about your VS Code terminal](https://claude.com/changelog/vs-code-reads-terminal-and-tabs)
+
+You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.
+
+[Claude Code](https://claude.com/changelog?product=claude-code)[IDE](https://claude.com/changelog?surface=ide)[Engineering](https://claude.com/changelog?department=engineering)
+
+Dec 12, 2026
+
+Dec 12, 2026
+## [Also shipped this week: December 7–11](https://claude.com/changelog/also-shipped-december-7-2026)
+
+Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).
+
+[Claude](https://claude.com/changelog?product=claude)
+
 Dec 11, 2026
 
 Dec 11, 2026
@@ -343,6 +361,13 @@ Dec 10, 2026
 Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.
 
 [Claude](https://claude.com/changelog?product=claude)[Claude Duet](https://claude.com/changelog?product=claude-duet)[Individual](https://claude.com/changelog?account=individual)+1
+
+Dec 10, 2026
+## [Organization settings has a new menu](https://claude.com/changelog/new-menu-in-organization-settings)
+
+On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.
+
+[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)[Team](https://claude.com/changelog?account=team)+1
 
 Dec 10, 2026
 ## [Admin API for project tags is now available](https://claude.com/changelog/project-tags-admin-api-beta)
@@ -438,27 +463,6 @@ Dec 8, 2026
 Centralized management is out of beta and now generally available, with support for more than one identity provider per company.
 
 [Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)+4
-
-Dec 8, 2026
-## [Intuit QuickBooks in Claude is now available](https://claude.com/changelog/intuit-quickbooks-in-claude)
-
-You can now add Intuit QuickBooks in Claude, a plugin for categorizing transactions, reconciling accounts, and managing bills in QuickBooks.
-
-[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+3
-
-Dec 8, 2026
-## [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
-
-We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.
-
-[Safeguards](https://claude.com/changelog?feature=safeguards)[Claude](https://claude.com/changelog?product=claude)[Claude Platform](https://claude.com/changelog?product=claude-developer-platform)+4
-
-Dec 8, 2026
-## [Cowork usage tags are now in beta on third-party clouds](https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta)
-
-Admins running Claude Desktop on a third-party cloud can now see usage by Cowork project tag, such as client, in beta.
-
-[Beta](https://claude.com/changelog?stage=beta)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)[Claude](https://claude.com/changelog?product=claude)+2
 
 [View more](https://claude.com/changelog?page=2)
 
