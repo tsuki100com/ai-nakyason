@@ -48,7 +48,7 @@
  },
  "https://gemini.google/release-notes/": {
   "url": "https://gemini.google/release-notes/",
-  "fetched": "2026-12-14T12:44:42+09:00",
+  "fetched": "2026-12-14T12:46:37+09:00",
   "status": 200,
   "final_url": "https://gemini.google/release-notes/",
   "content_type": "text/html; charset=utf-8",
@@ -269,7 +269,7 @@
  },
  "https://blog.google/rss/": {
   "url": "https://blog.google/rss/",
-  "fetched": "2026-12-13T12:46:50+09:00",
+  "fetched": "2026-12-14T12:46:31+09:00",
   "status": 200,
   "final_url": "https://blog.google/rss/",
   "content_type": "application/xml; charset=utf-8",
@@ -890,7 +890,7 @@
  },
  "https://support.google.com/gemini/?hl=en": {
   "url": "https://support.google.com/gemini/?hl=en",
-  "fetched": "2026-12-12T06:47:08+09:00",
+  "fetched": "2026-12-14T12:46:33+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/?hl=en",
   "content_type": "text/html; charset=UTF-8",
@@ -1422,5 +1422,40 @@
   "chars": 32775,
   "truncated": false,
   "file": "cache/cbb0ae0f227dddb6.txt"
+ },
+ "https://blog.google/innovation-and-ai/rss/": {
+  "url": "https://blog.google/innovation-and-ai/rss/",
+  "fetched": "2026-12-14T12:46:32+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 31009,
+  "truncated": false,
+  "file": "cache/cf9317806382fd53.txt"
+ },
+ "https://claude.com/changelog/vs-code-reads-terminal-and-tabs": {
+  "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+  "fetched": "2026-12-14T12:46:35+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Ask about your VS Code terminal | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22562,
+  "truncated": false,
+  "file": "cache/37b82e6ec4f87ee6.txt"
+ },
+ "https://claude.com/changelog/also-shipped-december-7-2026": {
+  "url": "https://claude.com/changelog/also-shipped-december-7-2026",
+  "fetched": "2026-12-14T12:46:36+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/also-shipped-december-7-2026",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Also shipped this week: December 7–11 | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23669,
+  "truncated": false,
+  "file": "cache/7fd87e5a35947409.txt"
  }
 }

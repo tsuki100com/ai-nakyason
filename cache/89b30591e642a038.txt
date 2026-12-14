@@ -1,7 +1,7 @@
 URL: https://blog.google/rss/
 FINAL: https://blog.google/rss/
 STATUS: 200
-FETCHED: 2026-12-13T12:46:50+09:00
+FETCHED: 2026-12-14T12:46:31+09:00
 KIND: xml
 
 ==== BODY ====
