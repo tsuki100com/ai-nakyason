@@ -725,5 +725,77 @@
   "chars": 5737,
   "truncated": false,
   "file": "cache/da9ef2bf1d8b923b.txt"
+ },
+ "https://claude.com/changelog/home-screen-widgets-from-claude": {
+  "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+  "fetched": "2026-12-15T08:45:20+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Ask Claude for a Home Screen widget | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22097,
+  "truncated": false,
+  "file": "cache/552227d0622eda40.txt"
+ },
+ "https://support.claude.com/en/?q=widget": {
+  "url": "https://support.claude.com/en/?q=widget",
+  "fetched": "2026-12-15T08:45:22+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=widget",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: widget | Claude Help Center",
+  "kind": "html",
+  "chars": 5291,
+  "truncated": false,
+  "file": "cache/93c580a974fc6f3e.txt"
+ },
+ "https://support.claude.com/ja/?q=widget": {
+  "url": "https://support.claude.com/ja/?q=widget",
+  "fetched": "2026-12-15T08:45:23+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/?q=widget",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: widget | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 2051,
+  "truncated": false,
+  "file": "cache/d2d1bbec0babe154.txt"
+ },
+ "https://openai.com/index/meet-skydive": {
+  "url": "https://openai.com/index/meet-skydive",
+  "fetched": "2026-12-15T08:45:24+09:00",
+  "status": 200,
+  "final_url": "https://openai.com/index/meet-skydive/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Meet Skydive | OpenAI",
+  "kind": "html",
+  "chars": 14421,
+  "truncated": false,
+  "file": "cache/250fe17bbcbb989e.txt"
+ },
+ "https://help.openai.com/en/articles/20001745": {
+  "url": "https://help.openai.com/en/articles/20001745",
+  "fetched": "2026-12-15T08:45:26+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Using Skydive on your Mac | OpenAI Help Center",
+  "kind": "html",
+  "chars": 10042,
+  "truncated": false,
+  "file": "cache/3a62174f4466e23b.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001745": {
+  "url": "https://help.openai.com/ja-jp/articles/20001745",
+  "fetched": "2026-12-15T08:45:27+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-your-mac",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Using Skydive on your Mac | OpenAI Help Center",
+  "kind": "html",
+  "chars": 10058,
+  "truncated": false,
+  "file": "cache/62eadb8d0f74a1b4.txt"
  }
 }
