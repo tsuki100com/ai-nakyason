@@ -1,4 +1,4 @@
-id: 20261214T234552-dc8db4fe
-https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
-https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android
-https://support.claude.com/ja/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
+id: 20261214T235037-b77601ec
+https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/
+https://ai.nakyason.com/articles/openai-chatgpt-skydive-mac/
+https://ai.nakyason.com/articles/google-gemini-agent-consumer/
