@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/?hl=en
 FINAL: https://support.google.com/gemini/?hl=en
 STATUS: 200
-FETCHED: 2026-12-14T12:46:33+09:00
+FETCHED: 2026-12-15T06:47:19+09:00
 KIND: html
 
 ==== BODY ====
@@ -87,6 +87,8 @@ Describe your issue to find information that might help you.
 
 [Get started with the Gemini mobile app](https://support.google.com/gemini/answer/14554984?hl=en&ref_topic=15280100)
 
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en&ref_topic=15280100)
+
 [Generate & edit images with Gemini Apps](https://support.google.com/gemini/answer/14286560?hl=en&ref_topic=15280100)
 
 [Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=15280100)
@@ -108,6 +110,8 @@ Describe your issue to find information that might help you.
 [Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en&ref_topic=13194540)
 
 [Find & manage your recent chats in Gemini Apps](https://support.google.com/gemini/answer/13666746?hl=en&ref_topic=13194540)
+
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en&ref_topic=13194540)
 
 [Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=13194540)
 
@@ -261,7 +265,7 @@ Describe your issue to find information that might help you.
 
 ### Set up & control personalization in Gemini Apps
 
-[Get personalization in Gemini Apps](https://support.google.com/gemini/answer/16598623?hl=en&ref_topic=16597779)
+[Get personalization and customization in Gemini Apps](https://support.google.com/gemini/answer/16598623?hl=en&ref_topic=16597779)
 
 [Get personalization with memory of your past Gemini chats](https://support.google.com/gemini/answer/16598469?hl=en&ref_topic=16597779)
 
@@ -381,7 +385,7 @@ Google apps
 
 Main menu
 
-10334948104811612323
+1693497075156739629
 
 true
 

@@ -1,0 +1,65 @@
+URL: https://help.openai.com/en/?q=usage%20allowance
+FINAL: https://help.openai.com/en/?q=usage%20allowance
+STATUS: 200
+FETCHED: 2026-12-15T06:47:14+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+## Search results for: usage allowance
+
+- [Managing usage with GPT-6 Astra in ChatGPT and CodexUnderstand model choices, usage allowances, and Ultrafast in Work and Codex.](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex)
+
+- [Understanding ChatGPT and Codex shared usage limitsLearn how ChatGPT and Codex share a usage allowance on Plus, Pro, and Business plans, and what to do if you reach your limit.](https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits)
+
+- [Manage usage limits and overages in ChatGPT Enterprise and EduLearn how Enterprise and Edu workspace owners and admins can manage user limits and spending for their workspace's billing model.](https://help.openai.com/en/articles/20001001-manage-usage-limits-and-overages-in-chatgpt-enterprise-and-edu)
+
+- [Support for ChatGPT Work and Codex usage on personal plansLearn what OpenAI Support can investigate and how unfinished or unsuccessful tasks affect your usage.](https://help.openai.com/en/articles/20001730-support-for-chatgpt-work-and-codex-usage-on-personal-plans)
+
+- [Paid weekly Work and Codex rate limit resetsLearn how to buy an immediate reset of your weekly rate limit for Codex and Work and how it affects your usage and next reset date.](https://help.openai.com/en/articles/20001507-paid-weekly-work-and-codex-rate-limit-resets)
+
+- [ChatGPT Rate Card (Plus and Pro plans)Key information and FAQs about using credits.](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-plus-and-pro-plans)
+
+- [Luna Reserve in Codex and ChatGPT WorkLearn about Luna Reserve availability, usage limits, and options for returning to regular usage.](https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt-work)
+
+- [Token-based billing for ChatGPT EnterpriseLearn how token-based billing works for eligible ChatGPT Enterprise agreements, including usage charges, seat fees, spend controls, and reporting.](https://help.openai.com/en/articles/20001520-token-based-billing-for-chatgpt-enterprise)
+
+- [Daily budgets and spending limits for ChatGPT AdsLearn how Ads Manager uses your daily budget to set spending limits and why spending can vary from day to day.](https://help.openai.com/en/articles/20001413-daily-budgets-and-spending-limits-for-chatgpt-ads)
+
+- [Is the Moderation endpoint free to use?Learn about the cost of using the Moderation endpoint.](https://help.openai.com/en/articles/4936833-is-the-moderation-endpoint-free-to-use)
+
+- [Managing credits and spend controls in ChatGPT BusinessLearn when ChatGPT Business needs credits, how to add credits and manage automatic reload, and how to review usage and set monthly credit limits.](https://help.openai.com/en/articles/20001155-managing-credits-and-spend-controls-in-chatgpt-business)
+
+- [How resets work in CodexLearn how banked resets work, how to use them, when they expire, and how to troubleshoot reset issues.](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)
+
+- [Reviewing Work and Codex usage and using Personal Analytics in ChatGPT DesktopLearn how to review Work and Codex usage, check monthly usage limits, and use Personal Analytics to explore activity patterns.](https://help.openai.com/en/articles/20001478-reviewing-work-and-codex-usage-and-using-personal-analytics-in-chatgpt-desktop)
+
+- [Reviewing API usage and costsReview API activity in Analytics, check token counts in API responses, and understand project filters, exports, and Scale Tier costs.](https://help.openai.com/en/articles/10478918-reviewing-api-usage-and-costs)
+
+- [ChatGPT Business models and limitsLearn which models are available in ChatGPT Business and where to check current model options and usage limits.](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits)
+
+- [Codex credits for Students - Terms of ServiceReview eligibility, verification, redemption, and terms for Codex credits offered to university students.](https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service)
+
+- [Understanding and counting tokensLearn how input, output, cached, and reasoning tokens affect API usage, model limits, and costs.](https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens)
+
+- [Billing guide for the Reinforcement Fine Tuning APIHow billing works for the RFT API](https://help.openai.com/en/articles/11323177-billing-guide-for-the-reinforcement-fine-tuning-api)
+
+- [Troubleshooting API usage and spend limitsIdentify the limit or credit balance affecting your API requests and find the right next step.](https://help.openai.com/en/articles/6614457-troubleshooting-api-usage-and-spend-limits)
+
+- [OpenAI Account Sharing PolicyUnderstand why OpenAI accounts are for individual use, when multiple devices are allowed, and how to respond to unauthorized access.](https://help.openai.com/en/articles/10471989-openai-account-sharing-policy)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

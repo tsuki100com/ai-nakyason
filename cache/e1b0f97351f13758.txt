@@ -1,23 +1,27 @@
-URL: https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/
-FINAL: https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/
+URL: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+FINAL: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
 STATUS: 200
-FETCHED: 2026-12-12T06:46:55+09:00
+FETCHED: 2026-12-15T06:47:05+09:00
 KIND: html
 
 ==== BODY ====
-Hand off more to-dos with new connected apps in Gemini.
+Gemini Live becomes a proactive personal agent
 
-(meta og:title: Hand off more to-dos with new connected apps in Gemini.)
+(meta description: Google upgraded Gemini Live into an AI agent that works while you talk and finishes tasks after you hang up. Get the details.)
 
-(meta og:description: We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…)
+(meta og:title: The biggest upgrade to Gemini Live yet)
 
-(meta article:published_time: 2026-12-10)
+(meta og:description: Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.)
+
+(meta article:published_time: 2026-12-14)
 
 Skip to main content
 
 [
 
 ](https://blog.google/)
+
+The biggest upgrade to Gemini Live yet
 
 -
 
@@ -845,6 +849,40 @@ Google Security blog
 Feed
 ](https://blog.google/feed)
 
+The biggest upgrade to Gemini Live yet
+
+[
+
+Share
+
+]
+
+[
+
+x.com
+
+](https://twitter.com/intent/tweet?text=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet%20%40google&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+[
+
+Facebook
+
+](https://www.facebook.com/sharer/sharer.php?caption=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&u=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+[
+
+LinkedIn
+
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/&title=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet)
+
+[
+
+Mail
+
+](mailto:?subject=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&body=Check out this article on the Keyword:%0A%0AThe%20biggest%20upgrade%20to%20Gemini%20Live%20yet%0A%0AGemini Live is transforming from a helpful voice assistant to a proactive personal agent.%0A%0Ahttps://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+Copy link
+
 []
 
 Preferences
@@ -927,6 +965,34 @@ Images](https://blog.google/image-library/)
 
 RSS feed](https://blog.google/rss/)
 
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet%20%40google&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&u=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/&title=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet)
+
+-
+[
+
+Mail
+](mailto:?subject=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&body=Check out this article on the Keyword:%0A%0AThe%20biggest%20upgrade%20to%20Gemini%20Live%20yet%0A%0AGemini Live is transforming from a helpful voice assistant to a proactive personal agent.%0A%0Ahttps://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+-
+
+Copy link
+
 Newsletter
 
 Breadcrumb
@@ -955,27 +1021,160 @@ Products
 Gemini App
 ](https://blog.google/innovation-and-ai/products/gemini-app/)
 
-# Hand off more to-dos with new connected apps in Gemini.
+# The biggest upgrade to Gemini Live yet
 
-Mai Lowe
+-
+[
 
-Group Product Manager, Gemini App
+x.com
+](https://twitter.com/intent/tweet?text=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet%20%40google&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
 
-Dec 10, 2026
+-
+[
 
-We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you can now delegate everyday to-dos all in one place.
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&u=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
 
-Rolling out today, you can connect new tools to Gemini across a variety of categories:
+-
+[
 
-- Productivity and work: Manage calendars and to-do lists with Any.do, and get meeting recaps with ReadAI.
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/&title=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet)
 
-- Business and creativity: Check domain availability with GoDaddy and view storefront insights with Hublocal.
+-
+[
 
-- Home: Search for homes with Realtor.com.
+Mail
+](mailto:?subject=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&body=Check out this article on the Keyword:%0A%0AThe%20biggest%20upgrade%20to%20Gemini%20Live%20yet%0A%0AGemini Live is transforming from a helpful voice assistant to a proactive personal agent.%0A%0Ahttps://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
 
-- Health and wellness: Wind down with Calm, and check medication prices and compare local pharmacy options with Cost Plus Drugs. Coming soon to Gemini app (and Search), you’ll be able to get fitness insights by connecting Apple Health and other health apps.
+-
 
-To get started, connect your favorite apps in [Gemini settings](https://support.google.com/gemini/answer/13695044?hl=en&co=GENIE.Platform%3DAndroid), or bring them into your chat by typing @ mention or writing the app into your prompt.
+Copy link
+
+Gemini Live can now work on several tasks while you talk, act on what you show it, and finish the job after you hang up. The upgraded Gemini Live is rolling out globally on Android and iOS.
+
+Pulkit Kapur
+
+Group Product Manager, Gemini Live
+
+Share
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet%20%40google&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&u=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/&title=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet)
+
+-
+[
+
+Mail
+](mailto:?subject=The%20biggest%20upgrade%20to%20Gemini%20Live%20yet&body=Check out this article on the Keyword:%0A%0AThe%20biggest%20upgrade%20to%20Gemini%20Live%20yet%0A%0AGemini Live is transforming from a helpful voice assistant to a proactive personal agent.%0A%0Ahttps://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)
+
+-
+
+Copy link
+
+Read AI-generated summary
+
+We're updating Gemini Live so it can complete multi-step tasks across your apps in parallel, even after you hang up or lock your phone. You can talk through to-dos, share your camera or screen, and let Gemini handle work in the background without pausing your conversation. These updates are rolling out today for free in the Gemini app on Android and iOS.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+- We're updating Gemini Live so you can hand off tasks while having natural, continuous voice conversations.
+
+- Gemini Live now handles multiple requests in parallel and continues working across your apps after you hang up.
+
+- You can share your camera or screen to organize information directly into Google Docs and Google Sheets.
+
+- These new capabilities are rolling out today for free on Android and iOS across over 70 languages.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+We're updating Gemini Live so it can complete multi-step tasks across your favorite Google apps while you speak. You can point your camera at items to organize a spreadsheet, share your screen to research flights, or ask for directions without interrupting your conversation. It keeps working on your to-do list even after you hang up, sending you a notification when everything is finished. You can try these new features today for free in the Gemini app.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+####
+Explore other styles:
+
+-
+
+General summary
+
+-
+
+Bullet points
+
+-
+
+Basic explainer
+
+More people are turning to voice to think through their day, brainstorm ideas, and tackle everyday errands hands-free. In the last six months, the number of people using Gemini Live each day has doubled, and we’ve worked to make voice responses more than 30 percent faster.
+
+Today, we’re transforming Gemini Live from a helpful assistant that answers questions to an agent that gets things done for you.
+
+[1](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/#footnote-1)
+Now, it anticipates what you need, takes care of multiple things at once, keeps going after you hang up, and speaks up with timely information.
+
+These updates build on everything you already love about Gemini Live — making it the only place you can talk through ideas, show what’s on your camera or screen, and hand off work in one natural, multilingual conversation, all for free.
+
+## Keep talking and watch Gemini get to work
+
+Previously, asking an assistant to take action meant stalling your conversation and waiting in silence for one step to finish. Now, Gemini Live works while you talk, handling multiple requests in parallel and chiming in with timely updates.
+
+While you’re getting ready for the day, commuting, or cooking dinner, offload your to-dos, hands-free. Ask Gemini to find a dinner spot near your next appointment, reply to an email, and add a reminder to your calendar, all without losing your train of thought. Need to change a detail mid-sentence? Just interrupt and send Gemini on a sidequest while your other tasks keep moving. As work finishes or there’s an update, Gemini lets you know naturally at a pause in the conversation.
+
+## Show what you see, and turn it into action
+
+Some things are easier to show than tell. With camera and screen sharing built directly into Gemini Live, you can point your phone at what’s in front of you and put Gemini to work.
+
+Point your camera at a stack of items while organizing a closet or garage, and Gemini can sort them into a donation or inventory list in Google Sheets while you talk through what to keep. Or share your screen while comparing flights, recipes, or holiday gifts, and have Gemini organize the best options into a clean Google Doc for later.
+
+## Get help even after you hang up
+
+Your day doesn’t stop for a loading bar, and neither does Gemini Live. Once you give Gemini a job, you can hang up, lock your phone, or jump into something else. Gemini finishes the work across your connected Google apps (like Gmail, Calendar, Drive, Docs, and Sheets) and the web, then sends a notification when it’s ready.
+
+When you pick the conversation back up later, Gemini remembers where you left off (when Memory is turned on) and speaks up proactively about finished tasks, and open loops.
+
+## Stay in control of every step
+
+Handing off tasks works best when you can see what’s happening and call the shots. Tapping on the activity manager at the top of the screen lets you see Gemini’s step-by-step progress in real time. You can also open Docs, Sheets, or links it creates right from Gemini Live.
+
+Gemini is designed to act under your direction. Before sending an email, editing a shared document, or updating a calendar invite, Gemini is designed to first ask for your permission. You can review transcripts if your History setting is on, manage connected apps, or adjust your privacy settings anytime.
+
+## Try it today
+
+Ready to try a more capable Gemini Live? Open the Gemini app on Android or iOS, then tap the Live button to open a voice session. From there, hand off a multi-step plan, like a weekend trip, and keep talking while Gemini works in the background.
+
+These new capabilities are rolling out starting today on Android and iOS, for free in 70+ languages and dialects.
+
+We can't wait to see what Gemini takes off your plate first.
+
+##
+Get the latest news from Google in your inbox
+
+Sign up for our newsletters with product updates, event information, special offers, and more.
+
+Done. Just one step more.
+
+Check your inbox to confirm your subscription.
+
+You can also subscribe with a different email address.
+
+Your information will be used in accordance with [Google's privacy policy.](https://policies.google.com/privacy) You may opt out at any time.
 
 Posted in:
 
@@ -985,8 +1184,40 @@ Posted in:
 Gemini App
 ](https://blog.google/products-and-platforms/products/gemini/)
 
+[
+1
+](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/#footnote-source-1)
+
+Compatibility and availability vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+.
+
 ##
 Related stories
+
+[
+
+Gemini App
+
+###
+Meet the new Gemini agent, built to stay steps ahead
+
+By
+
+Josh Woodward
+
+](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)
+
+[
+
+Gemini App
+
+###
+Hand off more to-dos with new connected apps in Gemini.
+
+By
+
+Mai Lowe
+
+](https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/)
 
 [
 
@@ -1141,31 +1372,34 @@ Türkiye (Türkçe)
 
 ==== JSON-LD ====
 {
-      "@context": "https://schema.org",
-      "@type": "NewsArticle",
-      "mainEntityOfPage": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-        "headline": "Hand off more to\u002Ddos with new connected apps in Gemini.",
-        "datePublished": "2026-12-10T17:00:00+00:00",
-        "dateModified": "2026-12-11T17:58:04.523588+00:00",
-        "description": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you can now delegate everyday to-dos all in one place.Rolling out today, you can connect new tools to Gemini across a variety of categories:Productivity and work: Manage calendars and to-do lists with Any.do, and get meeting recaps with ReadAI.Business and creativity: Check domain availability with GoDaddy and view storefront insights with Hublocal.Home: Search for homes with Realtor.com.Health and wellness: Wind down with Calm, and check medication prices and compare local pharmacy options with Cost Plus Drugs. Coming soon to Gemini app (and Search), you’ll be able to get fitness insights by connecting Apple Health and other health apps.To get started, connect your favorite apps in Gemini settings, or bring them into your chat by typing @ mention or writing the app into your prompt.",
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "mainEntityOfPage": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+        "headline": "The biggest upgrade to Gemini Live yet",
+        "datePublished": "2026-12-14T17:00:00+00:00",
+        "dateModified": "2026-12-14T17:01:15.653576+00:00",
+        "description": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
         "author": {
             "@type": "Person",
-            "name": "Mai Lowe"
+            "name": "Pulkit Kapur"
         },
         "publisher": {
             "@type": "Organization",
             "name": "Google",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261202-2024",
+                "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261214-1839",
                 "width": "200",
                 "height": "200"
             }
         },
         "image": {
             "@type": "ImageObject",
-            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-1440x810.png",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_gel-4_copy.width-1300.png",
             "width": "1440",
             "height": "810"
+        },
+        "speakable": {
+            "@type": "SpeakableSpecification"
         }
-  }
+    }

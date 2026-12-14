@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/?hl=ja
 FINAL: https://support.google.com/gemini/?hl=ja
 STATUS: 200
-FETCHED: 2026-12-12T06:47:07+09:00
+FETCHED: 2026-12-15T06:47:17+09:00
 KIND: html
 
 ==== BODY ====
@@ -87,6 +87,8 @@ Gemini アプリを[管理する方法](https://support.google.com/gemini/answer
 
 [Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/14554984?hl=ja&ref_topic=15280100)
 
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=ja&ref_topic=15280100)
+
 [Gemini アプリで画像を生成、編集する](https://support.google.com/gemini/answer/14286560?hl=ja&ref_topic=15280100)
 
 [Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=15280100)
@@ -108,6 +110,8 @@ Gemini アプリを[管理する方法](https://support.google.com/gemini/answer
 [Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
 
 [Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=ja&ref_topic=13194540)
 
 [Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=13194540)
 
@@ -181,7 +185,7 @@ Gemini アプリを[管理する方法](https://support.google.com/gemini/answer
 
 [Gemini アプリでアバターを作成して使用する](https://support.google.com/gemini/answer/16984474?hl=ja&ref_topic=16079905)
 
-[Create & manage styles with Gemini Apps](https://support.google.com/gemini/answer/19038835?hl=ja&ref_topic=16079905)
+[Gemini アプリでスタイルを作成、管理する](https://support.google.com/gemini/answer/19038835?hl=ja&ref_topic=16079905)
 
 [Gemini アプリで Deep Research を利用する](https://support.google.com/gemini/answer/15719111?hl=ja&ref_topic=16079905)
 
@@ -261,7 +265,7 @@ Gemini アプリを[管理する方法](https://support.google.com/gemini/answer
 
 ### Gemini アプリでパーソナライズをセットアップして管理する
 
-[Gemini アプリでのエクスペリエンスをパーソナライズする](https://support.google.com/gemini/answer/16598623?hl=ja&ref_topic=16597779)
+[Gemini アプリでのエクスペリエンスをパーソナライズ、カスタマイズする](https://support.google.com/gemini/answer/16598623?hl=ja&ref_topic=16597779)
 
 [Gemini との過去のチャットのメモリーを使用してパーソナライズする](https://support.google.com/gemini/answer/16598469?hl=ja&ref_topic=16597779)
 
@@ -381,7 +385,7 @@ Google アプリ
 
 メインメニュー
 
-15761295452829034280
+9807273782037712248
 
 true
 
