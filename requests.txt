@@ -1,7 +1,4 @@
-id: 20261214T234510-8cab848d
-https://claude.com/changelog/home-screen-widgets-from-claude
-https://support.claude.com/en/?q=widget
-https://support.claude.com/ja/?q=widget
-https://openai.com/index/meet-skydive
-https://help.openai.com/en/articles/20001745
-https://help.openai.com/ja-jp/articles/20001745
+id: 20261214T234552-dc8db4fe
+https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
+https://support.claude.com/en/articles/18999073-make-your-own-home-screen-widgets-with-claude-for-android
+https://support.claude.com/ja/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios
