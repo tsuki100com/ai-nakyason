@@ -1,7 +1,7 @@
 URL: https://gemini.google/release-notes/
 FINAL: https://gemini.google/release-notes/
 STATUS: 200
-FETCHED: 2026-12-14T19:44:46+09:00
+FETCHED: 2026-12-14T20:57:56+09:00
 KIND: html
 
 ==== BODY ====
