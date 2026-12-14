@@ -1,11 +1,5 @@
-id: 20261214T214656-ee7dd0a3
-https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
-https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
-https://help.openai.com/en/articles/20001733
-https://help.openai.com/ja-jp/articles/20001733
-https://help.openai.com/en/?q=Chat%20and%20Work
-https://help.openai.com/ja-jp?q=Chat%20and%20Work
-https://help.openai.com/en/?q=usage%20allowance
-https://support.google.com/gemini/?hl=ja
-https://support.google.com/gemini/?hl=en
-https://blog.google/intl/ja-jp/
+id: 20261214T214911-cd03a318
+https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits
+https://help.openai.com/ja-jp/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits
+https://support.google.com/gemini/answer/15274899?hl=ja
+https://support.google.com/gemini/answer/15274899?hl=en
