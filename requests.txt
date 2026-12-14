@@ -1,4 +1,2 @@
-id: 20261214T105810-2c1db477
-https://notebook.google.com/
-https://support.google.com/notebooklm/?hl=en
-https://support.google.com/notebook/?hl=en
+id: 20261214T214423-34b6f12a
+sources
