@@ -1,7 +1,7 @@
 URL: https://openai.com/news/rss.xml
 FINAL: https://openai.com/news/rss.xml
 STATUS: 200
-FETCHED: 2026-12-14T12:44:37+09:00
+FETCHED: 2026-12-14T13:52:35+09:00
 KIND: xml
 
 ==== BODY ====
@@ -16,7 +16,7 @@ KIND: xml
             <link>https://openai.com/news</link>
         </image>
         <generator>OpenAI</generator>
-        <lastBuildDate>Mon, 14 Dec 2026 03:31:06 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 04:33:21 GMT</lastBuildDate>
         <atom:link href="https://openai.com/news/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en-US]]></language>
         <item>

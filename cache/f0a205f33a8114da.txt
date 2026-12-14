@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-14T12:44:41+09:00
+FETCHED: 2026-12-14T13:52:39+09:00
 KIND: html
 
 ==== BODY ====
