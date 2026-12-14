@@ -1,2 +1,7 @@
-id: 20261214T034426-b6f38eae
-sources
+id: 20261214T034623-6d92512d
+https://blog.google/rss/
+https://blog.google/innovation-and-ai/rss/
+https://support.google.com/gemini/?hl=en
+https://claude.com/changelog/vs-code-reads-terminal-and-tabs
+https://claude.com/changelog/also-shipped-december-7-2026
+https://gemini.google/release-notes/
