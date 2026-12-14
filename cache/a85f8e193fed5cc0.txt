@@ -1,7 +1,7 @@
 URL: https://gemini.google/release-notes/
 FINAL: https://gemini.google/release-notes/
 STATUS: 200
-FETCHED: 2026-12-14T20:57:56+09:00
+FETCHED: 2026-12-15T06:44:37+09:00
 KIND: html
 
 ==== BODY ====
@@ -32,6 +32,12 @@ For Business
 -
 
 Features
+
+-
+[
+Gemini agent
+
+](https://gemini.google/overview/agent/)
 
 -
 [
@@ -120,6 +126,32 @@ Latest News
 - [Try Gemini](https://gemini.google.com/app/download/mobile?android-min-version=301356232&ios-min-version=322.0&is_sa=1&campaign_id=gemini_overview_page&utm_source=gemini&utm_medium=web&utm_campaign=gemini_overview_page&pt=9008&mt=8&ct=gemini_overview_page)
 
 # Release Notes
+
+## 2026.12.14
+
+### Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation
+
+-
+
+What: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gmail and Calendar once you connect them, shows its progress live, and checks with you before it acts.
+
+Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea, for people 18+ with personal Google accounts on web, Android, iOS, and desktop. In the U.S., Gemini can also call local businesses and check out with Google Pay. To get started, tap ‘Agent’ in the left menu of the Gemini app.
+
+-
+
+Why: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something.
+
+### Talk it out, and watch Gemini get to work
+
+-
+
+What: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence. Point your camera or share your screen to turn what's in front of you into organized action. You can watch progress live or review status and progress in the activity monitor. Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention.
+
+Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria. Compatibility may vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+
+
+-
+
+Why: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest.
 
 ## 2026.11.19
 
