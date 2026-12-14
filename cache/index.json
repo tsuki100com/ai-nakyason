@@ -1421,5 +1421,17 @@
   "status": 0,
   "error": "許可していないドメイン",
   "file": "cache/9b294a0aeba78bcd.txt"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/": {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+  "fetched": "2026-12-14T19:57:58+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Quality and speed upgrades in Gemini Notebook",
+  "kind": "html",
+  "chars": 25677,
+  "truncated": false,
+  "file": "cache/25d2b2279b157776.txt"
  }
 }
