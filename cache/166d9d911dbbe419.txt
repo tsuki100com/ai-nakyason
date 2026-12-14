@@ -1,7 +1,0 @@
-URL: https://example.org/
-FINAL: 
-STATUS: 0
-FETCHED: 2026-12-11T17:48:43+09:00
-KIND: 
-ERROR: 許可していないドメイン
-==== BODY ====
