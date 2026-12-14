@@ -527,7 +527,7 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "date": "2026-12-14",
       "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "result": "載せない（日本は対象外）"
+      "result": "記事にした（google-gemini-agent-consumer）"
     },
     {
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -558,6 +558,18 @@
       "date": "2026-12-14",
       "title": "Model router now available in beta",
       "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+      "date": "2026-12-14",
+      "title": "Ask Claude for a Home Screen widget",
+      "result": "記事にした（anthropic-claude-home-screen-widgets）"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "title": "Meet Skydive",
+      "result": "記事にした（openai-chatgpt-skydive-mac）"
     }
   ]
 }
