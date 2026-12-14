@@ -1433,5 +1433,41 @@
   "chars": 25677,
   "truncated": false,
   "file": "cache/25d2b2279b157776.txt"
+ },
+ "https://notebook.google.com/": {
+  "url": "https://notebook.google.com/",
+  "fetched": "2026-12-14T19:58:19+09:00",
+  "status": 200,
+  "final_url": "https://notebook.google.com/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Gemini Notebook",
+  "kind": "html",
+  "chars": 1316,
+  "truncated": false,
+  "file": "cache/710a892cb3e58280.txt"
+ },
+ "https://support.google.com/notebooklm/?hl=en": {
+  "url": "https://support.google.com/notebooklm/?hl=en",
+  "fetched": "2026-12-14T19:58:20+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemininotebook/?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini Notebook Help",
+  "kind": "html",
+  "chars": 5610,
+  "truncated": false,
+  "file": "cache/fa3e50427c84c647.txt"
+ },
+ "https://support.google.com/notebook/?hl=en": {
+  "url": "https://support.google.com/notebook/?hl=en",
+  "fetched": "2026-12-14T19:58:22+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Google Help",
+  "kind": "html",
+  "chars": 13772,
+  "truncated": false,
+  "file": "cache/2e63218252ed1cf2.txt"
  }
 }

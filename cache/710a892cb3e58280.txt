@@ -1,0 +1,39 @@
+URL: https://notebook.google.com/
+FINAL: https://notebook.google.com/
+STATUS: 200
+FETCHED: 2026-12-14T19:58:19+09:00
+KIND: html
+
+==== BODY ====
+Gemini Notebook
+(meta description: Use the power of AI for quick summarization and note taking, Gemini Notebook is your powerful virtual research assistant rooted in information you can trust.)
+
+(meta og:title: Gemini Notebook | Note Taking & Research Assistant Powered by AI)
+
+(meta og:description: Use the power of AI for quick summarization and note taking, Gemini Notebook is your powerful virtual research assistant rooted in information you can trust.)
+
+[](https://notebook.google.com/)[Sign in](https://notebook.google.com/login?continue=https://notebook.google.com/?from%3Dtrynow)
+
+# Understand anything
+
+Your research and thinking partner, grounded in the information you trust, built with the latest Gemini models.
+
+[Get the app](https://notebook.google.com/download?from=trynow)[Sign in to Gemini Notebook](https://notebook.google.com/login?continue=https://notebook.google.com/?from%3Dtrynow)
+
+Turn your files into Slide decks
+
+Turn your brainstorms into Mind Maps
+
+Turn Assignments into Audio Overviews
+
+Turn your textbooks into Video Overviews
+
+[](https://www.google.com)[Privacy & Terms](https://policies.google.com/)
+
+==== JSON-LD ====
+{
+        "@context" : "https://schema.org",
+        "@type" : "WebSite",
+        "name" : "Gemini Notebook",
+        "url" : "https://notebook.google.com/"
+      }

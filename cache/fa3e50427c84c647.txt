@@ -1,0 +1,159 @@
+URL: https://support.google.com/notebooklm/?hl=en
+FINAL: https://support.google.com/gemininotebook/?hl=en
+STATUS: 200
+FETCHED: 2026-12-14T19:58:20+09:00
+KIND: html
+
+==== BODY ====
+Gemini Notebook Help
+(meta description: Official Help Center where you can find tips and tutorials on using and other answers to frequently asked questions.)
+[Skip to main content](https://support.google.com/gemininotebook/?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Notebook Help](https://support.google.com/gemininotebook)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemininotebook/%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemininotebook/?hl=en)[
+- Gemini Notebook
+](https://notebook.google/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+[Gemini Notebook](https://notebook.google/)
+
+[
+
+]
+#
+How can we help you?
+
+Describe your issue to find information that might help you.
+
+## Browse help topics
+
+### Get started with Gemini Notebook
+
+[Learn about Gemini Notebook](https://support.google.com/gemininotebook/answer/16164461?hl=en&ref_topic=16164070)
+
+[Manage your Gemini Notebook usage limits](https://support.google.com/gemininotebook/answer/17670842?hl=en&ref_topic=16164070)
+
+[Use chat in Gemini Notebook](https://support.google.com/gemininotebook/answer/16179559?hl=en&ref_topic=16164070)
+
+[Use & manage connected apps in Gemini Notebook](https://support.google.com/gemininotebook/answer/18784282?hl=en&ref_topic=16164070)
+
+[Create a notebook in Gemini Notebook](https://support.google.com/gemininotebook/answer/16206563?hl=en&ref_topic=16164070)
+
+[Add or discover new sources for your notebook](https://support.google.com/gemininotebook/answer/16215270?hl=en&ref_topic=16164070)
+
+[Create & add notes in Gemini Notebook](https://support.google.com/gemininotebook/answer/16262519?hl=en&ref_topic=16164070)
+
+[Use Mind Maps in Gemini Notebook](https://support.google.com/gemininotebook/answer/16212283?hl=en&ref_topic=16164070)
+
+[Generate Audio Overview in Gemini Notebook](https://support.google.com/gemininotebook/answer/16212820?hl=en&ref_topic=16164070)
+
+[Generate Video Overviews in Gemini Notebook](https://support.google.com/gemininotebook/answer/16454555?hl=en&ref_topic=16164070)
+
+[Generate Flashcards or Quizzes in Gemini Notebook](https://support.google.com/gemininotebook/answer/16958963?hl=en&ref_topic=16164070)
+
+[Generate an Infographic in Gemini Notebook](https://support.google.com/gemininotebook/answer/16758265?hl=en&ref_topic=16164070)
+
+[Generate Slide Decks in Gemini Notebook](https://support.google.com/gemininotebook/answer/16757456?hl=en&ref_topic=16164070)
+
+[Generate reports in Gemini Notebook](https://support.google.com/gemininotebook/answer/18323649?hl=en&ref_topic=16164070)
+
+[Use public notebooks & featured notebooks in Gemini Notebook](https://support.google.com/gemininotebook/answer/16322204?hl=en&ref_topic=16164070)
+
+[Join the Gemini Notebook community](https://support.google.com/gemininotebook/answer/16268096?hl=en&ref_topic=16164070)
+
+[Get started with the Gemini Notebook mobile app](https://support.google.com/gemininotebook/answer/16296687?hl=en&ref_topic=16164070)
+
+[Notebooks in Gemini Apps](https://support.google.com/gemininotebook/answer/17003757?hl=en&ref_topic=16164070)
+
+[Privacy and Terms of Use in Gemini Notebook](https://support.google.com/gemininotebook/answer/17004255?hl=en&ref_topic=16164070)
+
+[About notebooks in AI Mode in Google Search](https://support.google.com/gemininotebook/answer/17513891?hl=en&ref_topic=16164070)
+
+[Generate sites in Gemini Notebook](https://support.google.com/gemininotebook/answer/18945748?hl=en&ref_topic=16164070)
+
+[Generate comics in Gemini Notebook](https://support.google.com/gemininotebook/answer/19048732?hl=en&ref_topic=16164070)
+
+### Learn about Upgrading Gemini Notebook
+
+[Learn about Gemini Notebook’s plans](https://support.google.com/gemininotebook/answer/16213268?hl=en&ref_topic=16175214)
+
+[Use Gemini Notebook with a work or school Google account](https://support.google.com/gemininotebook/answer/16337734?hl=en&ref_topic=16175214)
+
+### Change your settings
+
+[Change mode in Gemini Notebook](https://support.google.com/gemininotebook/answer/16225229?hl=en&ref_topic=16225617)
+
+[Change output language in Gemini Notebook](https://support.google.com/gemininotebook/answer/16261963?hl=en&ref_topic=16225617)
+
+### Fix your problem
+
+[Report a problem](https://support.google.com/gemininotebook/answer/16179536?hl=en&ref_topic=16179690)
+
+[Frequently asked questions](https://support.google.com/gemininotebook/answer/16269187?hl=en&ref_topic=16179690)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language català‎dansk‎Deutsch‎eesti‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیहिन्दी‎தமிழ்‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+[ Send feedback about our Help Center ]
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Google apps
+
+Main menu
+
+15516200916395644732
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+false
+
+false
+
+false
