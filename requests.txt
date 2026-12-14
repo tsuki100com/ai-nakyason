@@ -1,3 +1,7 @@
-id: 20261214T215624-fc09ea62
-https://ai.nakyason.com/articles/openai-chatgpt-chat-work-unified/
-https://ai.nakyason.com/articles/google-gemini-live-agent-upgrade/
+id: 20261214T234510-8cab848d
+https://claude.com/changelog/home-screen-widgets-from-claude
+https://support.claude.com/en/?q=widget
+https://support.claude.com/ja/?q=widget
+https://openai.com/index/meet-skydive
+https://help.openai.com/en/articles/20001745
+https://help.openai.com/ja-jp/articles/20001745
