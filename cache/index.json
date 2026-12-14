@@ -129,42 +129,6 @@
   "truncated": false,
   "file": "cache/6c180932356a45e0.txt"
  },
- "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
-  "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-  "fetched": "2026-12-11T19:45:47+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text",
-  "kind": "html",
-  "chars": 28903,
-  "truncated": false,
-  "file": "cache/1bfd07aab824218a.txt"
- },
- "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more": {
-  "url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
-  "fetched": "2026-12-11T19:45:49+09:00",
-  "status": 200,
-  "final_url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
-  "content_type": "text/html; charset=utf-8",
-  "title": "December Workspace Drops: AI Inbox, skills, Vids and Slides | Google Workspace Blog",
-  "kind": "html",
-  "chars": 19128,
-  "truncated": false,
-  "file": "cache/b8388d536e68ea3f.txt"
- },
- "https://claude.com/changelog/accept-artifact-invites-existing-account": {
-  "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
-  "fetched": "2026-12-11T19:45:50+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Accept artifact invites with your existing Claude account | Claude by Anthropic",
-  "kind": "html",
-  "chars": 22209,
-  "truncated": false,
-  "file": "cache/f2fa2a9e1c86e54d.txt"
- },
  "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
   "fetched": "2026-12-11T20:08:29+09:00",
@@ -213,18 +177,6 @@
   "truncated": false,
   "file": "cache/5dbb54a005401fc7.txt"
  },
- "https://deepmind.google/models/gemini-audio/": {
-  "url": "https://deepmind.google/models/gemini-audio/",
-  "fetched": "2026-12-11T19:46:19+09:00",
-  "status": 200,
-  "final_url": "https://deepmind.google/models/gemini-audio/",
-  "content_type": "text/html",
-  "title": "Gemini Audio — Google DeepMind",
-  "kind": "html",
-  "chars": 28848,
-  "truncated": false,
-  "file": "cache/14bb0224eefb5f9e.txt"
- },
  "https://ai.nakyason.com/articles/anthropic-claude-duet-launch/": {
   "url": "https://ai.nakyason.com/articles/anthropic-claude-duet-launch/",
   "fetched": "2026-12-11T20:15:33+09:00",
@@ -258,17 +210,6 @@
   "chars": 30025,
   "truncated": false,
   "file": "cache/89b30591e642a038.txt"
- },
- "https://blog.google/products/gemini/rss/": {
-  "url": "https://blog.google/products/gemini/rss/",
-  "fetched": "2026-12-11T19:54:29+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/products-and-platforms/products/gemini/rss/",
-  "content_type": "application/xml; charset=utf-8",
-  "kind": "xml",
-  "chars": 32417,
-  "truncated": false,
-  "file": "cache/efbb2f1edc37e29c.txt"
  },
  "https://claude.com/resources/articles/claude-duet": {
   "url": "https://claude.com/resources/articles/claude-duet",
@@ -1438,5 +1379,47 @@
   "chars": 23669,
   "truncated": false,
   "file": "cache/7fd87e5a35947409.txt"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/": {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
+  "fetched": "2026-12-14T19:57:30+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 30283,
+  "truncated": false,
+  "file": "cache/d16313281c402849.txt"
+ },
+ "https://blog.google/innovation-and-ai/products/gemini-notebook/": {
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/",
+  "fetched": "2026-12-14T19:57:32+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Gemini Notebook",
+  "kind": "html",
+  "chars": 11676,
+  "truncated": false,
+  "file": "cache/dc6c9bad0b3ee68b.txt"
+ },
+ "https://gemini.google/notebook/": {
+  "url": "https://gemini.google/notebook/",
+  "fetched": "2026-12-14T19:57:33+09:00",
+  "status": 404,
+  "final_url": "https://gemini.google/notebook/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Page not found",
+  "kind": "html-raw",
+  "chars": 3708,
+  "truncated": false,
+  "file": "cache/82984aeb3bf2fd66.txt"
+ },
+ "https://notebook.google/": {
+  "url": "https://notebook.google/",
+  "fetched": "2026-12-14T19:57:34+09:00",
+  "status": 0,
+  "error": "許可していないドメイン",
+  "file": "cache/9b294a0aeba78bcd.txt"
  }
 }
