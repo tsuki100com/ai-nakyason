@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""分野ごとのサムネイル6枚を描く（物だけ・文字なし・細い線）。
+"""分野ごとのサムネイル7枚を描く（物だけ・文字なし・細い線）。
 使い方：python3 src/thumbs.py  → assets/img/cat-*.jpg（2400×1350）と ogp.jpg
 2倍の大きさ（4800×2700）で描いてから縮める。
 """
@@ -170,10 +170,33 @@ def safety():
     save(im, "cat-safety.jpg")
 
 
+def incident():
+    im, d = base()
+    # サーバーの棚（3段）
+    x0, x1 = 860, 1380
+    for i in range(3):
+        y0 = 330 + i * 240
+        d.rounded_rectangle(P(x0, y0, x1, y0 + 200), radius=30 * S, fill=NAVY)
+        d.rounded_rectangle(P(x0 + 50, y0 + 80, x0 + 300, y0 + 120), radius=14 * S, fill=NAVY_L)
+        for k in range(2):
+            cx = x1 - 140 + k * 60
+            d.ellipse(P(cx - 18, y0 + 82, cx + 18, y0 + 118), fill=YEL if (i == 1 and k == 1) else NAVY_L)
+    # 注意の三角
+    tx, ty = 1500, 760
+    tri = [(tx, ty - 300), (tx + 280, ty + 180), (tx - 280, ty + 180)]
+    d.polygon([(x * S, y * S) for x, y in tri], fill=YEL)
+    inner = [(tx, ty - 220), (tx + 212, ty + 140), (tx - 212, ty + 140)]
+    d.polygon([(x * S, y * S) for x, y in inner], outline=WHITE, width=8 * S)
+    d.rounded_rectangle(P(tx - 22, ty - 110, tx + 22, ty + 40), radius=18 * S, fill=NAVY)
+    d.ellipse(P(tx - 26, ty + 70, tx + 26, ty + 122), fill=NAVY)
+    sparkle(d, 760, 300, 70)
+    save(im, "cat-incident.jpg")
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     m = model()
-    feature(); price(); japan(); change(); safety()
+    feature(); price(); japan(); change(); safety(); incident()
     # OGP（トップ用）は新モデルの絵を使う
     m.resize((W, H), Image.LANCZOS).save(os.path.join(OUT, "ogp.jpg"), "JPEG", quality=90, optimize=True, progressive=True)
-    print("6枚とogp.jpgを書き出しました")
+    print("7枚とogp.jpgを書き出しました")

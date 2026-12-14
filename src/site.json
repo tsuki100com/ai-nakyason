@@ -11,7 +11,8 @@
     "price":   {"name": "料金・プラン",   "description": "AIサービスの料金とプランの変更をまとめています"},
     "japan":   {"name": "日本での提供",   "description": "海外のAIサービスが日本で使えるようになった発表をまとめています"},
     "change":  {"name": "終了・変更",     "description": "AIサービスの提供終了や仕様の変更をまとめています"},
-    "safety":  {"name": "安全・規約",     "description": "AIサービスの安全対策と利用規約の変更をまとめています"}
+    "safety":  {"name": "安全・規約",     "description": "AIサービスの安全対策と利用規約の変更をまとめています"},
+    "incident": {"name": "障害・不具合",  "description": "AIサービスの障害や不具合と復旧の状況をまとめています"}
   },
   "companies": {
     "OpenAI": "openai",
