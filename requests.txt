@@ -1,2 +1,5 @@
-id: 20261214T104431-7aadc430
-sources
+id: 20261214T105721-015fd3d1
+https://blog.google/innovation-and-ai/products/gemini-notebook/rss/
+https://blog.google/innovation-and-ai/products/gemini-notebook/
+https://gemini.google/notebook/
+https://notebook.google/
