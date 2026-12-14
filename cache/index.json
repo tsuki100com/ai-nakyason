@@ -833,5 +833,41 @@
   "chars": 13976,
   "truncated": false,
   "file": "cache/f5a6810dd51989f8.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/",
+  "fetched": "2026-12-15T08:50:46+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/",
+  "content_type": "text/html",
+  "title": "Anthropic、Claudeでホーム画面のウィジェットを作れるように｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5773,
+  "truncated": false,
+  "file": "cache/fa6541d86356413f.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-chatgpt-skydive-mac/": {
+  "url": "https://ai.nakyason.com/articles/openai-chatgpt-skydive-mac/",
+  "fetched": "2026-12-15T08:50:47+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-skydive-mac/",
+  "content_type": "text/html",
+  "title": "OpenAI、Macを声で操作する「Skydive」　日本もPro向けに提供｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5515,
+  "truncated": false,
+  "file": "cache/5460867b6625d515.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-agent-consumer/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-agent-consumer/",
+  "fetched": "2026-12-15T08:50:48+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-agent-consumer/",
+  "content_type": "text/html",
+  "title": "Google、Geminiアプリに新エージェント　日本は対象外｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5615,
+  "truncated": false,
+  "file": "cache/22e24bde78d23151.txt"
  }
 }
