@@ -1,2 +1,2 @@
-id: 20261215T034716-2c8e26d7
-https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
+id: 20261215T104430-465ac4cd
+sources
