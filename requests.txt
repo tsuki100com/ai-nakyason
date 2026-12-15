@@ -1,10 +1,3 @@
-id: 20261215T214820-505da47d
-https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
-https://support.claude.com/ja/articles/17440474-move-from-standalone-claude-design-to-claude
-https://support.claude.com/en/?q=Claude%20Design
-https://support.claude.com/ja/?q=Claude%20Design
-https://support.claude.com/sitemap.xml
-https://claude.com/product/design
-https://support.google.com/gemini/answer/17011627?hl=en
+id: 20261215T215036-45316a01
 https://support.google.com/gemini/answer/17011627?hl=ja
-https://support.google.com/gemini/answer/16275805?hl=ja
+https://support.google.com/gemini/answer/17011627?hl=en
