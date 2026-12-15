@@ -1,4 +1,2 @@
-id: 20261215T034641-15ad27bd
-https://claude.com/changelog/claude-design-built-into-claude
-https://claude.com/changelog/move-chats-into-projects
-https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/
+id: 20261215T034716-2c8e26d7
+https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
