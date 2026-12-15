@@ -1035,13 +1035,13 @@
  },
  "https://ai.nakyason.com/articles/anthropic-claude-design-site-closed/": {
   "url": "https://ai.nakyason.com/articles/anthropic-claude-design-site-closed/",
-  "fetched": "2026-12-16T06:58:53+09:00",
+  "fetched": "2026-12-16T07:01:21+09:00",
   "status": 200,
   "final_url": "https://ai.nakyason.com/articles/anthropic-claude-design-site-closed/",
   "content_type": "text/html",
   "title": "Anthropic、Claude Designの専用サイト終了　作品は移行を｜なきゃそん！AIニュース",
   "kind": "html",
-  "chars": 5994,
+  "chars": 6001,
   "truncated": false,
   "file": "cache/838335b188913dac.txt"
  }
