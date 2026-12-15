@@ -1,4 +1,2 @@
-id: 20261214T235037-b77601ec
-https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/
-https://ai.nakyason.com/articles/openai-chatgpt-skydive-mac/
-https://ai.nakyason.com/articles/google-gemini-agent-consumer/
+id: 20261215T034425-bc4a11e0
+sources
