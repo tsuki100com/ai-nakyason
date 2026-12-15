@@ -570,6 +570,84 @@
       "date": "2026-12-14",
       "title": "Meet Skydive",
       "result": "記事にした（openai-chatgpt-skydive-mac）"
+    },
+    {
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "result": "載せない（方針の声明）"
+    },
+    {
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14",
+      "title": "Is insurance the answer?",
+      "result": "載せない（政策の論考）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14",
+      "title": "How teams across MIXI build software with Codex",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+      "date": "2026-12-14",
+      "title": "Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs",
+      "result": "載せない（研究・開発の解説）"
+    },
+    {
+      "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+      "date": "2026-12-11",
+      "title": "Request full Microsoft 365 files",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+      "date": "2026-12-11",
+      "title": "Tags on chats and sessions are now in beta",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/desktop-sharepoint-onenote",
+      "date": "2026-12-10",
+      "title": "SharePoint lists and OneNote now in Claude Desktop on third-party (3P)",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://claude.com/changelog/desktop-two-new-inference-providers",
+      "date": "2026-12-10",
+      "title": "Claude Desktop adds new AWS and Google Cloud providers",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/event/neurips-2026/",
+      "date": "2026-12-11",
+      "title": "Making AI smarter, more efficient and more reliable: New research from Microsoft",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://microsoft.github.io/nfw-reader/infinite-workday",
+      "date": "2026-12-11",
+      "title": "How the workday changed in a year of AI",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "date": "2026-12-04",
+      "title": "MAI Transcribe 2.5",
+      "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/",
+      "date": "2026-12-04",
+      "title": "4 ways schools can put AI to work while protecting student data",
+      "result": "載せない（48時間より前）"
     }
   ]
 }
