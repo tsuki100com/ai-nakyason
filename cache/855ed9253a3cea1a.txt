@@ -1,0 +1,285 @@
+URL: https://support.google.com/gemini/answer/18766567?hl=en
+FINAL: https://support.google.com/gemini/answer/18766567?hl=en
+STATUS: 200
+FETCHED: 2026-12-16T06:52:14+09:00
+KIND: html
+
+==== BODY ====
+Manage browser & app permissions for tasks in Gemini - Computer - Gemini Apps Help
+(meta description: When you assign Gemini a task, it might need certain permissions to complete your task. By default, Gemini can automatically complete certain actions in your browser and across some Connected Apps, li)
+[Skip to main content](https://support.google.com/gemini/answer/18766567?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Apps Help](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/answer/18766567%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en&help_center_link=COe1-QgSQ01hbmFnZSBicm93c2VyICZhbXA7IGFwcCBwZXJtaXNzaW9ucyBmb3IgdGFza3MgaW4gR2VtaW5pIC0gQ29tcHV0ZXI)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en&help_center_link=COe1-QgSQ01hbmFnZSBicm93c2VyICZhbXA7IGFwcCBwZXJtaXNzaW9ucyBmb3IgdGFza3MgaW4gR2VtaW5pIC0gQ29tcHV0ZXI)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+# Manage browser & app permissions for tasks in Gemini
+
+When you assign Gemini a task, it might need certain permissions to complete your task. By default, Gemini can automatically complete certain actions in your browser and across some Connected Apps, like Google Workspace, Gemini Notebook, and YouTube Music. Even when an action is set to “Allow,” Gemini still checks in with you when it needs your input and before sensitive actions.
+
+Gemini asks for your permission when:
+
+- An action is set to “Always ask” in your [Browser settings](https://gemini.google.com/browser-settings) or [Connected Apps settings](https://gemini.google.com/customize/connectors).
+
+- An action is sensitive or needs your input, even if it’s set to “Allow.” This includes sharing sensitive info with a website or app, sending emails, or permanently deleting data.
+
+You can grant or deny permission in the task thread, and manage them anytime in your settings, like [Browser settings](https://gemini.google.com/browser-settings) or [Connected Apps settings](https://gemini.google.com/customize/connectors).
+
+Important:
+
+- These settings are only available in the Gemini mobile app, Gemini web app at [gemini.google.com](http://gemini.google.com), and the Gemini app on Mac.
+
+- For Google Connected Apps and browsers, these action permissions only apply to tasks in Gemini. [Learn more about tasks in Gemini](https://support.google.com/gemini/answer/17094507).
+
+## Grant or deny permissions in task threads
+
+Gemini is designed to ask for your permission in the task thread before it makes a change in certain apps, or performs an action or shares info that you may find sensitive. You can allow the action once or save your preference so Gemini doesn’t have to ask every time for that action.
+
+Tip: Gemini is designed to ask for your permission for actions that permanently delete data or send messages or emails in Google apps, or handle sensitive third-party tasks, like payments or sharing sensitive info.
+
+### Your choices for permissions
+
+When Gemini asks for you permission to take an action, your choices will vary depending on the feature or service being used. Here’s what they mean:
+
+- Don’t allow: Declines the action. Gemini stops and won't continue with the action.
+
+- Allow or Allow once: Approves the action for this specific step only. Gemini will ask again next time.
+
+- Always allow: Approves the action for the current thread and all future task threads. Selecting this automatically updates your preference to “Allow” in your settings.
+
+## Manage permissions for connected app actions
+
+After you connect an app to Gemini Apps, you can control what actions Gemini can take, like actions that read, create, or delete information in that app. The available actions vary by app. Also, Gemini is designed to ask you to confirm sensitive actions, so they’re not listed in settings. You can update permissions for app actions anytime in [your Connected Apps settings](https://gemini.google.com/customize/connectors). These permissions apply to all your task threads.
+
+- On your computer, go to [gemini.google.com](https://gemini.google.com).
+
+- On a Mac, you can also open the Gemini app .
+
+- On the sidebar, click Customize Connectors.
+
+- If you don’t find “Customize,” first click More .
+
+- Click the connected app you want to manage permissions for.
+
+- For the Google Workspace app, click the specific service, like Gmail.
+
+- Under “Available actions,” next to the action, click the dropdown and select your permission preference:
+
+- Allow: Gemini acts automatically and checks in for sensitive actions.
+
+- Always ask: Gemini asks before each action.
+
+[How permissions in task threads work with your Connected Apps settings]
+
+- Default preferences: Your Connected Apps settings set your default (“Allow” or “Always ask”) across all task threads.
+
+- By default, actions for certain Google Connected Apps, like Google Workspace, Gemini Notebook, and YouTube Music, are set to “Allow” to reduce interruptions. Gemini still checks in with you when it needs your input and before sensitive actions. You can check and manage permissions anytime in your [Connected Apps settings](https://gemini.google.com/customize/connectors).
+
+- Thread-specific choices: If you select “Allow once” in a task thread, it only applies to that step. Your setting stays “Always ask” for future threads.
+
+- Saved preferences: If you select “Always allow” in a task thread, it updates that action to “Allow” in your Connected Apps settings.
+
+## Manage permissions for apps on your Mac
+
+When you let Gemini work with your Mac, you can control which apps Gemini can open and use in your Computer use settings. [Learn how Gemini works with apps on your Mac](https://support.google.com/gemini/answer/17208717).
+
+- On your Mac, open the Gemini app .
+
+- At the top of your screen, click Gemini Settings, or press ⌘ + ,.
+
+- On the side menu, click Computer use .
+
+- To block Gemini’s access to an app:
+
+- Under “Blocked apps,” click Add app .
+
+- Click the app you never want Gemini to open or use Open.
+
+- To allow Gemini’s access to an app:
+
+- Under “Allowed apps,” click Add app .
+
+- Click the app you allow Gemini to open and use Open.
+
+To remove an app from the “Blocked apps” or “Allowed apps” list, hover over the app and click Remove .
+
+[How permissions in task threads work with your Computer use settings]
+
+- Thread-specific choices: If you select “Don’t allow” or “Allow once” in a task thread, it only applies to that step or chat. It doesn’t change your Computer use settings.
+
+- Saved settings: If you select “Always allow” in a task thread, it adds the app to the “Allowed apps” list in your Computer use settings.
+
+## Manage browser preferences & settings
+
+Important: For the Gemini app on Mac, you can manage which browsers Gemini can use in your Computer use settings. [Learn how to manage permission for apps](https://support.google.com/gemini/answer/18766567?hl=en#mac_app_permissions).
+
+By default, Gemini can use your browser to work on your tasks. You can change this anytime in your Browser settings. With a Google AI subscription, you can also choose how Gemini browses the web to complete your tasks.
+
+- On your computer, go to [gemini.google.com](https://gemini.google.com).
+
+- At the bottom, click Settings Browser .
+
+- If you have a Google AI subscription, under “Preferences,” select how Gemini browses the web:
+
+- Let Gemini decide: Gemini uses either Chrome on your device or a remote browser for each task depending on availability.
+
+- Remote browser only: This works when you’re away and your device isn’t available.
+
+- To choose if Gemini asks permission to open a browser, next to “Permission,” click the dropdown and select your preference:
+
+- Allow: Gemini uses the browser without asking.
+
+- Always ask: Gemini asks before using the browser.
+
+## Delete remote browser data
+
+When Gemini uses the remote browser to complete tasks, browser data, like cookies that contain your website authentication info (your sign-in details), is saved for future sessions for your convenience. You can delete all saved browser data from past sessions, at any time. Gemini automatically deletes saved browser data on your behalf after a set period of inactivity or until you manually delete it, and you may need to sign back in to websites.
+
+- On your computer, go to [gemini.google.com](https://gemini.google.com).
+
+- At the bottom, click Settings Browser .
+
+- Next to “Delete remote browser data,” click Delete .
+
+## How Gemini works with you to keep you & your info safe
+
+To help prevent unintended actions and protect your data, Gemini is designed to apply built-in safeguards that confirm some actions with you even if you set a permission to “Always allow” in a task thread or "Allow" in [Browser settings](https://gemini.google.com/browser-settings) or [Connected Apps settings](https://gemini.google.com/customize/connectors). [Learn more about the risks and Gemini’s safeguards](https://support.google.com/gemini/answer/17094507#risks_safety).
+
+## Related resources
+
+- [Manage your tasks & workflows in Gemini Apps](https://support.google.com/gemini/answer/17094507)
+
+- [Assign tasks in the Gemini app on Mac](https://support.google.com/gemini/answer/17208717)
+
+[Computer](https://support.google.com/gemini/answer/18766567?hl=en&co=GENIE.Platform%3DDesktop) [Android phone & tablet](https://support.google.com/gemini/answer/18766567?hl=en&co=GENIE.Platform%3DAndroid)[iPhone & iPad](https://support.google.com/gemini/answer/18766567?hl=en&co=GENIE.Platform%3DiOS)
+More
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=COe1-QgSQ01hbmFnZSBicm93c2VyICZhbXA7IGFwcCBwZXJtaXNzaW9ucyBmb3IgdGFza3MgaW4gR2VtaW5pIC0gQ29tcHV0ZXI)
+
+true
+
+## [Help](https://support.google.com/gemini?hl=en#topic=13792200)
+
+-
+1 of 5
+[Use Dark theme in Gemini Apps](https://support.google.com/gemini/answer/13542227?hl=en&ref_topic=13792200)
+
+-
+2 of 5
+[Change Gemini’s voice](https://support.google.com/gemini/answer/15277943?hl=en&ref_topic=13792200)
+
+-
+3 of 5
+[Change Gemini's language](https://support.google.com/gemini/answer/15984485?hl=en&ref_topic=13792200)
+
+-
+4 of 5
+[Manage watermark settings in Gemini Apps](https://support.google.com/gemini/answer/17405358?hl=en&ref_topic=13792200)
+
+-
+5 of 5
+[Manage browser & app permissions for tasks in Gemini](https://support.google.com/gemini/answer/18766567?hl=en#)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+17556198777063613457
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

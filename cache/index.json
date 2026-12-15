@@ -941,5 +941,29 @@
   "chars": 15408,
   "truncated": false,
   "file": "cache/d66ac46b1499823f.txt"
+ },
+ "https://support.google.com/gemini/answer/16275805?hl=en": {
+  "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+  "fetched": "2026-12-16T06:52:13+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/16275805?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini Apps limits & feature availability - Gemini Apps Help",
+  "kind": "html",
+  "chars": 18748,
+  "truncated": false,
+  "file": "cache/6d774fb398060e90.txt"
+ },
+ "https://support.google.com/gemini/answer/18766567?hl=en": {
+  "url": "https://support.google.com/gemini/answer/18766567?hl=en",
+  "fetched": "2026-12-16T06:52:14+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/18766567?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Manage browser & app permissions for tasks in Gemini - Computer - Gemini Apps Help",
+  "kind": "html",
+  "chars": 12359,
+  "truncated": false,
+  "file": "cache/855ed9253a3cea1a.txt"
  }
 }
