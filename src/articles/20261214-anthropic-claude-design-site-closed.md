@@ -31,7 +31,7 @@ Anthropicは2026年12月14日（米国時間）に「Claude Design」の専用�
 
 ## 作品を移す手順
 
-Web版のClaudeでアーティファクトのページを開きます。個人向けのプランでの表示名は「Your library」で、タブが出たら「Artifacts」を選びます。次に作品の行にある「…」から「Move to Claude（Claudeに移動）」を選んでください。内容を確かめて「Move project」を押すと移行の開始です。移行が終わるまでタブは閉じられません。
+Web版のClaudeでアーティファクトのページを開きます。個人向けのプランでの表示名は「Your library」で、タブが出たら「Artifacts」を選びます。次に作品の行にある「…」から「Move to Claude（Claudeに移動）」を選んでください。内容を確かめて「Move project」を押すと移行の開始です。移行が終わるまでタブは開いたままにしておきましょう。
 
 手元に保存するだけなら同じメニューの「Download project」を選びます。一覧に出るのは新しい順に300件までです。TeamとEnterpriseでは組織の設定によって移行も保存もできないことがあります。
 
