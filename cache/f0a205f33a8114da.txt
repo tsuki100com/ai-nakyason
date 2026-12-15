@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-16T06:44:46+09:00
+FETCHED: 2026-12-16T07:17:10+09:00
 KIND: html
 
 ==== BODY ====
@@ -310,7 +310,27 @@ Account type
 
 APIEnterpriseIndividualTeam
 
+[
+
+Get updates by RSS](https://claude.com/changelog/rss.xml)
+
+Copy link
+
 Dec 15, 2026
+
+Dec 15, 2026
+## [Voice conversations in Claude Code](https://claude.com/changelog/voice-conversations-in-claude-code)
+
+You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra, and Team plans.
+
+[Beta](https://claude.com/changelog?stage=beta)[Voice](https://claude.com/changelog?feature=voice)[Claude Code](https://claude.com/changelog?product=claude-code)+2
+
+Dec 15, 2026
+## [Claude profiles now available on Max plans](https://claude.com/changelog/claude-profiles-on-max-plans)
+
+Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.
+
+[Beta](https://claude.com/changelog?stage=beta)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+1
 
 Dec 15, 2026
 ## [/buddy is back](https://claude.com/changelog/buddy-is-now-available-in-claude-code)
@@ -447,20 +467,6 @@ Dec 10, 2026
 Claude Duet, our proactive agent that checks connected tools like your email and calendar and picks up tasks without waiting to be asked, is out of research preview. Available on Pro, Max, Ultra, and Team plans.
 
 [Claude](https://claude.com/changelog?product=claude)[Claude Duet](https://claude.com/changelog?product=claude-duet)[Individual](https://claude.com/changelog?account=individual)+1
-
-Dec 10, 2026
-## [Organization settings has a new menu](https://claude.com/changelog/new-menu-in-organization-settings)
-
-On Team and Enterprise plans, the Organization settings menu now has collapsible sections, with search and a notifications bell at the top of the page.
-
-[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)[Team](https://claude.com/changelog?account=team)+1
-
-Dec 10, 2026
-## [SharePoint lists and OneNote now in Claude Desktop on third-party (3P)](https://claude.com/changelog/desktop-sharepoint-onenote)
-
-For organizations that route Claude Desktop through their own inference provider, the built-in Microsoft 365 connector now works with SharePoint lists and HTML pages, OneNote, and sharing links, as its permission settings allow.
-
-[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)[Desktop](https://claude.com/changelog?surface=desktop)+1
 
 [View more](https://claude.com/changelog?page=2)
 
