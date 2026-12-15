@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/claude-design-built-into-claude
 FINAL: https://claude.com/changelog/claude-design-built-into-claude
 STATUS: 200
-FETCHED: 2026-12-15T12:46:50+09:00
+FETCHED: 2026-12-16T06:46:53+09:00
 KIND: html
 
 ==== BODY ====
@@ -153,6 +153,12 @@ Solutions
 - Departments
 
 - Industries
+
+More for enterprises
+
+- [Claude Partner Network](https://claude.com/partners)
+
+- [Startup program](https://claude.com/programs/startups)
 
 Featured story
 
@@ -322,7 +328,7 @@ Dec 14, 2026
 
 Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.
 
-[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Plugins](https://claude.com/changelog?feature=plugins)+2
+[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Plugins](https://claude.com/changelog?feature=plugins)+3
 
 Dec 14, 2026
 ## [Move chats into projects](https://claude.com/changelog/move-chats-into-projects)
@@ -343,7 +349,7 @@ Dec 14, 2026
 
 Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.
 
-[Beta](https://claude.com/changelog?stage=beta)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)+2
+[Beta](https://claude.com/changelog?stage=beta)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)+3
 
 Dec 13, 2026
 
@@ -352,7 +358,7 @@ Dec 13, 2026
 
 You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.
 
-[Claude Code](https://claude.com/changelog?product=claude-code)[IDE](https://claude.com/changelog?surface=ide)[Engineering](https://claude.com/changelog?department=engineering)
+[Claude Code](https://claude.com/changelog?product=claude-code)[IDE](https://claude.com/changelog?surface=ide)[Engineering](https://claude.com/changelog?department=engineering)+3
 
 Dec 12, 2026
 
@@ -361,7 +367,7 @@ Dec 12, 2026
 
 Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).
 
-[Claude](https://claude.com/changelog?product=claude)
+[Claude](https://claude.com/changelog?product=claude)[Individual](https://claude.com/changelog?account=individual)[Team](https://claude.com/changelog?account=team)+1
 
 Dec 11, 2026
 
