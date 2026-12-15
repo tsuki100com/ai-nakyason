@@ -893,5 +893,53 @@
   "chars": 988,
   "truncated": false,
   "file": "cache/aa37e50528059839.txt"
+ },
+ "https://support.google.com/gemini/answer/17208717?hl=en": {
+  "url": "https://support.google.com/gemini/answer/17208717?hl=en",
+  "fetched": "2026-12-16T06:51:12+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/17208717?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Assign tasks in the Gemini app on Mac - Gemini Apps Help",
+  "kind": "html",
+  "chars": 10831,
+  "truncated": false,
+  "file": "cache/a64e99fa6113c47e.txt"
+ },
+ "https://support.google.com/gemini/answer/17208717?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/17208717?hl=ja",
+  "fetched": "2026-12-16T06:51:14+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/17208717?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Mac の Gemini アプリでタスクを割り当てる - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 8392,
+  "truncated": false,
+  "file": "cache/01319d7b36f73539.txt"
+ },
+ "https://support.claude.com/en/articles/14604416-get-started-with-claude-design": {
+  "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+  "fetched": "2026-12-16T06:51:15+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Get started with Claude Design | Claude Help Center",
+  "kind": "html",
+  "chars": 23814,
+  "truncated": false,
+  "file": "cache/762ee8eaae84e158.txt"
+ },
+ "https://support.claude.com/ja/articles/14604416-get-started-with-claude-design": {
+  "url": "https://support.claude.com/ja/articles/14604416-get-started-with-claude-design",
+  "fetched": "2026-12-16T06:51:16+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/14604416-claude-design%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Designを始める | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 15408,
+  "truncated": false,
+  "file": "cache/d66ac46b1499823f.txt"
  }
 }
