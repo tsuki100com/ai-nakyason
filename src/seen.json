@@ -648,6 +648,96 @@
       "date": "2026-12-04",
       "title": "4 ways schools can put AI to work while protecting student data",
       "result": "載せない（48時間より前）"
+    },
+    {
+      "url": "https://gemini.google/release-notes/#2026-12-15-mac-computer-use",
+      "date": "2026-12-15",
+      "title": "Try computer use in the Gemini app for Mac for free",
+      "result": "記事にした（google-gemini-mac-computer-use-free）"
+    },
+    {
+      "url": "https://gemini.google/release-notes/#2026-12-15-mac-apple-apps",
+      "date": "2026-12-15",
+      "title": "Connect Apple Mail, Notes, Reminders, Calendar, and Messages in the Gemini app for Mac",
+      "result": "載せない（米国のみ）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-design-built-into-claude",
+      "date": "2026-12-14",
+      "title": "Claude Design is now built into Claude",
+      "result": "記事にした（anthropic-claude-design-site-closed）"
+    },
+    {
+      "url": "https://claude.com/changelog/move-chats-into-projects",
+      "date": "2026-12-14",
+      "title": "Move chats into projects",
+      "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code",
+      "date": "2026-12-15",
+      "title": "/buddy is back",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "date": "2026-12-15",
+      "title": "Salesforce in Claude is now generally available",
+      "result": "載せない（企業向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available",
+      "date": "2026-12-15",
+      "title": "SSH sessions in Claude Desktop are now generally available",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "date": "2026-12-15",
+      "title": "MCP events are now in beta in Claude Code",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "date": "2026-12-15",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "result": "載せない（悪用対策の報告）"
+    },
+    {
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "date": "2026-12-15",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "result": "載せない（政策の声明）"
+    },
+    {
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-15",
+      "title": "The judgement bubble",
+      "result": "載せない（論考）"
+    },
+    {
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15",
+      "title": "Dynamic Weird Machine Programming",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "result": "載せない（企業向けの調査）"
+    },
+    {
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "date": "2026-12-15",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "result": "載せない（研究）"
     }
   ]
 }
