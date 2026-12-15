@@ -1,0 +1,2567 @@
+URL: https://gemini.google/subscriptions/
+FINAL: https://gemini.google/subscriptions/
+STATUS: 200
+FETCHED: 2026-12-16T06:52:41+09:00
+KIND: html
+
+==== BODY ====
+Google AI Pro & Ultra — get access to Gemini 4 Neon & more
+
+(meta og:title: Google AI Pro & Ultra — get access to Gemini 4 Neon & more)
+
+(meta description: Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.)
+
+(meta og:description: Get access to the best of Google AI including Gemini 4 Neon, video generation, Deep Research, and much more. Choose the right plan for you.)
+
+[Skip to main content](https://gemini.google/subscriptions/#main)
+
+[](https://gemini.google/about/)
+
+-
+[
+For Students
+
+](https://gemini.google/students/)
+
+-
+[
+For Business
+
+](https://gemini.google/business/)
+
+-
+
+Features
+
+-
+[
+Gemini agent
+
+](https://gemini.google/overview/agent/)
+
+-
+[
+Gemini Live
+
+](https://gemini.google/overview/gemini-live/)
+
+-
+[
+Image Generation
+
+](https://gemini.google/overview/image-generation/)
+
+-
+[
+Video Generation
+
+](https://gemini.google/overview/video-generation/)
+
+-
+[
+Music Generation
+
+](https://gemini.google/overview/music-generation/)
+
+-
+[
+Deep Research
+
+](https://gemini.google/overview/deep-research/)
+
+-
+[
+Personal Intelligence
+
+](https://gemini.google/overview/personal-intelligence/)
+
+-
+[
+Daily Brief
+
+](https://gemini.google/overview/daily-brief/)
+
+-
+[
+Canvas
+
+](https://gemini.google/overview/canvas/)
+
+-
+[
+Gemini in Chrome
+
+](https://gemini.google/overview/gemini-in-chrome/)
+
+-
+[
+Productivity
+
+](https://gemini.google/overview/productivity/)
+
+-
+[
+Subscriptions
+
+](https://gemini.google/subscriptions/)
+
+-
+
+What's New
+
+-
+[
+Gemini for desktop
+
+](https://gemini.google/desktop/)
+
+-
+[
+Latest News
+
+](https://gemini.google/latest-news/)
+
+[](https://goo.gle/42kJPU9)[](https://www.tiktok.com/@googlegemini)[](https://discord.gg/gemini)[](https://goo.gle/4nuJRBb)
+
+- [Try Gemini](https://gemini.google.com/app/download/mobile?android-min-version=301356232&ios-min-version=322.0&is_sa=1&campaign_id=gemini_overview_page&utm_source=gemini&utm_medium=web&utm_campaign=gemini_overview_page&pt=9008&mt=8&ct=gemini_overview_page)
+
+# Get more out of Gemini
+
+Choose a plan that is right for you.
+
+Individual
+
+Team & organization
+
+[United States](https://gemini.google/subscriptions/#select-region)
+
+[United States](https://gemini.google/subscriptions/#select-region)
+
+Free
+
+Try Gemini for everyday questions, writing, and ideas.
+
+$0 per month with a Google Account
+
+- [Get started](https://gemini.google.com/app/download/mobile?android-min-version=301356232&ios-min-version=322.0&is_sa=1&campaign_id=gemini_plans_page&utm_source=gemini&utm_medium=referral&utm_campaign=gemini_plans_page&pt=9008&mt=8&ct=gemini_plans_page)
+
+Includes:
+
+Access to Gemini
+
+15 GB of cloud storage
+
+Google AI Plus
+
+Unlock essential tools to boost productivity and more access to Gemini.
+
+$4.99 per month
+
+- [Get started](https://one.google.com/ai?sc=IgIQAVIGCgQIFxAD&utm_source=gemini&utm_medium=web&utm_campaign=advmktgsite)
+
+Everything in Free and:
+
+More access to Gemini[1](https://gemini.google/subscriptions/#footnote:usage_limits)
+
+Gemini 4 Hydrogen for everyday help
+
+Gemini in Gmail
+
+400 GB of cloud storage
+
+- [See more benefits](https://gemini.google/subscriptions/#compare-plans)
+
+Google AI Pro
+
+Get an all-in-one upgrade with expanded access to Gemini and bundled Google subscriptions.
+
+$19.99 per month
+
+- [Get started](https://one.google.com/ai?sc=IgIQAVIGCgQIJBAD&utm_source=gemini&utm_medium=web&utm_campaign=advmktgsite)
+
+Everything in Plus and:
+
+Expanded access to Gemini[1](https://gemini.google/subscriptions/#footnote:usage_limits)
+
+Gemini 4 Neon for deeper analysis
+
+Gemini in Docs, Sheets, Drive, Slides, and more
+
+Expanded rate limits in Google Antigravity
+
+YouTube Premium Lite individual plan included[2](https://gemini.google/subscriptions/#footnote:ytp_lite)
+
+5 TB of cloud storage
+
+- [See more benefits](https://gemini.google/subscriptions/#compare-plans)
+
+Google AI Ultra
+
+Get the highest level of access to the best of Google AI and exclusive features.
+
+$99.99 per month
+
+$199.99 per month
+
+5x20x
+
+- [Get started](https://one.google.com/ai?sc=IgIQAVIGCgQIBxAD&utm_source=gemini&utm_medium=web&utm_campaign=geminiplanspage)
+
+Everything in Pro and:
+
+5x higher usage limits in Gemini than Pro plan[1](https://gemini.google/subscriptions/#footnote:usage_limits)
+
+20x higher usage limits in Gemini than Pro plan[1](https://gemini.google/subscriptions/#footnote:usage_limits)
+
+Gemini 4 Carbon for coding & complex work
+
+Higher rate limits in Google Antigravity
+
+Highest rate limits in Google Antigravity
+
+Early access to innovations like Project Genie[3](https://gemini.google/subscriptions/#footnote:genie)
+
+YouTube Premium family plan included[4](https://gemini.google/subscriptions/#footnote:ytp)
+
+20 TB of cloud storage
+
+30 TB of cloud storage
+
+- [See more benefits](https://gemini.google/subscriptions/#compare-plans)
+
+Google AI Plus, Pro, and Ultra plans are available in more than 150 countries and territories — see [full list of countries](https://support.google.com/gemini/answer/16275805). Age restrictions, language availability, system requirements and other [restrictions](https://one.google.com/terms-of-service) may apply. Your Google Account gives you 15 GB of storage, which is included as part of the total storage offered in Google One plans.
+
+## Find the right Google AI plan for you
+
+Features
+
+Free
+
+$0/mo
+
+Google AI
+Plus
+
+$4.99/mo
+
+Google AI
+Pro
+
+$19.99/mo
+
+Google AI
+Ultra 5x
+
+$99.99/mo
+
+Google AI
+Ultra 20x
+
+$199.99/mo
+
+ProductivityHideShow
+
+Gemini
+
+Higher Usage Limits
+
+Two times
+(non-AI plans)
+
+Four times
+(non-AI plans)
+
+5x
+(Pro plan)
+
+20x
+(Pro plan)
+
+Access to Gemini 4 Carbon
+
+Access to Gemini 4 Neon
+
+Access to Gemini 4 Hydrogen
+
+Custom AI experts
+
+Gemini Live
+
+Tasks in Gemini[5](https://gemini.google/subscriptions/#footnote:tasks_in_gemini)
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Daily Brief (US only)
+
+Image generation and editing with Nano Banana 3
+
+Deep Research
+
+File upload size
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Video generation model access
+
+Omni Flash
+
+Omni Flash
+
+Omni Flash
+
+Omni Flash
+
+Music generation model access
+
+Lyria 3.5
+
+Lyria 3.5
+
+Lyria 3.5
+
+Lyria 4
+
+Lyria 4
+
+Priority access to new features
+
+Expanded token context window
+
+1 million
+
+1 million
+
+1 million
+
+Gemini in Gmail, Docs, and more
+
+Ask your Gmail inbox and get an AI Overview (US only)
+
+Proofread in Gmail
+
+Help me generate video in Vids
+
+Take notes for me in Google Meet[6](https://gemini.google/subscriptions/#footnote:meet_tnfm)
+
+Gmail Live[7](https://gemini.google/subscriptions/#footnote:workspace_live)
+
+Docs Live[7](https://gemini.google/subscriptions/#footnote:workspace_live)
+
+Keep Live[8](https://gemini.google/subscriptions/#footnote:keep_live)
+
+Google Pics
+
+Gemini Notebook
+
+Usage limits
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Notebook size
+
+Limited
+
+Large
+
+Larger
+
+Largest
+
+Largest
+
+Google Search[9](https://gemini.google/subscriptions/#footnote:search)
+
+Access to our advanced models
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Image generation and editing
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Agentic capabilities in AI Mode (US only)
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Google Chrome
+
+Complete tasks with Chrome auto browse[10](https://gemini.google/subscriptions/#footnote:chrome_autobrowse)
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Google Finance[11](https://gemini.google/subscriptions/#footnote:finance)
+
+Deep Search in Google Finance
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Developer & Coding ToolsHideShow
+
+Google Antigravity
+
+Agent requests
+
+Limited
+
+Limited
+
+Expanded
+
+Higher
+
+Highest
+
+Access to Gemini 4 Carbon
+
+Access to Gemini 4 Neon
+
+Access to Gemini 4 Hydrogen
+
+Third-Party Agents (pilot)[12](https://gemini.google/subscriptions/#footnote:third_party_agents)
+
+Use Gemini 4 models in third-party agents without an API key
+
+Highest
+
+Google AI Studio[13](https://gemini.google/subscriptions/#footnote:ai_studio)
+
+Access to Gemini 4 Carbon
+
+Access to Gemini 4 Neon
+
+Access to Gemini 4 Hydrogen
+
+Access to our advanced models
+
+Limited
+
+Expanded
+
+Higher
+
+Highest
+
+Vibe Coding agent:
+Daily usage across Hydrogen and Pro models
+
+Limited
+
+Expanded
+
+Higher
+
+Highest
+
+Image generation and editing with Nano Banana 3
+
+Limited
+
+Expanded
+
+Higher
+
+Highest
+
+Priority access to new features
+
+Google Colab[14](https://gemini.google/subscriptions/#footnote:colab)
+
+Compute units
+
+50/mo
+
+200/mo
+
+1,000/mo
+
+2,000/mo
+
+Access to powerful accelerators, longer runtimes, and Gemini usage limits
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Android Studio
+
+Access limits to our advanced Gemini models for agentic AI-assistance
+
+Limited
+
+Limited
+
+Expanded
+
+Higher
+
+Highest
+
+Google Developer Program premium
+
+Google Cloud credits
+
+$10 monthly credits
+
+$40 monthly credits
+
+$100 monthly credits
+
+CreativityHideShow
+
+Google Flow[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+Usage Limits
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Google Flow Credits
+
+100/mo + 50/day
+
+200/mo
+
+1,000/mo
+
+10,000/mo
+
+25,000/mo
+
+Gemini Omni Flash
+
+4K image upscaling
+
+4K video upscaling
+
+Vibe code custom Google Flow Tools
+
+Google Flow Music[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+Usage Limits
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Google Flow Music Credits
+
+3,000/mo
+
+10,000/mo
+
+30,000/mo
+
+30,000/mo
+
+Google Photos
+
+Remix generations
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Photo-to-video generations
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Project Genie[3](https://gemini.google/subscriptions/#footnote:genie)
+
+Access to interactive world model
+
+Playground
+
+Access to game generations to build & play custom games[16](https://gemini.google/subscriptions/#footnote:playground)
+
+Limited
+
+More
+
+Expanded
+
+Higher
+
+Highest
+
+Storage & Bundled SubscriptionsHideShow
+
+Cloud Storage
+
+Storage for Gmail, Google Drive, Google Photos
+
+15 GB
+
+400 GB or 2 TB
+
+5 TB
+
+20 TB
+
+30 TB
+
+Family sharing with up to 5 people
+
+Device backup
+
+Storage manager
+
+Bundled Subscriptions
+
+YouTube Premium
+
+YouTube Premium Lite individual plan included
+[Availability varies by country](https://support.google.com/googleone?p=aipro_ytpl_loc)
+
+YouTube Premium Family plan included
+[Availability varies by country](https://support.google.com/googleone/answer/16286513#zippy=%2Clist-of-countries-regions-where-the-youtube-premium-benefit-is-available)
+
+YouTube Premium Family plan included
+[Availability varies by country](https://support.google.com/googleone/answer/16286513#zippy=%2Clist-of-countries-regions-where-the-youtube-premium-benefit-is-available)
+
+Google Home Premium
+
+Standard
+
+Advanced
+
+Advanced
+
+Google Health Premium
+
+More benefits
+
+Premium video calling features in Google Meet
+
+Only with 2 TB plan
+
+Enhanced appointment scheduling in Google Calendar
+
+## Frequently asked questions
+
+What is included in Google AI plans?
+
+There are three Google AI plans that users can subscribe to: Google AI Plus, Google AI Pro, and Google AI Ultra.
+
+Google AI Plus gives you more access to Google AI, including:
+
+-
+
+Gemini app with access to Gemini 4 Hydrogen and limited access to Gemini Omni Flash[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+-
+
+Google Flow with more access to Gemini Omni Flash[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+-
+
+Gemini Notebook with more access
+
+-
+
+Gemini in Gmail and more
+
+-
+
+More access to Tasks in Gemini[5](https://gemini.google/subscriptions/#footnote:tasks_in_gemini)
+
+-
+
+400 GB of storage for Google Photos, Drive, and Gmail
+
+-
+
+Other [member benefits](https://one.google.com/about/plans?g1_landing_page=0)
+
+Google AI Pro gives you everything in Plus, with expanded access to Google AI, and:
+
+-
+
+Gemini app with access to Gemini 4 Neon and access to Gemini Omni Flash[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+-
+
+Google Flow with expanded limits to Gemini Omni Flash[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+-
+
+AI Studio with expanded limits to prototype, experiment, and build with our Gemini 4 Neon model and Nano Banana 3.[13](https://gemini.google/subscriptions/#footnote:ai_studio)
+
+-
+
+YouTube Premium Lite individual[2](https://gemini.google/subscriptions/#footnote:ytp_lite) plan
+
+-
+
+Gemini Notebook with expanded access
+
+-
+
+Google Search:[9](https://gemini.google/subscriptions/#footnote:search) Get access to the Gemini 4 Carbon model in AI Mode
+
+-
+
+Google Search: Early access to Personal Intelligence in AI Mode (US only)
+
+-
+
+Google Antigravity: Expanded rate limits and access to Gemini 4 Neon in Google Antigravity, our agentic development platform
+
+-
+
+Google Colab[14](https://gemini.google/subscriptions/#footnote:colab): Get expanded access to powerful accelerators and longer runtimes with 200 compute units per month
+
+-
+
+More Remix generations and Veo 3[15](https://gemini.google/subscriptions/#footnote:videogen) photo-to-video generations in Google Photos (US only)
+
+-
+
+Gemini in Gmail, Docs, Vids, and more
+
+-
+
+Google Home Premium Standard: 30 days of event history and Gemini features. Included in all markets where Google Home Premium is available. [Learn more](https://support.google.com/store/answer/2462844)
+
+-
+
+Access to Tasks in Gemini[5](https://gemini.google/subscriptions/#footnote:tasks_in_gemini)
+
+-
+
+5 TB of storage for Google Photos, Drive, and Gmail
+
+-
+
+Other premium [member benefits](https://one.google.com/about/plans?g1_landing_page=0)
+
+Google AI Ultra gives you a higher level of access to everything in Google AI Pro, as well as:
+
+-
+
+Gemini app with higher access to Gemini 4 Carbon and Gemini 4 Neon for frontier performance in complex workflows, plus access to Gemini Omni Flash[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+-
+
+Google Flow with higher limits to Gemini Omni Flash[15](https://gemini.google/subscriptions/#footnote:videogen)
+
+-
+
+AI Studio with higher limits to prototype, experiment, and build with our Gemini 4 Carbon and Gemini 4 Neon models and Nano Banana 3.[13](https://gemini.google/subscriptions/#footnote:ai_studio)
+
+-
+
+Project Genie[3](https://gemini.google/subscriptions/#footnote:genie) is available in more than 140 countries - see [full list of countries](https://support.google.com/googleone/answer/16286513?hl=en&sjid=9141516159515342161-NC). Only available with a Google AI Ultra plan.
+
+-
+
+YouTube Premium Family[4](https://gemini.google/subscriptions/#footnote:ytp) plan
+
+-
+
+Google Search:[9](https://gemini.google/subscriptions/#footnote:search) Higher access to the Gemini 4 Carbon model in AI Mode
+
+-
+
+Google Antigravity: Higher rate limits and access to Gemini 4 Carbon and Gemini 4 Neon in Google Antigravity, our agentic development platform
+
+-
+
+Google Colab[14](https://gemini.google/subscriptions/#footnote:colab): Get higher access to powerful accelerators and longer runtimes with 2,000 compute units per month
+
+-
+
+Highest Remix generations and Veo 3[15](https://gemini.google/subscriptions/#footnote:videogen) photo-to-video generations in Google Photos (US only)
+
+-
+
+Gemini in Gmail, Docs, Vids, and more
+
+-
+
+Google Home Premium Advanced: 24/7 video history, event descriptions, and more. Included in all markets where Google Home Premium is available. [Learn more](https://support.google.com/store/answer/2462844)
+
+-
+
+Higher access to Tasks in Gemini[5](https://gemini.google/subscriptions/#footnote:tasks_in_gemini)
+
+-
+
+Cloud storage starting at 20 TB for Google Photos, Drive, and Gmail
+
+-
+
+Other premium [member benefits](https://one.google.com/about/plans?g1_landing_page=0)
+
+Google AI Ultra is available in more than 150 countries — see [full list of countries](https://support.google.com/gemini/answer/16275805#ultra_countries&zippy=%2Cwhere-google-ai-ultra-is-available).
+
+Can I share the AI benefits included in Google AI plans?
+
+Family plan members on a Google AI Pro plan can enjoy AI benefits and features at no extra cost. [Learn more](https://support.google.com/googleone/answer/9004015).
+
+How do I use the AI benefits included with Google AI plans?
+
+When you start a trial or are subscribed to a Google AI plan, you can use the following AI features:
+
+-
+
+Gemini app: Access it at [gemini.google.com](https://gemini.google.com/) or through the [mobile app](https://support.google.com/gemini/answer/14579026?hl=en).
+
+-
+
+Generate AI videos in Google Flow and the Gemini app.
+
+-
+
+Gemini in Gmail, Docs, Slides, Sheets, and Meet: Capabilities can be used directly within these Google products.
+
+-
+
+Gemini Notebook: Access it at [notebook.google](https://notebook.google/).
+
+[United States](https://gemini.google/subscriptions/#select-region)
+
+Team
+
+For teams and small businesses
+
+Starting at
+
+$20
+
+Standard
+
+USD per seat per month, billed annually.
+$25 if billed monthly.
+
+- [Start Team Standard trial](https://enterprise.gemini.google.com/signup/gemini_team?sku=gemini_team_standard&uj=2612-entrypoint-ge-pricing-teamstandard&utm_source=gemini.google&utm_medium=et&utm_campaign=gemini-app-website-subscriptions&utm_content=team)
+
+Starting at
+
+$100
+
+Premium
+
+5x more usage
+
+USD per seat per month, billed annually.
+$125 if billed monthly.
+
+- [Buy Team Premium](https://enterprise.gemini.google.com/signup/gemini_team?sku=gemini_team_premium&uj=2612-entrypoint-ge-pricing-teampremium&utm_source=gemini.google&utm_medium=et&utm_campaign=gemini-app-website-subscriptions&utm_content=team)
+
+Delegate work to Gemini
+
+One universal AI agent works across your email, documents, data, and business apps, so you can hand off the work instead of supervising it*
+
+Multi-model choices
+
+Select the models that fit your needs, including both Gemini and Claude models*
+
+Unified business context
+
+Work seamlessly with Microsoft 365 and inline Google Workspace. Securely connect to your tools such as Slack, GitHub, Hubspot, Jira, and more
+
+Build apps with Google Antigravity (coming soon)
+
+Code and ship custom apps and websites with AI agents*
+
+Gemini Notebook for business
+
+Turn your trusted business files into audio overviews and visual aids with your secure AI research partner
+
+One continuous conversation
+
+Your context goes where you go. Pick up exactly where you left off, seamlessly switching between web and mobile
+
+Create, share, and manage skills
+
+Turn repeatable workflows into reusable skills so your whole team works from proven procedures
+
+Admin and cost control
+
+Easy management for access, billing, spending, and more
+
+Data confidentiality
+
+By default, your company data is not used for AI model training or ads with built-in security and governance
+
+Up to 200 seats
+
+Enterprise
+
+For large organizations that need more rigorous enterprise control
+
+Starting at
+
+$30
+
+Enterprise
+
+USD per seat per month, billed annually.
+$35 if billed monthly.
+
+- [Contact sales](https://cloud.google.com/contact/gemini?utm_source=gemini.google&utm_medium=et&utm_campaign=gemini-app-website-subscriptions&utm_content=gesp)
+
+Everything in Team, and:
+
+Pooled quota across users for coding and agentic tasks
+
+Enterprise control and governance
+
+Advanced security and governance with cloud compliance and data residency
+
+Advanced usage and spend controls
+
+Manage your AI cost with more granular visibility and controls over usage and spend
+
+Unlimited seats
+
+Already a Google Workspace customer? The Gemini agent is included in your Workspace plan, giving you personalized AI built into the apps you use every day. [Learn more](https://workspace.google.com/gemini/?utm_source=gemini.google&utm_medium=et&utm_campaign=gemini-app-website-business&utm_content=gws)
+
+*Certain features such as Gemini agent, Antigravity, and third-party models are only available through online purchase of Team Standard and Premium plans.
+
+## Leading businesses use Gemini
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+## Frequently asked questions
+
+What is Gemini Enterprise and what does it do?
+
+[Gemini Enterprise](https://cloud.google.com/gemini-enterprise/?utm_source=gemini.google&utm_medium=et&utm_campaign=gemini-app-website-subscriptions&utm_content=business-faq) refers to the editions of Gemini that are built for business use. These editions work across your business apps, email, docs, code, and data to generate content, produce insights, and automate workflows grounded in your business context.
+
+What are the differences between Gemini Enterprise editions?
+
+Gemini Enterprise offers multiple editions to fit the unique needs of your organization.
+Business edition: Great for small businesses and teams up to 300—no IT setup needed.
+Standard and Plus editions: Designed for organizations that need stricter security and compliance requirements. Includes higher quota, unlimited seats, and access to third-party agents.
+
+Who owns the data and does Google use my data for training models?
+
+Gemini Enterprise Business, Standard and Plus editions are built on Google’s secure-by-design infrastructure, giving you the peace of mind to deploy AI agents across your organization confidently.
+
+-
+
+You own your data, not Google
+
+-
+
+Your data—including prompts, outputs, and training—isn’t used to train Google models or models for any other customer
+
+-
+
+Google never sells customer data to third parties
+
+-
+
+Google doesn’t use customer data for advertising
+
+Cancel anytime. No refunds for partial billing periods, except as required by applicable law. By subscribing, you agree to terms for [Google One](https://one.google.com/terms-of-service?g1_landing_page=0), [Google](https://policies.google.com/terms/generative-ai), and [offers](https://one.google.com/offer/freetrial?months=2&g1_landing_page=0). See how [Google handles data](https://policies.google.com/privacy). Google AI plans and Gemini for Gmail, Docs, and more are only available for ages 18+. Gemini for Gmail, Docs and more is available in [select languages](https://support.google.com/meet/answer/14925782). [Rate limits may apply](https://gemini.google.com/faq).
+
+-
+1.
+Usage access limits in the Gemini app: For the Gemini app, compute-based usage limits factor in the complexity of your prompt, the features you use, and the length of your chat. Your limit refreshes every 5 hours until you reach your weekly limit. You can extend your limits by purchasing AI credits. To learn more about usage access and how to use AI credits, please visit our [Help Center](https://support.google.com/gemini/answer/17004136).
+
+-
+2.
+YouTube Premium Lite individual plan is available for Google AI Pro subscribers in select countries – see [full list of countries](https://support.google.com/googleone?p=aipro_ytpl_loc). Age restrictions, language availability, system requirements and [other restrictions](https://one.google.com/terms-of-service/youtube-premium?g1_landing_page=0) may apply.
+
+The YouTube Premium Lite individual plan included in this bundle won’t activate if you already have an equivalent or YouTube Premium subscription. [Learn more](https://support.google.com/youtube/answer/9155410). Already have a YouTube membership? [Learn more about managing memberships](https://www.youtube.com/paid_memberships).
+
+-
+3.
+Project Genie is available in more than 140 countries — see [full list of countries](https://support.google.com/googleone/answer/16286513?sjid=9141516159515342161-NC). Only available with a Google AI Ultra plan.
+
+-
+4.
+YouTube Premium Family plan is included in Google AI Ultra in over 100 countries — see [full list of countries](https://support.google.com/googleone/answer/16286513#zippy=%2Clist-of-countries-regions-where-the-youtube-premium-benefit-is-available). Google AI Ultra must be purchased by a family manager to enable YouTube Premium Family sharing, which can only be shared with family members in the same household.
+
+-
+5.
+Google AI subscribers get more access to Tasks in Gemini. Availability varies by country – [see availability details](https://support.google.com/gemini/answer/17094507?hl=en&co=GENIE.Platform%3DAndroid&sjid=2353166824601345951-NA).
+
+-
+6.
+“Take notes for me” in Google Meet is available in select countries — see [full list of countries](https://support.google.com/meet/answer/14754931).
+
+-
+7.
+Gmail Live and Docs Live is available to Google AI Pro and Ultra subscribers on iOS & Android in the US.
+
+-
+8.
+Keep Live is available to Google AI Pro and Ultra subscribers on IOS in the US.
+
+-
+9.
+Gemini 4 Carbon model and Nano Banana 3 in AI Mode are available in select countries — see [full list of countries with Gemini 4 Carbon in AI Mode](https://support.google.com/websearch/answer/16011537#zippy=%2Csupported-countries-territories) and [full list of countries with Nano Banana 3 in AI Mode](https://support.google.com/websearch/answer/16649374#zippy=%2Csupported-countries-territories).
+
+-
+10.
+Chrome auto browse is available in the US and India. [Learn more](https://support.google.com/googleone/answer/16105039).
+
+-
+11.
+Deep Search in Google Finance is only available in the US.
+
+-
+12.
+Available to Google AI Ultra plan managers only. This is a pilot program; features, models, and limits are subject to change. Use official sign-ins in eligible third-party apps only.
+
+-
+13.
+The [Gemini API Additional Terms of Service](https://ai.google.dev/gemini-api/terms) and the [Google Privacy Policy](https://policies.google.com/privacy) apply to your use of Google AI Studio. Learn more about [data use](https://ai.google.dev/gemini-api/terms#unpaid-services).
+
+AI Studio is available in more than 140 countries - see [full list of countries](https://ai.google.dev/gemini-api/docs/available-regions). AI Studio is only available for age 18+.
+
+-
+14.
+Google Colab is available in select countries — see [full list of countries](https://support.google.com/googleone/answer/16105039#zippy=%2Cthis-feature-is-available-in).
+
+-
+15.
+Veo 3.1 is available in more than 140 countries and territories — see [full list of countries](https://support.google.com/gemini/answer/16126339#veo3_countries).
+
+-
+16.
+Playground is available in the US and India. [Learn more](https://support.google.com/googleone/answer/16105039).
+
+What Gemini Can Do
+
+-
+[
+Gemini Live
+
+](https://gemini.google/overview/gemini-live/)
+
+-
+[
+Image Generation
+
+](https://gemini.google/overview/image-generation/)
+
+-
+[
+Video Generation
+
+](https://gemini.google/overview/video-generation/)
+
+-
+[
+Music Generation
+
+](https://gemini.google/overview/music-generation/)
+
+-
+[
+Deep Research
+
+](https://gemini.google/overview/deep-research/)
+
+-
+[
+Personal Intelligence
+
+](https://gemini.google/overview/personal-intelligence/)
+
+-
+[
+Daily Brief
+
+](https://gemini.google/overview/daily-brief/)
+
+-
+[
+Canvas
+
+](https://gemini.google/overview/canvas/)
+
+-
+[
+Gemini in Chrome
+
+](https://gemini.google/overview/gemini-in-chrome/)
+
+-
+[
+Storybook
+
+](https://gemini.google/overview/storybook/)
+
+-
+[
+Apps
+
+](https://gemini.google/overview/apps/)
+
+-
+[
+Productivity
+
+](https://gemini.google/overview/productivity/)
+
+-
+[
+Long Context
+
+](https://gemini.google/overview/long-context/)
+
+-
+[
+Students
+
+](https://gemini.google/students/)
+
+-
+[
+Import your memory
+
+](https://gemini.google/import-memory/)
+
+About Gemini
+
+-
+[
+Overview
+
+](https://gemini.google/overview/)
+
+-
+[
+Our Approach
+
+](https://gemini.google/our-approach/)
+
+-
+[
+Policy Guidelines
+
+](https://gemini.google/policy-guidelines/)
+
+-
+[
+Latest News
+
+](https://gemini.google/latest-news/)
+
+-
+[
+Subscriptions
+
+](https://gemini.google/subscriptions/)
+
+-
+[
+Release Notes
+
+](https://gemini.google/release-notes/)
+
+-
+[
+Gemini for desktop
+
+](https://gemini.google/desktop/)
+
+-
+[
+YouTube
+
+](https://www.youtube.com/@googledeepmind)
+
+Social Media
+
+-
+[
+X
+
+](https://goo.gle/4nuJRBb)
+
+-
+[
+Instagram
+
+](https://goo.gle/42kJPU9)
+
+-
+[
+GitHub
+
+](https://github.com/google-deepmind)
+
+-
+[
+Discord
+
+](https://discord.gg/gemini)
+
+- [](https://www.google.com)
+
+-
+[
+Privacy
+
+](https://policies.google.com/privacy)
+
+-
+[
+Gemini Apps Privacy Hub
+
+](https://support.google.com/gemini/answer/13594961)
+
+-
+[
+Terms
+
+](https://policies.google.com/terms)
+
+Close
+
+## Change your region and language
+
+### Americas
+
+[
+United States
+
+English
+
+](https://gemini.google/us/subscriptions/?hl=en)
+
+[
+Antigua & Barbuda
+
+English
+
+](https://gemini.google/ag/subscriptions/?hl=en)
+
+[
+Argentina
+
+español
+
+](https://gemini.google/ar/subscriptions/?hl=es-419)
+
+[
+Aruba
+
+English
+
+](https://gemini.google/aw/subscriptions/?hl=en)
+
+[
+Bermuda
+
+English
+
+](https://gemini.google/bm/subscriptions/?hl=en)
+
+[
+Bolivia
+
+español
+
+](https://gemini.google/bo/subscriptions/?hl=es-419)
+
+[
+Brasil
+
+português
+
+](https://gemini.google/br/subscriptions/?hl=pt-BR)
+
+[
+Bahamas
+
+English
+
+](https://gemini.google/bs/subscriptions/?hl=en)
+
+[
+Belize
+
+English
+
+](https://gemini.google/bz/subscriptions/?hl=en)
+
+[
+Canada
+
+English
+
+](https://gemini.google/ca/subscriptions/?hl=en-CA)
+
+[
+Canada
+
+français
+
+](https://gemini.google/ca/subscriptions/?hl=fr-CA)
+
+[
+Chile
+
+español
+
+](https://gemini.google/cl/subscriptions/?hl=es-419)
+
+[
+Colombia
+
+español
+
+](https://gemini.google/co/subscriptions/?hl=es-419)
+
+[
+Costa Rica
+
+español
+
+](https://gemini.google/cr/subscriptions/?hl=es-419)
+
+[
+República Dominicana
+
+español
+
+](https://gemini.google/do/subscriptions/?hl=es-419)
+
+[
+Ecuador
+
+español
+
+](https://gemini.google/ec/subscriptions/?hl=es-419)
+
+[
+Greenland
+
+English
+
+](https://gemini.google/gl/subscriptions/?hl=en)
+
+[
+Guadeloupe
+
+English
+
+](https://gemini.google/gp/subscriptions/?hl=en)
+
+[
+Guatemala
+
+español
+
+](https://gemini.google/gt/subscriptions/?hl=es-419)
+
+[
+Honduras
+
+español
+
+](https://gemini.google/hn/subscriptions/?hl=es-419)
+
+[
+Haiti
+
+English
+
+](https://gemini.google/ht/subscriptions/?hl=en)
+
+[
+Jamaica
+
+English
+
+](https://gemini.google/jm/subscriptions/?hl=en)
+
+[
+Cayman Islands
+
+English
+
+](https://gemini.google/ky/subscriptions/?hl=en)
+
+[
+Martinique
+
+English
+
+](https://gemini.google/mq/subscriptions/?hl=en)
+
+[
+México
+
+español
+
+](https://gemini.google/mx/subscriptions/?hl=es-419)
+
+[
+Nicaragua
+
+español
+
+](https://gemini.google/ni/subscriptions/?hl=es-419)
+
+[
+Panamá
+
+español
+
+](https://gemini.google/pa/subscriptions/?hl=es-419)
+
+[
+Perú
+
+español
+
+](https://gemini.google/pe/subscriptions/?hl=es-419)
+
+[
+Puerto Rico
+
+español
+
+](https://gemini.google/pr/subscriptions/?hl=es-419)
+
+[
+Paraguay
+
+español
+
+](https://gemini.google/py/subscriptions/?hl=es-419)
+
+[
+El Salvador
+
+español
+
+](https://gemini.google/sv/subscriptions/?hl=es-419)
+
+[
+Trinidad & Tobago
+
+English
+
+](https://gemini.google/tt/subscriptions/?hl=en)
+
+[
+Uruguay
+
+español
+
+](https://gemini.google/uy/subscriptions/?hl=es-419)
+
+[
+Venezuela
+
+español
+
+](https://gemini.google/ve/subscriptions/?hl=es-419)
+
+[
+British Virgin Islands
+
+English
+
+](https://gemini.google/vg/subscriptions/?hl=en)
+
+[
+U.S. Virgin Islands
+
+English
+
+](https://gemini.google/vi/subscriptions/?hl=en)
+
+### Asia Pacific
+
+[
+الإمارات العربية المتحدة
+
+العربية
+
+](https://gemini.google/ae/subscriptions/?hl=ar)
+
+[
+Armenia
+
+English
+
+](https://gemini.google/am/subscriptions/?hl=en)
+
+[
+American Samoa
+
+English
+
+](https://gemini.google/as/subscriptions/?hl=en)
+
+[
+Australia
+
+English
+
+](https://gemini.google/au/subscriptions/?hl=en-AU)
+
+[
+Azerbaijan
+
+English
+
+](https://gemini.google/az/subscriptions/?hl=en)
+
+[
+বাংলাদেশ
+
+বাংলা
+
+](https://gemini.google/bd/subscriptions/?hl=bn)
+
+[
+البحرين
+
+العربية
+
+](https://gemini.google/bh/subscriptions/?hl=ar)
+
+[
+Fiji
+
+English
+
+](https://gemini.google/fj/subscriptions/?hl=en-GB)
+
+[
+Micronesia
+
+English
+
+](https://gemini.google/fm/subscriptions/?hl=en-GB)
+
+[
+Georgia
+
+English
+
+](https://gemini.google/ge/subscriptions/?hl=en)
+
+[
+Guam
+
+English
+
+](https://gemini.google/gu/subscriptions/?hl=en-GB)
+
+[
+Indonesia
+
+Indonesia
+
+](https://gemini.google/id/subscriptions/?hl=id)
+
+[
+ישראל
+
+עברית
+
+](https://gemini.google/il/subscriptions/?hl=he)
+
+[
+India
+
+English
+
+](https://gemini.google/in/subscriptions/?hl=en-IN)
+
+[
+ભારત
+
+ગુજરાતી
+
+](https://gemini.google/in/subscriptions/?hl=gu)
+
+[
+भारत
+
+हिन्दी
+
+](https://gemini.google/in/subscriptions/?hl=hi)
+
+[
+ಭಾರತ
+
+ಕನ್ನಡ
+
+](https://gemini.google/in/subscriptions/?hl=kn)
+
+[
+ഇന്ത്യ
+
+മലയാളം
+
+](https://gemini.google/in/subscriptions/?hl=ml)
+
+[
+भारत
+
+मराठी
+
+](https://gemini.google/in/subscriptions/?hl=mr)
+
+[
+இந்தியா
+
+தமிழ்
+
+](https://gemini.google/in/subscriptions/?hl=ta)
+
+[
+భారతదేశం
+
+తెలుగు
+
+](https://gemini.google/in/subscriptions/?hl=te)
+
+[
+العراق
+
+العربية
+
+](https://gemini.google/iq/subscriptions/?hl=ar)
+
+[
+الأردن
+
+العربية
+
+](https://gemini.google/jo/subscriptions/?hl=ar)
+
+[
+日本
+
+日本語
+
+](https://gemini.google/jp/subscriptions/?hl=ja)
+
+[
+Kyrgyzstan
+
+English
+
+](https://gemini.google/kg/subscriptions/?hl=en-GB)
+
+[
+Cambodia
+
+English
+
+](https://gemini.google/kh/subscriptions/?hl=en-GB)
+
+[
+대한민국
+
+한국어
+
+](https://gemini.google/kr/subscriptions/?hl=ko)
+
+[
+الكويت
+
+العربية
+
+](https://gemini.google/kw/subscriptions/?hl=ar)
+
+[
+Kazakhstan
+
+English
+
+](https://gemini.google/kz/subscriptions/?hl=en)
+
+[
+Laos
+
+English
+
+](https://gemini.google/la/subscriptions/?hl=en-GB)
+
+[
+لبنان
+
+العربية
+
+](https://gemini.google/lb/subscriptions/?hl=ar)
+
+[
+Sri Lanka
+
+English
+
+](https://gemini.google/lk/subscriptions/?hl=en-GB)
+
+[
+Marshall Islands
+
+English
+
+](https://gemini.google/mh/subscriptions/?hl=en-GB)
+
+[
+Myanmar (Burma)
+
+English
+
+](https://gemini.google/mm/subscriptions/?hl=en-GB)
+
+[
+Northern Mariana Islands
+
+English
+
+](https://gemini.google/mp/subscriptions/?hl=en-GB)
+
+[
+Maldives
+
+English
+
+](https://gemini.google/mv/subscriptions/?hl=en)
+
+[
+Malaysia
+
+English
+
+](https://gemini.google/my/subscriptions/?hl=en)
+
+[
+Nepal
+
+English
+
+](https://gemini.google/np/subscriptions/?hl=en-GB)
+
+[
+New Zealand
+
+English
+
+](https://gemini.google/nz/subscriptions/?hl=en-GB)
+
+[
+عُمان
+
+العربية
+
+](https://gemini.google/om/subscriptions/?hl=ar)
+
+[
+French Polynesia
+
+English
+
+](https://gemini.google/pf/subscriptions/?hl=en-GB)
+
+[
+Papua New Guinea
+
+English
+
+](https://gemini.google/pg/subscriptions/?hl=en-GB)
+
+[
+Philippines
+
+English
+
+](https://gemini.google/ph/subscriptions/?hl=en)
+
+[
+پاکستان
+
+اردو
+
+](https://gemini.google/pk/subscriptions/?hl=ur)
+
+[
+Palau
+
+English
+
+](https://gemini.google/pw/subscriptions/?hl=en-GB)
+
+[
+قطر
+
+العربية
+
+](https://gemini.google/qa/subscriptions/?hl=ar)
+
+[
+المملكة العربية السعودية
+
+العربية
+
+](https://gemini.google/sa/subscriptions/?hl=ar)
+
+[
+Singapore
+
+English
+
+](https://gemini.google/sg/subscriptions/?hl=en)
+
+[
+ไทย
+
+ไทย
+
+](https://gemini.google/th/subscriptions/?hl=th)
+
+[
+Tajikistan
+
+English
+
+](https://gemini.google/tj/subscriptions/?hl=en-GB)
+
+[
+Turkmenistan
+
+English
+
+](https://gemini.google/tm/subscriptions/?hl=en-GB)
+
+[
+Tonga
+
+English
+
+](https://gemini.google/to/subscriptions/?hl=en-GB)
+
+[
+Türkiye
+
+Türkçe
+
+](https://gemini.google/tr/subscriptions/?hl=tr)
+
+[
+台灣
+
+中文
+
+](https://gemini.google/tw/subscriptions/?hl=zh-TW)
+
+[
+Uzbekistan
+
+English
+
+](https://gemini.google/uz/subscriptions/?hl=en)
+
+[
+Việt Nam
+
+Tiếng Việt
+
+](https://gemini.google/vn/subscriptions/?hl=vi)
+
+[
+اليمن
+
+العربية
+
+](https://gemini.google/ye/subscriptions/?hl=ar)
+
+### Europe & Africa
+
+[
+Albania
+
+English
+
+](https://gemini.google/al/subscriptions/?hl=en)
+
+[
+Angola
+
+English
+
+](https://gemini.google/ao/subscriptions/?hl=en-GB)
+
+[
+Österreich
+
+Deutsch
+
+](https://gemini.google/at/subscriptions/?hl=de)
+
+[
+Bosnia & Herzegovina
+
+English
+
+](https://gemini.google/ba/subscriptions/?hl=en-GB)
+
+[
+België
+
+Nederlands
+
+](https://gemini.google/be/subscriptions/?hl=nl)
+
+[
+Belgique
+
+français
+
+](https://gemini.google/be/subscriptions/?hl=fr)
+
+[
+Burkina Faso
+
+English
+
+](https://gemini.google/bf/subscriptions/?hl=en-GB)
+
+[
+България
+
+български
+
+](https://gemini.google/bg/subscriptions/?hl=bg)
+
+[
+Benin
+
+English
+
+](https://gemini.google/bj/subscriptions/?hl=en-GB)
+
+[
+Botswana
+
+English
+
+](https://gemini.google/bw/subscriptions/?hl=en-GB)
+
+[
+Schweiz
+
+Deutsch
+
+](https://gemini.google/ch/subscriptions/?hl=de)
+
+[
+Suisse
+
+français
+
+](https://gemini.google/ch/subscriptions/?hl=fr)
+
+[
+Svizzera
+
+italiano
+
+](https://gemini.google/ch/subscriptions/?hl=it)
+
+[
+Switzerland
+
+English
+
+](https://gemini.google/ch/subscriptions/?hl=en-GB)
+
+[
+Côte d’Ivoire
+
+English
+
+](https://gemini.google/ci/subscriptions/?hl=en-GB)
+
+[
+Cameroon
+
+English
+
+](https://gemini.google/cm/subscriptions/?hl=en-GB)
+
+[
+Cape Verde
+
+English
+
+](https://gemini.google/cv/subscriptions/?hl=en-GB)
+
+[
+Cyprus
+
+English
+
+](https://gemini.google/cy/subscriptions/?hl=en-GB)
+
+[
+Česko
+
+čeština
+
+](https://gemini.google/cz/subscriptions/?hl=cs)
+
+[
+Deutschland
+
+Deutsch
+
+](https://gemini.google/de/subscriptions/?hl=de)
+
+[
+Danmark
+
+dansk
+
+](https://gemini.google/dk/subscriptions/?hl=da)
+
+[
+الجزائر
+
+العربية
+
+](https://gemini.google/dz/subscriptions/?hl=ar)
+
+[
+Eesti
+
+eesti
+
+](https://gemini.google/ee/subscriptions/?hl=et)
+
+[
+مصر
+
+العربية
+
+](https://gemini.google/eg/subscriptions/?hl=ar)
+
+[
+España
+
+español
+
+](https://gemini.google/es/subscriptions/?hl=es)
+
+[
+Suomi
+
+suomi
+
+](https://gemini.google/fi/subscriptions/?hl=fi)
+
+[
+Finland
+
+svenska
+
+](https://gemini.google/fi/subscriptions/?hl=sv)
+
+[
+Faroe Islands
+
+English
+
+](https://gemini.google/fo/subscriptions/?hl=en)
+
+[
+France
+
+français
+
+](https://gemini.google/fr/subscriptions/?hl=fr)
+
+[
+Gabon
+
+English
+
+](https://gemini.google/ga/subscriptions/?hl=en-GB)
+
+[
+United Kingdom
+
+English
+
+](https://gemini.google/gb/subscriptions/?hl=en-GB)
+
+[
+Ghana
+
+English
+
+](https://gemini.google/gh/subscriptions/?hl=en-GB)
+
+[
+Gibraltar
+
+English
+
+](https://gemini.google/gi/subscriptions/?hl=en-GB)
+
+[
+Ελλάδα
+
+Ελληνικά
+
+](https://gemini.google/gr/subscriptions/?hl=el)
+
+[
+Guinea-Bissau
+
+English
+
+](https://gemini.google/gw/subscriptions/?hl=en-GB)
+
+[
+Hrvatska
+
+hrvatski
+
+](https://gemini.google/hr/subscriptions/?hl=hr)
+
+[
+Magyarország
+
+magyar
+
+](https://gemini.google/hu/subscriptions/?hl=hu)
+
+[
+Ireland
+
+English
+
+](https://gemini.google/ie/subscriptions/?hl=en-GB)
+
+[
+Iceland
+
+English
+
+](https://gemini.google/is/subscriptions/?hl=en)
+
+[
+Italia
+
+italiano
+
+](https://gemini.google/it/subscriptions/?hl=it)
+
+[
+Kenya
+
+English
+
+](https://gemini.google/ke/subscriptions/?hl=en-GB)
+
+[
+Kenya
+
+Kiswahili
+
+](https://gemini.google/ke/subscriptions/?hl=sw)
+
+[
+Liechtenstein
+
+Deutsch
+
+](https://gemini.google/li/subscriptions/?hl=de)
+
+[
+Lietuva
+
+lietuvių
+
+](https://gemini.google/lt/subscriptions/?hl=lt)
+
+[
+Luxembourg
+
+français
+
+](https://gemini.google/lu/subscriptions/?hl=fr)
+
+[
+Luxemburg
+
+Deutsch
+
+](https://gemini.google/lu/subscriptions/?hl=de)
+
+[
+Latvija
+
+latviešu
+
+](https://gemini.google/lv/subscriptions/?hl=lv)
+
+[
+المغرب
+
+العربية
+
+](https://gemini.google/ma/subscriptions/?hl=ar)
+
+[
+Monaco
+
+français
+
+](https://gemini.google/mc/subscriptions/?hl=fr)
+
+[
+Moldova
+
+English
+
+](https://gemini.google/md/subscriptions/?hl=en-GB)
+
+[
+North Macedonia
+
+English
+
+](https://gemini.google/mk/subscriptions/?hl=en)
+
+[
+Mali
+
+français
+
+](https://gemini.google/ml/subscriptions/?hl=fr)
+
+[
+Malta
+
+English
+
+](https://gemini.google/mt/subscriptions/?hl=en-GB)
+
+[
+Mauritius
+
+English
+
+](https://gemini.google/mu/subscriptions/?hl=en-GB)
+
+[
+Mozambique
+
+English
+
+](https://gemini.google/mz/subscriptions/?hl=en-GB)
+
+[
+Namibia
+
+English
+
+](https://gemini.google/na/subscriptions/?hl=en-GB)
+
+[
+Niger
+
+English
+
+](https://gemini.google/ne/subscriptions/?hl=en-GB)
+
+[
+Nigeria
+
+English
+
+](https://gemini.google/ng/subscriptions/?hl=en-GB)
+
+[
+Nederland
+
+Nederlands
+
+](https://gemini.google/nl/subscriptions/?hl=nl)
+
+[
+Norge
+
+norsk
+
+](https://gemini.google/no/subscriptions/?hl=no)
+
+[
+Polska
+
+polski
+
+](https://gemini.google/pl/subscriptions/?hl=pl)
+
+[
+Portugal
+
+português
+
+](https://gemini.google/pt/subscriptions/?hl=pt-PT)
+
+[
+Réunion
+
+English
+
+](https://gemini.google/re/subscriptions/?hl=en-GB)
+
+[
+România
+
+română
+
+](https://gemini.google/ro/subscriptions/?hl=ro)
+
+[
+Србија
+
+српски
+
+](https://gemini.google/rs/subscriptions/?hl=sr)
+
+[
+Rwanda
+
+English
+
+](https://gemini.google/rw/subscriptions/?hl=en-GB)
+
+[
+Seychelles
+
+English
+
+](https://gemini.google/sc/subscriptions/?hl=en-GB)
+
+[
+Sverige
+
+svenska
+
+](https://gemini.google/se/subscriptions/?hl=sv)
+
+[
+Slovenija
+
+slovenščina
+
+](https://gemini.google/si/subscriptions/?hl=sl)
+
+[
+Slovensko
+
+slovenčina
+
+](https://gemini.google/sk/subscriptions/?hl=sk)
+
+[
+Sierra Leone
+
+English
+
+](https://gemini.google/sl/subscriptions/?hl=en-GB)
+
+[
+San Marino
+
+English
+
+](https://gemini.google/sm/subscriptions/?hl=en-GB)
+
+[
+Senegal
+
+English
+
+](https://gemini.google/sn/subscriptions/?hl=en-GB)
+
+[
+Togo
+
+English
+
+](https://gemini.google/tg/subscriptions/?hl=en-GB)
+
+[
+تونس
+
+العربية
+
+](https://gemini.google/tn/subscriptions/?hl=ar)
+
+[
+Tanzania
+
+English
+
+](https://gemini.google/tz/subscriptions/?hl=en-GB)
+
+[
+Україна
+
+українська
+
+](https://gemini.google/ua/subscriptions/?hl=uk)
+
+[
+Uganda
+
+English
+
+](https://gemini.google/ug/subscriptions/?hl=en-GB)
+
+[
+Mayotte
+
+English
+
+](https://gemini.google/yt/subscriptions/?hl=en-GB)
+
+[
+South Africa
+
+English
+
+](https://gemini.google/za/subscriptions/?hl=en-GB)
+
+[
+Zambia
+
+English
+
+](https://gemini.google/zm/subscriptions/?hl=en-GB)
+
+[
+Zimbabwe
+
+English
+
+](https://gemini.google/zw/subscriptions/?hl=en-GB)
+
+[United States](https://gemini.google/subscriptions/#select-region)
+
+==== JSON-LD ====
+{"@id":"https://gemini.google/about/","url":"https://gemini.google/about/","logo":"https://lh3.googleusercontent.com/qH8XyCnZkrLrxC7mVUR3xrbbEVF7NlfC1FTP8D811RbplUKD6fpa9vJPqLidhUFYgaEWjPReDUtePWnOg1Us4XP5jF5R4k5jCDE=s0","name":"About Gemini","@type":"Organization","brand":"Gemini","sameAs":["https://blog.google/products/gemini/","https://twitter.com/geminiapp","https://www.instagram.com/googlegemini/"],"@context":"https://schema.org","parentOrganization":"Google"}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is included in Google AI plans?","acceptedAnswer":{"@type":"Answer","text":"There are three Google AI plans that users can subscribe to: Google AI Plus, Google AI Pro, and Google AI Ultra.\nGoogle AI Plus gives you more access to Google AI, including:\nGemini app with access to Gemini 4 Hydrogen and limited access to Gemini Omni Flash\nGoogle Flow with more access to Gemini Omni Flash\nGemini Notebook with more access\nGemini in Gmail and more\nMore access to Tasks in Gemini\n400 GB of storage for Google Photos, Drive, and Gmail\nOther \u003ca href=\"https://one.google.com/about/plans?g1_landing_page=0\"\u003emember benefits\u003c/a\u003e\nGoogle AI Pro gives you everything in Plus, with expanded access to Google AI, and:\nGemini app with access to Gemini 4 Neon and access to Gemini Omni Flash\nGoogle Flow with expanded limits to Gemini Omni Flash\nAI Studio with expanded limits to prototype, experiment, and build with our Gemini 4 Neon model and Nano Banana 3.\nYouTube Premium Lite individual plan\nGemini Notebook with expanded access\nGoogle Search: Get access to the Gemini 4 Carbon model in AI Mode\nGoogle Search: Early access to Personal Intelligence in AI Mode (US only)\nGoogle Antigravity: Expanded rate limits and access to Gemini 4 Neon in Google Antigravity, our agentic development platform\nGoogle Colab: Get expanded access to powerful accelerators and longer runtimes with 200 compute units per month\nMore Remix generations and Veo 3 photo-to-video generations in Google Photos (US only)\nGemini in Gmail, Docs, Vids, and more\nGoogle Home Premium Standard: 30 days of event history and Gemini features. Included in all markets where Google Home Premium is available. \u003ca href=\"https://support.google.com/store/answer/2462844\"\u003eLearn more\u003c/a\u003e\nAccess to Tasks in Gemini\n5 TB of storage for Google Photos, Drive, and Gmail\nOther premium \u003ca href=\"https://one.google.com/about/plans?g1_landing_page=0\"\u003emember benefits\u003c/a\u003e\nGoogle AI Ultra gives you a higher level of access to everything in Google AI Pro, as well as:\nGemini app with higher access to Gemini 4 Carbon and Gemini 4 Neon for frontier performance in complex workflows, plus access to Gemini Omni Flash\nGoogle Flow with higher limits to Gemini Omni Flash\nAI Studio with higher limits to prototype, experiment, and build with our Gemini 4 Carbon and Gemini 4 Neon models and Nano Banana 3.\nProject Genie is available in more than 140 countries - see \u003ca href=\"https://support.google.com/googleone/answer/16286513?hl=en\u0026sjid=9141516159515342161-NC\" target=\"_blank\"\u003efull list of countries\u003c/a\u003e. Only available with a Google AI Ultra plan.\nYouTube Premium Family plan\nGoogle Search: Higher access to the Gemini 4 Carbon model in AI Mode\nGoogle Antigravity: Higher rate limits and access to Gemini 4 Carbon and Gemini 4 Neon in Google Antigravity, our agentic development platform\nGoogle Colab: Get higher access to powerful accelerators and longer runtimes with 2,000 compute units per month\nHighest Remix generations and Veo 3 photo-to-video generations in Google Photos (US only)\nGemini in Gmail, Docs, Vids, and more\nGoogle Home Premium Advanced: 24/7 video history, event descriptions, and more. Included in all markets where Google Home Premium is available. \u003ca href=\"https://support.google.com/store/answer/2462844\"\u003eLearn more\u003c/a\u003e\nHigher access to Tasks in Gemini\nCloud storage starting at 20 TB for Google Photos, Drive, and Gmail\nOther premium \u003ca href=\"https://one.google.com/about/plans?g1_landing_page=0\"\u003emember benefits\u003c/a\u003e\nGoogle AI Ultra is available in more than 150 countries — see \u003ca href=\"https://support.google.com/gemini/answer/16275805#ultra_countries\u0026zippy=%2Cwhere-google-ai-ultra-is-available\" target=\"_blank\"\u003efull list of countries\u003c/a\u003e."}},{"@type":"Question","name":"Can I share the AI benefits included in Google AI plans?","acceptedAnswer":{"@type":"Answer","text":"Family plan members on a Google AI Pro plan can enjoy AI benefits and features at no extra cost. \u003ca href=\"https://support.google.com/googleone/answer/9004015\"\u003eLearn more\u003c/a\u003e."}},{"@type":"Question","name":"How do I use the AI benefits included with Google AI plans?","acceptedAnswer":{"@type":"Answer","text":"When you start a trial or are subscribed to a Google AI plan, you can use the following AI features:\nGemini app: Access it at \u003ca href=\"https://gemini.google.com/\"\u003egemini.google.com\u003c/a\u003e or through the \u003ca href=\"https://support.google.com/gemini/answer/14579026?hl=en\"\u003emobile app\u003c/a\u003e.\nGenerate AI videos in Google Flow and the Gemini app.\nGemini in Gmail, Docs, Slides, Sheets, and Meet: Capabilities can be used directly within these Google products.\nGemini Notebook: Access it at \u003ca href=\"https://notebook.google/\"\u003enotebook.google\u003c/a\u003e."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Gemini Enterprise and what does it do?","acceptedAnswer":{"@type":"Answer","text":"\u003ca href=\"https://cloud.google.com/gemini-enterprise/?utm_source=gemini.google\u0026utm_medium=et\u0026utm_campaign=gemini-app-website-subscriptions\u0026utm_content=business-faq\" target=\"_blank\"\u003eGemini Enterprise\u003c/a\u003e refers to the editions of Gemini that are built for business use. These editions work across your business apps, email, docs, code, and data to generate content, produce insights, and automate workflows grounded in your business context."}},{"@type":"Question","name":"What are the differences between Gemini Enterprise editions?","acceptedAnswer":{"@type":"Answer","text":"Gemini Enterprise offers multiple editions to fit the unique needs of your organization.\u003cbr\u003e\u003cb\u003eBusiness edition\u003c/b\u003e: Great for small businesses and teams up to 300—no IT setup needed.\u003cbr\u003e\u003cb\u003eStandard and Plus editions\u003c/b\u003e: Designed for organizations that need stricter security and compliance requirements. Includes higher quota, unlimited seats, and access to third-party agents."}},{"@type":"Question","name":"Who owns the data and does Google use my data for training models?","acceptedAnswer":{"@type":"Answer","text":"Gemini Enterprise Business, Standard and Plus editions are built on Google’s secure-by-design infrastructure, giving you the peace of mind to deploy AI agents across your organization confidently.\nYou own your data, not Google\nYour data—including prompts, outputs, and training—isn’t used to train Google models or models for any other customer\nGoogle never sells customer data to third parties\nGoogle doesn’t use customer data for advertising"}}]}

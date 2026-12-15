@@ -965,5 +965,48 @@
   "chars": 12359,
   "truncated": false,
   "file": "cache/855ed9253a3cea1a.txt"
+ },
+ "https://www.anthropic.com/supported-countries": {
+  "url": "https://www.anthropic.com/supported-countries",
+  "fetched": "2026-12-16T06:52:38+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/legal/supported-regions",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Supported Regions Policy \\ Anthropic",
+  "kind": "html",
+  "chars": 5094,
+  "truncated": false,
+  "file": "cache/ee541eb58836f886.txt"
+ },
+ "https://support.claude.com/en/articles/8461763-where-can-i-access-claude": {
+  "url": "https://support.claude.com/en/articles/8461763-where-can-i-access-claude",
+  "fetched": "2026-12-16T06:52:40+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/8461763-where-can-i-access-claude",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Where can I access Claude? | Claude Help Center",
+  "kind": "html",
+  "chars": 6508,
+  "truncated": false,
+  "file": "cache/1960b65117cbf31c.txt"
+ },
+ "https://gemini.google/subscriptions/": {
+  "url": "https://gemini.google/subscriptions/",
+  "fetched": "2026-12-16T06:52:41+09:00",
+  "status": 200,
+  "final_url": "https://gemini.google/subscriptions/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
+  "kind": "html",
+  "chars": 48018,
+  "truncated": false,
+  "file": "cache/703e427faa46fab0.txt"
+ },
+ "https://flowmusic.google/": {
+  "url": "https://flowmusic.google/",
+  "fetched": "2026-12-16T06:52:43+09:00",
+  "status": 0,
+  "error": "許可していないドメイン",
+  "file": "cache/35095914bcf4bc67.txt"
  }
 }
