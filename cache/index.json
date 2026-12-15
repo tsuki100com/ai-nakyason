@@ -869,5 +869,41 @@
   "chars": 5615,
   "truncated": false,
   "file": "cache/22e24bde78d23151.txt"
+ },
+ "https://claude.com/changelog/claude-design-built-into-claude": {
+  "url": "https://claude.com/changelog/claude-design-built-into-claude",
+  "fetched": "2026-12-15T12:46:50+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/claude-design-built-into-claude",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Design is now built into Claude | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23442,
+  "truncated": false,
+  "file": "cache/e99431319120cd49.txt"
+ },
+ "https://claude.com/changelog/move-chats-into-projects": {
+  "url": "https://claude.com/changelog/move-chats-into-projects",
+  "fetched": "2026-12-15T12:46:51+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/move-chats-into-projects",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Move chats into projects | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22975,
+  "truncated": false,
+  "file": "cache/77b4c83c9334e04c.txt"
+ },
+ "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/": {
+  "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+  "fetched": "2026-12-15T12:46:52+09:00",
+  "status": 200,
+  "final_url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs",
+  "kind": "html",
+  "chars": 36371,
+  "truncated": false,
+  "file": "cache/f7bdf2bb32b13f54.txt"
  }
 }
