@@ -884,13 +884,13 @@
  },
  "https://support.google.com/gemini/answer/16275805?hl=ja": {
   "url": "https://support.google.com/gemini/answer/16275805?hl=ja",
-  "fetched": "2026-12-16T06:48:47+09:00",
-  "status": 429,
-  "final_url": "https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/16275805%3Fhl%3Dja&hl=ja&q=EgQDKp11GL_rhtkGIjAzq0dfeZO95LwwE865nvmqIUFgDSCm5ICsP-uoeUOQuT_Eji91J4QZyPgvudh5u_MyAnJSWgFDYLqjtYfFrPOj-wE",
-  "content_type": "text/html",
-  "title": "https://support.google.com/gemini/answer/16275805?hl=ja",
+  "fetched": "2026-12-16T06:54:11+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/16275805?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード - Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 988,
+  "chars": 13830,
   "truncated": false,
   "file": "cache/aa37e50528059839.txt"
  },
@@ -1008,5 +1008,17 @@
   "status": 0,
   "error": "許可していないドメイン",
   "file": "cache/35095914bcf4bc67.txt"
+ },
+ "https://support.google.com/gemini/answer/17094507?hl=en": {
+  "url": "https://support.google.com/gemini/answer/17094507?hl=en",
+  "fetched": "2026-12-16T06:54:13+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/17094507?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Manage your tasks & workflows in Gemini Apps - Computer - Gemini Apps Help",
+  "kind": "html",
+  "chars": 35584,
+  "truncated": false,
+  "file": "cache/4820f975d59c2a91.txt"
  }
 }
