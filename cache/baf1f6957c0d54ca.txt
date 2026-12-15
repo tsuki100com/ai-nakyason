@@ -1,0 +1,121 @@
+URL: https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/
+FINAL: https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/
+STATUS: 200
+FETCHED: 2026-12-16T06:58:51+09:00
+KIND: html
+
+==== BODY ====
+Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）｜なきゃそん！AIニュース
+
+(meta description: Googleは2026年12月15日、Mac版GeminiアプリでGeminiがパソコンを操作する「コンピュータの使用」を無料の利用者にも広げました。日本も対象で英語での提供です。必要なMacの条件と使えるアプリの決め方をまとめます。)
+
+(meta og:title: Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）｜なきゃそん！AIニュース)
+
+(meta og:description: Googleは2026年12月15日、Mac版GeminiアプリでGeminiがパソコンを操作する「コンピュータの使用」を無料の利用者にも広げました。日本も対象で英語での提供です。必要なMacの条件と使えるアプリの決め方をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [日本での提供](https://ai.nakyason.com/category/japan/) › Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）
+
+[日本での提供](https://ai.nakyason.com/category/japan/)
+
+# Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）
+
+なきゃそん！編集部　(time:2026-12-16T06:55:00+09:00) 2026年12月16日 06:55 公開
+
+発表：2026年12月15日（米国時間）
+
+Googleは2026年12月15日（米国時間）、Mac版GeminiのPC操作機能を無料の利用者にも広げました。名前は「コンピュータの使用（Computer use）」です。Geminiが利用者の代わりにMacのアプリやWebサイトを操作します。11月19日に始まったときは米国の有料プラン向けでしたが、今回は日本も対象です。
+
+## 要点
+
+- クリックや文字入力が続く作業をGeminiに任せられる
+
+- 対象の国は米国・インド・日本・韓国
+
+- 提供は英語で18歳以上の個人のGoogleアカウントが対象
+
+- 作業は別の仮想画面で進むため自分の画面とカーソルはそのまま使える
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。対象の4か国に日本が入っている
+
+- 日本語対応：英語での提供。日本語への対応時期は発表に記載なし
+
+- 料金：無料。使用量の上限はある
+
+- 対象のプラン：有料プランなしでも使える。仕事用や学校用のアカウントは対象に入っていない
+
+- いつから：2026年12月15日から順に提供。自分のアプリに届く時期は発表に記載なし
+
+## 頼める作業と必要なMac
+
+発表では3つの使い方が紹介されています。PDFの仕様を読み取ってWebのフォームに入力し送料の見積もりを比べる作業と、写真編集アプリでの一括編集です。もう1つは写真のフォルダから相場を調べて出品の下書きを作る作業になります。
+
+必要なのはAppleシリコン搭載でmacOS Sequoia（15.0）以降のMacです。メモリは8GB以上と[Mac版のヘルプ](https://support.google.com/gemini/answer/17011627?hl=ja)に書かれています。アプリは[公式のダウンロードページ](https://gemini.google/jp/desktop/?hl=ja)から入れられます。
+
+## 使う前に決めておくこと
+
+Geminiに使わせるアプリは自分で選べます。設定の「Computer use」で許可と禁止のアプリを分ける形です（[権限のヘルプ・英語](https://support.google.com/gemini/answer/18766567?hl=en)）。作業の様子はチャットで見られて1回のクリックで止められます。メールの送信やデータの完全な削除など慎重さがいる操作の前には確認を求める作りです。
+
+無料でも使用量の上限はあります。上限は5時間ごとに戻り、週の上限に達するまで使える仕組みです（[使用量のヘルプ](https://support.google.com/gemini/answer/16275805?hl=ja)）。
+
+同じ日にAppleのメールやメモとつなぐ機能も発表されました。こちらは米国から始まり日本での時期は示されていません。
+
+## 情報源
+
+[Try computer use in the Gemini app for Mac for free（Geminiアプリ リリースノート・2026年12月15日）](https://gemini.google/release-notes/)
+
+確認日時：2026年12月16日 06:52（日本時間）
+
+[#Google](https://ai.nakyason.com/company/google/)#Gemini#Geminiアプリ#Mac
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Google%E3%80%81Mac%E7%89%88Gemini%E3%81%AEPC%E6%93%8D%E4%BD%9C%E3%82%92%E7%84%A1%E6%96%99%E3%81%AB%E3%80%80%E6%97%A5%E6%9C%AC%E3%82%82%E5%AF%BE%E8%B1%A1%EF%BC%88%E8%8B%B1%E8%AA%9E%EF%BC%89&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fgoogle-gemini-mac-computer-use-free%2F)
+
+## 会社から探す
+
+[#Google6](https://ai.nakyason.com/company/google/)[#Anthropic5](https://ai.nakyason.com/company/anthropic/)[#OpenAI4](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/google-gemini-agent-consumer/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-15T08:46:00+09:00) 2026年12月15日 08:46
+
+### [Google、Geminiアプリに新エージェント　日本は対象外](https://ai.nakyason.com/articles/google-gemini-agent-consumer/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-live-agent-upgrade/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-15T06:53:00+09:00) 2026年12月15日 06:53
+
+### [Google、Gemini Liveで用事を任せる機能　日本も無料で対象](https://ai.nakyason.com/articles/google-gemini-live-agent-upgrade/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-search-live-visual-responses/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-12T12:53:00+09:00) 2026年12月12日 12:53
+
+### [Google、検索Liveの音声会話に画面表示を追加　日本でも利用可](https://ai.nakyason.com/articles/google-search-live-visual-responses/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-agent-minis/)
+
+[日本での提供](https://ai.nakyason.com/category/japan/)(time:2026-12-10T16:15:00+09:00) 2026年12月10日 16:15
+
+### [Google、Geminiエージェントを世界展開　日本は中小企業に割引](https://ai.nakyason.com/articles/google-gemini-agent-minis/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）", "description": "Googleは2026年12月15日、Mac版GeminiアプリでGeminiがパソコンを操作する「コンピュータの使用」を無料の利用者にも広げました。日本も対象で英語での提供です。必要なMacの条件と使えるアプリの決め方をまとめます。", "datePublished": "2026-12-16T06:55:00+09:00", "dateModified": "2026-12-16T06:55:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-japan.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/", "isBasedOn": "https://gemini.google/release-notes/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "日本での提供", "item": "https://ai.nakyason.com/category/japan/"}, {"@type": "ListItem", "position": 3, "name": "Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）", "item": "https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/"}]}]

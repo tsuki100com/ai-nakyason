@@ -1020,5 +1020,29 @@
   "chars": 35584,
   "truncated": false,
   "file": "cache/4820f975d59c2a91.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/",
+  "fetched": "2026-12-16T06:58:51+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/",
+  "content_type": "text/html",
+  "title": "Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5909,
+  "truncated": false,
+  "file": "cache/baf1f6957c0d54ca.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-design-site-closed/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-design-site-closed/",
+  "fetched": "2026-12-16T06:58:53+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-design-site-closed/",
+  "content_type": "text/html",
+  "title": "Anthropic、Claude Designの専用サイト終了　作品は移行を｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5994,
+  "truncated": false,
+  "file": "cache/838335b188913dac.txt"
  }
 }
