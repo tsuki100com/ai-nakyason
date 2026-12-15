@@ -1,22 +1,354 @@
 URL: https://support.google.com/gemini/answer/17011627?hl=en
-FINAL: https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/17011627%3Fhl%3Den&hl=en&q=EgQDKp11GLzrhtkGIjAUSH4pNT65jhP2ZBB8ZtbvLWUONLVBFMdq-DNHLEfh4v0WQ6U97j5nvjYjKJYmud0yAnJSWgFDYJyzrae6q4ft1gE
-STATUS: 429
-FETCHED: 2026-12-16T06:48:44+09:00
+FINAL: https://support.google.com/gemini/answer/17011627?hl=en
+STATUS: 200
+FETCHED: 2026-12-16T06:50:48+09:00
 KIND: html
 
 ==== BODY ====
-https://support.google.com/gemini/answer/17011627?hl=en
+Use the Gemini app on Mac - Gemini Apps Help
+(meta description: You can interact with Gemini, Google's AI assistant, directly from your Mac desktop. The Gemini app provides quick access to AI features, allowing you to get help with writing, brainstorming, coding,)
+[Skip to main content](https://support.google.com/gemini/answer/17011627?hl=en#hcfe-content)
 
-About this page
+[](https://support.google.com/?tab=uu)
 
-Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot. [Why did this happen?](https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/17011627%3Fhl%3Den&hl=en&q=EgQDKp11GLzrhtkGIjAUSH4pNT65jhP2ZBB8ZtbvLWUONLVBFMdq-DNHLEfh4v0WQ6U97j5nvjYjKJYmud0yAnJSWgFDYJyzrae6q4ft1gE#)
+[Gemini Apps Help](https://support.google.com/gemini)
 
-This page appears when Google automatically detects requests coming from your computer network which appear to be in violation of the [Terms of Service](https://www.google.com/policies/terms/). The block will expire shortly after those requests stop. In the meantime, solving the above CAPTCHA will let you continue to use our services.
+[](https://www.google.com/intl/en/about/products?tab=uh)
 
-This traffic may have been sent by malicious software, a browser plug-in, or a script that sends automated requests. If you share your network connection, ask your administrator for help — a different computer using the same IP address may be responsible. [Learn more](https://support.google.com/websearch/answer/86640)
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/answer/17011627%3Fhl%3Den&ec=GAZAdQ)
 
-Sometimes you may be asked to solve the CAPTCHA if you are using advanced terms that robots are known to use, or sending requests very quickly.
+[](https://support.google.com/?tab=uu)
 
-IP address: 3.42.157.117
-Time: 2026-12-15T21:48:45Z
-URL: https://support.google.com/gemini/answer/17011627?hl=en
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en&help_center_link=CKunjggSGVVzZSB0aGUgR2VtaW5pIGFwcCBvbiBNYWM)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en&help_center_link=CKunjggSGVVzZSB0aGUgR2VtaW5pIGFwcCBvbiBNYWM)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+# Use the Gemini app on Mac
+
+You can interact with Gemini, Google's AI assistant, directly from your Mac desktop. The Gemini app provides quick access to AI features, allowing you to get help with writing, brainstorming, coding, and more, without needing to open a web browser.
+
+## What you need to use the Gemini app on Mac
+
+- A personal Google Account you manage on your own, or a work or school account that your administrator has enabled Gemini.
+
+- If you’re using a work or school account, [check if you have a plan or license that includes access to Gemini Apps](https://support.google.com/gemini/answer/14620100#access).
+
+- A Mac running macOS Sequoia (15.0) or later with Apple Silicon, 8 GB of RAM or more, and at least 200 MB of available disk space for installation.
+
+- A stable internet connection is required to use Gemini's features.
+
+## Download and install the Gemini app on Mac
+
+Follow these steps to download and install the Gemini app on your Mac:
+
+- Open your web browser and go to gemini.google/mac.
+
+- Click Download for Mac. The Gemini app installer file (.dmg) will download to your Downloads folder.
+
+- Once the download is complete, open the .dmg file.
+
+- In the window that appears, drag the Gemini icon to your Applications folder.
+
+- Open your Applications folder and double-click Gemini .
+
+- Sign in with your Google Account if prompted.
+
+Tips:
+
+- For quick access, you can also use the keyboard shortcut Option + Space to bring up the Gemini chat window after the app is installed and running. You can customize this shortcut in the app's settings.
+
+- Some features may not work if your Gemini app on Mac is out of date. To check for updates, open the Gemini app on your Mac. At the top, click Gemini  Check for Updates. If an update is available, click Install update.
+
+## What you can do with the Gemini app on Mac
+
+The Gemini app for Mac brings the power of Google's AI directly to your desktop, making it easier to bring AI assistance throughout your day.
+
+Here's what you can do with the Gemini app:
+
+- Get quick answers: Instantly ask questions and get information without opening a browser.
+
+- Draft content: Generate ideas, write emails, craft documents, or create engaging social media posts.
+
+- Summarize information: Quickly get the main points from long articles, web pages, or documents.
+
+- Brainstorm ideas: Use Gemini as a creative partner to explore new concepts and generate innovative solutions.
+
+- Get coding help: Write code, debug, or understand complex programming concepts in various languages.
+
+- Analyze images: Upload images and ask Gemini questions about them, or use them to spark new ideas.
+
+- Stay ahead of your day  with proactive updates and background tasks. [Learn how use and manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148).
+
+Tip: To get more personalized responses, you can share your window with Gemini. In Gemini, click Add files and tools Share window .
+
+## Chat with Gemini on Mac with your voice
+
+You can chat with Gemini using your voice in two ways: 
+
+- Use the Mic to dictate a prompt to Gemini in the Gemini app. 
+
+- Use Speak to Window  to let Gemini help you work in your other apps.
+
+#### Standard dictation: 
+
+When you know exactly what to say to Gemini, click the Mic  to say your prompt. When you’re done, click Send  to share your prompt with Gemini.
+
+#### Speak to Window: 
+
+When you want to use Gemini to shape, edit, and create content in other apps, use Speak to Window mode. With Speak to Window, Gemini will refine and clean-up your audio, share context of the highlighted window and any highlighted content directly to Gemini, and add a response to the active window. 
+
+### []Use Speak to Window
+
+Important: Speak to Window is rolling out over time, so it may not be available to you yet.
+
+When you use Speak to Window, Gemini uses intelligent context to help you work across your Mac. Gemini infers whether you want to add text to the active window or take action. For example, if you highlight meeting notes, Gemini includes that info to draft an email in your Gmail window. Or you can describe an image you want to create, and Gemini will add it where your cursor is. 
+
+To use Speak to Window, press and hold the fn key. Gemini will start working as you speak. When you release fn, your query is submitted. 
+
+Tip: You can also tap fn twice or open Gemini and click Speak to Window , then tap fn again to submit your query. 
+
+You can use Speak to Window to:
+
+- Dictate text: Speak naturally. Gemini will lightly clean up your words, like removing any “Um” sounds, and drop the text at your cursor. 
+
+- Refine text: Highlight text in any app and tell Gemini how to change it, like shortening the text or changing the tone. 
+
+- Summarize files: Highlight documents, PDFs, or images on your desktop and ask Gemini to extract key details.
+
+- Generate images: Describe a visual prompt by voice to generate and insert images directly into your workspace.  
+
+- Work across multiple apps or windows: Select content in one window, start Speak to Window, then switch to another window. If you use multiple windows, Gemini will take action in the window that’s active when the response is ready.
+
+Tips: 
+
+- To stop a Speak to Window session, tap the ESC key or click Close . 
+
+- To give Gemini specific context on text or an image, highlight it, then start Speak to Window. Deselect the info after starting Speak to Window so Gemini won’t replace it. 
+
+ 
+
+ 
+
+[Choose how Gemini works with your speech]
+
+You can choose how Gemini uses what you say in Speak to Window. When the Use reasoning setting is on, Gemini will try to recognize whether you are giving Gemini instructions or want to dictate text. When Use reasoning is off, Gemini will write what you say and clean up the text, like removing any pauses or sounds, like “um.” 
+
+To turn Use reasoning off or on:
+
+- On your Mac, open Gemini .
+
+- At the top menu bar, click Gemini Settings Speak to Window . 
+
+- Turn Use reasoning on  or off .
+
+[Customize keyboard settings for Speak to Window]
+
+Use keyboard shortcuts to start Speak to Window across your Mac. 
+
+To customize Speak to Window keyboard shortcuts: 
+
+- On your Mac, open Gemini .
+
+- At the top menu bar, click Gemini  Settings  Speak to Window . 
+
+- Choose the type of keyboard shortcut you want to customize:
+
+- Tap to speak keyboard shortcut 
+
+- Hold while speaking keyboard shortcut
+
+- At the right, choose which keyboard shortcut you want to use. 
+
+## Related resources
+
+- [Get started with the Gemini mobile app](https://support.google.com/gemini/answer/14554984)
+
+- [Use Gemini in Chrome](https://support.google.com/gemini/answer/16283624)
+
+- [Manage & delete your history in Gemini Apps](https://support.google.com/gemini/answer/13278892)
+
+- [Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044)
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=CKunjggSGVVzZSB0aGUgR2VtaW5pIGFwcCBvbiBNYWM)
+
+true
+
+## [Help](https://support.google.com/gemini?hl=en#topic=13194540)
+
+-
+1 of 21
+[Use Gemini Apps](https://support.google.com/gemini/answer/13275745?hl=en&ref_topic=13194540)
+
+-
+2 of 21
+[What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en&ref_topic=13194540)
+
+-
+3 of 21
+[About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en&ref_topic=13194540)
+
+-
+4 of 21
+[Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en&ref_topic=13194540)
+
+-
+5 of 21
+[Find & manage your recent chats in Gemini Apps](https://support.google.com/gemini/answer/13666746?hl=en&ref_topic=13194540)
+
+-
+6 of 21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en&ref_topic=13194540)
+
+-
+7 of 21
+[Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=13194540)
+
+-
+8 of 21
+[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=13194540)
+
+-
+9 of 21
+[Where you can use the Gemini web app](https://support.google.com/gemini/answer/13575153?hl=en&ref_topic=13194540)
+
+-
+10 of 21
+[Attach & analyze files in Gemini Apps](https://support.google.com/gemini/answer/14903178?hl=en&ref_topic=13194540)
+
+-
+11 of 21
+[Organize your projects with notebooks in Gemini Apps](https://support.google.com/gemini/answer/16972047?hl=en&ref_topic=13194540)
+
+-
+12 of 21
+[Schedules in Gemini Apps](https://support.google.com/gemini/answer/16316416?hl=en&ref_topic=13194540)
+
+-
+13 of 21
+[Verify AI-generated images, videos, and audio](https://support.google.com/gemini/answer/16722517?hl=en&ref_topic=13194540)
+
+-
+14 of 21
+[Import from other AI platforms to Gemini Apps](https://support.google.com/gemini/answer/16868299?hl=en&ref_topic=13194540)
+
+-
+15 of 21
+[Learn about generative AI](https://support.google.com/gemini/answer/13954172?hl=en&ref_topic=13194540)
+
+-
+16 of 21
+[Learn in creative ways with generative AI](https://support.google.com/gemini/answer/15216790?hl=en&ref_topic=13194540)
+
+-
+17 of 21
+[Guide your child's Gemini Apps experience](https://support.google.com/gemini/answer/16109150?hl=en&ref_topic=13194540)
+
+-
+18 of 21
+[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en#)
+
+-
+19 of 21
+[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en&ref_topic=13194540)
+
+-
+20 of 21
+[Customize your Gemini chats experience](https://support.google.com/gemini/answer/18736938?hl=en&ref_topic=13194540)
+
+-
+21 of 21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=en&ref_topic=13194540)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+4174033249916775293
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false
