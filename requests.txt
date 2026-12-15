@@ -1,5 +1,3 @@
-id: 20261215T215228-4e55161a
-https://www.anthropic.com/supported-countries
-https://support.claude.com/en/articles/8461763-where-can-i-access-claude
-https://gemini.google/subscriptions/
-https://flowmusic.google/
+id: 20261215T215402-a28c10c2
+https://support.google.com/gemini/answer/16275805?hl=ja
+https://support.google.com/gemini/answer/17094507?hl=en
