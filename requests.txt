@@ -1,2 +1,14 @@
-id: 20261215T214426-0b615d9b
-sources
+id: 20261215T214642-5112ab4e
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+https://claude.com/changelog/claude-design-built-into-claude
+https://claude.com/changelog/buddy-is-now-available-in-claude-code
+https://gemini.google/desktop/
+https://gemini.google/desktop/?hl=ja
+https://support.google.com/gemini/?hl=ja
+https://support.google.com/gemini/?hl=en
+https://gemini.google/jp/release-notes/?hl=ja
+https://gemini.google/release-notes/?hl=ja
+https://help.openai.com/en/articles/20001732
+https://help.openai.com/ja-jp/articles/20001732
+https://gemini.google/overview/music-generation/
+https://gemini.google/overview/music-generation/?hl=ja
