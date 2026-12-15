@@ -1,3 +1,5 @@
-id: 20261215T215036-45316a01
-https://support.google.com/gemini/answer/17011627?hl=ja
-https://support.google.com/gemini/answer/17011627?hl=en
+id: 20261215T215103-61db2e57
+https://support.google.com/gemini/answer/17208717?hl=en
+https://support.google.com/gemini/answer/17208717?hl=ja
+https://support.claude.com/en/articles/14604416-get-started-with-claude-design
+https://support.claude.com/ja/articles/14604416-get-started-with-claude-design
