@@ -1,0 +1,108 @@
+URL: https://support.claude.com/ja/?q=Claude%20Design
+FINAL: https://support.claude.com/ja/?q=Claude%20Design
+STATUS: 200
+FETCHED: 2026-12-16T06:48:40+09:00
+KIND: html
+
+==== BODY ====
+検索結果: Claude Design | Anthropicヘルプセンター
+(meta og:title: 検索結果: Claude Design | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=Claude%20Design#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# Claude Design の検索結果：10 件
+
+- [Claude Designを始めるClaude DesignとClaude Code間を移動する
+Claude DesignとClaude Code間で作業を移動しながら、作業を同期させることができます。… Claude Designのスタンドアロン版は2026年12月14日に終了しました。スタンドアロンClaude DesignからClaudeへの移行で詳しく学ぶ。… Claude Codeを含むため、追跡する個別のClaude Designの割り当てはありません。](https://support.claude.com/ja/articles/14604416-claude-designを始める)
+
+- [スタンドアロン版Claude Designから Claude へ移行するオーナーは組織設定 > Claude Designでオンにできます。組織がカスタムロールを使用している場合、オーナーはロールにClaude Design [スタンドアロン]も追加します。… Claude Design は Claude に統合されました。… Claude Design in Claude はアーティファクトに依存しています。](https://support.claude.com/ja/articles/17440474-スタンドアロン版claude-designから-claude-へ移行する)
+
+- [Claude Design でデザインシステムを設定するClaude Code から
+デザインシステムが既に React コンポーネントとして存在する場合は、Claude Code で /design-sync を実行します。… 詳細は Move from standalone Claude Design to Claude を参照してください。… /design-sync には Claude Code バージョン 2.1.329 以降が必要です。](https://support.claude.com/ja/articles/14604397-claude-design-でデザインシステムを設定する)
+
+- [Claude Design 管理ガイド（Team および Enterprise プラン向け）Claude Design は HTML バンドル、PPTX、PDF、Google Slides へのエクスポート、Claude Code へのハンドオフ、および Claude Design を始めるに… Claude でアーティファクトを作成する
+会話とアーティファクトタブの Claude Design
+Design テンプレートを有効にするには、Team および Enterprise プラン向… これが機能するには、以下の設定をオンのままにしてください：
+組織設定 > Claude Design の Claude Design [スタンドアロン]
+組織設定 > アーティファクト](https://support.claude.com/ja/articles/14604406-claude-design-管理ガイド-team-および-enterprise-プラン向け)
+
+- [Team プランと Enterprise プランの使用状況分析を表示分析 > Claude Designに移動して、組織全体のClaude Designの使用状況とアクティビティメトリクスを表示します。… さらに、Chat、Claude Code、Claude Design、Cowork オプションは製品固有の分析を提供し、Surveys オプションではユーザーに直接使用体験について質問できます。… Claude Design](https://support.claude.com/ja/articles/12883420-team-プランと-enterprise-プランの使用状況分析を表示)
+
+- [キーボードまたはスクリーンリーダーでアーティファクトを使用するこのアーティクルでは、キーボードのみまたはスクリーンリーダーを使用して、アーティファクトの内外への移動、コメント、Claude Docs、Claude Slides、Claude Designが共有する… Claude Docs、Claude Slides、Claude Designは、Free、Pro、Max、Ultra、Team、Enterpriseプランで利用できます。… Claude Design：Claude Design を始めるを参照してください。](https://support.claude.com/ja/articles/17457950-キーボードまたはスクリーンリーダーでアーティファクトを使用する)
+
+- [Claude Haiku 4.5 がモデルセレクターから削除されました2026年10月29日、Free、Pro、Max プランの Chat、Claude Cowork、Claude Design、Claude Desktop、Claude Mobile からモデルセレクター… Claude データのエクスポートの詳細をご覧ください。
+チャット内のいつでもモデルを変更できます。変更は Claude の次の応答から適用されます。… から Claude Haiku 4.5 を削除しました。](https://support.claude.com/ja/articles/17444146-claude-haiku-4-5-がモデルセレクターから削除されました)
+
+- [Team プランと Enterprise プランの Artifacts 管理者ガイド組織設定 > Claude Design で Claude Design [スタンドアロン] をオンのままにしてください。… Design [スタンドアロン]
+Claude Design のスタンドアロン版からプロジェクトを移動またはダウンロードする
+データ
+Data テンプレートから開始する… スタンドアロン Claude Design からのプロジェクト](https://support.claude.com/ja/articles/16994751-team-プランと-enterprise-プランの-artifacts-管理者ガイド)
+
+- [エンタープライズプランのカスタムデータ保持制御を設定するスタンドアロンClaude Design、Claude Tag、Claude Managed Agents、Claude Codeルーチン、またはクラウドでClaude Codeを実行するその他の機能には… Claude Designプロジェクトまたはデザインシステムが移動した、またはすでに移動した場合、Claudeはアーティファクトになります。… Claude Free、Pro、Max、Ultraなどの消費者向け製品、およびこれらのプランのアカウントがClaude Codeを使用する場合については、こちらをご覧ください。](https://support.claude.com/ja/articles/10440198-エンタープライズプランのカスタムデータ保持制御を設定する)
+
+- [あなたのプランのClaude FableモデルClaude Cowork
+Claude Code
+Claude Design
+Claude for Microsoft 365
+Claude Tag… これはClaude on the web、Claude Mobile、Claude Desktop、Claude Cowork、およびClaude Codeすべてで同じように機能します。… Claude Fableモデルには以下でアクセスできます:
+Claude on the web
+Claude Mobile
+Claude Desktop](https://support.claude.com/ja/articles/15424964-あなたのプランのclaude-fableモデル)
+
+[](https://support.claude.com/ja/)

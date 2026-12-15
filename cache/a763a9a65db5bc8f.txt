@@ -1,0 +1,910 @@
+URL: https://claude.com/product/design
+FINAL: https://claude.com/product/design
+STATUS: 200
+FETCHED: 2026-12-16T06:48:43+09:00
+KIND: html
+
+==== BODY ====
+Claude Design | More than an AI design assistant
+(meta description: Describe a visual and Claude builds a first version, on brand. Refine, share, or hand off to the tools you use. You're the designer, start to finish.)
+
+(meta og:title: Claude Design | More than an AI design assistant)
+
+(meta og:description: Describe a visual and Claude builds a first version, on brand. Refine, share, or hand off to the tools you use. You're the designer, start to finish.)
+
+[Skip to main content](https://claude.com/product/design#main-content)
+
+[](https://claude.com/)
+
+Product
+
+Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+More from Claude
+
+- Specialized
+
+- Capabilities
+
+- Extensions
+
+- Models
+
+Product announcement
+
+[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+- [Mythos (including Fable)
+
+](https://www.anthropic.com/claude/mythos)
+
+- [Opus
+
+](https://www.anthropic.com/claude/opus)
+
+- [Sonnet
+
+](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku
+
+](https://www.anthropic.com/claude/haiku)
+
+[Import to Claude](https://claude.com/import-memory)
+
+[Download apps](https://claude.com/download)
+
+[Login (opens in new tab)](https://claude.ai/login)
+
+Developers
+
+Build with
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+For developers
+
+- Docs and reference
+
+- Learn and community
+
+Featured story
+
+[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
+
+- [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Community](https://claude.com/community)
+
+- [Developer blog
+
+](https://claude.dev/)
+
+[Developer docs](https://code.claude.com/docs/en/overview)
+
+[Console](https://platform.claude.com/)
+
+Enterprise
+
+Products
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+Solutions
+
+- Use Cases
+
+- Departments
+
+- Industries
+
+More for enterprises
+
+- [Claude Partner Network](https://claude.com/partners)
+
+- [Startup program](https://claude.com/programs/startups)
+
+Featured story
+
+[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
+
+- [AI Agents](https://claude.com/solutions/agents)
+
+- [Coding](https://claude.com/solutions/coding)
+
+- [Commerce](https://claude.com/solutions/commerce)
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+[Browse marketplace](https://claude.com/marketplace)
+
+[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+
+[Contact sales](https://claude.com/contact-sales)
+
+Resources
+
+Insights
+
+- [Resources](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Anthropic news
+
+](https://www.anthropic.com/news)
+
+Go further
+
+- Learn
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+- [Marketplace](https://claude.com/marketplace)
+
+Featured article
+
+[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Courses
+
+](https://academy.claude.com/courses)
+
+- [Tutorials
+
+](https://academy.claude.com/tutorials)
+
+- [Use cases
+
+](https://academy.claude.com/use-cases)
+
+Pricing
+
+Plans
+
+- [Individual](https://claude.com/pricing)
+
+- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
+
+- [API](https://claude.com/pricing#api)
+
+Help choosing
+
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
+
+[Login](https://claude.ai/login)
+
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai)
+
+- Product/
+
+- Claude Design
+
+Explore here
+
+-
+
+Ask questions about this page
+
+-
+
+Copy as markdown
+
+# Claude Design
+
+Design your idea with Claude
+
+Describe a visual and Claude builds a first version, on brand. Refine, share, or hand off to the tools you use. You're the designer, start to finish.
+
+[Start designing](https://claude.ai/artifacts)
+
+Now you can use Claude Design from inside any conversation with Claude.
+
+[Learn more](https://claude.com/features/artifacts)
+
+## Frontier intelligence for every type of design work
+
+Asset creationOne-pagersMockups
+
+Prompt
+
+Find my weakest revenue month from last year and plan a promo to address it. Draft the strategy, generate the campaign assets in Canva, segment my list in HubSpot, and stage the send. Show me everything before anything goes out.
+
+Connectors
+
+- [Intuit QuickBooks](https://claude.com/marketplace/connectors/intuit-quickbooks-labs)
+
+- [Canva](https://claude.com/marketplace/connectors/canva)
+
+Run your next campaign to grow your business
+
+Dig into your numbers in Intuit QuickBooks, plan a promotion to get sales up, generate branded assets in Canva, and get your next campaign staged in HubSpot. You decide what goes out and when.
+
+Turn a proposal into a one-pager
+
+Make something a prospect actually wants to open, without waiting on a design queue, while staying on brand.
+
+Mock up the flow before it’s a ticket
+
+Turn a rough idea into a clickable flow your team can react to, before anyone writes a spec.
+
+## How it works
+
+### Idea to visual in minutes
+
+Tell Claude what you need. It builds a first version you can react to, and you refine until it's yours.
+
+### Build in your design system
+
+Import from GitHub, design files, or your local codebase so Claude can build with your real components. The output looks like your company, not a template.
+
+### Move between Claude Design and Claude Code
+
+Pull in your design system from Claude Code using /design-sync or work directly in Claude Code with /design.
+
+### Fine-grained control
+
+Comment on any element, edit text directly, or use the adjustment sliders Claude creates to tune spacing and color. Use rich layout controls for quick visual and aesthetic shifts, including to drag, resize, and align elements directly.
+
+### From the canvas to the tools you use
+
+Export reliably to PDF and PowerPoint or send your work to the apps you already use—the list of connectors now includes Adobe, Canva and more.
+
+## Yours to share and finish
+
+### Share a link
+
+Every artifact gets a link, private by default until you're ready.
+
+### Export it
+
+Download into common file types, including PowerPoint, PDF, or HTML.
+
+### Pass it on
+
+Send visuals and slides on to the tools you already use and keep going there.
+
+“Miro is where teams come together to turn ideas into impactful decisions, on a shared canvas built for collaboration. Connecting with Claude Design means a concept can land on that canvas early, ready for the whole team to refine and build on together. It's been great working with Anthropic to make that first step from idea to alignment feel effortless.”
+
+Jeff Chow, Chief Product and Technology Officer
+
+“Wix has always been a home for designers - we're now excited to be taking that one step further with Anthropic. Claude Design connects seamlessly to Wix Headless, giving designers a straight path to Wix's backend infrastructure without leaving their creative process. The design community can now take their UX vision from first sketch to a fully functional, scalable product - exactly the way they imagined it.”
+
+Hagit Kauffman, VP of Brand and Design
+
+“At Vercel, we're focused on shortening the path from idea to production. That's why we like Claude Design. Designers and developers can take a first concept all the way to a polished, on-brand interface, then push it straight to Vercel to ship.”
+
+Andrew Qu, Chief of Software
+
+“Generating a deck is the easy part now; making it yours has always been the hard part. Connecting Claude Design to Gamma closes that gap, we built this with Anthropic so anything you design in Claude can move straight into Gamma, fully editable, the moment you want to take it further.”
+
+Jon Noronha, Co-founder
+
+“Adobe’s mission is to empower everyone to create — wherever they choose to work. We're excited to build on our Anthropic collaboration, making it possible for anyone to start their concepts in Claude and use the Adobe for creativity connector to take social posts, presentations, flyers and more from draft to done in Adobe Express. Marketers can also turn an idea from Claude Design into a personalized, on-brand website or email campaign ready to deliver to customers in just a few clicks with Adobe Experience Manager and Adobe Journey Optimizer.”
+
+Govind Balakrishnan, Senior Vice President, Express Product Group, Creativity & Productivity
+
+“At Lovable, we believe the people closest to a problem should have the power to solve it themselves. Through our partnership with Claude Design, we're excited to see even more people sketching out solutions for the world around them. Now they can seamlessly bring those ideas to life inside Lovable as production-ready applications.”
+
+Fabian Hedin, Co-founder
+
+“Replit and Anthropic share a belief that anyone, anywhere should be able to bring their ideas to life with AI. Our mutual goal is to meet builders wherever ideas begin. The Claude Design MCP integration is a natural next step: builders can now design on-brand apps in Claude Design and build, refine, and ship them in Replit, all in one seamless experience.”
+
+Michele Catasta, President & Head of AI
+
+“Miro is where teams come together to turn ideas into impactful decisions, on a shared canvas built for collaboration. Connecting with Claude Design means a concept can land on that canvas early, ready for the whole team to refine and build on together. It's been great working with Anthropic to make that first step from idea to alignment feel effortless.”
+
+Jeff Chow, Chief Product and Technology Officer
+
+“Wix has always been a home for designers - we're now excited to be taking that one step further with Anthropic. Claude Design connects seamlessly to Wix Headless, giving designers a straight path to Wix's backend infrastructure without leaving their creative process. The design community can now take their UX vision from first sketch to a fully functional, scalable product - exactly the way they imagined it.”
+
+Hagit Kauffman, VP of Brand and Design
+
+“At Vercel, we're focused on shortening the path from idea to production. That's why we like Claude Design. Designers and developers can take a first concept all the way to a polished, on-brand interface, then push it straight to Vercel to ship.”
+
+Andrew Qu, Chief of Software
+
+“Generating a deck is the easy part now; making it yours has always been the hard part. Connecting Claude Design to Gamma closes that gap, we built this with Anthropic so anything you design in Claude can move straight into Gamma, fully editable, the moment you want to take it further.”
+
+Jon Noronha, Co-founder
+
+“Adobe’s mission is to empower everyone to create — wherever they choose to work. We're excited to build on our Anthropic collaboration, making it possible for anyone to start their concepts in Claude and use the Adobe for creativity connector to take social posts, presentations, flyers and more from draft to done in Adobe Express. Marketers can also turn an idea from Claude Design into a personalized, on-brand website or email campaign ready to deliver to customers in just a few clicks with Adobe Experience Manager and Adobe Journey Optimizer.”
+
+Govind Balakrishnan, Senior Vice President, Express Product Group, Creativity & Productivity
+
+“At Lovable, we believe the people closest to a problem should have the power to solve it themselves. Through our partnership with Claude Design, we're excited to see even more people sketching out solutions for the world around them. Now they can seamlessly bring those ideas to life inside Lovable as production-ready applications.”
+
+Fabian Hedin, Co-founder
+
+“Replit and Anthropic share a belief that anyone, anywhere should be able to bring their ideas to life with AI. Our mutual goal is to meet builders wherever ideas begin. The Claude Design MCP integration is a natural next step: builders can now design on-brand apps in Claude Design and build, refine, and ship them in Replit, all in one seamless experience.”
+
+Michele Catasta, President & Head of AI
+
+“Miro is where teams come together to turn ideas into impactful decisions, on a shared canvas built for collaboration. Connecting with Claude Design means a concept can land on that canvas early, ready for the whole team to refine and build on together. It's been great working with Anthropic to make that first step from idea to alignment feel effortless.”
+
+Jeff Chow, Chief Product and Technology Officer
+
+1/7
+
+## FAQ
+
+### How can I access Claude Design?
+
+You can now use Claude Design in any conversation with Claude, including in Claude Code and the Artifacts tab, with Claude Tag coming soon. All of its features, including on-canvas editing, come with it.
+
+### I already use Claude Design. Does anything change for me?
+
+The standalone site at [claude.ai/design](https://claude.ai/design) closed on December 14, 2026. [Learn how to move your work](https://support.claude.com/en/articles/17440474).
+
+### What can I bring in and where can I send my work?
+
+Import from your codebase, or DOCX, PPTX, and XLSX files. Export to PPTX, PDF, or HTML, hand off to Claude Code, or send to the apps you already use daily. Learn more about available destinations to send to in the [Help Center.](https://support.claude.com/en/articles/14604416-get-started-with-claude-design)
+
+### Will it match my brand?
+
+Bring in one or several design systems from a GitHub repo, design files, or raw uploads. Claude builds with your components, checks its output against your design system, and makes corrections before you see it. For larger teams, an admin role can approve one standard system and lock down edits, so the work can match your company guidelines.
+
+### What services does Claude Design connect with?
+
+Claude Design connects with Adobe, Canva, Gamma, Lovable, Miro, Replit, Vercel, and Wix, so your designs, prototypes, and files move between the tools your team already uses.
+
+### Can admins limit Claude Design to one design system?
+
+Yes. Admins can lock a team to a single approved design system to help keep designs on brand no matter the user.
+
+### How do I create designs from Claude Code?
+
+From your Claude Code session on desktop or from the terminal, ask Claude to turn your idea into a design, or use /design to create, edit, and sync design projects.
+
+### How do I bring in my company's design system?
+
+The new, integrated Claude Design has a revamped Design Systems feature, which you can manage in Settings > Design Systems. To bring an existing design system over, move it from the Artifacts page in Claude. [Learn how to move a design system](https://support.claude.com/en/articles/17440474). After the move, choose “Finish setting up” and Claude reorganizes the files so you can preview and edit them. This can’t be undone. Each design system becomes an artifact Claude can use in any conversation, including in Claude Code. You can create a design system using Claude Code, which works best for organizations with existing React design systems, or in any conversation with Claude, which works best for brand design systems with fonts, colors and brand guidelines. [Learn more](https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design).
+
+### What’s included in my plan?
+
+Claude Design, Claude Slides, and Claude Docs come with every plan, Free included.
+
+Paid plans add Claude Data. They also include Claude Sheets and Claude Whiteboards, both in beta.
+
+Team and Enterprise also get Claude Motion in beta. See pricing for what’s in each plan.
+
+### Are Artifacts on for my Enterprise organization?
+
+Claude Design, Claude Slides, and Claude Docs are on by default, except in HIPAA-enabled organizations and those with organization-wide zero data retention (ZDR). Claude Data turns on by default on November 20, 2026. Claude Sheets, Claude Whiteboards, and Claude Motion stay off until an admin enables them in Organization settings > Artifacts. On Team plans, Claude Data, Claude Sheets, and Claude Whiteboards are on from day one. In HIPAA-enabled organizations and those with organization-wide zero data retention (ZDR), nothing here turns on by default, and some types aren’t available.
+
+### What are my usage limits?
+
+Artifacts, including work made with Claude Design, Claude Slides and Claude Docs, count toward your plan's usage limits, like the rest of your work with Claude. Larger requests, like a full deck or design, use more of your limit than a typical message. See the [Help Center](https://support.claude.com/en/articles/14604416-get-started-with-claude-design) for current details.
+
+[](https://claude.com/)
+
+© 2026 Anthropic PBC
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+© 2026 Anthropic PBC
+
+[](https://x.com/claudeai)[](https://www.threads.com/@claudeai)[](https://www.linkedin.com/showcase/claude/)[](https://www.youtube.com/@anthropic-ai)[](https://www.instagram.com/claudeai)
+[Add to Preferred Sources](https://www.google.com/preferences/source?q=claude.com)
+
+English
+
+- English
+
+- 日本語
+
+- Deutsch
+
+- Français
+
+- 한국어
+
+- Italiano
+
+- Español
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product"},{"@type":"ListItem","position":2,"name":"Claude Design"}]}
+{"@context":"https://schema.org","@type":"WebPage","@id":"https://claude.com/product/design#webpage","url":"https://claude.com/product/design","name":"Claude Design","description":"Describe a visual and Claude builds a first version, on brand. Refine, share, or hand off to the tools you use. You're the designer, start to finish.","inLanguage":"en","isPartOf":{"@id":"https://claude.com/#website"},"publisher":{"@id":"https://www.anthropic.com/#organization"}}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I access Claude Design?","acceptedAnswer":{"@type":"Answer","text":"You can now use Claude Design in any conversation with Claude, including in Claude Code and the Artifacts tab, with Claude Tag coming soon. All of its features, including on-canvas editing, come with it."}},{"@type":"Question","name":"I already use Claude Design. Does anything change for me?","acceptedAnswer":{"@type":"Answer","text":"The standalone site at claude.ai/design closed on December 14, 2026. Learn how to move your work."}},{"@type":"Question","name":"What can I bring in and where can I send my work?","acceptedAnswer":{"@type":"Answer","text":"Import from your codebase, or DOCX, PPTX, and XLSX files. Export to PPTX, PDF, or HTML, hand off to Claude Code, or send to the apps you already use daily. Learn more about available destinations to send to in the Help Center."}},{"@type":"Question","name":"Will it match my brand?","acceptedAnswer":{"@type":"Answer","text":"Bring in one or several design systems from a GitHub repo, design files, or raw uploads. Claude builds with your components, checks its output against your design system, and makes corrections before you see it. For larger teams, an admin role can approve one standard system and lock down edits, so the work can match your company guidelines."}},{"@type":"Question","name":"What services does Claude Design connect with?","acceptedAnswer":{"@type":"Answer","text":"Claude Design connects with Adobe, Canva, Gamma, Lovable, Miro, Replit, Vercel, and Wix, so your designs, prototypes, and files move between the tools your team already uses."}},{"@type":"Question","name":"Can admins limit Claude Design to one design system?","acceptedAnswer":{"@type":"Answer","text":"Yes. Admins can lock a team to a single approved design system to help keep designs on brand no matter the user."}},{"@type":"Question","name":"How do I create designs from Claude Code?","acceptedAnswer":{"@type":"Answer","text":"From your Claude Code session on desktop or from the terminal, ask Claude to turn your idea into a design, or use /design to create, edit, and sync design projects."}},{"@type":"Question","name":"How do I bring in my company's design system?","acceptedAnswer":{"@type":"Answer","text":"The new, integrated Claude Design has a revamped Design Systems feature, which you can manage in Settings > Design Systems. To bring an existing design system over, move it from the Artifacts page in Claude. Learn how to move a design system. After the move, choose “Finish setting up” and Claude reorganizes the files so you can preview and edit them. This can’t be undone. Each design system becomes an artifact Claude can use in any conversation, including in Claude Code. You can create a design system using Claude Code, which works best for organizations with existing React design systems, or in any conversation with Claude, which works best for brand design systems with fonts, colors and brand guidelines. Learn more."}},{"@type":"Question","name":"What’s included in my plan?","acceptedAnswer":{"@type":"Answer","text":"Claude Design, Claude Slides, and Claude Docs come with every plan, Free included.\n\nPaid plans add Claude Data. They also include Claude Sheets and Claude Whiteboards, both in beta.\n\nTeam and Enterprise also get Claude Motion in beta. See pricing for what’s in each plan."}},{"@type":"Question","name":"Are Artifacts on for my Enterprise organization?","acceptedAnswer":{"@type":"Answer","text":"Claude Design, Claude Slides, and Claude Docs are on by default, except in HIPAA-enabled organizations and those with organization-wide zero data retention (ZDR). Claude Data turns on by default on November 20, 2026. Claude Sheets, Claude Whiteboards, and Claude Motion stay off until an admin enables them in Organization settings > Artifacts. On Team plans, Claude Data, Claude Sheets, and Claude Whiteboards are on from day one. In HIPAA-enabled organizations and those with organization-wide zero data retention (ZDR), nothing here turns on by default, and some types aren’t available."}},{"@type":"Question","name":"What are my usage limits?","acceptedAnswer":{"@type":"Answer","text":"Artifacts, including work made with Claude Design, Claude Slides and Claude Docs, count toward your plan's usage limits, like the rest of your work with Claude. Larger requests, like a full deck or design, use more of your limit than a typical message. See the Help Center for current details."}}]}

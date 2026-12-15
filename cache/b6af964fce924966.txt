@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
 FINAL: https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
 STATUS: 200
-FETCHED: 2026-12-15T12:47:26+09:00
+FETCHED: 2026-12-16T06:48:36+09:00
 KIND: html
 
 ==== BODY ====

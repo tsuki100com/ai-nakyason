@@ -669,7 +669,7 @@
  },
  "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude": {
   "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
-  "fetched": "2026-12-15T12:47:26+09:00",
+  "fetched": "2026-12-16T06:48:36+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
   "content_type": "text/html; charset=utf-8",
@@ -798,5 +798,100 @@
   "chars": 24278,
   "truncated": false,
   "file": "cache/3b2e89d57457fd83.txt"
+ },
+ "https://support.claude.com/ja/articles/17440474-move-from-standalone-claude-design-to-claude": {
+  "url": "https://support.claude.com/ja/articles/17440474-move-from-standalone-claude-design-to-claude",
+  "fetched": "2026-12-16T06:48:37+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/17440474-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%82%A2%E3%83%AD%E3%83%B3%E7%89%88claude-design%E3%81%8B%E3%82%89-claude-%E3%81%B8%E7%A7%BB%E8%A1%8C%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "スタンドアロン版Claude Designから Claude へ移行する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 23597,
+  "truncated": false,
+  "file": "cache/74c3100a30079166.txt"
+ },
+ "https://support.claude.com/en/?q=Claude%20Design": {
+  "url": "https://support.claude.com/en/?q=Claude%20Design",
+  "fetched": "2026-12-16T06:48:39+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=Claude%20Design",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: Claude Design | Claude Help Center",
+  "kind": "html",
+  "chars": 6365,
+  "truncated": false,
+  "file": "cache/b5012b55e0636350.txt"
+ },
+ "https://support.claude.com/ja/?q=Claude%20Design": {
+  "url": "https://support.claude.com/ja/?q=Claude%20Design",
+  "fetched": "2026-12-16T06:48:40+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/?q=Claude%20Design",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: Claude Design | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 5058,
+  "truncated": false,
+  "file": "cache/bc87935358a1fb5d.txt"
+ },
+ "https://support.claude.com/sitemap.xml": {
+  "url": "https://support.claude.com/sitemap.xml",
+  "fetched": "2026-12-16T06:48:41+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/sitemap.xml",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "sitemap",
+  "chars": 87694,
+  "truncated": false,
+  "file": "cache/1364d2d90ec8c258.txt"
+ },
+ "https://claude.com/product/design": {
+  "url": "https://claude.com/product/design",
+  "fetched": "2026-12-16T06:48:43+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/product/design",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Design | More than an AI design assistant",
+  "kind": "html",
+  "chars": 36490,
+  "truncated": false,
+  "file": "cache/a763a9a65db5bc8f.txt"
+ },
+ "https://support.google.com/gemini/answer/17011627?hl=en": {
+  "url": "https://support.google.com/gemini/answer/17011627?hl=en",
+  "fetched": "2026-12-16T06:48:44+09:00",
+  "status": 429,
+  "final_url": "https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/17011627%3Fhl%3Den&hl=en&q=EgQDKp11GLzrhtkGIjAUSH4pNT65jhP2ZBB8ZtbvLWUONLVBFMdq-DNHLEfh4v0WQ6U97j5nvjYjKJYmud0yAnJSWgFDYJyzrae6q4ft1gE",
+  "content_type": "text/html",
+  "title": "https://support.google.com/gemini/answer/17011627?hl=en",
+  "kind": "html",
+  "chars": 1388,
+  "truncated": false,
+  "file": "cache/c4b9ae59dd602c90.txt"
+ },
+ "https://support.google.com/gemini/answer/17011627?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/17011627?hl=ja",
+  "fetched": "2026-12-16T06:48:46+09:00",
+  "status": 429,
+  "final_url": "https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/17011627%3Fhl%3Dja&hl=ja&q=EgQDKp11GL7rhtkGIjCbkn7D5Fh7RBaIoq7ThBBfzKsajxR5IC5rtttpIFlGePydwdYP2AoCt59bAPkDmkQyAnJSWgFDYMa2woGUqqStPQ",
+  "content_type": "text/html",
+  "title": "https://support.google.com/gemini/answer/17011627?hl=ja",
+  "kind": "html",
+  "chars": 987,
+  "truncated": false,
+  "file": "cache/663f3e7d48e432b8.txt"
+ },
+ "https://support.google.com/gemini/answer/16275805?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/16275805?hl=ja",
+  "fetched": "2026-12-16T06:48:47+09:00",
+  "status": 429,
+  "final_url": "https://www.google.com/sorry/index?continue=https://support.google.com/gemini/answer/16275805%3Fhl%3Dja&hl=ja&q=EgQDKp11GL_rhtkGIjAzq0dfeZO95LwwE865nvmqIUFgDSCm5ICsP-uoeUOQuT_Eji91J4QZyPgvudh5u_MyAnJSWgFDYLqjtYfFrPOj-wE",
+  "content_type": "text/html",
+  "title": "https://support.google.com/gemini/answer/16275805?hl=ja",
+  "kind": "html",
+  "chars": 988,
+  "truncated": false,
+  "file": "cache/aa37e50528059839.txt"
  }
 }
