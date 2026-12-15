@@ -1,7 +1,7 @@
 URL: https://x.ai/news
 FINAL: https://spacexsi.com/news
 STATUS: 200
-FETCHED: 2026-12-15T07:06:54+09:00
+FETCHED: 2026-12-15T12:44:51+09:00
 KIND: html
 
 ==== BODY ====
@@ -22,7 +22,7 @@ News: Research, Product & Company Updates | SpaceX Super Intelligence
 
 - [Trust](https://spacexsi.com/safety)
 
-- [Developers](https://docs.x.ai)
+- [Developers](https://docs.grok.com/overview)
 
 - [Company](https://spacexsi.com/company)
 
@@ -52,7 +52,7 @@ Developers
 
 - [API Console](https://console.x.ai?utm_source=website&utm_medium=referral&utm_campaign=site-nav&utm_content=try-dropdown-api-console)
 
-- [Documentation](https://docs.x.ai)
+- [Documentation](https://docs.grok.com/overview)
 
 [Try Grok](https://grok.com/?referrer=website)
 
@@ -214,7 +214,7 @@ Developers
 
 - [API](https://grok.com/product/api)
 
-- [Docs](https://docs.x.ai)
+- [Docs](https://docs.grok.com/overview)
 
 - [Changelog](https://grok.com/product/api/changelog)
 
