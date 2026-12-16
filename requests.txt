@@ -1,2 +1,3 @@
-id: 20261216T215257-7ff910c8
-https://support.google.com/gemininotebook/answer/16164461?hl=en
+id: 20261216T215656-19d242c5
+https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/
+https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/
