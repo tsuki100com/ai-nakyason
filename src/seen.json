@@ -738,6 +738,42 @@
       "date": "2026-12-15",
       "title": "How Gemini 4 is helping scientists accelerate their research",
       "result": "載せない（研究）"
+    },
+    {
+      "url": "https://gemini.google/release-notes/#2026-12-15-windows-mini-chat",
+      "date": "2026-12-15",
+      "title": "Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows",
+      "result": "記事にした（google-gemini-desktop-mini-chat-folders）"
+    },
+    {
+      "url": "https://gemini.google/release-notes/#2026-12-15-mac-files",
+      "date": "2026-12-15",
+      "title": "Create ready-to-use files across formats and work side by side in the Gemini app for Mac",
+      "result": "記事にした（google-gemini-desktop-mini-chat-folders）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-15-dot-email",
+      "date": "2026-12-15",
+      "title": "Email your dot on ChatGPT Plus",
+      "result": "記事にした（openai-chatgpt-plus-dot-email）"
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "date": "2026-12-15",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
+      "date": "2026-12-15",
+      "title": "Voice conversations in Claude Code",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-profiles-on-max-plans",
+      "date": "2026-12-15",
+      "title": "Claude profiles now available on Max plans",
+      "result": "載せない（影響が小さい）"
     }
   ]
 }
