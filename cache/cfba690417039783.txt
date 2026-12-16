@@ -1,7 +1,7 @@
 URL: https://www.anthropic.com/news
 FINAL: https://www.anthropic.com/news
 STATUS: 200
-FETCHED: 2026-12-16T19:51:41+09:00
+FETCHED: 2026-12-17T06:40:15+09:00
 KIND: html
 
 ==== BODY ====
@@ -57,6 +57,14 @@ We're publishing a joint statement with OpenAI on recent advances in cryptograph
 ](https://www.anthropic.com/news/joint-statement-cryptography)
 
 [Announcements](https://www.anthropic.com/news/announcements)
+Dec 10, 2026
+[
+### Updating the alignment and AI R&D risk assessments from our August Risk Report
+
+We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
+](https://www.anthropic.com/news/risk-report-updates)
+
+[Announcements](https://www.anthropic.com/news/announcements)
 Oct 7, 2026
 [
 ### Introducing Claude Haiku 5.5
@@ -71,14 +79,6 @@ Sep 22, 2026
 
 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.
 ](https://www.anthropic.com/claude-opus-5-5)
-
-[Science](https://www.anthropic.com/science)
-Oct 27, 2026
-[
-### Early progress on accelerating drug development with Claude
-
-We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.
-](https://www.anthropic.com/research/early-progress-drug-development)
 
 Features
 
@@ -142,7 +142,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-291
+292
 
 ARTICLES
 
@@ -169,6 +169,30 @@ Description
 Category
 
 Date
+
+-
+
+[
+### Advancing the Model Hardware Standard with Arm
+](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+[
+We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
+](https://www.anthropic.com/news/model-hardware-standard-arm)
+
+[Announcements](https://www.anthropic.com/news/announcements)
+
+Dec 16, 2026
+
+Dec 16, 2026
+
+[Announcements](https://www.anthropic.com/news/announcements)
+
+[
+### Advancing the Model Hardware Standard with Arm
+](https://www.anthropic.com/news/model-hardware-standard-arm)[
+We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.
+](https://www.anthropic.com/news/model-hardware-standard-arm)
 
 -
 
@@ -715,30 +739,6 @@ Oct 8, 2026
 ](https://www.anthropic.com/news/genesis-mission-commitment)[
 Anthropic is committing $150 million over three years to the Genesis Mission, a federal initiative to accelerate scientific and technological discovery through AI.
 ](https://www.anthropic.com/news/genesis-mission-commitment)
-
--
-
-[
-### Introducing Claude Haiku 5.5
-](https://www.anthropic.com/claude-haiku-5-5)
-
-[
-Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.
-](https://www.anthropic.com/claude-haiku-5-5)
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-Oct 7, 2026
-
-Oct 7, 2026
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-[
-### Introducing Claude Haiku 5.5
-](https://www.anthropic.com/claude-haiku-5-5)[
-Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.
-](https://www.anthropic.com/claude-haiku-5-5)
 
 See more
 
