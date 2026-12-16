@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/answer/17094507?hl=en
 FINAL: https://support.google.com/gemini/answer/17094507?hl=en
 STATUS: 200
-FETCHED: 2026-12-16T06:54:13+09:00
+FETCHED: 2026-12-16T12:50:16+09:00
 KIND: html
 
 ==== BODY ====
@@ -177,7 +177,7 @@ Tip: You can also set up email with Gemini to create tasks from your inbox. [Lea
 
 ### Example tasks
 
-- Declutter your inbox: Summarize or archive newsletters and unsubscribe from emails lists.
+- Declutter your inbox: Summarize or archive newsletters and unsubscribe from email lists.
 
 - Get a custom news digest: Go deep on the stories you care about and follow how they evolve
 
@@ -329,7 +329,7 @@ Important: When task mode is turned off:
 
 - Schedules will not run as long as task mode is off or if your device is off.
 
-- Proactive updates are paused, and you won’t be able to send new messages in Agent until you turn task mode back on. Past messages in Agent stay visible and scrollable
+- Proactive updates are paused, and you won’t be able to send new messages in Agent until you turn task mode back on. Past messages in Agent stay visible and scrollable.
 
 - Your tasks, threads, schedules, or any related files that Gemini updated or created will not be deleted.
 
@@ -351,7 +351,7 @@ Important: When task mode is turned off:
 
 Tips:
 
-- Turning off task mode does not delete any past history from schedules, tasks, thread, or files that Gemini updated or created.
+- Turning off task mode does not delete any past history from schedules, tasks, threads, or files that Gemini updated or created.
 
 - Your schedules and tasks are paused and not deleted.
 
@@ -710,7 +710,7 @@ Google apps
 
 Main menu
 
-8325837092107275314
+2613358301305839477
 
 true
 

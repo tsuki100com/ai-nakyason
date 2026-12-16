@@ -980,13 +980,13 @@
  },
  "https://support.google.com/gemini/answer/17094507?hl=en": {
   "url": "https://support.google.com/gemini/answer/17094507?hl=en",
-  "fetched": "2026-12-16T06:54:13+09:00",
+  "fetched": "2026-12-16T12:50:16+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/17094507?hl=en",
   "content_type": "text/html; charset=UTF-8",
   "title": "Manage your tasks & workflows in Gemini Apps - Computer - Gemini Apps Help",
   "kind": "html",
-  "chars": 35584,
+  "chars": 35585,
   "truncated": false,
   "file": "cache/4820f975d59c2a91.txt"
  },
@@ -1330,5 +1330,65 @@
   "chars": 13771,
   "truncated": false,
   "file": "cache/e1dab4ecaf646cf0.txt"
+ },
+ "https://support.google.com/gemini/answer/17094507?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/17094507?hl=ja",
+  "fetched": "2026-12-16T12:50:18+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/17094507?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini アプリでタスクとワークフローを管理する - パソコン - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 23919,
+  "truncated": false,
+  "file": "cache/3517b84aa51580ff.txt"
+ },
+ "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries": {
+  "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
+  "fetched": "2026-12-16T12:50:19+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT and OpenAI API supported countries and territories | OpenAI Help Center",
+  "kind": "html",
+  "chars": 5128,
+  "truncated": false,
+  "file": "cache/44a95eb90ed90f4e.txt"
+ },
+ "https://support.google.com/flowmusic/?hl=ja": {
+  "url": "https://support.google.com/flowmusic/?hl=ja",
+  "fetched": "2026-12-16T12:50:20+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Google ヘルプ",
+  "kind": "html",
+  "chars": 13032,
+  "truncated": false,
+  "file": "cache/f6d3d3c717e284c5.txt"
+ },
+ "https://support.google.com/flowmusic/answer/17077440?hl=en": {
+  "url": "https://support.google.com/flowmusic/answer/17077440?hl=en",
+  "fetched": "2026-12-16T12:50:22+09:00",
+  "status": 404,
+  "final_url": "https://support.google.com/answer/17077440?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Sorry, this page can't be found. - Google Help",
+  "kind": "html",
+  "chars": 1961,
+  "truncated": false,
+  "file": "cache/50241508e7f26f7b.txt"
+ },
+ "https://support.google.com/gemini/answer/14903178?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/14903178?hl=ja",
+  "fetched": "2026-12-16T12:50:23+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/14903178?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini アプリでファイルを添付して分析する - パソコン - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 11342,
+  "truncated": false,
+  "file": "cache/b4e5a12100ef2a99.txt"
  }
 }
