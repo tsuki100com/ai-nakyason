@@ -1885,13 +1885,13 @@
  },
  "https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/": {
   "url": "https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/",
-  "fetched": "2026-12-17T06:57:09+09:00",
+  "fetched": "2026-12-17T07:00:13+09:00",
   "status": 200,
   "final_url": "https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/",
   "content_type": "text/html",
   "title": "Anthropic、Outlook版Claudeを正式公開　日本でも有料プランで｜なきゃそん！AIニュース",
   "kind": "html",
-  "chars": 5893,
+  "chars": 5895,
   "truncated": false,
   "file": "cache/3ff3f3faf4593e62.txt"
  },
