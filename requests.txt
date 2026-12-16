@@ -1,15 +1,2 @@
-id: 20261216T215125-64960842
-https://claude.com/resources/articles/claude-for-microsoft-365-enterprise
-https://claude.com/docs/office-agents/outlook
-https://claude.com/docs/office-agents/overview
-https://claude.com/docs/office-agents
-https://claude.com/docs/ja/office-agents/outlook
-https://claude.com/changelog/security-center-covers-microsoft-365
-https://claude.com/resources/articles/claude-science-easier-to-use-and-share
-https://support.google.com/gemininotebook/answer/16164461?hl=ja
-https://support.google.com/gemininotebook/answer/16261963?hl=ja
-https://support.google.com/gemininotebook/answer/16337734?hl=ja
-https://support.claude.com/ja/?q=Microsoft%20365
-https://support.claude.com/en/?q=Outlook%20add-in
-https://claude.com/ja-jp/claude-for-microsoft-365
-https://claude.com/ja/claude-for-microsoft-365
+id: 20261216T215257-7ff910c8
+https://support.google.com/gemininotebook/answer/16164461?hl=en
