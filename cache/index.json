@@ -1870,5 +1870,17 @@
   "chars": 24461,
   "truncated": false,
   "file": "cache/8891841b439ff0c8.txt"
+ },
+ "https://support.google.com/gemininotebook/answer/16164461?hl=en": {
+  "url": "https://support.google.com/gemininotebook/answer/16164461?hl=en",
+  "fetched": "2026-12-17T06:53:08+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemininotebook/answer/16164461?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Learn about Gemini Notebook - Computer - Gemini Notebook Help",
+  "kind": "html",
+  "chars": 14706,
+  "truncated": false,
+  "file": "cache/23d8f73632ac748f.txt"
  }
 }
