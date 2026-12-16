@@ -1,7 +1,7 @@
 URL: https://workspace.google.com/blog/product-announcements
 FINAL: https://workspace.google.com/blog/product-announcements
 STATUS: 200
-FETCHED: 2026-12-16T07:17:16+09:00
+FETCHED: 2026-12-16T12:43:23+09:00
 KIND: html
 
 ==== BODY ====
@@ -68,6 +68,16 @@ Workspace](https://workspace.google.com/)
 
 #
 Product Announcements
+
+[
+
+Product Announcements
+
+Google Antigravity and new AI discovery hub come to Google Workspace
+
+By Chandu Thota • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace)
 
 [
 
@@ -148,16 +158,6 @@ Experience easier migration and collaboration between Google Workspace and Micro
 By Ashish Gupta • 4-minute read
 
 ](https://workspace.google.com/blog/product-announcements/experience-easier-migration-and-collaboration-between-google-workspace-and-microsoft-365)
-
-[
-
-Product Announcements
-
-Workspace Drops: Pro-level AI image creation and editing, new ways to make your data interactive, and more AI help across your apps
-
-By The Google Workspace Team • 3-minute read
-
-](https://workspace.google.com/blog/product-announcements/september-2026-workspace-feature-drop)
 
 Load more stories
 
