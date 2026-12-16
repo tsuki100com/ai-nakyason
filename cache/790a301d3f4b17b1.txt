@@ -1,0 +1,502 @@
+URL: https://support.google.com/notebooklm/answer/16212820?hl=ja
+FINAL: https://support.google.com/gemininotebook/answer/16212820?hl=ja
+STATUS: 200
+FETCHED: 2026-12-17T06:47:33+09:00
+KIND: html
+
+==== BODY ====
+Gemini Notebook で音声解説を生成する - NotebookLM ヘルプ
+(meta description: 重要: 現在、Gemini Notebook モバイルアプリではこの機能が制限されている場合があります。Gemini Notebook モバイルアプリでサポートされている機能 音声解説は、アップロードしたソースの主なトピックを 2 人の AI ホストが深く掘り下げて議論する形式で、その詳細な要約を提供するコンテンツです。これらの解説は、AI ホストの主観的な意見ではなく、ソース コンテンツを客観)
+[メイン コンテンツにスキップ](https://support.google.com/gemininotebook/answer/16212820?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[NotebookLM ヘルプ](https://support.google.com/gemininotebook)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemininotebook/answer/16212820%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemininotebook/?hl=ja)[
+- NotebookLM
+](https://notebook.google/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+[NotebookLM](https://notebook.google/)
+
+# Gemini Notebook で音声解説を生成する
+
+重要: 現在、Gemini Notebook モバイルアプリではこの機能が制限されている場合があります。[Gemini Notebook モバイルアプリでサポートされている機能](https://support.google.com/gemininotebook/answer/16296687)
+
+音声解説は、アップロードしたソースの主なトピックを 2 人の AI ホストが深く掘り下げて議論する形式で、その詳細な要約を提供するコンテンツです。これらの解説は、AI ホストの主観的な意見ではなく、ソース コンテンツを客観的に反映したものとなるように設計されています。
+
+## 音声解説を生成する
+
+-
+
+既存のノートブックを開くか、新しいノートブックを作成し、ソースをアップロードします。
+
+-
+
+音声解説を生成または削除するには、ノートブックの編集権限が必要です。
+
+-
+
+[Studio] パネルで [音声解説] を選択して生成します。音声はバックグラウンドで生成されるため、他のアーティファクトを同時に生成したり、他の画面に移動することもできます。 
+
+生成パネルでは、音声のカスタマイズに関する設定を行うことも可能です。
+
+- 形式を選択します。
+
+- 「詳細」（デフォルト）では詳細な会話が生成されます。2 人のホストがソースの主要なトピックを取り上げ、活発な会話を通じて掘り下げながら、それらの関連性を明らかにしていきます。
+
+- 「概要」は簡単な解説が必要な場合に適しています。1 人のホストがドキュメントの要点を 2 分以内にまとめて伝えてくれます。
+
+- 「批評」は批判的なフィードバックを得るのに適しています。2 人のホストが、エッセイや設計ドキュメントなどの資料を建設的に評価します。
+
+- 「議論」は複数からの視点を得るのに適しています。2 人のホストが、トピックについて形式に則った議論を交わします。
+
+- 言語を選択します。
+
+- [短め]、[デフォルト]、[長め] から選択して、長さを調整します（英語のみ）。
+
+- プロンプトを入力して、特定のトピックに焦点を当てるよう指示したり、専門性のレベルを調整したりします。
+ 
+
+重要:
+
+- 音声解説は、音声も含め AI によって生成されるため、不正確な情報や音声の乱れが含まれる場合があります。
+
+- Gemini Notebook で音声解説を生成するまでに数分かかることがあります。
+
+### 音声解説を管理する:
+
+- 再生速度を変更するには、その他アイコン [再生速度を変更 ] を選択します。
+
+- フィードバックを送信するには、[高評価 ] または [低評価 ] をタップします。
+
+ヒント: 音声解説を聴きながら、Gemini Notebook 内で作業を続けることもできます。音声解説をバックグラウンドで聴きながら、関連する引用箇所を検索したり、引用文を取得したり、ソースにクエリを実行したりできます。
+
+## 以前の音声解説を読み込む
+
+重要: これは、以前に音声解説を生成したことのあるノートブックにのみ適用されます。
+
+- 既存のノートブックを開きます。
+
+- [Studio] パネルで、以前に生成した音声を探します。
+
+- [読み込み] を選択します。
+
+- 解説が読み込まれるまで待ちます。
+
+ヒント: 音声解説の生成に使用されたプロンプトを表示するには、[Studio] パネルのアーティファクトの横にあるその他メニューで [カスタム プロンプトを表示] を選択します。
+
+## 音声解説を共有する
+
+### 方法 1: リンクを共有する
+
+- 音声解説を生成します。
+
+- オーディオ プレーヤーで、[共有 ] を選択します。
+
+- ノートブックが特定の受信者と共有されている、または公開（[リンクを知っている全員] に設定）されており、かつ閲覧者に付与するアクセスレベルが [ノートブックすべて] に設定されていることを確認します。
+
+- 音声解説へのリンクをコピーして、受信者に共有します。
+
+- [保存] をクリックして変更を適用します。
+
+重要:
+
+- ノートブックの公開共有は一般ユーザー向けアカウントでのみ有効になっており、Workspace Enterprise アカウントおよび Education アカウントでは現在のところ無効になっています。
+
+- 生成された音声を公開して、そのアクセスを管理できるのは、ノートブックの所有者と編集者のみです。所有者または編集者は、共有パネルでノートブックの別のアクセスレベルを選択して、公開アクセスをオフにすることができます。
+
+- 音声を削除すると、以前に生成された共有リンクは使用できなくなります。
+
+### 方法 2: ノートブック全体を共有する
+
+- 音声解説を生成します。
+
+- ノートブックを共有します。
+
+- 他のユーザーは、[Studio] パネルで音声解説にアクセスできます。
+
+### 方法 3: 音声解説をダウンロードして共有する
+
+- 音声解説をダウンロードするには、[ダウンロード ] を選択します。
+
+- ダウンロードした音声を共有します。
+
+ヒント: 出版社のコンテンツの制限によっては、Play ブックスの電子書籍をソースとするノートブックを使用して生成されたアーティファクトをダウンロードできない場合があります。
+
+## []インタラクティブ モードの詳細
+
+音声解説では、会話に参加して AI ホストとやり取りできます。音声でホストに詳細を尋ねたり、コンセプトに関する別の説明を求めたりすることも可能です。
+
+## 音声解説とやり取りする
+
+重要: 現在、インタラクティブ モードは英語でのみご利用いただけます。
+
+インタラクティブ モードを使用する手順は以下のとおりです。
+
+- 新しい音声解説を作成します。
+
+- [インタラクティブ モード] を選択します。
+
+- 再生中に [参加] を選択します。
+
+- ホストから指名されたら、質問します。
+
+- ホストから、ソースに基づいてパーソナライズされた回答が返ってきます。質問に対する回答の後、元の音声解説の再生が再開されます。
+
+ヒント:
+
+- ユーザーの声や、文字に起こされたホストとのやり取りは、保存または共有されません。
+
+- 元の音声解説を共有またはダウンロードするには、[共有] または [ダウンロード] をクリックします。
+
+- 他のユーザーが、共有リンクを通じて音声解説とやり取りすることはできません。
+
+- 参加ボタンを押した後、またはホストに話しかけた後、最初の内容が再生されるまで少し時間がかかる場合があります。
+
+- 音声は乱れる場合があります（ホストが突然入れ替わる、第三者の声が入る、声が乱れるなど）。
+
+- この機能は、新たに生成された音声解説にのみ利用できます。
+
+- [高評価 ] または [低評価 ] でディスカッションの評価を行い、フィードバックを送信できます。
+
+## 音声解説の出力言語
+
+80 以上の言語で音声解説を生成できます。
+
+ヒント: Gemini Notebook では、Google アカウントの設定で指定した言語がデフォルトの出力言語として使用されます。
+
+[音声解説でサポートされている言語]
+
+- アフリカーンス語
+
+- アルバニア語
+
+- アムハラ語
+
+- アラビア語（エジプトの口語）
+
+- アラビア語（現代標準）
+
+- アルメニア語
+
+- アゼルバイジャン語
+
+- バスク語
+
+- ベラルーシ語
+
+- ベンガル語
+
+- ブルガリア語
+
+- ビルマ語（ミャンマー）
+
+- カタルーニャ語
+
+- セブアノ語
+
+- 中国語 (簡体)
+
+- 中国語（繁体）
+
+- クロアチア語
+
+- チェコ語
+
+- デンマーク語
+
+- オランダ語
+
+- 英語
+
+- エストニア語
+
+- フィリピン語
+
+- フィンランド語
+
+- フランス語（カナダ）
+
+- フランス語（ヨーロッパ）
+
+- ガリシア語
+
+- ジョージア語
+
+- ドイツ語
+
+- ギリシャ語
+
+- グジャラート語
+
+- クレオール語（ハイチ）
+
+- ヘブライ語
+
+- ヒンディー語
+
+- ハンガリー語
+
+- アイスランド語
+
+- インドネシア語
+
+- イタリア語
+
+- 日本語
+
+- ジャワ語
+
+- カンナダ語
+
+- コンカニ語
+
+- 韓国語
+
+- ラテン語
+
+- ラトビア語
+
+- リトアニア語
+
+- マケドニア語
+
+- マイティリー語
+
+- マレー語
+
+- マラヤーラム語
+
+- マラーティー語
+
+- ネパール語
+
+- ノルウェー語（ブークモール）
+
+- ノルウェー語(ニーノシク)
+
+- オリヤ語
+
+- パシュト語
+
+- ペルシャ語
+
+- ポーランド語
+
+- ポルトガル語（ブラジル）
+
+- ポルトガル語 (ポルトガル)
+
+- パンジャブ語
+
+- ルーマニア語
+
+- ロシア語
+
+- セルビア語（キリル）
+
+- シンド語
+
+- シンハラ語
+
+- スロバキア語
+
+- スロベニア語
+
+- スペイン語（ヨーロッパ）
+
+- スペイン語（ラテンアメリカ）
+
+- スペイン語（メキシコ）
+
+- スワヒリ語
+
+- スウェーデン語
+
+- タミル語
+
+- テルグ語
+
+- タイ語
+
+- トルコ語
+
+- ウクライナ語
+
+- ウルドゥー語
+
+- ベトナム語
+
+## 関連資料
+
+- [Gemini Notebook の詳細](https://support.google.com/gemininotebook/answer/16164461)
+
+- [Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+true
+
+## [ヘルプ](https://support.google.com/gemininotebook?hl=ja#topic=16164070)
+
+-
+1/22
+[Gemini Notebook の詳細](https://support.google.com/gemininotebook/answer/16164461?hl=ja&ref_topic=16164070)
+
+-
+2/22
+[Gemini Notebook の使用量上限を管理する](https://support.google.com/gemininotebook/answer/17670842?hl=ja&ref_topic=16164070)
+
+-
+3/22
+[Gemini Notebook でチャットを使用する](https://support.google.com/gemininotebook/answer/16179559?hl=ja&ref_topic=16164070)
+
+-
+4/22
+[Gemini Notebook でアプリ連携を利用、管理する](https://support.google.com/gemininotebook/answer/18784282?hl=ja&ref_topic=16164070)
+
+-
+5/22
+[Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563?hl=ja&ref_topic=16164070)
+
+-
+6/22
+[ノートブックの新しいソースを追加または検索する](https://support.google.com/gemininotebook/answer/16215270?hl=ja&ref_topic=16164070)
+
+-
+7/22
+[Gemini Notebook でメモを作成、追加する](https://support.google.com/gemininotebook/answer/16262519?hl=ja&ref_topic=16164070)
+
+-
+8/22
+[Gemini Notebook でマインドマップを使用する](https://support.google.com/gemininotebook/answer/16212283?hl=ja&ref_topic=16164070)
+
+-
+9/22
+[Gemini Notebook で音声解説を生成する](https://support.google.com/gemininotebook/answer/16212820?hl=ja#)
+
+-
+10/22
+[Gemini Notebook で動画解説を生成する](https://support.google.com/gemininotebook/answer/16454555?hl=ja&ref_topic=16164070)
+
+-
+11/22
+[Gemini Notebook でフラッシュカードまたはクイズを生成する](https://support.google.com/gemininotebook/answer/16958963?hl=ja&ref_topic=16164070)
+
+-
+12/22
+[Gemini Notebook でインフォグラフィックを生成する](https://support.google.com/gemininotebook/answer/16758265?hl=ja&ref_topic=16164070)
+
+-
+13/22
+[Gemini Notebook でスライド資料を生成する](https://support.google.com/gemininotebook/answer/16757456?hl=ja&ref_topic=16164070)
+
+-
+14/22
+[Gemini Notebook でレポートを生成する](https://support.google.com/gemininotebook/answer/18323649?hl=ja&ref_topic=16164070)
+
+-
+15/22
+[Gemini Notebook で公開ノートブックとおすすめノートブックを利用する](https://support.google.com/gemininotebook/answer/16322204?hl=ja&ref_topic=16164070)
+
+-
+16/22
+[Gemini Notebook コミュニティに参加する](https://support.google.com/gemininotebook/answer/16268096?hl=ja&ref_topic=16164070)
+
+-
+17/22
+[Gemini Notebook モバイルアプリを使ってみる](https://support.google.com/gemininotebook/answer/16296687?hl=ja&ref_topic=16164070)
+
+-
+18/22
+[Gemini アプリの Notebooks](https://support.google.com/gemininotebook/answer/17003757?hl=ja&ref_topic=16164070)
+
+-
+19/22
+[Gemini Notebook のプライバシーと利用規約](https://support.google.com/gemininotebook/answer/17004255?hl=ja&ref_topic=16164070)
+
+-
+20/22
+[Google 検索の AI モードでのノートブックについて](https://support.google.com/gemininotebook/answer/17513891?hl=ja&ref_topic=16164070)
+
+-
+21/22
+[Gemini Notebook でサイトを生成する](https://support.google.com/gemininotebook/answer/18945748?hl=ja&ref_topic=16164070)
+
+-
+22/22
+[Generate comics in Gemini Notebook](https://support.google.com/gemininotebook/answer/19048732?hl=ja&ref_topic=16164070)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 català‎dansk‎Deutsch‎eesti‎English‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیहिन्दी‎தமிழ்‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+2838722213529413105
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+false
+
+false
+
+false
+
+false
+
+false

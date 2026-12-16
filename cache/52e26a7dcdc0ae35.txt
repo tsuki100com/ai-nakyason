@@ -1,0 +1,99 @@
+URL: https://support.claude.com/ja/?q=Claude%20for%20Outlook
+FINAL: https://support.claude.com/ja/?q=Claude%20for%20Outlook
+STATUS: 200
+FETCHED: 2026-12-17T06:47:20+09:00
+KIND: html
+
+==== BODY ====
+検索結果: Claude for Outlook | Anthropicヘルプセンター
+(meta og:title: 検索結果: Claude for Outlook | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=Claude%20for%20Outlook#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# Claude for Outlook の検索結果：10 件
+
+- [組織の指示を設定Claude for Excel、Claude for PowerPoint、Claude for Word、Claude for Outlookには適用されません。… 組織の指示により、TeamプランおよびEnterpriseプランのオーナーは、チャット、Claude Cowork、Claude Codeで全組織にわたってClaudeが従うカスタム指示を設定できます。… 組織の設定はClaudeの組み込みセーフティガイドラインまたはコンテンツポリシーを無効にすることはできません。Claudeのコア学習と矛盾する指示は従われません。
+指示をテストします。](https://support.claude.com/ja/articles/14546867-組織の指示を設定)
+
+- [Claude for iOSの更新方法Claude for iOSで最新機能が表示されていない場合は、Appleの手順に従って、モバイルアプリを手動で更新する必要があります：
+App Storeを開きます。… Claude for iOSの横にある「Update」をタップして、最新バージョンに更新します。… 詳細はClaude for Intune のセットアップをご覧ください。](https://support.claude.com/ja/articles/11825384-claude-for-iosの更新方法)
+
+- [Claude for Governmentのサポートを受ける方法Claude for Government DesktopのOrg管理者またはTenant管理者は、Claude for Government管理ポータルの下部にある「サポート」をクリックできます。… この記事では、Claude for Government管理者がAnthropicサポートに連絡する方法について説明しています。… Claude for Governmentドキュメントでエージェンシーのデプロイメントの設定と管理について詳しく学んでください。](https://support.claude.com/ja/articles/13047024-claude-for-governmentのサポートを受ける方法)
+
+- [Claude for Android でホーム画面ウィジェットを作成するこれらのウィジェットは、新しいチャットを開始する Claude ウィジェットとは別です。詳細はAndroid で Claude ウィジェットを使用するをご覧ください。… Claude は最新の Opus または Sonnet モデルで最高のウィジェットを作成します。
+チャットで Claude にウィジェットをリクエストします。… ウィジェットを変更または修正するには、作成したチャットで Claude にリクエストするか、ウィジェットのページのClaude に変更内容を伝えるボックスを使用します。](https://support.claude.com/ja/articles/18999073-claude-for-android-でホーム画面ウィジェットを作成する)
+
+- [Claude for iOSでホーム画面ウィジェットを作成するこれらのウィジェットは、新しいチャット、音声入力、または写真を開始するClaudeウィジェットとは別です。iOSでClaudeウィジェットを使用する方法の詳細をご覧ください。… Claudeは最新のOpusまたはSonnetモデルで最高のウィジェットを作成します。
+チャットでClaudeにウィジェットをリクエストします。… ウィジェットは使用しているデバイスで直ちに停止し、他のデバイスではアプリまたはClaudeを使用しようとするか、Claudeアプリを開くときに次に停止します。](https://support.claude.com/ja/articles/18999074-claude-for-iosでホーム画面ウィジェットを作成する)
+
+- [Claude for Android で Claude Pro に登録するにはどうすればよいですか?Claude for Android で Claude Pro に登録するには:
+アプリを開き、サイドメニューを開きます。… 設定で、「もっと Claude を使いたい?」カードの「アップグレード」をタップし、「Pro」をタップします。… 代わりに「Claude Pro」カードが表示される場合は、「Pro プランを取得」で始まるボタンをタップしてステップ 5 に進みます。](https://support.claude.com/ja/articles/9612892-claude-for-android-で-claude-pro-に登録するにはどうすればよいですか)
+
+- [Pro、Max、またはUltraサブスクリプションをキャンセルするClaudeおよびClaude DesktopでPro、Max、またはUltraサブスクリプションをキャンセルする… Claude for iOSでPro、Max、またはUltraサブスクリプションをキャンセルする… Claude for AndroidでPro、Max、またはUltraサブスクリプションをキャンセルする](https://support.claude.com/ja/articles/8325617-pro-max-またはultraサブスクリプションをキャンセルする)
+
+- [Claude Code on Console から Enterprise への移行Claude Console (API) → Claude Enterprise… 機能
+Claude Console/API
+Claude Enterprise
+Claude Mobile を含む Claude Code クラウドセッション… このガイドは、Console ベースの Claude Code アクセスから Claude Enterprise に移行するチームを対象としています。](https://support.claude.com/ja/articles/14128775-claude-code-on-console-から-enterprise-への移行)
+
+- [Canvas by Instructureで Claude LTI を設定するClaude for Education 組織設定で Claude LTI 統合をオンにする… Claude for Education プランアカウントまたは Claude LTI についてご質問がある場合は、大学の管理者にお問い合わせすることをお勧めします。… これらの手順は、Claude for Education 管理者および学習管理システム (LMS) 管理者を対象としています。](https://support.claude.com/ja/articles/11725453-canvas-by-instructureで-claude-lti-を設定する)
+
+- [Claude for Educationアカウントのデータは誰が所有・管理していますか？この記事では、大学のClaude for Education提携に関連するClaude for Educationアカウントに関する重要な情報を提供しています。… この記事はClaude for Education（商用製品）についてです。Claude for WorkやAnthropic APIなどの他の商用製品の詳細についてはこちらをご覧ください。… Claude for Educationプランアカウントの使用は、AnthropicとあなたのClaude for Education管理者の間の契約によって管理されます。](https://support.claude.com/ja/articles/11732894-claude-for-educationアカウントのデータは誰が所有-管理していますか)
+
+[](https://support.claude.com/ja/)

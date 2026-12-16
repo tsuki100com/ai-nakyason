@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/?q=Claude%20Science
 FINAL: https://support.claude.com/en/?q=Claude%20Science
 STATUS: 200
-FETCHED: 2026-12-16T19:47:05+09:00
+FETCHED: 2026-12-17T06:47:22+09:00
 KIND: html
 
 ==== BODY ====
@@ -91,9 +91,10 @@ Claude Science
 Important: If you're… Because its cybersecurity capabilities are a substantial step up from Claude Sonnet 5's, Claude Sonnet](https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-5-5)
 
 - [Unified Claude Coverage for HIPAA customersand external websites
-New artifacts, Claude for Microsoft 365, Claude Design, and Claude Science… for Microsoft 365: "Let Claude work across apps"
-Office Agents
-Claude Design and Claude… Move from Claude Code and Cowork (local mode)](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
+New artifacts, Claude for Microsoft 365, Claude Design, and Claude Science… Claude Design and Claude Science
+Each product's own page
+Cloud session sharing and… in with their Claude Enterprise account, and Claude Code connects directly to Anthropic
+Claude](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
 
 - [Why Claude switched models in your conversation with Opus 5 or Opus 5.5Claude on the web
 Claude Mobile

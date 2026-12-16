@@ -1,7 +1,7 @@
 URL: https://support.google.com/notebooklm/?hl=en
 FINAL: https://support.google.com/gemininotebook/?hl=en
 STATUS: 200
-FETCHED: 2026-12-14T19:58:20+09:00
+FETCHED: 2026-12-17T06:47:30+09:00
 KIND: html
 
 ==== BODY ====
@@ -73,7 +73,7 @@ Describe your issue to find information that might help you.
 
 [Use Mind Maps in Gemini Notebook](https://support.google.com/gemininotebook/answer/16212283?hl=en&ref_topic=16164070)
 
-[Generate Audio Overview in Gemini Notebook](https://support.google.com/gemininotebook/answer/16212820?hl=en&ref_topic=16164070)
+[Generate Audio Overviews in Gemini Notebook](https://support.google.com/gemininotebook/answer/16212820?hl=en&ref_topic=16164070)
 
 [Generate Video Overviews in Gemini Notebook](https://support.google.com/gemininotebook/answer/16454555?hl=en&ref_topic=16164070)
 
@@ -138,7 +138,7 @@ Google apps
 
 Main menu
 
-15516200916395644732
+17070738399934243067
 
 true
 

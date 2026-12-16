@@ -1,0 +1,159 @@
+URL: https://support.google.com/gemininotebook/?hl=ja
+FINAL: https://support.google.com/gemininotebook/?hl=ja
+STATUS: 200
+FETCHED: 2026-12-17T06:47:27+09:00
+KIND: html
+
+==== BODY ====
+NotebookLM ヘルプ
+(meta description: サービスを使用する際のヒントやチュートリアル、よくある質問に対する回答を閲覧できる、Google の ヘルプセンター。)
+[メイン コンテンツにスキップ](https://support.google.com/gemininotebook/?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[NotebookLM ヘルプ](https://support.google.com/gemininotebook)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemininotebook/%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemininotebook/?hl=ja)[
+- NotebookLM
+](https://notebook.google/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+[NotebookLM](https://notebook.google/)
+
+[
+
+]
+#
+何をお探しですか？
+
+問題を入力してください。解決に役立つ情報を検索できます。
+
+## ヘルプトピックの閲覧
+
+### Gemini Notebook を使ってみる
+
+[Gemini Notebook の詳細](https://support.google.com/gemininotebook/answer/16164461?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook の使用量上限を管理する](https://support.google.com/gemininotebook/answer/17670842?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でチャットを使用する](https://support.google.com/gemininotebook/answer/16179559?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でアプリ連携を利用、管理する](https://support.google.com/gemininotebook/answer/18784282?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563?hl=ja&ref_topic=16164070)
+
+[ノートブックの新しいソースを追加または検索する](https://support.google.com/gemininotebook/answer/16215270?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でメモを作成、追加する](https://support.google.com/gemininotebook/answer/16262519?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でマインドマップを使用する](https://support.google.com/gemininotebook/answer/16212283?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook で音声解説を生成する](https://support.google.com/gemininotebook/answer/16212820?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook で動画解説を生成する](https://support.google.com/gemininotebook/answer/16454555?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でフラッシュカードまたはクイズを生成する](https://support.google.com/gemininotebook/answer/16958963?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でインフォグラフィックを生成する](https://support.google.com/gemininotebook/answer/16758265?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でスライド資料を生成する](https://support.google.com/gemininotebook/answer/16757456?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でレポートを生成する](https://support.google.com/gemininotebook/answer/18323649?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook で公開ノートブックとおすすめノートブックを利用する](https://support.google.com/gemininotebook/answer/16322204?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook コミュニティに参加する](https://support.google.com/gemininotebook/answer/16268096?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook モバイルアプリを使ってみる](https://support.google.com/gemininotebook/answer/16296687?hl=ja&ref_topic=16164070)
+
+[Gemini アプリの Notebooks](https://support.google.com/gemininotebook/answer/17003757?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook のプライバシーと利用規約](https://support.google.com/gemininotebook/answer/17004255?hl=ja&ref_topic=16164070)
+
+[Google 検索の AI モードでのノートブックについて](https://support.google.com/gemininotebook/answer/17513891?hl=ja&ref_topic=16164070)
+
+[Gemini Notebook でサイトを生成する](https://support.google.com/gemininotebook/answer/18945748?hl=ja&ref_topic=16164070)
+
+[Generate comics in Gemini Notebook](https://support.google.com/gemininotebook/answer/19048732?hl=ja&ref_topic=16164070)
+
+### Gemini Notebook in Pro について
+
+[Gemini Notebook のプランに関する詳細](https://support.google.com/gemininotebook/answer/16213268?hl=ja&ref_topic=16175214)
+
+[仕事用または学校用の Google アカウントで Gemini Notebook を使用する](https://support.google.com/gemininotebook/answer/16337734?hl=ja&ref_topic=16175214)
+
+### 設定を変更する
+
+[Gemini Notebook でモードを変更する](https://support.google.com/gemininotebook/answer/16225229?hl=ja&ref_topic=16225617)
+
+[Gemini Notebook で出力言語を変更する](https://support.google.com/gemininotebook/answer/16261963?hl=ja&ref_topic=16225617)
+
+### 問題を解決する
+
+[問題を報告](https://support.google.com/gemininotebook/answer/16179536?hl=ja&ref_topic=16179690)
+
+[よくある質問](https://support.google.com/gemininotebook/answer/16269187?hl=ja&ref_topic=16179690)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 català‎dansk‎Deutsch‎eesti‎English‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیहिन्दी‎தமிழ்‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+[ ヘルプセンターに関するフィードバックを送信 ]
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+Google アプリ
+
+メインメニュー
+
+11075346241957856353
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+false
+
+false
+
+false

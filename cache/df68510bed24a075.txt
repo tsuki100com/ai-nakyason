@@ -1,0 +1,865 @@
+URL: https://claude.com/claude-for-microsoft-365
+FINAL: https://claude.com/claude-for-microsoft-365
+STATUS: 200
+FETCHED: 2026-12-17T06:47:16+09:00
+KIND: html
+
+==== BODY ====
+Claude for Microsoft 365 | Claude by Anthropic
+(meta description: Claude works inside Excel, PowerPoint, Word, and Outlook. Edit your files, carry context across all four apps, and stay in control of every change.)
+
+(meta og:title: Claude for Microsoft 365)
+
+(meta og:description: Claude works inside Excel, PowerPoint, Word, and Outlook. Edit your files, carry context across all four apps, and stay in control of every change.)
+
+[Skip to main content](https://claude.com/claude-for-microsoft-365#main-content)
+
+[](https://claude.com/)
+
+Product
+
+Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+Specialized
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+Models
+
+- [Mythos (including Fable)
+
+](https://www.anthropic.com/claude/mythos)
+
+- [Opus
+
+](https://www.anthropic.com/claude/opus)
+
+- [Sonnet
+
+](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku
+
+](https://www.anthropic.com/claude/haiku)
+
+[Import to Claude](https://claude.com/import-memory)
+
+[Download apps](https://claude.com/download)
+
+[Login (opens in new tab)](https://claude.ai/login)
+
+Developers
+
+Build with
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+For developers
+
+- [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Community](https://claude.com/community)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Developer blog
+
+](https://claude.dev/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
+
+[Developer docs](https://code.claude.com/docs/en/overview)
+
+[Console](https://platform.claude.com/)
+
+Enterprise
+
+Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+- [Claude Platform](https://claude.com/platform/api)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+Use Cases
+
+- [AI Agents](https://claude.com/solutions/agents)
+
+- [Coding](https://claude.com/solutions/coding)
+
+- [Commerce](https://claude.com/solutions/commerce)
+
+Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+More for enterprises
+
+- [Claude Partner Network](https://claude.com/partners)
+
+- [Startup program](https://claude.com/programs/startups)
+
+[Browse marketplace](https://claude.com/marketplace)
+
+[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+
+[Contact sales](https://claude.com/contact-sales)
+
+Resources
+
+Insights
+
+- [Resources](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Anthropic news
+
+](https://www.anthropic.com/news)
+
+Learn
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [Courses
+
+](https://academy.claude.com/courses)
+
+- [Tutorials
+
+](https://academy.claude.com/tutorials)
+
+- [Use cases
+
+](https://academy.claude.com/use-cases)
+
+Connect
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+Pricing
+
+- [Overview](https://claude.com/pricing)
+
+- [API](https://claude.com/pricing#api)
+
+[Login](https://claude.ai/login)
+
+[Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai)
+
+- Claude for Microsoft 365
+
+Explore here
+
+-
+
+Ask questions about this page
+
+-
+
+Copy as markdown
+
+# Claude for Microsoft 365
+
+Work without the window shuffle
+
+Claude works inside Excel, PowerPoint, Word, and Outlook. Start in your inbox, end in the deck. It remembers everything in between.
+
+[Install for Microsoft 365 (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview)[Install for Outlook (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010724?tab=Overview)
+
+## Claude for Excel
+
+Ask about any cell, update assumptions without breaking formulas, and build models from scratch.
+
+## Claude for PowerPoint
+
+Build slides in your template, edit what you've selected, and generate native charts and diagrams.
+
+## Claude for Word
+
+Edit with tracked changes, respond to comment threads, and update content using company styles.
+
+## Claude for Outlook
+
+Triage your inbox in one prompt, draft replies that wait for you to send, and find time across calendars.
+
+## How teams use Claude for Microsoft 365
+
+### Turn an email into a deliverable
+
+Triage email, open the brief in Word, build the model in Excel, make the PowerPoint deck, draft the review invite. Context carries across each step.
+
+### Clear your inbox before the meeting
+
+Ask Claude what needs your attention, get replies drafted for a few quick wins, and open the brief from your inbox. The context comes with it into Word.
+
+### Build a model from a brief
+
+Ask Claude to build the model behind your Word brief. It opens Excel, pulls the numbers from the doc, and builds real formulas across multiple tabs.
+
+### Draft in your template
+
+Point Claude at a brief, a dataset, or a thread. It drafts sections in your heading styles, populates tables in place, and keeps your numbering intact.
+
+## The Claude you trust, inside Microsoft 365
+
+### Every edit is reviewable
+
+Tracked changes in Word, highlighted cells in Excel, drafts that wait in Outlook. Nothing goes out or gets saved until you say so.
+
+### Your templates and formatting
+
+Claude uses your rules, whether for slide masters, heading styles, formula structures, or numbering so you stay on brand.
+
+### Enterprise security, built in
+
+Sign in with a Claude account, or connect through your existing cloud provider. Works within your existing compliance framework.
+
+How can Claude help?
+
+Open the brief in Word and start the memo from our firm template.
+
+[Copy prompt (opens in new tab)](https://claude.ai/new?q=Open+the+brief+in+Word+and+start+the+memo+from+our+firm+template.)
+
+How can Claude help?
+
+Turn this updated analysis into the SteerCo deck in the Acme template.
+
+[Copy prompt (opens in new tab)](https://claude.ai/new?q=Turn+this+updated+analysis+into+the+SteerCo+deck+in+the+Acme+template.)
+
+How can Claude help?
+
+Find 30 minutes with everyone on this thread next week
+
+[Copy prompt (opens in new tab)](https://claude.ai/new?q=Find+30+minutes+with+everyone+on+this+thread+next+week)
+
+1 of 3
+
+Blog post
+
+Claude for Excel, PowerPoint, Word, and Outlook are generally available on all paid plans.
+[Read blog](https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook)
+
+### What customers are saying
+
+“Claude for M365 is being rapidly adopted by ServiceNow. Claude does the work in Excel itself, instead of asking us to move content between tools, driving step change in productivity.”
+
+Rajeev Sethi, GVP Enterprise Technologies
+
+“We can instruct Claude to build a style guide from an executive's prior written communications so our EAs can draft their emails in their voice. That's high-leverage work the team would never have time to set up by hand.”
+
+Ben Letalik, Sr. Director, Digital Transformation & Innovation
+
+“Our investment professionals live in data and analytical models, and Claude for Excel meets them there. Analysts are using it to build and update coverage models, separate signal from noise, and pressure-test their work — all with a step-change in efficiency.”
+
+Atte Lahtiranta, Head of Core Engineering
+
+“Claude enables a seamless transition from rough ideas to polished, branded deliverables across presentation, document and spreadsheet applications without disrupting the workflow. That end-to-end consistency has been a significant time-saver, especially when quality, formatting, and speed all matter.”
+
+Vivek Kulkarni, US AI Transformation Leader
+
+“Claude in Excel allows my teams to build an initial version of complex models faster, enabling them to focus on refining the model, pressure testing inputs and assumption, and exploring more scenarios and trade-offs. This helps us have richer and deeper discussions with our clients earlier.”
+
+Gene Rapoport, Head of Private Equity AI Practice
+
+“Claude for M365 is being rapidly adopted by ServiceNow. Claude does the work in Excel itself, instead of asking us to move content between tools, driving step change in productivity.”
+
+Rajeev Sethi, GVP Enterprise Technologies
+
+“We can instruct Claude to build a style guide from an executive's prior written communications so our EAs can draft their emails in their voice. That's high-leverage work the team would never have time to set up by hand.”
+
+Ben Letalik, Sr. Director, Digital Transformation & Innovation
+
+“Our investment professionals live in data and analytical models, and Claude for Excel meets them there. Analysts are using it to build and update coverage models, separate signal from noise, and pressure-test their work — all with a step-change in efficiency.”
+
+Atte Lahtiranta, Head of Core Engineering
+
+“Claude enables a seamless transition from rough ideas to polished, branded deliverables across presentation, document and spreadsheet applications without disrupting the workflow. That end-to-end consistency has been a significant time-saver, especially when quality, formatting, and speed all matter.”
+
+Vivek Kulkarni, US AI Transformation Leader
+
+“Claude in Excel allows my teams to build an initial version of complex models faster, enabling them to focus on refining the model, pressure testing inputs and assumption, and exploring more scenarios and trade-offs. This helps us have richer and deeper discussions with our clients earlier.”
+
+Gene Rapoport, Head of Private Equity AI Practice
+
+“Claude for M365 is being rapidly adopted by ServiceNow. Claude does the work in Excel itself, instead of asking us to move content between tools, driving step change in productivity.”
+
+Rajeev Sethi, GVP Enterprise Technologies
+
+1/5
+
+## Core capabilities across the apps you use every day
+
+### One conversation across all your apps
+
+Context carries from Outlook to Word to Excel to PowerPoint. Change one thing, and every open file catches up.
+
+### Deploy through your preferred cloud
+
+Connect through Microsoft Foundry, Amazon Bedrock, or Gemini Enterprise Agent Platform credentials.
+
+### Bring any document into the conversation
+
+Drop a PDF or doc into any sidebar. Claude reads it alongside your open file and references it in other apps.
+
+### Turn workflows into Skills
+
+When a process is right, save it as a skill. The team can use it the same way in all four apps.
+
+[Learn more](https://claude.com/skills)
+
+### Type or talk, whichever is faster
+
+Use dictation to talk to Claude in a sidebar instead of typing.
+
+### Access connectors
+
+Pull context from outside sources directly from the sidebar.
+
+[Learn more](https://claude.com/connectors)
+
+## FAQ
+
+### Where is this available?
+
+Claude for Excel, PowerPoint, Word, and Outlook are generally available on all paid Claude plans.
+
+### Can I connect through my cloud provider?
+
+Yes. Claude for Microsoft 365 is available on Amazon Bedrock, Gemini Enterprise Agent Platform, and Microsoft Foundry.
+
+### Does Claude preserve my formatting and templates?
+
+Yes. Claude inherits your heading styles, slide masters, formula conventions, and numbering. Edit one section without disturbing the rest.
+
+### Can Claude send an email without me seeing it first?
+
+No. Drafts and calendar invites open in Outlook's native compose form and wait for you to click send.
+
+## Get started with Claude for Microsoft 365
+
+[Install for Microsoft 365 (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview)[Install for Outlook (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010724?tab=Overview)
+
+[](https://claude.com/)
+
+© 2026 Anthropic PBC
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+## Products
+
+- [Claude](https://claude.com/product/overview)
+
+- [Claude Code](https://claude.com/product/claude-code)
+
+- [Claude Cowork](https://claude.com/product/cowork)
+
+- [Claude Duet](https://claude.com/product/claude-duet)
+
+- [Claude Tag](https://claude.com/product/tag)
+
+- [Claude Science](https://claude.com/product/claude-science)
+
+- [Claude Security](https://claude.com/product/claude-security)
+
+- [Claude Ship](https://claude.com/product/claude-ship)
+
+- [Code Review](https://claude.com/product/code-review)
+
+- [Download app](https://claude.com/download)
+
+- [Pricing](https://claude.com/pricing)
+
+- [Log in](https://claude.ai/login)
+
+## Capabilities
+
+- [Artifacts](https://claude.com/features/artifacts)
+
+- [Connectors](https://claude.com/marketplace/connectors-plugins)
+
+- [Plugins](https://claude.com/marketplace/plugins)
+
+- [Skills](https://claude.com/skills)
+
+## Extensions
+
+- [Claude in Chrome](https://claude.com/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+## Models
+
+- [Mythos (including Fable)](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [Overview](https://claude.com/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/product/claude-code/enterprise)
+
+## Departments
+
+- [Customer support](https://claude.com/solutions/customer-support)
+
+- [Cybersecurity](https://claude.com/solutions/cybersecurity)
+
+- [Legal](https://claude.com/solutions/legal)
+
+- [Sales](https://claude.com/solutions/sales)
+
+## Industries
+
+- [Financial advisors](https://claude.com/solutions/financial-advisors)
+
+- [Financial services](https://claude.com/solutions/financial-services)
+
+- [Government](https://claude.com/solutions/government)
+
+- [Healthcare](https://claude.com/solutions/healthcare)
+
+- [Higher education](https://claude.com/solutions/education)
+
+- [K-12 teachers](https://claude.com/solutions/teachers)
+
+- [Life sciences](https://claude.com/solutions/life-sciences)
+
+- [Manufacturing](https://claude.com/solutions/manufacturing)
+
+- [Nonprofits](https://claude.com/solutions/nonprofits)
+
+- [Small business](https://claude.com/solutions/small-business)
+
+## Programs
+
+- [Campus](https://claude.com/programs/campus)
+
+- [Frontier Academy](https://claude.com/programs/frontier-academy)
+
+- [Scientists](https://claude.com/programs/team-plan-for-scientists)
+
+- [Startups](https://claude.com/programs/startups)
+
+## Developers
+
+- [Developer docs](https://code.claude.com/docs/en/overview)
+
+- [Developer blog](https://claude.dev)
+
+- [Community](https://claude.com/community)
+
+- [Console](https://platform.claude.com/docs/en/home)
+
+- [Engineering at Anthropic](https://www.anthropic.com/engineering)
+
+## Platform
+
+- [Overview](https://claude.com/platform/api)
+
+- [Marketplace](https://claude.com/marketplace)
+
+- [Claude on AWS](https://claude.com/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/platform/claude-managed-agents)
+
+## Resources
+
+- [Overview](https://claude.com/resources)
+
+- [Articles](https://claude.com/resources/articles)
+
+- [Webinars](https://claude.com/resources/webinars)
+
+- [Changelog](https://claude.com/changelog)
+
+- [Claude partner network](https://claude.com/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [Customer stories](https://claude.com/customers)
+
+- [Events](https://www.anthropic.com/events)
+
+- [Powered by Claude](https://claude.com/partners/powered-by-claude)
+
+- [Service partners](https://claude.com/marketplace/service-partners)
+
+## Help and security
+
+- [Availability](https://www.anthropic.com/legal/supported-regions)
+
+- [Check files](https://claude.com/check-files)
+
+- [Regional compliance](https://claude.com/regional-compliance)
+
+- [Report abuse](https://claude.com/form/anthropic-content-reporting)
+
+- [Security and compliance](https://trust.anthropic.com/)
+
+- [Status](https://status.anthropic.com/)
+
+- [Support center](https://support.claude.com/en/)
+
+## Company
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Policy](https://www.anthropic.com/policy)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Anthropic news](https://www.anthropic.com/news)
+
+- [Policy on the AI Exponential](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [ Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [Transparency](https://anthropic.com/transparency)
+
+## Terms and policies
+
+- Privacy choices
+
+- [Privacy policy](https://www.anthropic.com/legal/privacy)
+
+- [Responsible disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Terms of service: Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Terms of service: Consumer](https://www.anthropic.com/legal/consumer-terms)
+
+- [Terms of Service: US K-12](https://anthropic.com/legal/k12-terms)
+
+- [Data Processing Agreement: US K-12](https://anthropic.com/legal/k12-dpa)
+
+- [Usage Policy](https://www.anthropic.com/legal/aup)
+
+© 2026 Anthropic PBC
+
+[](https://x.com/claudeai)[](https://www.threads.com/@claudeai)[](https://www.linkedin.com/showcase/claude/)[](https://www.youtube.com/@anthropic-ai)[](https://www.instagram.com/claudeai)
+[Add to Preferred Sources](https://www.google.com/preferences/source?q=claude.com)
+
+English
+
+- English
+
+- 日本語
+
+- Deutsch
+
+- Français
+
+- 한국어
+
+- Italiano
+
+- Español
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is this available?","acceptedAnswer":{"@type":"Answer","text":"Claude for Excel, PowerPoint, Word, and Outlook are generally available on all paid Claude plans."}},{"@type":"Question","name":"Can I connect through my cloud provider?","acceptedAnswer":{"@type":"Answer","text":"Yes. Claude for Microsoft 365 is available on Amazon Bedrock, Gemini Enterprise Agent Platform, and Microsoft Foundry."}},{"@type":"Question","name":"Does Claude preserve my formatting and templates?","acceptedAnswer":{"@type":"Answer","text":"Yes. Claude inherits your heading styles, slide masters, formula conventions, and numbering. Edit one section without disturbing the rest."}},{"@type":"Question","name":"Can Claude send an email without me seeing it first?","acceptedAnswer":{"@type":"Answer","text":"No. Drafts and calendar invites open in Outlook's native compose form and wait for you to click send."}}]}

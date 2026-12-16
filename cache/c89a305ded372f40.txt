@@ -1,7 +1,7 @@
 URL: https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
 FINAL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=
 STATUS: 200
-FETCHED: 2026-12-16T19:47:02+09:00
+FETCHED: 2026-12-17T06:47:14+09:00
 KIND: html
 
 ==== BODY ====
