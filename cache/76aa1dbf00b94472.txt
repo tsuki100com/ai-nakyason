@@ -1,0 +1,113 @@
+URL: https://support.claude.com/ja/?q=Microsoft%20365
+FINAL: https://support.claude.com/ja/?q=Microsoft%20365
+STATUS: 200
+FETCHED: 2026-12-17T06:51:47+09:00
+KIND: html
+
+==== BODY ====
+検索結果: Microsoft 365 | Anthropicヘルプセンター
+(meta og:title: 検索結果: Microsoft 365 | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=Microsoft%20365#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# Microsoft 365 の検索結果：10 件
+
+- [Microsoft 365 コネクタ セキュリティ ガイドMicrosoft 365 コネクタは、Anthropic がホストする統合であり、Claude がユーザー委任権限を通じて Microsoft 365 サービス (Outlook、SharePoint… Microsoft 365 コネクタの管理に関する詳細については、Microsoft 365 コネクタの設定を参照してください。
+1.⁠… 保存されたコピーは Microsoft 365 の外部にあります。](https://support.claude.com/ja/articles/12684923-microsoft-365-コネクタ-セキュリティ-ガイド)
+
+- [Microsoft 365 に接続統合がリクエストする完全なアクセス許可のリストについては、Microsoft 365 コネクタのセットアップまたは Microsoft 365 コネクタ セキュリティ ガイドを参照してください。… Claudeで Microsoft 365を使用する… Microsoft 365 ライセンスがアクティブであることを確認します。](https://support.claude.com/ja/articles/15183774-microsoft-365-に接続)
+
+- [Microsoft 365 コネクタを設定するセットアップ完了後に Microsoft 365 を接続して使用するためのエンドユーザー向け手順については、Microsoft 365 に接続を参照してください。… 詳細は Microsoft 365 に接続を参照してください。
+組織内のユーザーが Microsoft 365 を接続する前に、2 つのステップが必要です。… これらのステップを完了した後、メンバーは Microsoft 365 に接続の手順に従って、Microsoft 365 を自分の Claude アカウントに接続できます。](https://support.claude.com/ja/articles/12542951-microsoft-365-コネクタを設定する)
+
+- [Claude でスキルを使用するMicrosoft 365 アドインでスキルを使用する](https://support.claude.com/ja/articles/12512180-claude-でスキルを使用する)
+
+- [感度ラベルでClaudeのファイルとメールをブロックするラベルブロッキングはMicrosoft 365コンテンツの感度ラベルを使用します。Claudeが処理できる内容を制限し、Microsoft 365でユーザーが持つ権限は変更しません。… Microsoft 365コネクタ: ラベルは、テナントからのビジネスまたは学校アカウントでAnthropicのMicrosoft 365コネクタを使用するすべてのユーザー(Claudeオーガニゼーション… ラベルブロックはMicrosoft 365でのユーザーのアクセスを変更しますか?
+いいえ。ユーザーはMicrosoft 365でコンテンツを開くことができます。](https://support.claude.com/ja/articles/18549037-感度ラベルでclaudeのファイルとメールをブロックする)
+
+- [Team プランとは何ですか？最適化された検索指示で事前設定済み
+すべての組織メンバーの自動プロビジョニング
+Slack、Microsoft 365、カスタムコネクタ全体で検索
+詳細については、エンタープライズ… 検索を使用するを参照してください
+職場ツール用コネクタ： Claude を Google Drive、Gmail、Google Calendar、GitHub、Microsoft 365](https://support.claude.com/ja/articles/9266767-team-プランとは何ですか)
+
+- [Google Docs、Sheets、Slides で Claude を使用するMicrosoft 365も使用しています。同等のものはありますか？
+Claude for Microsoft 365を参照してください。… 「アプリ間で作業」（Excel、Word、PowerPoint間でタスクを渡す）はMicrosoft 365の機能であり、Google Workspaceでは利用できません。… Claude for Microsoft 365はこれらのプラットフォームをサポートしていますが、Google Workspace拡張機能はまだサポートしていません。](https://support.claude.com/ja/articles/16951679-google-docs-sheets-slides-で-claude-を使用する)
+
+- [検証済みドメインコネクタをエンタープライズに制限するDocs
+Google Drive
+Google Sheets
+Google Slides
+HubSpot
+Linear
+Microsoft… 365
+Miro
+Notion
+Slack
+Smartsheet
+Tableau
+ZoomInfo
+現在のリストは組織設定](https://support.claude.com/ja/articles/15402193-検証済みドメインコネクタをエンタープライズに制限する)
+
+- [エンタープライズサーチを使用する統一されたアクセス：複数のデータソース（Slack、Microsoft 365など）を1か所で検索できます。… 検索したいサービス（Slack、Google、Microsoft 365）で認証します。
+有効にするコネクタが多いほど、検索結果がより包括的になります。](https://support.claude.com/ja/articles/12489464-エンタープライズサーチを使用する)
+
+- [Microsoft Entra ID SSO セットアップ注: 以下の「エンタープライズアプリケーション」は Microsoft Entra の管理センターのセクションを指します。… これは Microsoft が統合するアプリケーションに使用する用語であり、Claude プランのタイプとは無関係です。… トラブルシューティングについては、Microsoft Entra ID SSO/SCIM メール不一致 を参照してください。](https://support.claude.com/ja/articles/13917889-microsoft-entra-id-sso-セットアップ)
+
+[](https://support.claude.com/ja/)

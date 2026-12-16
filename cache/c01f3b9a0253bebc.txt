@@ -1,0 +1,925 @@
+URL: https://claude.com/ja-jp/claude-for-microsoft-365
+FINAL: https://claude.com/ja/claude-for-microsoft-365
+STATUS: 200
+FETCHED: 2026-12-17T06:51:50+09:00
+KIND: html
+
+==== BODY ====
+Claude for Microsoft 365 | Claude by Anthropic
+(meta description: Claude は、Excel、PowerPoint、Word、Outlook で動作します。ファイルを編集し、4 つのアプリ間でコンテキストを引き継ぎながら、すべての変更をコントロールできます。)
+
+(meta og:title: Claude for Microsoft 365)
+
+(meta og:description: Claude は、Excel、PowerPoint、Word、Outlook で動作します。ファイルを編集し、4 つのアプリ間でコンテキストを引き継ぎながら、すべての変更をコントロールできます。)
+
+[Skip to main content](https://claude.com/ja/claude-for-microsoft-365#main-content)
+
+[](https://claude.com/)
+
+製品
+
+製品
+
+- [Claude](https://claude.com/ja/product/overview)
+
+- [Claude Code](https://claude.com/ja/product/claude-code)
+
+- [Claude Cowork](https://claude.com/ja/product/cowork)
+
+- [Claude Duet](https://claude.com/ja/product/claude-duet)
+
+- [Claude Platform](https://claude.com/ja/platform/api)
+
+- [Claude Tag](https://claude.com/ja/product/tag)
+
+Claude のその他のサービス
+
+- 特化型
+
+- 機能
+
+- 拡張機能
+
+- モデル
+
+製品のお知らせ
+
+[Claude Duet の紹介Claude Duet は、対応国の Pro、Max、Ultra、Team プランでご利用いただけるようになりました。](https://claude.com/ja/resources/articles/claude-duet)
+
+- [Claude Security](https://claude.com/ja/product/claude-security)
+
+- [Claude Science](https://claude.com/ja/product/claude-science)
+
+- [Artifacts](https://claude.com/ja/features/artifacts)
+
+- [コネクタ](https://claude.com/ja/marketplace/connectors-plugins)
+
+- [プラグイン](https://claude.com/ja/marketplace/plugins)
+
+- [Skills](https://claude.com/ja/skills)
+
+- [Claude in Chrome](https://claude.com/ja/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/ja/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/ja/claude-for-microsoft-365)
+
+- [Mythos（Fable を含む）
+
+](https://www.anthropic.com/claude/mythos)
+
+- [Opus
+
+](https://www.anthropic.com/claude/opus)
+
+- [Sonnet
+
+](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku
+
+](https://www.anthropic.com/claude/haiku)
+
+[Claude にインポート](https://claude.com/ja/import-memory)
+
+[アプリをダウンロード](https://claude.com/ja/download)
+
+[ログイン (opens in new tab)](https://claude.ai/login)
+
+開発者
+
+Claude で構築
+
+- [Claude Code](https://claude.com/ja/product/claude-code)
+
+- [Claude Platform](https://claude.com/ja/platform/api)
+
+- [Claude Ship](https://claude.com/ja/product/claude-ship)
+
+- [Code Review](https://claude.com/ja/product/code-review)
+
+- [Managed Agents](https://claude.com/ja/platform/claude-managed-agents)
+
+開発者向け
+
+- Docs and reference
+
+- Learn and community
+
+注目の事例
+
+[StripeStripe、Claude Code を 1,370 名のエンジニアへ展開。設定不要の全社導入を実現](https://claude.com/ja/customers/stripe)
+
+- [変更ログ](https://claude.com/ja/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [クックブック
+
+](https://platform.claude.com/cookbook/)
+
+- [プラットフォームドキュメント
+
+](https://platform.claude.com/docs/ja/home)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [コミュニティ](https://claude.com/ja/community)
+
+- [開発者ブログ
+
+](https://claude.dev/)
+
+[開発者向けドキュメント](https://code.claude.com/docs/ja/overview)
+
+[コンソール](https://platform.claude.com/)
+
+Enterprise
+
+製品
+
+- [概要](https://claude.com/ja/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/ja/product/claude-code/enterprise)
+
+- [Claude Platform](https://claude.com/ja/platform/api)
+
+- [Claude Ship](https://claude.com/ja/product/claude-ship)
+
+ソリューション
+
+- ユースケース
+
+- 部門
+
+- 業種
+
+その他の企業向け情報
+
+- [Claude パートナーネットワーク](https://claude.com/ja/partners)
+
+- [スタートアッププログラム](https://claude.com/ja/programs/startups)
+
+注目の事例
+
+[Palo Alto NetworksPalo Alto Networks、ClaudeとGoogle Cloudを活用してセキュアなソフトウェア開発を加速](https://claude.com/ja/customers/palo-alto-networks)
+
+- [AI エージェント](https://claude.com/ja/solutions/agents)
+
+- [コーディング](https://claude.com/ja/solutions/coding)
+
+- [コマース](https://claude.com/ja/solutions/commerce)
+
+- [カスタマーサポート](https://claude.com/ja/solutions/customer-support)
+
+- [サイバーセキュリティ](https://claude.com/ja/solutions/cybersecurity)
+
+- [法務](https://claude.com/ja/solutions/legal)
+
+- [営業](https://claude.com/ja/solutions/sales)
+
+- [ファイナンシャルアドバイザー](https://claude.com/ja/solutions/financial-advisors)
+
+- [金融](https://claude.com/ja/solutions/financial-services)
+
+- [政府および行政機関](https://claude.com/ja/solutions/government)
+
+- [ヘルスケア](https://claude.com/ja/solutions/healthcare)
+
+- [高等教育](https://claude.com/ja/solutions/education)
+
+- [幼稚園年長から高校までの教員](https://claude.com/ja/solutions/teachers)
+
+- [ライフサイエンス](https://claude.com/ja/solutions/life-sciences)
+
+- [製造](https://claude.com/ja/solutions/manufacturing)
+
+- [非営利団体](https://claude.com/ja/solutions/nonprofits)
+
+[マーケットプレイスを閲覧](https://claude.com/ja/marketplace)
+
+[お客様の事例](https://claude.com/ja/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+
+[営業担当者に問い合わせる](https://claude.com/ja/contact-sales)
+
+リソース
+
+インサイト
+
+- [リソース](https://claude.com/ja/resources)
+
+- [記事](https://claude.com/ja/resources/articles)
+
+- [ウェビナー](https://claude.com/ja/resources/webinars)
+
+- [変更ログ](https://claude.com/ja/changelog)
+
+- [お客様の事例](https://claude.com/ja/customers)
+
+- [Anthropic ニュース
+
+](https://www.anthropic.com/news)
+
+さらに活用する
+
+- 学ぶ
+
+- [イベント
+
+](https://www.anthropic.com/events)
+
+- [コミュニティ](https://claude.com/ja/community)
+
+- [Marketplace](https://claude.com/ja/marketplace)
+
+注目の記事
+
+[AI ネイティブの SDLC プレイブックAI でソフトウェア開発ライフサイクルを変革する方法を、段階的に説明します。](https://claude.com/ja/resources/articles/the-ai-native-sdlc-playbook)
+
+- [Claude Academy
+
+](https://academy.claude.com/)
+
+- [コース
+
+](https://academy.claude.com/courses)
+
+- [チュートリアル
+
+](https://academy.claude.com/tutorials)
+
+- [ユースケース
+
+](https://academy.claude.com/use-cases)
+
+料金プラン
+
+プラン
+
+- [個人](https://claude.com/ja/pricing)
+
+- [Team & Enterprise](https://claude.com/ja/pricing#team-&-enterprise)
+
+- [API](https://claude.com/ja/pricing#api)
+
+プラン選びのサポート
+
+[どのプランが最適かお悩みですか？購入アドバイザーにチャットで相談する](https://claude.ai/buying-agent)
+
+[ログイン](https://claude.ai/login)
+
+[営業担当者に問い合わせる](https://claude.com/ja/contact-sales)[Claude を試す](https://claude.ai)
+
+- Claude for Microsoft 365
+
+こちらで探す
+
+-
+
+このページについて質問する
+
+-
+
+Markdownとしてコピー
+
+# Claude for Microsoft 365
+
+ウィンドウ間を移動することなく作業
+
+Claude は、Excel、PowerPoint、Word、Outlook で動作します。受信トレイから始めて、そのままデッキ作成まで。途中の内容もすべて記憶しています。
+
+[Microsoft 365 用をインストール (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview)[Outlook 用をインストール (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010724?tab=Overview)
+
+## Claude for Excel
+
+あらゆるセルについて質問し、数式を壊すことなく仮定を更新し、ゼロからモデルを構築できます。　
+
+## Claude for PowerPoint
+
+テンプレート内でスライドを作成し、選択した内容を編集し、ネイティブのグラフや図を生成できます。
+
+## Claude for Word
+
+変更を追跡して編集し、コメントスレッドに対応し、企業スタイルを使用してコンテンツを更新できます。
+
+## Claude for Outlook
+
+単一のプロンプトで受信トレイを整理し、送信待ちの返信を下書きし、カレンダー全体で時間を見つけます。
+
+1 つのプロンプトで受信トレイを整理し、送信待ちの返信を下書きし、カレンダーをまたいで時間を見つけられます。
+
+## チームによる Claude for Microsoft 365 の活用方法
+
+### メールを成果物に変換
+
+メールを整理し、Word で概要資料を開き、Excel でモデルを作成し、PowerPoint のデッキを作り、レビュー招待を下書きします。その際コンテキストは各ステップを通して保持されます。
+
+### 会議の前に受信トレイを整理
+
+注意が必要な内容を Claude に尋ね、すぐ対応できる返信を下書きし、受信トレイから概要資料を開きます。コンテキストが Word に引き継がれます。
+
+### 概要資料資料からモデルを構築
+
+Word の概要資料を基にモデルを構築するよう Claude に依頼します。Excel を開き、ドキュメントから数値を取得し、複数タブにまたがる実際の数式を構築します。
+
+### テンプレート内で下書きを作成する
+
+Claude に概要資料、データセット、またはスレッドを渡します。出しスタイルに合わせてセクションを下書きし、表を所定の位置に入力し、番号付けを維持します。
+
+## 信頼できる Claude を Microsoft 365 の内部へ
+
+### すべての編集がレビュー可能
+
+Word の変更履歴、Excel のハイライトセル、Outlook の下書き。承認するまで、何も送信されることも保存されることもありません。
+
+### テンプレートとフォーマット
+
+Claude は、スライドマスター、見出しスタイル、数式構造、番号付けなど、ユーザーのルールを使用するので、ブランドを維持できます。
+
+### エンタープライズグレードのセキュリティで保護
+
+Claude アカウントでサインインするか、既存のクラウドプロバイダーを通じて接続してください。既存のコンプライアンス枠組みの中で動作
+
+Claudeでどのようにお手伝いできますか？
+
+Word で概要資料を開き、会社のテンプレートからメモを開始してください。
+
+[プロンプトをコピー (opens in new tab)](https://claude.ai/new?q=Word+%E3%81%A7%E6%A6%82%E8%A6%81%E8%B3%87%E6%96%99%E3%82%92%E9%96%8B%E3%81%8D%E3%80%81%E4%BC%9A%E7%A4%BE%E3%81%AE%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%81%8B%E3%82%89%E3%83%A1%E3%83%A2%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)
+
+Claudeでどのようにお手伝いできますか？
+
+この更新済みの分析を、Acme テンプレートを使った経営会議向け資料にまとめて。
+
+[プロンプトをコピー (opens in new tab)](https://claude.ai/new?q=%E3%81%93%E3%81%AE%E6%9B%B4%E6%96%B0%E6%B8%88%E3%81%BF%E3%81%AE%E5%88%86%E6%9E%90%E3%82%92%E3%80%81Acme+%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%B5%8C%E5%96%B6%E4%BC%9A%E8%AD%B0%E5%90%91%E3%81%91%E8%B3%87%E6%96%99%E3%81%AB%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E3%80%82)
+
+Claudeでどのようにお手伝いできますか？
+
+このスレッドの参加者全員が空いている 30 分を来週中に探して
+
+[プロンプトをコピー (opens in new tab)](https://claude.ai/new?q=%E3%81%93%E3%81%AE%E3%82%B9%E3%83%AC%E3%83%83%E3%83%89%E3%81%AE%E5%8F%82%E5%8A%A0%E8%80%85%E5%85%A8%E5%93%A1%E3%81%8C%E7%A9%BA%E3%81%84%E3%81%A6%E3%81%84%E3%82%8B+30+%E5%88%86%E3%82%92%E6%9D%A5%E9%80%B1%E4%B8%AD%E3%81%AB%E6%8E%A2%E3%81%97%E3%81%A6)
+
+3件中1件目
+
+ブログ投稿
+
+Claude for Excel、PowerPoint、Word、Outlook は、すべての有料プランで一般提供されています。
+[ブログを読む](https://claude.com/ja/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook)
+
+### お客様の声
+
+「ServiceNow では、Claude for M365 の採用が急速に進んでいます。Claude はツール間でコンテンツを移動するよう求めるのではなく、Excel そのもので作業を行うため、生産性が飛躍的に向上しています。」
+
+Rajeev Sethi、GVP エンタープライズテクノロジー
+
+原文を表示
+
+「Claude は役員の過去の文章からスタイルガイドを作成し、役員秘書が本人の文体でメールを作成できるよう支援します。これは、チームが手作業で準備する時間など到底ないような、非常に効果的な作業です。」
+
+Ben Letalik、デジタル変革＆イノベーション担当シニアディレクター
+
+原文を表示
+
+「当社の投資専門家はデータと分析モデルの中で業務を行っており、Claude for Excel はまさにその環境に適しています。アナリストはこれを活用して、カバレッジモデルの構築と更新、シグナルとノイズの分離、作業の徹底的な検証を行っています。これによって効率が飛躍的に向上しているのです。」
+
+Atte Lahtiranta、コアエンジニアリング責任者
+
+原文を表示
+
+「Claude を活用することで、ワークフローを中断することなく、プレゼンテーション、文書、スプレッドシートといったアプリケーションにおいて、大まかなアイデアから洗練されたブランドイメージを反映した成果物へと、シームレスに移行できるようになります。このエンドツーエンドの一貫性により、特に品質、書式、スピードのすべてが重要となる場面において、大幅な時間の節約につながっています。」
+
+Vivek Kulkarni、米国 AI トランスフォーメーションリーダー
+
+原文を表示
+
+「Claude in Excel を活用することで、チームは複雑なモデルの初期バージョンをより迅速に構築でき、モデルの改良、入力値や前提条件のストレステスト、さらにはより多くのシナリオやトレードオフの検討に注力できるようになりました。これにより、クライアントとのより深く充実した議論を、より早い段階から行えるようになりました。」
+
+Gene Rapoport、プライベートエクイティ AI プラクティス責任者
+
+原文を表示
+
+「ServiceNow では、Claude for M365 の採用が急速に進んでいます。Claude はツール間でコンテンツを移動するよう求めるのではなく、Excel そのもので作業を行うため、生産性が飛躍的に向上しています。」
+
+Rajeev Sethi、GVP エンタープライズテクノロジー
+
+原文を表示
+
+「Claude は役員の過去の文章からスタイルガイドを作成し、役員秘書が本人の文体でメールを作成できるよう支援します。これは、チームが手作業で準備する時間など到底ないような、非常に効果的な作業です。」
+
+Ben Letalik、デジタル変革＆イノベーション担当シニアディレクター
+
+原文を表示
+
+「当社の投資専門家はデータと分析モデルの中で業務を行っており、Claude for Excel はまさにその環境に適しています。アナリストはこれを活用して、カバレッジモデルの構築と更新、シグナルとノイズの分離、作業の徹底的な検証を行っています。これによって効率が飛躍的に向上しているのです。」
+
+Atte Lahtiranta、コアエンジニアリング責任者
+
+原文を表示
+
+「Claude を活用することで、ワークフローを中断することなく、プレゼンテーション、文書、スプレッドシートといったアプリケーションにおいて、大まかなアイデアから洗練されたブランドイメージを反映した成果物へと、シームレスに移行できるようになります。このエンドツーエンドの一貫性により、特に品質、書式、スピードのすべてが重要となる場面において、大幅な時間の節約につながっています。」
+
+Vivek Kulkarni、米国 AI トランスフォーメーションリーダー
+
+原文を表示
+
+「Claude in Excel を活用することで、チームは複雑なモデルの初期バージョンをより迅速に構築でき、モデルの改良、入力値や前提条件のストレステスト、さらにはより多くのシナリオやトレードオフの検討に注力できるようになりました。これにより、クライアントとのより深く充実した議論を、より早い段階から行えるようになりました。」
+
+Gene Rapoport、プライベートエクイティ AI プラクティス責任者
+
+原文を表示
+
+「ServiceNow では、Claude for M365 の採用が急速に進んでいます。Claude はツール間でコンテンツを移動するよう求めるのではなく、Excel そのもので作業を行うため、生産性が飛躍的に向上しています。」
+
+Rajeev Sethi、GVP エンタープライズテクノロジー
+
+原文を表示
+
+1/5
+
+## 毎日使うアプリで利用できる主要機能
+
+### すべてのアプリにまたがる 1 つの会話
+
+コンテキストは、Outlook から Word、Excel、PowerPoint へと引き継がれます。1 か所を変更すれば、開いているすべてのファイルに反映されます。
+
+### 好みのクラウドを介して導入
+
+Microsoft Foundry、Amazon Bedrock、または Gemini Enterprise Agent Platform の認証情報を通じて接続できます。
+
+### あらゆるドキュメントを会話に持ち込む
+
+PDF やドキュメントをサイドバーにドロップできます。 Claude は、開いているファイルと連携してそれを読み込み、他のアプリで参照します。
+
+### ワークフローをスキルに変える
+
+プロセスが適切であれば、それをスキルとして保存します。チームは、4 つのアプリすべてで同じ方法で利用できます。
+
+[詳細はこちら](https://claude.com/ja/skills)
+
+### 入力と会話、速い方で
+
+入力する代わりに、音声入力を使ってサイドバーの Claude と会話できます。
+
+### アクセスコネクタ
+
+サイドバーから直接、外部ソースのコンテキストを取得できます。
+
+[詳細はこちら](https://claude.com/ja/connectors)
+
+## よくある質問
+
+### この機能はどのようにして利用できますか？
+
+Claude for Excel、PowerPoint、Word、Outlook は、すべての有料 Claude プランで一般提供されています。
+
+### クラウドプロバイダーを介して接続することはできますか？
+
+はい。Claude for Microsoft 365 は、Amazon Bedrock、Gemini Enterprise Agent Platform、Microsoft Foundry で利用できます。
+
+### Claude は私のフォーマットやテンプレートを保持できますか？
+
+はい。Claude は見出しスタイル、スライドマスター、数式ルール、番号付けなど既存の書式設定を引き継ぎます。残りの部分に影響を与えることなく、1 つのセクションを編集できます。
+
+### Claude が私に確認していないメールを送信することは可能ですか？
+
+下書きや予定表の招待は Outlook 標準の作成画面で開かれ、送信がクリックされるするまで待機します。
+
+## Claude for Microsoft 365 を利用開始する
+
+[Microsoft 365 用をインストール (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview)[Outlook 用をインストール (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010724?tab=Overview)
+
+[](https://claude.com/)
+
+© 2026 Anthropic PBC
+
+## 製品
+
+- [Claude](https://claude.com/ja/product/overview)
+
+- [Claude Code](https://claude.com/ja/product/claude-code)
+
+- [Claude Cowork](https://claude.com/ja/product/cowork)
+
+- [Claude Duet](https://claude.com/ja/product/claude-duet)
+
+- [Claude Tag](https://claude.com/ja/product/tag)
+
+- [Claude Science](https://claude.com/ja/product/claude-science)
+
+- [Claude Security](https://claude.com/ja/product/claude-security)
+
+- [Claude Ship](https://claude.com/ja/product/claude-ship)
+
+- [Code Review](https://claude.com/ja/product/code-review)
+
+- [アプリをダウンロード](https://claude.com/ja/download)
+
+- [料金プラン](https://claude.com/ja/pricing)
+
+- [ログイン](https://claude.ai/login)
+
+## 機能
+
+- [Artifacts](https://claude.com/ja/features/artifacts)
+
+- [コネクタ](https://claude.com/ja/marketplace/connectors-plugins)
+
+- [プラグイン](https://claude.com/ja/marketplace/plugins)
+
+- [Skills](https://claude.com/ja/skills)
+
+## 拡張機能
+
+- [Claude in Chrome](https://claude.com/ja/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/ja/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/ja/claude-for-microsoft-365)
+
+## モデル
+
+- [Mythos（Fable を含む）](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [概要](https://claude.com/ja/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/ja/product/claude-code/enterprise)
+
+## 部門
+
+- [カスタマーサポート](https://claude.com/ja/solutions/customer-support)
+
+- [サイバーセキュリティ](https://claude.com/ja/solutions/cybersecurity)
+
+- [法務](https://claude.com/ja/solutions/legal)
+
+- [営業](https://claude.com/ja/solutions/sales)
+
+## 業種
+
+- [ファイナンシャルアドバイザー](https://claude.com/ja/solutions/financial-advisors)
+
+- [金融](https://claude.com/ja/solutions/financial-services)
+
+- [政府および行政機関](https://claude.com/ja/solutions/government)
+
+- [ヘルスケア](https://claude.com/ja/solutions/healthcare)
+
+- [高等教育](https://claude.com/ja/solutions/education)
+
+- [幼稚園年長から高校までの教員](https://claude.com/ja/solutions/teachers)
+
+- [ライフサイエンス](https://claude.com/ja/solutions/life-sciences)
+
+- [製造](https://claude.com/ja/solutions/manufacturing)
+
+- [非営利団体](https://claude.com/ja/solutions/nonprofits)
+
+- [中小企業](https://claude.com/ja/solutions/small-business)
+
+## プログラム
+
+- [キャンパス](https://claude.com/ja/programs/campus)
+
+- [Frontier Academy](https://claude.com/ja/programs/frontier-academy)
+
+- [科学者](https://claude.com/ja/programs/team-plan-for-scientists)
+
+- [スタートアップ](https://claude.com/ja/programs/startups)
+
+## 開発者
+
+- [開発者向けドキュメント](https://code.claude.com/docs/ja/overview)
+
+- [開発者ブログ](https://claude.dev)
+
+- [変更履歴](https://claude.com/ja/changelog)
+
+- [コミュニティ](https://claude.com/ja/community)
+
+- [コンソール](https://platform.claude.com/docs/ja/home)
+
+- [Anthropic のエンジニアリング](https://www.anthropic.com/engineering)
+
+## プラットフォーム
+
+- [概要](https://claude.com/ja/platform/api)
+
+- [Marketplace](https://claude.com/ja/marketplace)
+
+- [AWS 上の Claude](https://claude.com/ja/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/ja/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/ja/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/ja/platform/claude-managed-agents)
+
+## リソース
+
+- [概要](https://claude.com/ja/resources)
+
+- [記事](https://claude.com/ja/resources/articles)
+
+- [ウェビナー](https://claude.com/ja/resources/webinars)
+
+- [変更ログ](https://claude.com/ja/changelog)
+
+- [Claude パートナーネットワーク](https://claude.com/ja/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [お客様の事例](https://claude.com/ja/customers)
+
+- [イベント](https://www.anthropic.com/events)
+
+- [Claude を活用](https://claude.com/ja/partners/powered-by-claude)
+
+- [サービスパートナー](https://claude.com/ja/marketplace/service-partners)
+
+## ヘルプとセキュリティ
+
+- [可用性](https://www.anthropic.com/legal/supported-regions)
+
+- [ファイルを確認](https://claude.com/check-files)
+
+- [地域別コンプライアンス](https://claude.com/ja/regional-compliance)
+
+- [不正利用を報告](https://claude.com/ja/form/anthropic-content-reporting)
+
+- [セキュリティとコンプライアンス](https://trust.anthropic.com/)
+
+- [稼働状況](https://status.anthropic.com/)
+
+- [サポートセンター](https://support.claude.com/en/)
+
+## 企業
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [採用情報](https://www.anthropic.com/careers)
+
+- [ポリシー](https://www.anthropic.com/policy)
+
+- [研究](https://www.anthropic.com/research)
+
+- [Anthropic ニュース](https://www.anthropic.com/news)
+
+- [AI Exponential に関するポリシー](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [透明性](https://anthropic.com/transparency)
+
+## 規約とポリシー
+
+- プライバシー設定
+
+- [プライバシーポリシー](https://www.anthropic.com/legal/privacy)
+
+- [責任ある開示ポリシー](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [利用規約：商用](https://www.anthropic.com/legal/commercial-terms)
+
+- [利用規約：消費者](https://www.anthropic.com/legal/consumer-terms)
+
+- [利用規約：米国 幼稚園年長から高校3年生まで](https://anthropic.com/legal/k12-terms)
+
+- [データ処理契約：米国 幼稚園年長から高校3年生まで](https://anthropic.com/legal/k12-dpa)
+
+- [利用ポリシー](https://www.anthropic.com/legal/aup)
+
+## 製品
+
+- [Claude](https://claude.com/ja/product/overview)
+
+- [Claude Code](https://claude.com/ja/product/claude-code)
+
+- [Claude Cowork](https://claude.com/ja/product/cowork)
+
+- [Claude Duet](https://claude.com/ja/product/claude-duet)
+
+- [Claude Tag](https://claude.com/ja/product/tag)
+
+- [Claude Science](https://claude.com/ja/product/claude-science)
+
+- [Claude Security](https://claude.com/ja/product/claude-security)
+
+- [Claude Ship](https://claude.com/ja/product/claude-ship)
+
+- [Code Review](https://claude.com/ja/product/code-review)
+
+- [アプリをダウンロード](https://claude.com/ja/download)
+
+- [料金プラン](https://claude.com/ja/pricing)
+
+- [ログイン](https://claude.ai/login)
+
+## 機能
+
+- [Artifacts](https://claude.com/ja/features/artifacts)
+
+- [コネクタ](https://claude.com/ja/marketplace/connectors-plugins)
+
+- [プラグイン](https://claude.com/ja/marketplace/plugins)
+
+- [Skills](https://claude.com/ja/skills)
+
+## 拡張機能
+
+- [Claude in Chrome](https://claude.com/ja/claude-in-chrome)
+
+- [Claude for Google Workspace](https://claude.com/ja/claude-for-google-workspace)
+
+- [Claude for Microsoft 365](https://claude.com/ja/claude-for-microsoft-365)
+
+## モデル
+
+- [Mythos（Fable を含む）](https://www.anthropic.com/claude/mythos)
+
+- [Opus](https://www.anthropic.com/claude/opus)
+
+- [Sonnet](https://www.anthropic.com/claude/sonnet)
+
+- [Haiku](https://www.anthropic.com/claude/haiku)
+
+## Enterprise
+
+- [概要](https://claude.com/ja/solutions/enterprise)
+
+- [Claude Code for Enterprise](https://claude.com/ja/product/claude-code/enterprise)
+
+## 部門
+
+- [カスタマーサポート](https://claude.com/ja/solutions/customer-support)
+
+- [サイバーセキュリティ](https://claude.com/ja/solutions/cybersecurity)
+
+- [法務](https://claude.com/ja/solutions/legal)
+
+- [営業](https://claude.com/ja/solutions/sales)
+
+## 業種
+
+- [ファイナンシャルアドバイザー](https://claude.com/ja/solutions/financial-advisors)
+
+- [金融](https://claude.com/ja/solutions/financial-services)
+
+- [政府および行政機関](https://claude.com/ja/solutions/government)
+
+- [ヘルスケア](https://claude.com/ja/solutions/healthcare)
+
+- [高等教育](https://claude.com/ja/solutions/education)
+
+- [幼稚園年長から高校までの教員](https://claude.com/ja/solutions/teachers)
+
+- [ライフサイエンス](https://claude.com/ja/solutions/life-sciences)
+
+- [製造](https://claude.com/ja/solutions/manufacturing)
+
+- [非営利団体](https://claude.com/ja/solutions/nonprofits)
+
+- [中小企業](https://claude.com/ja/solutions/small-business)
+
+## プログラム
+
+- [キャンパス](https://claude.com/ja/programs/campus)
+
+- [Frontier Academy](https://claude.com/ja/programs/frontier-academy)
+
+- [科学者](https://claude.com/ja/programs/team-plan-for-scientists)
+
+- [スタートアップ](https://claude.com/ja/programs/startups)
+
+## 開発者
+
+- [開発者向けドキュメント](https://code.claude.com/docs/ja/overview)
+
+- [開発者ブログ](https://claude.dev)
+
+- [変更履歴](https://claude.com/ja/changelog)
+
+- [コミュニティ](https://claude.com/ja/community)
+
+- [コンソール](https://platform.claude.com/docs/ja/home)
+
+- [Anthropic のエンジニアリング](https://www.anthropic.com/engineering)
+
+## プラットフォーム
+
+- [概要](https://claude.com/ja/platform/api)
+
+- [Marketplace](https://claude.com/ja/marketplace)
+
+- [AWS 上の Claude](https://claude.com/ja/partners/claude-on-aws)
+
+- [Google Cloud](https://claude.com/ja/partners/google-cloud)
+
+- [Microsoft Foundry](https://claude.com/ja/partners/microsoft-foundry)
+
+- [Managed Agents](https://claude.com/ja/platform/claude-managed-agents)
+
+## リソース
+
+- [概要](https://claude.com/ja/resources)
+
+- [記事](https://claude.com/ja/resources/articles)
+
+- [ウェビナー](https://claude.com/ja/resources/webinars)
+
+- [変更ログ](https://claude.com/ja/changelog)
+
+- [Claude パートナーネットワーク](https://claude.com/ja/partners)
+
+- [Claude Academy](https://academy.claude.com/)
+
+- [お客様の事例](https://claude.com/ja/customers)
+
+- [イベント](https://www.anthropic.com/events)
+
+- [Claude を活用](https://claude.com/ja/partners/powered-by-claude)
+
+- [サービスパートナー](https://claude.com/ja/marketplace/service-partners)
+
+## ヘルプとセキュリティ
+
+- [可用性](https://www.anthropic.com/legal/supported-regions)
+
+- [ファイルを確認](https://claude.com/check-files)
+
+- [地域別コンプライアンス](https://claude.com/ja/regional-compliance)
+
+- [不正利用を報告](https://claude.com/ja/form/anthropic-content-reporting)
+
+- [セキュリティとコンプライアンス](https://trust.anthropic.com/)
+
+- [稼働状況](https://status.anthropic.com/)
+
+- [サポートセンター](https://support.claude.com/en/)
+
+## 企業
+
+- [Anthropic](https://www.anthropic.com/)
+
+- [採用情報](https://www.anthropic.com/careers)
+
+- [ポリシー](https://www.anthropic.com/policy)
+
+- [研究](https://www.anthropic.com/research)
+
+- [Anthropic ニュース](https://www.anthropic.com/news)
+
+- [AI Exponential に関するポリシー](https://www.anthropic.com/policy-on-the-ai-exponential)
+
+- [Responsible Scaling Policy](https://www.anthropic.com/news/announcing-our-updated-responsible-scaling-policy)
+
+- [透明性](https://anthropic.com/transparency)
+
+## 規約とポリシー
+
+- プライバシー設定
+
+- [プライバシーポリシー](https://www.anthropic.com/legal/privacy)
+
+- [責任ある開示ポリシー](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [利用規約：商用](https://www.anthropic.com/legal/commercial-terms)
+
+- [利用規約：消費者](https://www.anthropic.com/legal/consumer-terms)
+
+- [利用規約：米国 幼稚園年長から高校3年生まで](https://anthropic.com/legal/k12-terms)
+
+- [データ処理契約：米国 幼稚園年長から高校3年生まで](https://anthropic.com/legal/k12-dpa)
+
+- [利用ポリシー](https://www.anthropic.com/legal/aup)
+
+© 2026 Anthropic PBC
+
+[](https://x.com/claudeai)[](https://www.threads.com/@claudeai)[](https://www.linkedin.com/showcase/claude/)[](https://www.youtube.com/@anthropic-ai)[](https://www.instagram.com/claudeai)
+[優先ソースに追加](https://www.google.com/preferences/source?q=claude.com)
+
+日本語
+
+- English
+
+- 日本語
+
+- Deutsch
+
+- Français
+
+- 한국어
+
+- Italiano
+
+- Español
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"この機能はどのようにして利用できますか？","acceptedAnswer":{"@type":"Answer","text":"Claude for Excel、PowerPoint、Word、Outlook は、すべての有料 Claude プランで一般提供されています。"}},{"@type":"Question","name":"クラウドプロバイダーを介して接続することはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。Claude for Microsoft 365 は、Amazon Bedrock、Gemini Enterprise Agent Platform、Microsoft Foundry で利用できます。"}},{"@type":"Question","name":"Claude は私のフォーマットやテンプレートを保持できますか？","acceptedAnswer":{"@type":"Answer","text":"はい。Claude は見出しスタイル、スライドマスター、数式ルール、番号付けなど既存の書式設定を引き継ぎます。残りの部分に影響を与えることなく、1 つのセクションを編集できます。"}},{"@type":"Question","name":"Claude が私に確認していないメールを送信することは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"下書きや予定表の招待は Outlook 標準の作成画面で開かれ、送信がクリックされるするまで待機します。"}}]}

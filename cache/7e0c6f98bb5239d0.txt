@@ -1,0 +1,744 @@
+URL: https://support.google.com/gemininotebook/answer/16164461?hl=ja
+FINAL: https://support.google.com/gemininotebook/answer/16164461?hl=ja
+STATUS: 200
+FETCHED: 2026-12-17T06:51:43+09:00
+KIND: html
+
+==== BODY ====
+Gemini Notebook の詳細 - パソコン - NotebookLM ヘルプ
+(meta description: Gemini Notebook は、アイデアを練ったり、整理したりできるように設計された AI 搭載のリサーチ アシスタントです。Gemini Notebook を使用すると、次のことが可能になります。 PDF、ウェブサイト、YouTube 動画、音声ファイル、Google ドキュメント、Google スライドを簡単にアップロードしたり、新しいソースを入手したりする。 テキスト、グラフ)
+[メイン コンテンツにスキップ](https://support.google.com/gemininotebook/answer/16164461?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[NotebookLM ヘルプ](https://support.google.com/gemininotebook)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemininotebook/answer/16164461%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemininotebook/?hl=ja)[
+- NotebookLM
+](https://notebook.google/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+[NotebookLM](https://notebook.google/)
+
+# Gemini Notebook の詳細
+
+Gemini Notebook は、アイデアを練ったり、整理したりできるように設計された AI 搭載のリサーチ アシスタントです。Gemini Notebook を使用すると、次のことが可能になります。
+
+- PDF、ウェブサイト、YouTube 動画、音声ファイル、Google ドキュメント、Google スライドを簡単にアップロードしたり、新しいソースを入手したりする。
+
+- テキスト、グラフ、画像、音声などのさまざまなコミュニケーション方法と多くの言語で、Gemini の高度な推論能力と対話能力を体験する。
+
+- ノートブックとチャットして、ソースに基づいた根拠のある情報を取得する（情報にはインラインで引用が明記されており、正確性、透明性、信頼性が担保されている）。
+
+- ソースを、学習ガイド、概要説明資料、音声概要、マインドマップなどのわかりやすい形式に変換する。
+
+## 提供状況
+
+- Gemini Notebook は現在、[80 以上の言語](https://support.google.com/gemininotebook/answer/16261963)に対応しています。
+
+-
+
+Gemini Notebook は、[対応している国または地域](https://support.google.com/gemininotebook/answer/16164461#notebooklmcountries)において、法定年齢（または[お住まいの国で適用される年齢](https://support.google.com/accounts/answer/1350409?sjid=12486508145488360696-NA)）に達したすべてのユーザーがブラウザで利用できます。
+
+- Gemini Notebook にアクセスする前に、Google アカウントで年齢確認を行ってください。年齢確認を行うには、[年齢制限のあるコンテンツと機能にアクセスする](https://support.google.com/accounts/answer/10071085)をご覧ください。
+
+Gemini Notebook には、18 歳未満のユーザーに対して、不適切または有害な可能性のある回答を表示しないという、より厳格なコンテンツ ポリシーが適用されています。一部の機能は 18 歳以上のユーザーのみが対象となる場合があります。
+
+- 仕事用または学校用の Google アカウントを利用するユーザーの多くは Gemini Notebook にアクセスできます。Workspace for Education ユーザーの場合、Gemini Notebook はすべての年齢のユーザーが利用できます。詳しくは、[学校用または仕事用のアカウントで Gemini Notebook を使用する方法](https://support.google.com/gemininotebook/answer/16337734)をご覧ください。
+
+## 対応している国と地域
+
+重要: Gemini Notebook モバイルアプリの提供状況は、国や地域により異なる場合があります。詳しくは、[Gemini Notebook モバイルアプリの対応している国と地域](https://support.google.com/gemininotebook/answer/16296687#Supportedcountriesandterritories)をご覧ください。
+
+[Gemini Notebook の対応している国と地域を確認する]
+
+- オーランド諸島
+
+- アルバニア
+
+- アルジェリア
+
+- 米領サモア
+
+- アンドラ
+
+- アンゴラ
+
+- アンギラ
+
+- 南極
+
+- アンティグア バーブーダ
+
+- アルゼンチン
+
+- アルメニア
+
+- アルバ
+
+- オーストラリア
+
+- オーストリア
+
+- アゼルバイジャン
+
+- バーレーン
+
+- バングラデシュ
+
+- バルバドス
+
+- ベルギー
+
+- ベリーズ
+
+- ベナン
+
+- バミューダ
+
+- ブータン
+
+- ボリビア
+
+- ボスニア ヘルツェゴビナ
+
+- ボツワナ
+
+- ブラジル
+
+- 英領インド洋地域
+
+- 英領バージン諸島
+
+- ブルネイ
+
+- ブルガリア
+
+- ブルキナファソ
+
+- ブルンジ
+
+- カボベルデ
+
+- カンボジア
+
+- カメルーン
+
+- カナダ
+
+- オランダ領カリブ
+
+- ケイマン諸島
+
+- 中央アフリカ
+
+- チャド
+
+- チリ
+
+- クリスマス島
+
+- ココス諸島（キーリング諸島）
+
+- コロンビア
+
+- コモロ
+
+- クック諸島
+
+- コスタリカ
+
+- コートジボワール
+
+- クロアチア
+
+- キュラソー島
+
+- チェコ共和国
+
+- コンゴ民主共和国
+
+- デンマーク
+
+- ジブチ
+
+- ドミニカ
+
+- ドミニカ共和国
+
+- エクアドル
+
+- エジプト
+
+- エルサルバドル
+
+- 赤道ギニア
+
+- エリトリア
+
+- エストニア
+
+- エスワティニ
+
+- エチオピア
+
+- フォークランド諸島（マルビナス諸島）
+
+- フェロー諸島
+
+- フィジー
+
+- フィンランド
+
+- フランス
+
+- 仏領ギアナ
+
+- 仏領ポリネシア
+
+- 仏領南方南極地域
+
+- ガボン
+
+- ジョージア
+
+- ドイツ
+
+- ガーナ
+
+- ジブラルタル
+
+- ギリシャ
+
+- グリーンランド
+
+- グレナダ
+
+- グアドループ
+
+- グアム
+
+- グアテマラ
+
+- ガーンジー
+
+- ギニア
+
+- ギニアビサウ
+
+- ガイアナ
+
+- ハイチ
+
+- ハード島とマクドナルド諸島
+
+- ホンジュラス
+
+- ハンガリー
+
+- アイスランド
+
+- インド
+
+- インドネシア
+
+- イラク
+
+- アイルランド
+
+- マン島
+
+- イスラエル
+
+- イタリア
+
+- ジャマイカ
+
+- 日本
+
+- ジャージー
+
+- ヨルダン
+
+- カザフスタン
+
+- ケニア
+
+- キリバス
+
+- コソボ
+
+- クウェート
+
+- キルギスタン
+
+- ラオス
+
+- ラトビア
+
+- レバノン
+
+- レソト
+
+- リベリア
+
+- リビア
+
+- リヒテンシュタイン
+
+- リトアニア
+
+- ルクセンブルク
+
+- マダガスカル
+
+- マラウイ
+
+- マレーシア
+
+- モルディブ
+
+- マリ
+
+- マルタ
+
+- マーシャル諸島
+
+- マルチニーク
+
+- モーリタニア
+
+- モーリシャス
+
+- マイヨット島
+
+- メキシコ
+
+- ミクロネシア
+
+- モルドバ
+
+- モナコ
+
+- モンゴル
+
+- モンテネグロ
+
+- モンセラト
+
+- モロッコ
+
+- モザンビーク
+
+- ミャンマー
+
+- ナミビア
+
+- ナウル
+
+- ネパール
+
+- オランダ
+
+- ニューカレドニア
+
+- ニュージーランド
+
+- ニカラグア
+
+- ニジェール
+
+- ナイジェリア
+
+- ニウエ
+
+- ノーフォーク島
+
+- 北マケドニア
+
+- 北マリアナ諸島
+
+- ノルウェー
+
+- オマーン
+
+- パキスタン
+
+- パラオ
+
+- パレスチナ
+
+- パナマ
+
+- パプアニューギニア
+
+- パラグアイ
+
+- ペルー
+
+- フィリピン
+
+- ピトケアン諸島
+
+- ポーランド
+
+- ポルトガル
+
+- プエルトリコ
+
+- カタール
+
+- キプロス共和国
+
+- コンゴ共和国
+
+- レユニオン
+
+- ルーマニア
+
+- ルワンダ
+
+- サン バルテルミー
+
+- セントヘレナ、アセンション、トリスタン ダ クーニャ
+
+- セントクリストファー ネービス
+
+- セントルシア
+
+- セントマーチン島
+
+- サンピエール ミクロン
+
+- セントビンセントおよびグレナディーン諸島
+
+- サモア
+
+- サンマリノ
+
+- サントメ プリンシペ
+
+- サウジアラビア
+
+- セネガル
+
+- セルビア
+
+- セーシェル
+
+- シエラレオネ
+
+- シンガポール
+
+- シント マールテン島
+
+- スロバキア
+
+- スロベニア
+
+- ソロモン諸島
+
+- ソマリア
+
+- 南アフリカ
+
+- 南ジョージア諸島および南サンドウィッチ諸島
+
+- 韓国
+
+- 南スーダン
+
+- スペイン
+
+- スリランカ
+
+- スーダン
+
+- スリナム
+
+- スヴァールバル諸島およびヤンマイエン島
+
+- スウェーデン
+
+- スイス
+
+- シリア（AI プランのアップグレードとモバイルアプリのダウンロードはご利用いただけません）
+
+- 台湾
+
+- タジキスタン
+
+- タンザニア
+
+- タイ
+
+- バハマ
+
+- ガンビア
+
+- 東ティモール
+
+- トーゴ
+
+- トケラウ諸島
+
+- トンガ
+
+- トリニダード トバゴ
+
+- チュニジア
+
+- トルコ
+
+- トルクメニスタン
+
+- タークス カイコス諸島
+
+- ツバル
+
+- 米領バージン諸島
+
+- ウガンダ
+
+- ウクライナ
+
+- アラブ首長国連邦
+
+- 英国
+
+- 米国
+
+- 合衆国領有小離島
+
+- ウルグアイ
+
+- ウズベキスタン
+
+- バヌアツ
+
+- バチカン
+
+- ベネズエラ
+
+- ベトナム
+
+- ウォリス フツナ諸島
+
+- 西サハラ
+
+- イエメン
+
+- ザンビア
+
+- ジンバブエ
+
+## 必要なもの
+
+- ご自身で管理している個人の Google アカウント、または仕事用または学校用の Google アカウント。
+
+- 学校や職場で管理されているアカウントを使用している場合、組織の管理者が Gemini Notebook への[アクセスを有効にする](https://support.google.com/a/answer/181865#on-off)必要があります。
+
+- Google アカウントにログインする必要があります。
+
+## Gemini Notebook が質問に答えられない理由
+
+Gemini Notebook が質問に答えられない場合は、いくつかの理由が考えられます。
+
+- 安全フラグ: ソースの内容に、安全フラグの引き金となる表現が含まれています。暴力、性的またはわいせつな内容などデリケートなトピックが含まれている場合に、たとえそれが歴史的な文脈であっても、このフラグが立つ可能性があります。
+
+- 不明確な表現: ノートブックに多くのソースが含まれている場合、Gemini Notebook はまず質問に基づいて最も関連性の高い情報を取得してから、その情報を使用して回答を作成します。質問がより明確または具体的になるよう言い換えてみてください。より具体的な質問をすると、Gemini Notebook が最も関連性の高い情報を探しやすくなります。
+
+- ソースにない情報: Gemini Notebook は、アップロードされたソースに含まれる情報に基づいて質問に回答するよう設計されています。
+
+## Gemini Notebook でデータを保護する仕組み
+
+Workspace の対象エディションを使用して仕事用アカウントから Gemini Notebook にアクセスするユーザーには、[Google Workspace 利用規約](https://workspace.google.com/terms/premier_terms/)が適用されます。Workspace for Education アカウントから Gemini Notebook にアクセスするユーザーには、[Google Workspace for Education 利用規約](https://workspace.google.com/terms/education_terms/)が適用されます。それ以外のユーザーが Gemini Notebook を使用する場合は [Google 利用規約](https://policies.google.com/terms)が適用されます。以下のお知らせと Google の[プライバシー ポリシー](https://policies.google.com/privacy)では、Gemini Notebook のご利用時に Google がユーザーデータをどのように取り扱うかについて説明しています。
+
+お客様のデータは保護されており、フィードバックを提供しない限り、Gemini Notebook のトレーニングに使用されることはありません。改善のためのフィードバックをお寄せいただいた場合、Google は、クエリ、アップロード、モデルの回答など、そのやり取りの全容を確認させていただく場合があります。   
+
+また、安全性と信頼性を確保するため、不正行為、不正使用、技術的な問題の防止を目的として、お客様のデータを処理する場合があります。Gemini Notebook は不正確な情報を提示することがありますが、その回答は Google の見解を反映するものではありません。医療、法律、金融に関する助言については、必ず資格を有する専門家にご相談ください。  
+
+Google Workspace または Google Workspace for Education をご利用の場合、Gemini Notebook でのアップロード、クエリ、モデルの回答は、人間のレビュアーが確認することも、AI モデルのトレーニングに使用されることもありません。
+
+## 著作権
+
+著作権法を遵守してください。共有に必要な権利がない場合は、著作権で保護されたコンテンツを共有しないでください。Google では、明確な著作権侵害の申し立てに適切に対処することをポリシーとしています。著作権などの知的財産権を繰り返し侵害した場合はアカウント停止措置がとられます。
+
+Gemini Notebook を含む一部のサービスでは、ユーザーによるオリジナル コンテンツの生成を許可しています。Google がそのコンテンツに対する所有権を主張することはありません。Google の著作権ポリシーに対する違反を見つけた場合は、[著作権侵害を報告](https://support.google.com/legal/troubleshooter/1114905)してください。
+
+## 関連資料
+
+- [Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563)
+
+- [問題を報告する、一般的なフィードバックを送信する](https://support.google.com/gemininotebook/answer/16179536)
+
+- [Gemini Notebook で音声解説を生成する](https://support.google.com/gemininotebook/answer/16212820)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+[パソコン](https://support.google.com/gemininotebook/answer/16164461?hl=ja&co=GENIE.Platform%3DDesktop) [Android スマートフォン、Android タブレット](https://support.google.com/gemininotebook/answer/16164461?hl=ja&co=GENIE.Platform%3DAndroid)[iPhone と iPad](https://support.google.com/gemininotebook/answer/16164461?hl=ja&co=GENIE.Platform%3DiOS)
+その他
+
+true
+
+## [ヘルプ](https://support.google.com/gemininotebook?hl=ja#topic=16164070)
+
+-
+1/22
+[Gemini Notebook の詳細](https://support.google.com/gemininotebook/answer/16164461?hl=ja#)
+
+-
+2/22
+[Gemini Notebook の使用量上限を管理する](https://support.google.com/gemininotebook/answer/17670842?hl=ja&ref_topic=16164070)
+
+-
+3/22
+[Gemini Notebook でチャットを使用する](https://support.google.com/gemininotebook/answer/16179559?hl=ja&ref_topic=16164070)
+
+-
+4/22
+[Gemini Notebook でアプリ連携を利用、管理する](https://support.google.com/gemininotebook/answer/18784282?hl=ja&ref_topic=16164070)
+
+-
+5/22
+[Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563?hl=ja&ref_topic=16164070)
+
+-
+6/22
+[ノートブックの新しいソースを追加または検索する](https://support.google.com/gemininotebook/answer/16215270?hl=ja&ref_topic=16164070)
+
+-
+7/22
+[Gemini Notebook でメモを作成、追加する](https://support.google.com/gemininotebook/answer/16262519?hl=ja&ref_topic=16164070)
+
+-
+8/22
+[Gemini Notebook でマインドマップを使用する](https://support.google.com/gemininotebook/answer/16212283?hl=ja&ref_topic=16164070)
+
+-
+9/22
+[Gemini Notebook で音声解説を生成する](https://support.google.com/gemininotebook/answer/16212820?hl=ja&ref_topic=16164070)
+
+-
+10/22
+[Gemini Notebook で動画解説を生成する](https://support.google.com/gemininotebook/answer/16454555?hl=ja&ref_topic=16164070)
+
+-
+11/22
+[Gemini Notebook でフラッシュカードまたはクイズを生成する](https://support.google.com/gemininotebook/answer/16958963?hl=ja&ref_topic=16164070)
+
+-
+12/22
+[Gemini Notebook でインフォグラフィックを生成する](https://support.google.com/gemininotebook/answer/16758265?hl=ja&ref_topic=16164070)
+
+-
+13/22
+[Gemini Notebook でスライド資料を生成する](https://support.google.com/gemininotebook/answer/16757456?hl=ja&ref_topic=16164070)
+
+-
+14/22
+[Gemini Notebook でレポートを生成する](https://support.google.com/gemininotebook/answer/18323649?hl=ja&ref_topic=16164070)
+
+-
+15/22
+[Gemini Notebook で公開ノートブックとおすすめノートブックを利用する](https://support.google.com/gemininotebook/answer/16322204?hl=ja&ref_topic=16164070)
+
+-
+16/22
+[Gemini Notebook コミュニティに参加する](https://support.google.com/gemininotebook/answer/16268096?hl=ja&ref_topic=16164070)
+
+-
+17/22
+[Gemini Notebook モバイルアプリを使ってみる](https://support.google.com/gemininotebook/answer/16296687?hl=ja&ref_topic=16164070)
+
+-
+18/22
+[Gemini アプリの Notebooks](https://support.google.com/gemininotebook/answer/17003757?hl=ja&ref_topic=16164070)
+
+-
+19/22
+[Gemini Notebook のプライバシーと利用規約](https://support.google.com/gemininotebook/answer/17004255?hl=ja&ref_topic=16164070)
+
+-
+20/22
+[Google 検索の AI モードでのノートブックについて](https://support.google.com/gemininotebook/answer/17513891?hl=ja&ref_topic=16164070)
+
+-
+21/22
+[Gemini Notebook でサイトを生成する](https://support.google.com/gemininotebook/answer/18945748?hl=ja&ref_topic=16164070)
+
+-
+22/22
+[Generate comics in Gemini Notebook](https://support.google.com/gemininotebook/answer/19048732?hl=ja&ref_topic=16164070)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 català‎dansk‎Deutsch‎eesti‎English‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیहिन्दी‎தமிழ்‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+10703635785187247443
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+false
+
+false
+
+false
+
+false
+
+false

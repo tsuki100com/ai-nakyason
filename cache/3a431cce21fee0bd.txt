@@ -1,0 +1,258 @@
+URL: https://claude.com/docs/office-agents
+FINAL: https://claude.com/docs/office-agents/overview
+STATUS: 200
+FETCHED: 2026-12-17T06:51:38+09:00
+KIND: html
+
+==== BODY ====
+Claude for M365 overview - Claude.ai Documentation
+
+(meta description: Claude for Excel, PowerPoint, Word, and Outlook.)
+
+(meta og:title: Claude for M365 overview - Claude.ai Documentation)
+
+(meta og:description: Claude for Excel, PowerPoint, Word, and Outlook.)
+
+## Documentation Index
+
+Fetch the complete documentation index at: [/docs/llms.txt](https://claude.com/docs/llms.txt)
+
+Use this file to discover all available pages before exploring further.
+
+[Skip to main content](https://claude.com/docs/office-agents/overview#content-area)
+
+Assistant
+
+Responses are generated using AI and may contain mistakes.
+
+[Claude.ai Documentation home page](https://claude.com/docs)
+
+Search...
+
+⌘KAsk Assistant⌘I
+
+- [Support](https://support.anthropic.com)
+
+- [Go to Claude](https://claude.ai)
+
+- [
+Go to Claude
+](https://claude.ai)
+
+Search...
+
+Navigation
+
+Claude for M365 overview
+
+[Welcome
+
+](https://claude.com/docs)[Customize
+
+](https://claude.com/docs/extend/overview)[Build
+
+](https://claude.com/docs/build/overview)[Cowork
+
+](https://claude.com/docs/cowork/overview)[Claude Tag
+
+](https://claude.com/docs/claude-tag/overview)[M365
+
+](https://claude.com/docs/office-agents/overview)[Science desktop app
+
+](https://claude.com/docs/claude-science/overview)[Science in Claude
+
+](https://claude.com/docs/claude-science-in-claude/overview)[Third-party platforms
+
+](https://claude.com/docs/third-party/claude-desktop/overview)[Government
+
+](https://claude.com/docs/government/overview)
+
+###
+
+- [
+
+Overview
+
+](https://claude.com/docs/office-agents/overview)
+
+- [
+
+Use Claude for Excel
+
+](https://claude.com/docs/office-agents/excel)
+
+- [
+
+Use Claude for PowerPoint
+
+](https://claude.com/docs/office-agents/powerpoint)
+
+- [
+
+Use Claude for Word
+
+](https://claude.com/docs/office-agents/word)
+
+- [
+
+Use Claude for Outlook
+
+](https://claude.com/docs/office-agents/outlook)
+
+### Features
+
+- [
+
+Work across M365 apps
+
+](https://claude.com/docs/office-agents/work-across-apps)
+
+- [
+
+Use dictation in Claude for M365
+
+](https://claude.com/docs/office-agents/dictation)
+
+- [
+
+Connectors and Skills
+
+](https://claude.com/docs/office-agents/connectors-and-skills)
+
+### Administration
+
+- [
+
+Security, admin auditability, and analytics
+
+](https://claude.com/docs/office-agents/enterprise-readiness)
+
+- [
+
+Block documents and email by sensitivity label
+
+](https://claude.com/docs/office-agents/sensitivity-labels)
+
+- [
+
+Configure a custom OpenTelemetry collector
+
+](https://claude.com/docs/office-agents/opentelemetry)
+
+- [
+
+Performance and limits
+
+](https://claude.com/docs/office-agents/performance)
+
+- [
+
+Data storage and retention
+
+](https://claude.com/docs/office-agents/data-storage)
+
+- [
+
+Use Claude for M365 with third-party platforms
+
+](https://claude.com/docs/office-agents/third-party-platforms)
+
+- [
+
+Install financial services plugins for Cowork
+
+](https://claude.com/docs/office-agents/fsi-plugins)
+
+## On this page
+Back to top
+
+- [What’s available today](https://claude.com/docs/office-agents/overview#what%E2%80%99s-available-today)
+
+- [Deployment](https://claude.com/docs/office-agents/overview#deployment)
+
+# Claude for M365 overview
+
+Open in Claude
+
+Claude for Excel, PowerPoint, Word, and Outlook.
+
+Open in Claude
+
+Claude for M365 is a set of Claude-powered add-ins that work inside your Microsoft
+365 apps. Chat with Claude about the file or email you have open, ask it
+to read or edit content, and move work between Excel, PowerPoint, Word,
+and Outlook without leaving the app.
+For Google Docs, Google Sheets, and Google Slides, see
+[Use Claude in Google Docs, Sheets, and Slides](https://support.claude.com/en/articles/16951679).
+
+## [](https://claude.com/docs/office-agents/overview#what’s-available-today)What’s available today
+
+The pages below cover each surface and the features that span them.
+
+- [Claude for Excel](https://claude.com/docs/office-agents/excel): read and write cells,
+formulas, formatting, pivot tables, and charts.
+
+- [Claude for PowerPoint](https://claude.com/docs/office-agents/powerpoint): read, edit,
+and generate slides using your existing templates.
+
+- [Claude for Word](https://claude.com/docs/office-agents/word): draft, redline, and
+review documents with tracked changes and comment-driven editing.
+
+- [Claude for Outlook](https://claude.com/docs/office-agents/outlook): triage your inbox,
+draft replies in your voice, summarize threads, and find meeting times.
+Admins must complete a one-time
+[Microsoft Graph consent](https://claude.com/docs/office-agents/outlook#grant-microsoft-graph-consent)
+before deployment.
+
+- [Work across M365 apps](https://claude.com/docs/office-agents/work-across-apps):
+Claude for Excel, PowerPoint, Word, and Outlook share conversation
+state, so actions in one app are informed by what happened in the
+others.
+
+- [Connectors and Skills](https://claude.com/docs/office-agents/connectors-and-skills):
+extend Claude with external context and reusable task recipes.
+
+- [Dictation](https://claude.com/docs/office-agents/dictation): speak prompts instead
+of typing them.
+
+## [](https://claude.com/docs/office-agents/overview#deployment)Deployment
+
+These pages cover enterprise admin setup and observability.
+
+- [Use Claude for M365 with third-party platforms](https://claude.com/docs/office-agents/third-party-platforms):
+connect through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry,
+or an LLM gateway.
+
+- [Security, admin auditability, and analytics](https://claude.com/docs/office-agents/enterprise-readiness):
+security architecture diagrams, OpenTelemetry audit, usage analytics,
+and spend tracking.
+
+- [Configure a custom OpenTelemetry collector](https://claude.com/docs/office-agents/opentelemetry):
+route the audit trail to a collector you operate, with the
+configuration keys and span reference.
+
+- [Data storage and retention](https://claude.com/docs/office-agents/data-storage):
+what the add-ins store on each device, what leaves the device, and how
+long it is kept.
+
+[
+Use Claude for Excel
+](https://claude.com/docs/office-agents/excel)
+
+[Claude.ai Documentation home page](https://claude.com/docs)
+[x](https://x.com/AnthropicAI)[linkedin](https://www.linkedin.com/company/anthropicresearch)
+
+Company
+[Anthropic](https://www.anthropic.com/company)[Careers](https://www.anthropic.com/careers)[Economic Futures](https://www.anthropic.com/economic-futures)[Research](https://www.anthropic.com/research)[News](https://www.anthropic.com/news)[Trust center](https://trust.anthropic.com/)[Transparency](https://www.anthropic.com/transparency)
+
+Help and security
+[Availability](https://www.anthropic.com/supported-countries)[Status](https://status.anthropic.com/)[Support center](https://support.claude.com/)
+
+Learn
+[Courses](https://academy.claude.com/)[MCP connectors](https://claude.com/partners/mcp)[Customer stories](https://www.claude.com/customers)[Engineering blog](https://www.anthropic.com/engineering)[Events](https://www.anthropic.com/events)[Powered by Claude](https://claude.com/partners/powered-by-claude)[Service partners](https://claude.com/partners/services)[Startups program](https://claude.com/programs/startups)
+
+Terms and policies
+[Privacy policy](https://www.anthropic.com/legal/privacy)[Disclosure policy](https://www.anthropic.com/responsible-disclosure-policy)[Usage policy](https://www.anthropic.com/legal/aup)[Commercial terms](https://www.anthropic.com/legal/commercial-terms)[Consumer terms](https://www.anthropic.com/legal/consumer-terms)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://claude.com/#organization","name":"Claude.ai Documentation","url":"https://claude.com","logo":{"@type":"ImageObject","url":"https://mintcdn.com/claude-ai/1fyDNLAICe3KG6rB/logo/light.svg?fit=max&auto=format&n=1fyDNLAICe3KG6rB&q=85&s=e870c19cb781d8a7c7b7d19de53b0a10"}},{"@type":"WebSite","@id":"https://claude.com/docs#website","name":"Claude.ai Documentation","url":"https://claude.com/docs","publisher":{"@id":"https://claude.com/#organization"}},{"@type":"WebPage","@id":"https://claude.com/docs/office-agents/overview#webpage","url":"https://claude.com/docs/office-agents/overview","name":"Claude for M365 overview","description":"Claude for Excel, PowerPoint, Word, and Outlook.","dateModified":"2026-12-10T23:22:52.916Z","isPartOf":{"@id":"https://claude.com/docs#website"},"breadcrumb":{"@id":"https://claude.com/docs/office-agents/overview#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://claude.com/docs/office-agents/overview#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Claude.ai Documentation","item":"https://claude.com/docs"},{"@type":"ListItem","position":2,"name":"Claude for M365 overview","item":"https://claude.com/docs/office-agents/overview"}]},{"@type":["Article","TechArticle"],"@id":"https://claude.com/docs/office-agents/overview#article","headline":"Claude for M365 overview","name":"Claude for M365 overview","description":"Claude for Excel, PowerPoint, Word, and Outlook.","url":"https://claude.com/docs/office-agents/overview","mainEntityOfPage":{"@id":"https://claude.com/docs/office-agents/overview#webpage"},"dateModified":"2026-12-10T23:22:52.916Z","publisher":{"@id":"https://claude.com/#organization"},"isPartOf":{"@id":"https://claude.com/docs#website"}}]}
