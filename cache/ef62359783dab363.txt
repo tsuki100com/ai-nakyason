@@ -1,0 +1,852 @@
+URL: https://support.google.com/gemini/answer/13575153?hl=ja
+FINAL: https://support.google.com/gemini/answer/13575153?hl=ja
+STATUS: 200
+FETCHED: 2026-12-16T12:49:42+09:00
+KIND: html
+
+==== BODY ====
+Gemini ウェブアプリを利用できる言語と国 / 地域 - Gemini アプリ ヘルプ
+(meta description: Gemini ウェブアプリは現在、40 を超える言語に対応しており、230 を超える国と地域で利用できます。 今後、各地域の規制を遵守しつつ、Google の AI に関する原則に沿って、より多くの国や地域に順次展開していく予定です。 重要: このモデルの Gemini モバイルアプリを利用できるのは、)
+[メイン コンテンツにスキップ](https://support.google.com/gemini/answer/13575153?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/answer/13575153%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CPHHvAYSQEdlbWluaSDjgqbjgqfjg5bjgqLjg5fjg6rjgpLliKnnlKjjgafjgY3jgovoqIDoqp7jgajlm70gLyDlnLDln58)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=ja&help_center_link=CPHHvAYSQEdlbWluaSDjgqbjgqfjg5bjgqLjg5fjg6rjgpLliKnnlKjjgafjgY3jgovoqIDoqp7jgajlm70gLyDlnLDln58)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+通知
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+# Gemini ウェブアプリを利用できる言語と国 / 地域
+
+Gemini ウェブアプリは現在、40 を超える言語に対応しており、230 を超える国と地域で利用できます。
+
+今後、各地域の規制を遵守しつつ、Google の [AI に関する原則](https://ai.google/principles/)に沿って、より多くの国や地域に順次展開していく予定です。
+
+重要:
+
+- このモデルの Gemini モバイルアプリを利用できるのは、[モバイルアプリがサポートする言語と国](https://support.google.com/gemini/answer/14579026)に限定されます。
+
+- [Gemini ウェブアプリ](https://support.google.com/gemini/answer/13278668)または [Gemini モバイルアプリ](https://support.google.com/gemini/answer/14554984)の利用要件をご確認ください。
+
+## []対応している言語
+
+- アフリカーンス語
+
+- アルバニア語
+
+- アムハラ語
+
+- アラビア語
+
+- アルメニア語
+
+- アッサム語
+
+- アゼルバイジャン語
+
+- バスク語
+
+- ベラルーシ語
+
+- ベンガル語
+
+- ボスニア語
+
+- ブルガリア語
+
+- カタルーニャ語
+
+- 中国語（簡体字、繁体字、香港）
+
+- クロアチア語
+
+- チェコ語
+
+- デンマーク語
+
+- オランダ語
+
+- 英語
+
+- エストニア語
+
+- Farsi
+
+- フィリピン語
+
+- フィンランド語
+
+- フランス語
+
+- ガリシア語
+
+- ジョージア語
+
+- ドイツ語
+
+- ギリシャ語
+
+- グジャラート語
+
+- ヘブライ語
+
+- ヒンディー語
+
+- ハンガリー語
+
+- アイスランド語
+
+- インドネシア語
+
+- イタリア語
+
+- 日本語
+
+- カンナダ語
+
+- カザフ語
+
+- クメール語
+
+- 韓国語
+
+- ラオ語
+
+- ラトビア語
+
+- リトアニア語
+
+- マケドニア語
+
+- マレー語
+
+- マラヤーラム語
+
+- マラーティー語
+
+- モンゴル語
+
+- ネパール語
+
+- ノルウェー語
+
+- オディア語
+
+- ポーランド語
+
+- ポルトガル語
+
+- パンジャブ語
+
+- ルーマニア語
+
+- ロシア語
+
+- セルビア語
+
+- スロバキア語
+
+- スロベニア語
+
+- スペイン語
+
+- スワヒリ語
+
+- スウェーデン語
+
+- タミル語
+
+- テルグ語
+
+- タイ語
+
+- トルコ語
+
+- ウクライナ語
+
+- ウルドゥー語
+
+- ウズベク語
+
+- ベトナム語
+
+- ズールー語
+
+## 対応している国と地域
+
+- オーランド諸島
+
+- アルバニア
+
+- アルジェリア
+
+- 米領サモア
+
+- アンドラ
+
+- アンゴラ
+
+- アンギラ
+
+- 南極大陸
+
+- アンティグア バーブーダ
+
+- アルゼンチン
+
+- アルメニア
+
+- アルバ
+
+- オーストラリア
+
+- オーストリア
+
+- アゼルバイジャン
+
+- バーレーン
+
+- バングラデシュ
+
+- バルバドス
+
+- ベルギー
+
+- ベリーズ
+
+- ベナン
+
+- バミューダ
+
+- ブータン
+
+- ボリビア
+
+- ボスニア・ヘルツェゴビナ
+
+- ボツワナ
+
+- ブラジル
+
+- 英領インド洋地域
+
+- 英領バージン諸島
+
+- ブルネイ
+
+- ブルガリア
+
+- ブルキナファソ
+
+- ブルンジ
+
+- カボベルデ
+
+- カンボジア
+
+- カメルーン
+
+- カナダ
+
+- オランダ領カリブ
+
+- ケイマン諸島
+
+- 中央アフリカ
+
+- チャド
+
+- チリ
+
+- 中国本土（Workspace のみ）
+
+- クリスマス諸島
+
+- ココス諸島（キーリング諸島）
+
+- コロンビア
+
+- コモロ
+
+- クック諸島
+
+- コスタリカ
+
+- コートジボワール
+
+- クロアチア
+
+- キュラソー島
+
+- チェコ共和国
+
+- コンゴ民主共和国
+
+- デンマーク
+
+- ジブチ
+
+- ドミニカ
+
+- ドミニカ共和国
+
+- エクアドル
+
+- エジプト
+
+- エルサルバドル
+
+- 赤道ギニア
+
+- エリトリア
+
+- エストニア
+
+- エスワティニ
+
+- エチオピア
+
+- フォークランド諸島（マルビナス諸島）
+
+- フェロー諸島
+
+- フィジー
+
+- フィンランド
+
+- フランス
+
+- フランス領ギニア
+
+- 仏領ポリネシア
+
+- 仏領南方南極地域
+
+- ガボン
+
+- ジョージア
+
+- ドイツ
+
+- ガーナ
+
+- ジブラルタル
+
+- ギリシャ
+
+- グリーンランド
+
+- グレナダ
+
+- グアドループ
+
+- グアム
+
+- グアテマラ
+
+- ガーンジー
+
+- ギニア
+
+- ギニアビサウ
+
+- ガイアナ
+
+- ハイチ
+
+- ハード島とマクドナルド諸島
+
+- ホンジュラス
+
+- 香港
+
+- ハンガリー
+
+- アイスランド
+
+- インド
+
+- インドネシア
+
+- イラク
+
+- アイルランド
+
+- マン島
+
+- イスラエル
+
+- イタリア
+
+- ジャマイカ
+
+- 日本
+
+- ジャージー
+
+- ヨルダン
+
+- カザフスタン
+
+- ケニア
+
+- キリバス
+
+- コソボ
+
+- クウェート
+
+- キルギスタン
+
+- ラオス
+
+- ラトビア
+
+- レバノン
+
+- レソト
+
+- リベリア
+
+- リビア
+
+- リヒテンシュタイン
+
+- リトアニア
+
+- ルクセンブルク
+
+- マカオ
+
+- マダガスカル
+
+- マラウイ
+
+- マレーシア
+
+- モルディブ
+
+- マリ
+
+- マルタ
+
+- マーシャル諸島
+
+- マルティニーク
+
+- モーリタニア
+
+- モーリシャス
+
+- マヨット
+
+- メキシコ
+
+- ミクロネシア
+
+- モルドバ
+
+- モナコ
+
+- モンゴル
+
+- モンテネグロ
+
+- モントセラト島
+
+- モロッコ
+
+- モザンビーク
+
+- ミャンマー
+
+- ナミビア
+
+- ナウル
+
+- ネパール
+
+- オランダ
+
+- ニューカレドニア
+
+- ニュージーランド
+
+- ニカラグア
+
+- ニジェール
+
+- ナイジェリア
+
+- ニウエ
+
+- ノーフォーク島
+
+- 北マケドニア
+
+- 北マリアナ諸島
+
+- ノルウェー
+
+- オマーン
+
+- パキスタン
+
+- パラオ
+
+- パレスチナ
+
+- パナマ
+
+- パプアニューギニア
+
+- パラグアイ
+
+- ペルー
+
+- フィリピン
+
+- ピトケアン諸島
+
+- ポーランド
+
+- ポルトガル
+
+- プエルトリコ
+
+- カタール
+
+- キプロス共和国
+
+- コンゴ共和国
+
+- レユニオン
+
+- ルーマニア
+
+- ルワンダ
+
+- サン バルテルミー島
+
+- セントヘレナ、アセンション、トリスタン ダ クーニャ
+
+- セントクリストファー ネービス
+
+- セントルシア
+
+- セントマーチン島
+
+- サンピエール ミクロン
+
+- セントビンセントおよびグレナディーン諸島
+
+- サモア
+
+- サンマリノ
+
+- サントメ プリンシペ
+
+- サウジアラビア
+
+- セネガル
+
+- セルビア
+
+- セーシェル
+
+- シエラレオネ
+
+- シンガポール
+
+- シント・マールテン島
+
+- スロバキア
+
+- スロベニア
+
+- ソロモン諸島
+
+- ソマリア
+
+- 南アフリカ
+
+- 南ジョージア諸島および南サンドウィッチ諸島
+
+- 韓国
+
+- 南スーダン
+
+- スペイン
+
+- スリランカ
+
+- スーダン
+
+- スリナム
+
+- スヴァールバル諸島およびヤンマイエン島
+
+- スウェーデン
+
+- スイス
+
+- 台湾
+
+- タジキスタン
+
+- タンザニア
+
+- タイ
+
+- バハマ
+
+- ガンビア
+
+- 東ティモール
+
+- トーゴ
+
+- トケラウ
+
+- トンガ
+
+- トリニダード・トバゴ
+
+- チュニジア
+
+- トルコ
+
+- トルクメニスタン
+
+- タークス カイコス諸島
+
+- ツバル
+
+- 米領バージン諸島
+
+- ウガンダ
+
+- ウクライナ
+
+- アラブ首長国連邦
+
+- 英国
+
+- 米国
+
+- 合衆国領有小離島
+
+- ウルグアイ
+
+- ウズベキスタン
+
+- バヌアツ
+
+- バチカン
+
+- ベネズエラ
+
+- ベトナム
+
+- ウォリス フツナ諸島
+
+- 西サハラ
+
+- イエメン
+
+- ザンビア
+
+- ジンバブエ
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CPHHvAYSQEdlbWluaSDjgqbjgqfjg5bjgqLjg5fjg6rjgpLliKnnlKjjgafjgY3jgovoqIDoqp7jgajlm70gLyDlnLDln58)
+
+true
+
+## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=13194540)
+
+-
+1/21
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=13194540)
+
+-
+2/21
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=13194540)
+
+-
+3/21
+[Gemini モデルについて](https://support.google.com/gemini/answer/18648722?hl=ja&ref_topic=13194540)
+
+-
+4/21
+[Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
+
+-
+5/21
+[Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+-
+6/21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=ja&ref_topic=13194540)
+
+-
+7/21
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=13194540)
+
+-
+8/21
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=13194540)
+
+-
+9/21
+[Gemini ウェブアプリを利用できる言語と国 / 地域](https://support.google.com/gemini/answer/13575153?hl=ja#)
+
+-
+10/21
+[Gemini アプリでファイルを添付して分析する](https://support.google.com/gemini/answer/14903178?hl=ja&ref_topic=13194540)
+
+-
+11/21
+[Gemini アプリのノートブックでプロジェクトを整理する](https://support.google.com/gemini/answer/16972047?hl=ja&ref_topic=13194540)
+
+-
+12/21
+[Gemini アプリのスケジュール](https://support.google.com/gemini/answer/16316416?hl=ja&ref_topic=13194540)
+
+-
+13/21
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13194540)
+
+-
+14/21
+[他の AI プラットフォームから Gemini アプリにインポートする](https://support.google.com/gemini/answer/16868299?hl=ja&ref_topic=13194540)
+
+-
+15/21
+[生成 AI の詳細](https://support.google.com/gemini/answer/13954172?hl=ja&ref_topic=13194540)
+
+-
+16/21
+[生成 AI を使ってクリエイティブに学習する](https://support.google.com/gemini/answer/15216790?hl=ja&ref_topic=13194540)
+
+-
+17/21
+[お子様による Gemini アプリの利用をサポートする](https://support.google.com/gemini/answer/16109150?hl=ja&ref_topic=13194540)
+
+-
+18/21
+[Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627?hl=ja&ref_topic=13194540)
+
+-
+19/21
+[Windows 向け Gemini アプリを使用する](https://support.google.com/gemini/answer/18263854?hl=ja&ref_topic=13194540)
+
+-
+20/21
+[Gemini とのチャット エクスペリエンスをカスタマイズする](https://support.google.com/gemini/answer/18736938?hl=ja&ref_topic=13194540)
+
+-
+21/21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=ja&ref_topic=13194540)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+7789419404025750297
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

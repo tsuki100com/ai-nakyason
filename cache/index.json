@@ -674,7 +674,7 @@
  },
  "https://gemini.google/desktop/": {
   "url": "https://gemini.google/desktop/",
-  "fetched": "2026-12-16T06:46:56+09:00",
+  "fetched": "2026-12-16T12:49:41+09:00",
   "status": 200,
   "final_url": "https://gemini.google/desktop/",
   "content_type": "text/html; charset=utf-8",
@@ -853,7 +853,7 @@
  },
  "https://support.google.com/gemini/answer/16275805?hl=ja": {
   "url": "https://support.google.com/gemini/answer/16275805?hl=ja",
-  "fetched": "2026-12-16T06:54:11+09:00",
+  "fetched": "2026-12-16T12:49:37+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/16275805?hl=ja",
   "content_type": "text/html; charset=UTF-8",
@@ -865,7 +865,7 @@
  },
  "https://support.google.com/gemini/answer/17208717?hl=en": {
   "url": "https://support.google.com/gemini/answer/17208717?hl=en",
-  "fetched": "2026-12-16T06:51:12+09:00",
+  "fetched": "2026-12-16T12:49:33+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/17208717?hl=en",
   "content_type": "text/html; charset=UTF-8",
@@ -877,13 +877,13 @@
  },
  "https://support.google.com/gemini/answer/17208717?hl=ja": {
   "url": "https://support.google.com/gemini/answer/17208717?hl=ja",
-  "fetched": "2026-12-16T06:51:14+09:00",
+  "fetched": "2026-12-16T12:49:34+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/17208717?hl=ja",
   "content_type": "text/html; charset=UTF-8",
   "title": "Mac の Gemini アプリでタスクを割り当てる - Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 8392,
+  "chars": 8390,
   "truncated": false,
   "file": "cache/01319d7b36f73539.txt"
  },
@@ -913,7 +913,7 @@
  },
  "https://support.google.com/gemini/answer/16275805?hl=en": {
   "url": "https://support.google.com/gemini/answer/16275805?hl=en",
-  "fetched": "2026-12-16T06:52:13+09:00",
+  "fetched": "2026-12-16T12:49:36+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/16275805?hl=en",
   "content_type": "text/html; charset=UTF-8",
@@ -973,7 +973,7 @@
  },
  "https://flowmusic.google/": {
   "url": "https://flowmusic.google/",
-  "fetched": "2026-12-16T06:52:43+09:00",
+  "fetched": "2026-12-16T12:49:43+09:00",
   "status": 0,
   "error": "許可していないドメイン",
   "file": "cache/35095914bcf4bc67.txt"
@@ -1246,5 +1246,89 @@
   "chars": 29620,
   "truncated": false,
   "file": "cache/7eaf016811ea20c7.txt"
+ },
+ "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot": {
+  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+  "fetched": "2026-12-16T12:49:30+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Getting started with your dot | OpenAI Help Center",
+  "kind": "html",
+  "chars": 23611,
+  "truncated": false,
+  "file": "cache/2d8daefe9ce19da6.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot": {
+  "url": "https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot",
+  "fetched": "2026-12-16T12:49:31+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot",
+  "content_type": "text/html; charset=utf-8",
+  "title": "dot スタートガイド | OpenAI Help Center",
+  "kind": "html",
+  "chars": 14385,
+  "truncated": false,
+  "file": "cache/478d50812fd7d574.txt"
+ },
+ "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs": {
+  "url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
+  "fetched": "2026-12-16T12:49:32+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center",
+  "kind": "html",
+  "chars": 17884,
+  "truncated": false,
+  "file": "cache/5275e31f8326aedb.txt"
+ },
+ "https://support.google.com/gemini/answer/14903178?hl=en": {
+  "url": "https://support.google.com/gemini/answer/14903178?hl=en",
+  "fetched": "2026-12-16T12:49:38+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/14903178?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Attach & analyze files in Gemini Apps - Computer - Gemini Apps Help",
+  "kind": "html",
+  "chars": 14112,
+  "truncated": false,
+  "file": "cache/d3e79257bd95fb70.txt"
+ },
+ "https://gemini.google/jp/desktop/?hl=ja": {
+  "url": "https://gemini.google/jp/desktop/?hl=ja",
+  "fetched": "2026-12-16T12:49:40+09:00",
+  "status": 200,
+  "final_url": "https://gemini.google/jp/desktop/?hl=ja",
+  "content_type": "text/html; charset=utf-8",
+  "title": "デスクトップ版 Gemini: Windows と macOS 向けの AI アプリをダウンロード",
+  "kind": "html",
+  "chars": 24021,
+  "truncated": false,
+  "file": "cache/1cd30ec0fb55307c.txt"
+ },
+ "https://support.google.com/gemini/answer/13575153?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/13575153?hl=ja",
+  "fetched": "2026-12-16T12:49:42+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/13575153?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini ウェブアプリを利用できる言語と国 / 地域 - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 8789,
+  "truncated": false,
+  "file": "cache/ef62359783dab363.txt"
+ },
+ "https://support.google.com/flowmusic/?hl=en": {
+  "url": "https://support.google.com/flowmusic/?hl=en",
+  "fetched": "2026-12-16T12:49:44+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Google Help",
+  "kind": "html",
+  "chars": 13771,
+  "truncated": false,
+  "file": "cache/e1dab4ecaf646cf0.txt"
  }
 }

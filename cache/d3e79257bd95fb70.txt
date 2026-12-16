@@ -1,0 +1,371 @@
+URL: https://support.google.com/gemini/answer/14903178?hl=en
+FINAL: https://support.google.com/gemini/answer/14903178?hl=en
+STATUS: 200
+FETCHED: 2026-12-16T12:49:38+09:00
+KIND: html
+
+==== BODY ====
+Attach & analyze files in Gemini Apps - Computer - Gemini Apps Help
+(meta description: You can attach documents, spreadsheets, notebooks, photos, videos, and more to Gemini Apps to get answers, summaries, and insights about your content. What you need If you’re signed in to a work)
+[Skip to main content](https://support.google.com/gemini/answer/14903178?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Apps Help](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/answer/14903178%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en&help_center_link=CIrPjQcSNEF0dGFjaCAmYW1wOyBhbmFseXplIGZpbGVzIGluIEdlbWluaSBBcHBzIC0gQ29tcHV0ZXI)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en&help_center_link=CIrPjQcSNEF0dGFjaCAmYW1wOyBhbmFseXplIGZpbGVzIGluIEdlbWluaSBBcHBzIC0gQ29tcHV0ZXI)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+# Attach & analyze files in Gemini Apps
+
+You can attach documents, spreadsheets, notebooks, photos, videos, and more to Gemini Apps to get answers, summaries, and insights about your content.
+
+## What you need
+
+- If you’re signed in to a work or school Google Account:
+
+- To attach files from Google Drive, access to apps in Gemini must be enabled by your organization’s Workspace administrator. [Learn about administrators](https://support.google.com/accounts/answer/6208960).
+
+- Learn more about [using Gemini Apps with a work or school account](https://support.google.com/gemini/answer/14620100) or [how to enable access to apps in Gemini Apps](https://support.google.com/a/answer/15293691).
+
+To use this feature, you must be signed in to Gemini Apps. [Learn how to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668).
+
+Tip: To get higher limits for this feature, like the ability to attach more files or ask Gemini Apps to reference attached files in more chats, you can upgrade to a Google AI plan. Learn more [about limits](https://support.google.com/gemini/answer/16275805) and [how to upgrade](https://support.google.com/gemini/answer/14517446).
+
+## [Attach files & code]
+
+### In the Gemini web app
+
+- On your computer, go to [gemini.google.com](https://gemini.google.com/).
+
+- In the text box at the bottom, enter your question or prompt.
+
+- Click Add files .
+
+- To attach a supported file from your device: click Upload Files .
+
+- To add a code folder: click More Uploads Import Code Upload folder.
+
+- To add a GitHub repository: More Uploads Import Code and enter the GitHub repository or branch URL. [Learn more about adding GitHub repositories](https://support.google.com/gemini/answer/16176929).
+
+- To add a supported file from your Google Drive: click Add from Drive .
+
+- To add files from your Drive, you need to have [History](https://myactivity.google.com/product/gemini?utm_source=help) on and connect Google Workspace to Gemini Apps. If it’s not connected, you'll get the option to connect it. [Learn about your Gemini Apps and Google Workspace data](https://support.google.com/gemini/answer/13594961#data_exchange).
+
+- To add a notebook: click More Uploads Notebooks .
+
+- Click Submit .
+
+Tips:
+
+- You can add up to 10 (subject to availability) of any kind of supported file in the same prompt, such as documents, images, or videos.
+
+- If you get an error that Gemini failed to analyze your file correctly, re-attach it.
+
+[In Gemini in Chrome]
+
+- Open Chrome and navigate to a page you want to analyze or summarize.
+
+- At the top of your browser, click Gemini in Chrome .
+
+- At the bottom of the text box, enter your question or prompt.
+
+- Click Add files .
+
+- To upload a supported file from your device: click Files .
+
+- You can click, drag, and drop images from a web page. 
+
+- You can copy and paste images from a webpage.
+
+- Click Submit .
+
+### []File types & attachment limits
+
+- Gemini Apps support most file types.
+
+- Up to 10 files (subject to availability) can be attached in the same prompt. When uploading a folder, each file inside will count towards this limit.
+
+- Each video can be up to 2 GB. All other supported file types can be up to 100 MB.
+
+- Total video length can be up to 5 minutes. Upgrade to Google AI Pro or Google AI Ultra to extend total attachment length to 1 hour.
+
+- Total audio length can be up to 10 minutes. Upgrade to Google AI Pro or Google AI Ultra to extend total attachment length to 3 hours.
+
+- One code folder, or one GitHub repository, with up to 5,000 files and a maximum size of 100 MB, can be added to a chat. [Learn more about adding GitHub repositories](https://support.google.com/gemini/answer/16176929).
+
+- ZIP files:
+
+- Can contain up to 10 files (subject to availability). 
+
+- Can be up to 100 MB.
+
+- Can’t include video or audio files.
+
+## Create a chart based on your data
+
+You can ask the Gemini web app to create a chart based on your attacheded spreadsheet(s), zoom in to explore the chart, and customize the chart for your needs.
+
+### Customize a chart
+
+- Below the chart, tap Edit . 
+
+- Choose how you want the chart to change. For example, you can edit  things like the chart type and labels. 
+
+- Tap Update.
+
+## File upload error messages
+
+["Delete data to upload file"]
+
+Gemini Apps have a storage limit for data saved from previous Gemini history, including your chats and any files you’ve attached to Gemini Apps. This limit is independent from your Google Drive or Google Workspace storage limit. If you reach your storage limit in Gemini Apps, you'll get this error message and you won’t be able to attach files until you clear some storage space.
+
+### How to clear storage space in Gemini Apps
+
+#### If you have a personal Google Account
+
+Important: Chats with attached files such as videos, photos, or files from Google Drive or Gemini Notebook take up more storage space in Gemini Apps.
+
+To delete your Gemini history to clear storage space:
+
+- Go to [gemini.google.com](https://gemini.google.com).
+
+- Click or tap Settings History .
+
+- Choose the Gemini history your want to delete.
+
+Tip: It may take several minutes for deleted Gemini history to clear storage space. If you get the same error message, try waiting before you attach a new file. If you still get the error message, try deleting additional Gemini history.
+
+#### If you have a Workspace account through work, school, or another organization
+
+Only a Workspace administrator can delete Gemini history for a work or school account. [Learn more about Gemini history for work and school users](https://support.google.com/gemini/answer/14620100#work_school_activity).
+
+Contact your administrator to delete Gemini history to free up space. [Learn how to find your administrator.](https://support.google.com/a/answer/6208960)
+
+[“You’ve reached your limit for chats with files”]
+
+There are rolling limits for how much you can attach and analyze files in a period of time. After some time, the limit will reset, and you will be able to attach and analyze files again.
+
+If you would like to attach and analyze more files, try again later or [upgrade to a Google AI plan](https://support.google.com/gemini/answer/14517446) for higher usage limits.
+
+[“Your uploads may be too large for the best results”]
+
+If you try to attach a file that is too large, Gemini may provide a response that misses connections or details throughout the content. This is most relevant for prompts that require attention to many details scattered throughout large file(s).
+
+For better results, upload smaller files with less content, or [upgrade to Google AI Pro or Google AI Ultra](https://support.google.com/gemini/answer/14517446) for a larger 1 million token context window.
+
+[What does it mean when my prompt exceeds the context window?]
+
+If you’re using Gemini Apps with a work or school Google Account, you might get a message that you’ve exceeded the context window for attaching and analyzing files.
+
+#### What is a context window?
+
+When you attach files to Gemini Apps, it needs to "read" the content to provide useful insights or answers. The context window is like the reading capacity. It determines how much content can be understood together at one time.
+
+#### What does it mean when my prompt exceeds the context window?
+
+A larger context window allows Gemini to read and comprehend more. For example, with a 1M token context window, Gemini can understand up to 1,500 pages of text or 30,000 lines of code.
+
+If you exceed the context window, this could lead to responses that don’t take into account all the content provided or miss connections or details throughout the content. This is most relevant for prompts that require attention to many details scattered throughout large files.
+
+## Related resources
+
+- [Use Gemini Apps](https://support.google.com/gemini/answer/13275745)
+
+- [Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446)
+
+- [Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044)
+
+[Computer](https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DDesktop) [Android phone & tablet](https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DAndroid)[iPhone & iPad](https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DiOS)
+More
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=CIrPjQcSNEF0dGFjaCAmYW1wOyBhbmFseXplIGZpbGVzIGluIEdlbWluaSBBcHBzIC0gQ29tcHV0ZXI)
+
+true
+
+## [Help](https://support.google.com/gemini?hl=en#topic=13194540)
+
+-
+1 of 21
+[Use Gemini Apps](https://support.google.com/gemini/answer/13275745?hl=en&ref_topic=13194540)
+
+-
+2 of 21
+[What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en&ref_topic=13194540)
+
+-
+3 of 21
+[About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en&ref_topic=13194540)
+
+-
+4 of 21
+[Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en&ref_topic=13194540)
+
+-
+5 of 21
+[Find & manage your recent chats in Gemini Apps](https://support.google.com/gemini/answer/13666746?hl=en&ref_topic=13194540)
+
+-
+6 of 21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en&ref_topic=13194540)
+
+-
+7 of 21
+[Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=13194540)
+
+-
+8 of 21
+[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=13194540)
+
+-
+9 of 21
+[Where you can use the Gemini web app](https://support.google.com/gemini/answer/13575153?hl=en&ref_topic=13194540)
+
+-
+10 of 21
+[Attach & analyze files in Gemini Apps](https://support.google.com/gemini/answer/14903178?hl=en#)
+
+-
+11 of 21
+[Organize your projects with notebooks in Gemini Apps](https://support.google.com/gemini/answer/16972047?hl=en&ref_topic=13194540)
+
+-
+12 of 21
+[Schedules in Gemini Apps](https://support.google.com/gemini/answer/16316416?hl=en&ref_topic=13194540)
+
+-
+13 of 21
+[Verify AI-generated images, videos, and audio](https://support.google.com/gemini/answer/16722517?hl=en&ref_topic=13194540)
+
+-
+14 of 21
+[Import from other AI platforms to Gemini Apps](https://support.google.com/gemini/answer/16868299?hl=en&ref_topic=13194540)
+
+-
+15 of 21
+[Learn about generative AI](https://support.google.com/gemini/answer/13954172?hl=en&ref_topic=13194540)
+
+-
+16 of 21
+[Learn in creative ways with generative AI](https://support.google.com/gemini/answer/15216790?hl=en&ref_topic=13194540)
+
+-
+17 of 21
+[Guide your child's Gemini Apps experience](https://support.google.com/gemini/answer/16109150?hl=en&ref_topic=13194540)
+
+-
+18 of 21
+[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en&ref_topic=13194540)
+
+-
+19 of 21
+[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en&ref_topic=13194540)
+
+-
+20 of 21
+[Customize your Gemini chats experience](https://support.google.com/gemini/answer/18736938?hl=en&ref_topic=13194540)
+
+-
+21 of 21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=en&ref_topic=13194540)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+4455469500179829364
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false
