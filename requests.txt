@@ -1,3 +1,2 @@
-id: 20261216T215656-19d242c5
+id: 20261216T215958-fc152d65
 https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/
-https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/
