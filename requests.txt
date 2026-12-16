@@ -1,20 +1,16 @@
-id: 20261216T214701-e4fb1438
-https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/
-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
-https://claude.com/claude-for-microsoft-365
-https://claude.com/product/claude-science
-https://support.claude.com/en/?q=Claude%20for%20Outlook
-https://support.claude.com/ja/?q=Claude%20for%20Outlook
-https://support.claude.com/en/?q=Claude%20Science
-https://support.claude.com/sitemap.xml
-https://support.google.com/gemini/?hl=ja
-https://support.google.com/gemini/?hl=en
-https://support.google.com/gemininotebook/?hl=ja
-https://support.google.com/notebooklm/?hl=ja
-https://support.google.com/notebooklm/?hl=en
-https://claude.com/changelog/rss.xml
-https://support.google.com/notebooklm/answer/16212820?hl=en
-https://support.google.com/notebooklm/answer/16212820?hl=ja
-https://claude.com/changelog/claude-for-powerpoint-parallel-slides
+id: 20261216T214804-30951611
+https://support.google.com/gemininotebook/answer/17670842?hl=en
+https://support.google.com/gemininotebook/answer/17670842?hl=ja
+https://support.google.com/gemininotebook/answer/16213268?hl=en
+https://support.google.com/gemininotebook/answer/16213268?hl=ja
+https://support.google.com/gemininotebook/answer/16296687?hl=en
+https://support.claude.com/en/articles/16563838-get-started-with-claude-science
+https://support.claude.com/ja/articles/16563838-get-started-with-claude-science
+https://claude.com/docs/claude-science/migration-faq
+https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook
+https://claude.com/changelog/claude-for-word-redlining
+https://support.google.com/gemini/answer/15274899?hl=en
+https://www.anthropic.com/supported-countries
+https://claude.com/pricing
+https://gemini.google/overview/music-generation/
+https://gemini.google/overview/gemini-live/
