@@ -774,6 +774,18 @@
       "date": "2026-12-15",
       "title": "Claude profiles now available on Max plans",
       "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+      "date": "2026-12-15",
+      "title": "Design and Slides are now generally available in Claude Desktop on 3P",
+      "result": "載せない（管理者向け）"
     }
   ]
 }
