@@ -1,0 +1,272 @@
+URL: https://support.google.com/gemini/answer/18263854?hl=ja
+FINAL: https://support.google.com/gemini/answer/18263854?hl=ja
+STATUS: 200
+FETCHED: 2026-12-16T12:48:37+09:00
+KIND: html
+
+==== BODY ====
+Windows 向け Gemini アプリを使用する - Gemini アプリ ヘルプ
+(meta description: Gemini アプリを使用すると、Windows デスクトップから直接 Gemini にすばやくアクセスできます。回答を得たり、コンテンツの下書きを作成したり、アプリやウェブブラウザをまたいでアイデアをブレインストーミングしたりできます。 必要なもの 個人の Google アカウント、または管理者が Gemini へのアクセスを有効にしている仕事用または学校用 Google アカウント。)
+[メイン コンテンツにスキップ](https://support.google.com/gemini/answer/18263854?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/answer/18263854%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CK7e2ggSLldpbmRvd3Mg5ZCR44GRIEdlbWluaSDjgqLjg5fjg6rjgpLkvb_nlKjjgZnjgos)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=ja&help_center_link=CK7e2ggSLldpbmRvd3Mg5ZCR44GRIEdlbWluaSDjgqLjg5fjg6rjgpLkvb_nlKjjgZnjgos)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+通知
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+# Windows 向け Gemini アプリを使用する
+
+Gemini アプリを使用すると、Windows デスクトップから直接 Gemini にすばやくアクセスできます。回答を得たり、コンテンツの下書きを作成したり、アプリやウェブブラウザをまたいでアイデアをブレインストーミングしたりできます。
+
+## 必要なもの
+
+- 個人の Google アカウント、または管理者が Gemini へのアクセスを有効にしている仕事用または学校用 Google アカウント。
+
+- Windows 10 以降を搭載した PC。
+
+- 8 GB 以上の RAM。
+
+- インストール用の 200 MB 以上のディスク空き容量。
+
+- 安定したインターネット接続。
+
+## Windows 用の Gemini アプリをダウンロードしてインストールする
+
+- PC で [gemini.google/desktop](https://gemini.google/desktop) にアクセスします。
+
+- ダウンロード アイコン をクリックし、GeminiSetup.exe ファイルを保存します。
+
+- ダウンロードした GeminiSetup.exe ファイルを開き、画面上の手順に沿って操作します。
+
+- スタート メニューを開き、Gemini をダブルクリックします。
+
+- Google アカウントでログインします。
+
+ヒント: 
+
+- Gemini にすばやくアクセスするには、キーボード ショートカット（Alt+Space）を使用します。
+
+- アップデートが利用可能な場合は、Windows 用の Gemini を開いたときに右下に通知が表示されます。[再起動して更新] をクリックして Gemini を再起動し、アップデートをインストールします。
+
+ 
+
+## Gemini アプリの機能を試す
+
+Windows 向け Gemini アプリはデスクトップ エクスペリエンスと統合されているため、次のようなことができます。
+
+- すばやく回答を得る: 質問すると、リアルタイムで回答が返ってきます。
+
+- コンテンツの下書き: メール、ドキュメント、クリエイティブな文章のアイデア、アウトライン、完全な下書きを生成します。
+
+- 情報を要約する: 記事、ドキュメント、ウェブページの簡潔な要約を取得できます。
+
+- アイデアをブレインストーミングする: Gemini を使用して、複雑な問題について考えたり、クリエイティブなソリューションを生成したりできます。
+
+- コーディング サポートを利用する: さまざまなプログラミング言語でのコードの記述、デバッグ、説明をサポートしてもらえます。
+
+- 画像を分析する: 画像をアップロードして、その内容について Gemini に質問できます。
+
+## 関連資料
+
+- [Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745)
+
+- [Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/14554984)
+
+- [Gemini in Chrome を使用する](https://support.google.com/gemini/answer/16283624)
+
+ 
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CK7e2ggSLldpbmRvd3Mg5ZCR44GRIEdlbWluaSDjgqLjg5fjg6rjgpLkvb_nlKjjgZnjgos)
+
+true
+
+## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=13194540)
+
+-
+1/21
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=13194540)
+
+-
+2/21
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=13194540)
+
+-
+3/21
+[Gemini モデルについて](https://support.google.com/gemini/answer/18648722?hl=ja&ref_topic=13194540)
+
+-
+4/21
+[Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
+
+-
+5/21
+[Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+-
+6/21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=ja&ref_topic=13194540)
+
+-
+7/21
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=13194540)
+
+-
+8/21
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=13194540)
+
+-
+9/21
+[Gemini ウェブアプリを利用できる言語と国 / 地域](https://support.google.com/gemini/answer/13575153?hl=ja&ref_topic=13194540)
+
+-
+10/21
+[Gemini アプリでファイルを添付して分析する](https://support.google.com/gemini/answer/14903178?hl=ja&ref_topic=13194540)
+
+-
+11/21
+[Gemini アプリのノートブックでプロジェクトを整理する](https://support.google.com/gemini/answer/16972047?hl=ja&ref_topic=13194540)
+
+-
+12/21
+[Gemini アプリのスケジュール](https://support.google.com/gemini/answer/16316416?hl=ja&ref_topic=13194540)
+
+-
+13/21
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13194540)
+
+-
+14/21
+[他の AI プラットフォームから Gemini アプリにインポートする](https://support.google.com/gemini/answer/16868299?hl=ja&ref_topic=13194540)
+
+-
+15/21
+[生成 AI の詳細](https://support.google.com/gemini/answer/13954172?hl=ja&ref_topic=13194540)
+
+-
+16/21
+[生成 AI を使ってクリエイティブに学習する](https://support.google.com/gemini/answer/15216790?hl=ja&ref_topic=13194540)
+
+-
+17/21
+[お子様による Gemini アプリの利用をサポートする](https://support.google.com/gemini/answer/16109150?hl=ja&ref_topic=13194540)
+
+-
+18/21
+[Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627?hl=ja&ref_topic=13194540)
+
+-
+19/21
+[Windows 向け Gemini アプリを使用する](https://support.google.com/gemini/answer/18263854?hl=ja#)
+
+-
+20/21
+[Gemini とのチャット エクスペリエンスをカスタマイズする](https://support.google.com/gemini/answer/18736938?hl=ja&ref_topic=13194540)
+
+-
+21/21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=ja&ref_topic=13194540)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+13168712227094000127
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

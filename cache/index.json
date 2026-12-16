@@ -829,7 +829,7 @@
  },
  "https://support.google.com/gemini/answer/17011627?hl=en": {
   "url": "https://support.google.com/gemini/answer/17011627?hl=en",
-  "fetched": "2026-12-16T06:50:48+09:00",
+  "fetched": "2026-12-16T12:48:40+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/17011627?hl=en",
   "content_type": "text/html; charset=UTF-8",
@@ -841,7 +841,7 @@
  },
  "https://support.google.com/gemini/answer/17011627?hl=ja": {
   "url": "https://support.google.com/gemini/answer/17011627?hl=ja",
-  "fetched": "2026-12-16T06:50:47+09:00",
+  "fetched": "2026-12-16T12:48:42+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/17011627?hl=ja",
   "content_type": "text/html; charset=UTF-8",
@@ -1168,5 +1168,83 @@
   "chars": 9035,
   "truncated": false,
   "file": "cache/27d1cb96a513b7d6.txt"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/": {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+  "fetched": "2026-12-16T12:48:33+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Lyria 4 launches in Google Flow Music",
+  "kind": "html",
+  "chars": 26706,
+  "truncated": false,
+  "file": "cache/72acf6de757cb7ba.txt"
+ },
+ "https://support.google.com/gemini/answer/16901237?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/16901237?hl=ja",
+  "fetched": "2026-12-16T12:48:34+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/16901237?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini アプリで音楽を生成する - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 8142,
+  "truncated": false,
+  "file": "cache/edd86c7d95f93b71.txt"
+ },
+ "https://support.google.com/gemini/answer/16901237?hl=en": {
+  "url": "https://support.google.com/gemini/answer/16901237?hl=en",
+  "fetched": "2026-12-16T12:48:36+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/16901237?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Generate music with Gemini Apps - Android phone & tablet - Gemini Apps Help",
+  "kind": "html",
+  "chars": 9934,
+  "truncated": false,
+  "file": "cache/ee600b26fb3ff67d.txt"
+ },
+ "https://support.google.com/gemini/answer/18263854?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/18263854?hl=ja",
+  "fetched": "2026-12-16T12:48:37+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/18263854?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Windows 向け Gemini アプリを使用する - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 6707,
+  "truncated": false,
+  "file": "cache/c977a9d42f72d96e.txt"
+ },
+ "https://support.google.com/gemini/answer/18263854?hl=en": {
+  "url": "https://support.google.com/gemini/answer/18263854?hl=en",
+  "fetched": "2026-12-16T12:48:38+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/18263854?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Use the Gemini app for Windows - Gemini Apps Help",
+  "kind": "html",
+  "chars": 7891,
+  "truncated": false,
+  "file": "cache/ddb2422e71af08fe.txt"
+ },
+ "https://www.flowmusic.app/": {
+  "url": "https://www.flowmusic.app/",
+  "fetched": "2026-12-16T12:48:43+09:00",
+  "status": 0,
+  "error": "許可していないドメイン",
+  "file": "cache/171c2d5c574dd805.txt"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/": {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/",
+  "fetched": "2026-12-16T12:48:44+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 29620,
+  "truncated": false,
+  "file": "cache/7eaf016811ea20c7.txt"
  }
 }

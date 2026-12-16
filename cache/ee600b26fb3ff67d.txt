@@ -1,0 +1,289 @@
+URL: https://support.google.com/gemini/answer/16901237?hl=en
+FINAL: https://support.google.com/gemini/answer/16901237?hl=en
+STATUS: 200
+FETCHED: 2026-12-16T12:48:36+09:00
+KIND: html
+
+==== BODY ====
+Generate music with Gemini Apps - Android phone & tablet - Gemini Apps Help
+(meta description: You can create music tracks directly with Gemini Apps with Lyria, our AI music generator. Describe the track you have in mind, Gemini Apps will create music and lyrics. When you’re done, you can downl)
+[Skip to main content](https://support.google.com/gemini/answer/16901237?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Apps Help](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/answer/16901237%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en&help_center_link=CPXIhwgSPEdlbmVyYXRlIG11c2ljIHdpdGggR2VtaW5pIEFwcHMgLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en&help_center_link=CPXIhwgSPEdlbmVyYXRlIG11c2ljIHdpdGggR2VtaW5pIEFwcHMgLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+# Generate music with Gemini Apps
+
+You can create music tracks directly with Gemini Apps with [Lyria, our AI music generator](https://gemini.google/overview/music-generation/). Describe the track you have in mind, Gemini Apps will create music and lyrics. When you’re done, you can download your completed track, send it to friends, or share it on social media.
+
+## What you need
+
+To generate music with Gemini apps you need to: 
+
+- Be 18 years of age or older.
+
+- Be signed in with a personal Google Account or a supported work or school account. [Learn how to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668).
+
+- Have [History](https://myactivity.google.com/product/gemini?utm_source=help) on.
+
+## Create music with Gemini
+
+Important: To create a full track, switch the model to “Pro”  [Learn how to switch Gemini models](https://support.google.com/gemini/answer/13275745#switch_model).
+
+[In the Gemini web app]
+
+- On your Android phone or tablet, go to [gemini.google.com](https://gemini.google.com).
+
+- At the bottom of the text box, tap Upload & tools   Create music .
+
+- (Optional) Upload images or videos for added context.[ Learn how to upload files](https://support.google.com/gemini/answer/14903178).
+
+- Tip: If you have an Google AI Ultra plan you can also upload audio files as references for your created track. In the EEA, Switzerland, the UK, and certain US states you can't upload a file with human vocals as a reference.
+
+- Enter your prompt to generate a music track. [Check tips for music generation prompts](https://support.google.com/gemini/answer/16901237#music_prompt_tips).
+
+[In the Gemini mobile app]
+
+- On your Android phone or tablet, open Gemini .
+
+- At the bottom of the text box,  tap Upload & tools  Create music .
+
+- (Optional) Upload images or videos for added context. [Learn how to upload files](https://support.google.com/gemini/answer/14903178).
+
+- Tip: If you have an Google AI Ultra plan you can also upload audio files as references for your created track. In the EEA, Switzerland, the UK, and certain US states you can't upload a file with human vocals as a reference.
+
+- Enter your prompt to generate a music track. [Check tips for music generation prompts](https://support.google.com/gemini/answer/16901237#music_prompt_tips).
+
+Tip: (optional) You can use the drop downs to:
+
+- Define the length of your track by choosing between short (about 1 minute) or full (about 2-3 minutes).
+
+- Choose whether your track has vocals or not.
+
+- Select a genre for your track.
+
+### Examples
+
+- Create an intro track for my podcast about cats.
+
+- Write a short song about the Italian Renaissance.
+
+- Compose a lo-fi hip-hop beat with a chill, melancholic vibe and a simple piano melody.
+
+- Write a nostalgic song about my hometown.
+
+ 
+
+## Download or share your created track
+
+Once you’ve generated a track, you can choose to save or share it:
+
+#### Download your track: 
+
+- In the top right of the image for your track, tap Download  .
+
+- Choose whether to download the video with cover art (as MP4 or the audio-only file (MP3) to your Android phone or tablet.
+
+#### Share your track:
+
+- In the top right of the image for your track, tap Share .
+
+- Copy the shareable link to send your track to friends or upload to social media.
+
+###  About your created track
+
+- Your generated music is delivered as a video file complete with custom cover art.
+
+- Each generated track will have an embedded digital watermark to help identify it as AI-generated.
+
+### []Tips for music generation prompts
+
+- Start your prompt with words like write, compose, or create.
+
+- Describe the genre of music you want such as modern country, hip-hop, indie rock, or big band swing. Optionally, you can specify which instruments should be included
+
+- Include detailed info about the track. This can include the subject of the track, what the subject is doing, and the background or setting.
+
+### Music generation limits
+
+- There are limits for how many tracks you can create with Lyria. You’ll get a notification when you’ve exceeded the limit. You can upgrade your subscription or wait for your limit to refresh. [Learn about limits and upgrades for Google AI subscribers.](https://support.google.com/gemini/answer/16275805)
+
+## Related resources
+
+- [About Lyria and music generation](https://gemini.google/overview/music-generation/)
+
+- [Use Gemini Apps](https://support.google.com/gemini/answer/13275745)
+
+- [Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627)
+
+- [Generate & edit images with Gemini Apps](https://support.google.com/gemini/answer/14286560)
+
+- [Generate videos with Gemini Apps](https://support.google.com/gemini/answer/16126339)
+
+- [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+
+[Android phone & tablet](https://support.google.com/gemini/answer/16901237?hl=en&co=GENIE.Platform%3DAndroid) [Computer](https://support.google.com/gemini/answer/16901237?hl=en&co=GENIE.Platform%3DDesktop)[iPhone & iPad](https://support.google.com/gemini/answer/16901237?hl=en&co=GENIE.Platform%3DiOS)
+More
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=CPXIhwgSPEdlbmVyYXRlIG11c2ljIHdpdGggR2VtaW5pIEFwcHMgLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)
+
+true
+
+## [Help](https://support.google.com/gemini?hl=en#topic=16079905)
+
+-
+1 of 13
+[Generate & edit images with Gemini Apps](https://support.google.com/gemini/answer/14286560?hl=en&ref_topic=16079905)
+
+-
+2 of 13
+[Create docs, apps & more with Canvas](https://support.google.com/gemini/answer/16047321?hl=en&ref_topic=16079905)
+
+-
+3 of 13
+[Generate videos with Gemini Apps](https://support.google.com/gemini/answer/16126339?hl=en&ref_topic=16079905)
+
+-
+4 of 13
+[Generate music with Gemini Apps](https://support.google.com/gemini/answer/16901237?hl=en#)
+
+-
+5 of 13
+[Create and use an avatar in Gemini Apps](https://support.google.com/gemini/answer/16984474?hl=en&ref_topic=16079905)
+
+-
+6 of 13
+[Create & manage styles with Gemini Apps](https://support.google.com/gemini/answer/19038835?hl=en&ref_topic=16079905)
+
+-
+7 of 13
+[Use Deep Research in Gemini Apps](https://support.google.com/gemini/answer/15719111?hl=en&ref_topic=16079905)
+
+-
+8 of 13
+[Create quizzes, flashcards, practice tests & more in Gemini Apps](https://support.google.com/gemini/answer/16275879?hl=en&ref_topic=16079905)
+
+-
+9 of 13
+[Generate Audio Overviews in Gemini Apps](https://support.google.com/gemini/answer/16047373?hl=en&ref_topic=16079905)
+
+-
+10 of 13
+[Create an illustrated storybook in Gemini Apps](https://support.google.com/gemini/answer/16434396?hl=en&ref_topic=16079905)
+
+-
+11 of 13
+[Use learning tools in Gemini Apps](https://support.google.com/gemini/answer/16448384?hl=en&ref_topic=16079905)
+
+-
+12 of 13
+[Draft Gmail messages in Gemini chats](https://support.google.com/gemini/answer/18741629?hl=en&ref_topic=16079905)
+
+-
+13 of 13
+[Use Google Antigravity in the Gemini app on Mac](https://support.google.com/gemini/answer/18755601?hl=en&ref_topic=16079905)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+1290834994677954571
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

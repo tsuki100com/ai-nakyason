@@ -1,0 +1,272 @@
+URL: https://support.google.com/gemini/answer/18263854?hl=en
+FINAL: https://support.google.com/gemini/answer/18263854?hl=en
+STATUS: 200
+FETCHED: 2026-12-16T12:48:38+09:00
+KIND: html
+
+==== BODY ====
+Use the Gemini app for Windows - Gemini Apps Help
+(meta description: You can get quick access to Gemini directly from your Windows desktop with the Gemini app. Get answers, draft content, and brainstorm ideas across apps and your web browser. What you need A perso)
+[Skip to main content](https://support.google.com/gemini/answer/18263854?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Apps Help](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/answer/18263854%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en&help_center_link=CK7e2ggSHlVzZSB0aGUgR2VtaW5pIGFwcCBmb3IgV2luZG93cw)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en&help_center_link=CK7e2ggSHlVzZSB0aGUgR2VtaW5pIGFwcCBmb3IgV2luZG93cw)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+# Use the Gemini app for Windows
+
+You can get quick access to Gemini directly from your Windows desktop with the Gemini app. Get answers, draft content, and brainstorm ideas across apps and your web browser.
+
+## What you need
+
+- A personal Google Account or a work or school Google Account with access to Gemini turned on by your administrator.
+
+- A PC running Windows 10 or later.
+
+- 8 GB of RAM or more.
+
+- At least 200 MB of available disk space for installation.
+
+- A stable internet connection.
+
+## Download and install the Gemini app for Windows
+
+- Go to [gemini.google/desktop](https://gemini.google/desktop) on your PC.
+
+- Click Download  and save the GeminiSetup.exe file.
+
+- Open the downloaded GeminiSetup.exe file and follow the instructions on screen.
+
+- Open your Start menu and double-click Gemini .
+
+- Sign in with your Google Account.
+
+Tips: 
+
+- For quick access to Gemini, you can use the keyboard shortcut Alt + Space.
+
+- If an update is available, you’ll get a notification in the bottom right when you open Gemini for Windows. Click Restart to update to restart Gemini and install the update
+
+ 
+
+## Explore Gemini app features
+
+The Gemini app for Windows integrates with your desktop experience, so you can do things like:
+
+- Get quick answers: Ask questions and receive responses in real time.
+
+- Draft content: Generate ideas, outlines, and full drafts for emails, documents, or creative writing.
+
+- Summarize information: Get concise summaries of articles, documents, or web pages.
+
+- Brainstorm ideas: Use Gemini to help you think through complex problems or generate creative solutions.
+
+- Get coding help: Write, debug, and explain code in various programming languages.
+
+- Analyze images: Upload images and ask Gemini questions about their content.
+
+- Stay ahead of your day  with proactive updates and background tasks. [Learn how use and manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148).
+
+## Related resources
+
+- [Use Gemini Apps](https://support.google.com/gemini/answer/13275745)
+
+- [Get started with the Gemini mobile app](https://support.google.com/gemini/answer/14554984)
+
+- [Use Gemini in Chrome](https://support.google.com/gemini/answer/16283624)
+
+ 
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=CK7e2ggSHlVzZSB0aGUgR2VtaW5pIGFwcCBmb3IgV2luZG93cw)
+
+true
+
+## [Help](https://support.google.com/gemini?hl=en#topic=13194540)
+
+-
+1 of 21
+[Use Gemini Apps](https://support.google.com/gemini/answer/13275745?hl=en&ref_topic=13194540)
+
+-
+2 of 21
+[What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en&ref_topic=13194540)
+
+-
+3 of 21
+[About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en&ref_topic=13194540)
+
+-
+4 of 21
+[Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en&ref_topic=13194540)
+
+-
+5 of 21
+[Find & manage your recent chats in Gemini Apps](https://support.google.com/gemini/answer/13666746?hl=en&ref_topic=13194540)
+
+-
+6 of 21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en&ref_topic=13194540)
+
+-
+7 of 21
+[Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=13194540)
+
+-
+8 of 21
+[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=13194540)
+
+-
+9 of 21
+[Where you can use the Gemini web app](https://support.google.com/gemini/answer/13575153?hl=en&ref_topic=13194540)
+
+-
+10 of 21
+[Attach & analyze files in Gemini Apps](https://support.google.com/gemini/answer/14903178?hl=en&ref_topic=13194540)
+
+-
+11 of 21
+[Organize your projects with notebooks in Gemini Apps](https://support.google.com/gemini/answer/16972047?hl=en&ref_topic=13194540)
+
+-
+12 of 21
+[Schedules in Gemini Apps](https://support.google.com/gemini/answer/16316416?hl=en&ref_topic=13194540)
+
+-
+13 of 21
+[Verify AI-generated images, videos, and audio](https://support.google.com/gemini/answer/16722517?hl=en&ref_topic=13194540)
+
+-
+14 of 21
+[Import from other AI platforms to Gemini Apps](https://support.google.com/gemini/answer/16868299?hl=en&ref_topic=13194540)
+
+-
+15 of 21
+[Learn about generative AI](https://support.google.com/gemini/answer/13954172?hl=en&ref_topic=13194540)
+
+-
+16 of 21
+[Learn in creative ways with generative AI](https://support.google.com/gemini/answer/15216790?hl=en&ref_topic=13194540)
+
+-
+17 of 21
+[Guide your child's Gemini Apps experience](https://support.google.com/gemini/answer/16109150?hl=en&ref_topic=13194540)
+
+-
+18 of 21
+[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en&ref_topic=13194540)
+
+-
+19 of 21
+[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en#)
+
+-
+20 of 21
+[Customize your Gemini chats experience](https://support.google.com/gemini/answer/18736938?hl=en&ref_topic=13194540)
+
+-
+21 of 21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=en&ref_topic=13194540)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+14900888144834850744
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

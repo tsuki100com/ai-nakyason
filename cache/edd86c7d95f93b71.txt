@@ -1,0 +1,291 @@
+URL: https://support.google.com/gemini/answer/16901237?hl=ja
+FINAL: https://support.google.com/gemini/answer/16901237?hl=ja
+STATUS: 200
+FETCHED: 2026-12-16T12:48:34+09:00
+KIND: html
+
+==== BODY ====
+Gemini アプリで音楽を生成する - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ
+(meta description: Gemini アプリでは、Google の AI 音楽生成ツールである Lyria を使って、音楽トラックを直接作成できます。思い描いている音楽のイメージを伝えると、Gemini アプリが曲と歌詞を作成します。完成したトラックは、ダウンロードして友達に送信したり、ソーシャル メディアに投稿したりできます。 必要なもの Gemini アプリで音楽を生成する)
+[メイン コンテンツにスキップ](https://support.google.com/gemini/answer/16901237?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/answer/16901237%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CPXIhwgSYkdlbWluaSDjgqLjg5fjg6rjgafpn7Pmpb3jgpLnlJ_miJDjgZnjgosgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=ja&help_center_link=CPXIhwgSYkdlbWluaSDjgqLjg5fjg6rjgafpn7Pmpb3jgpLnlJ_miJDjgZnjgosgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+通知
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+# Gemini アプリで音楽を生成する
+
+Gemini アプリでは、[Google の AI 音楽生成ツールである Lyria](https://gemini.google/overview/music-generation/) を使って、音楽トラックを直接作成できます。思い描いている音楽のイメージを伝えると、Gemini アプリが曲と歌詞を作成します。完成したトラックは、ダウンロードして友達に送信したり、ソーシャル メディアに投稿したりできます。
+
+## 必要なもの
+
+Gemini アプリで音楽を生成するには、次の要件を満たす必要があります。
+
+- 18 歳以上であること。
+
+- 個人の Google アカウント、または対象となる仕事用または学校用のアカウントでログインしていること。[Gemini アプリへのログイン方法](https://support.google.com/gemini/answer/13278668)
+
+- [[履歴](https://myactivity.google.com/product/gemini?utm_source=help)] がオンになっていること。
+
+## Gemini で音楽を生成
+
+重要: フルトラックを作成するには、[Pro] に切り替えてください。[Gemini モデルを切り替える方法](https://support.google.com/gemini/answer/13275745#switch_model)
+
+[Gemini ウェブアプリの場合]
+
+- Android スマートフォンまたはタブレットで [gemini.google.com](https://gemini.google.com) にアクセスします。
+
+- テキスト ボックスの下部にある「アップロードとツール」アイコン [音楽を作成] をタップします。
+
+- （省略可）コンテキスト情報を追加するために画像や動画をアップロードします。[ファイルをアップロードする方法](https://support.google.com/gemini/answer/14903178)
+
+- ヒント: Google AI Ultra プランをご利用の場合は、作成したトラックの参照として音声ファイルをアップロードすることもできます。EEA、スイス、英国、および米国の一部の州では、人間の歌声が入ったファイルを参照用としてアップロードすることはできません。
+
+- 音楽トラックを生成するためのプロンプトを入力します。[音楽を生成するためのプロンプトのヒント](https://support.google.com/gemini/answer/16901237#music_prompt_tips)
+
+[Gemini モバイルアプリの場合]
+
+- Android スマートフォンまたはタブレットで Gemini を開きます。
+
+- テキスト ボックスの下部にある 「アップロードとツール」アイコン 音楽を作成] をタップします。
+
+- （省略可）コンテキスト情報を追加するために画像や動画をアップロードします。[ファイルをアップロードする方法](https://support.google.com/gemini/answer/14903178)
+
+- ヒント: Google AI Ultra プランをご利用の場合は、作成したトラックの参照として音声ファイルをアップロードすることもできます。EEA、スイス、英国、および米国の一部の州では、人間の歌声が入ったファイルを参照用としてアップロードすることはできません。
+
+- 音楽トラックを生成するためのプロンプトを入力します。[音楽を生成するためのプロンプトのヒント](https://support.google.com/gemini/answer/16901237#music_prompt_tips)
+
+ヒント:（省略可）プルダウンを使用して、次の操作を行うことができます。
+
+- トラックの長さを [短い]（約 1 分）または [フル]（約 2 ～ 3 分）から選択して定義する。
+
+- トラックにボーカルを含めるかどうかを選択する。
+
+- トラックのジャンルを選択する。
+
+### 例
+
+- 猫に関するポッドキャストのイントロ トラックを作成して
+
+- イタリア ルネサンスについての短い曲を作成して
+
+- チルでメランコリックな雰囲気とシンプルなピアノのメロディーが特徴のローファイ ヒップホップ ビートの曲を作成して
+
+- 故郷を懐かしむ歌を作って
+
+ 
+
+## 作成したトラックをダウンロードまたは共有する
+
+トラックを生成したら、保存または共有できます。
+
+#### トラックをダウンロードする:
+
+- トラックの画像の右上にあるダウンロード アイコン をタップします。
+
+- カバーアート付きの動画（MP4）または音声のみのファイル（MP3）を Android スマートフォンまたはタブレットにダウンロードするかどうかを選択します。
+
+#### トラックを共有する:
+
+- トラックの画像の右上にある共有アイコン をタップします。
+
+- 共有可能なリンクをコピーして、トラックを友だちに送信したり、ソーシャル メディアにアップロードしたりできます。
+
+### 作成したトラックについて
+
+- 生成された音楽は、カスタム カバーアート付きの動画ファイルとして提供されます。
+
+- 生成された各トラックには、AI 生成であることを識別するためのデジタル透かしが埋め込まれます。
+
+### []音楽を生成するためのプロンプトのヒント
+
+- プロンプトの最後に「曲を作成して」や「トラックを作って」や「歌を作って」といった言葉を含めます。
+
+- モダン カントリー、ヒップホップ、インディー ロック、ビッグバンド スイングなど、希望する音楽のジャンルを伝えます。使う楽器を指定することもできます。
+
+- トラックに関して詳しい説明を加えます。たとえば、トラックのテーマは何か、トラックの場面設定や背景のストーリーなどを入力します。
+
+### 音楽生成回数の上限
+
+- Lyria で生成できるトラックの数には上限があります。上限数を超えると通知が届きます。サブスクリプションをアップグレードするか、上限がリセットされるまでお待ちください。Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレードについては、[こちら](https://support.google.com/gemini/answer/16275805)をご覧ください。
+
+## 関連資料
+
+- [Lyria と音楽生成について](https://gemini.google/overview/music-generation/)
+
+- [Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745)
+
+- [Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627)
+
+- [Gemini アプリで画像を生成、編集する](https://support.google.com/gemini/answer/14286560)
+
+- [Gemini アプリで動画を生成する](https://support.google.com/gemini/answer/16126339)
+
+- [Gemini アプリのプライバシー ハブ](https://support.google.com/gemini/answer/13594961)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+[Android スマートフォン、Android タブレット](https://support.google.com/gemini/answer/16901237?hl=ja&co=GENIE.Platform%3DAndroid) [パソコン](https://support.google.com/gemini/answer/16901237?hl=ja&co=GENIE.Platform%3DDesktop)[iPhone と iPad](https://support.google.com/gemini/answer/16901237?hl=ja&co=GENIE.Platform%3DiOS)
+その他
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CPXIhwgSYkdlbWluaSDjgqLjg5fjg6rjgafpn7Pmpb3jgpLnlJ_miJDjgZnjgosgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)
+
+true
+
+## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=16079905)
+
+-
+1/13
+[Gemini アプリで画像を生成、編集する](https://support.google.com/gemini/answer/14286560?hl=ja&ref_topic=16079905)
+
+-
+2/13
+[Canvas でドキュメントやアプリなどを作成する](https://support.google.com/gemini/answer/16047321?hl=ja&ref_topic=16079905)
+
+-
+3/13
+[Gemini アプリで動画を生成する](https://support.google.com/gemini/answer/16126339?hl=ja&ref_topic=16079905)
+
+-
+4/13
+[Gemini アプリで音楽を生成する](https://support.google.com/gemini/answer/16901237?hl=ja#)
+
+-
+5/13
+[Gemini アプリでアバターを作成して使用する](https://support.google.com/gemini/answer/16984474?hl=ja&ref_topic=16079905)
+
+-
+6/13
+[Gemini アプリでスタイルを作成、管理する](https://support.google.com/gemini/answer/19038835?hl=ja&ref_topic=16079905)
+
+-
+7/13
+[Gemini アプリで Deep Research を利用する](https://support.google.com/gemini/answer/15719111?hl=ja&ref_topic=16079905)
+
+-
+8/13
+[Gemini アプリでクイズ、フラッシュカード、模擬試験などを作成する](https://support.google.com/gemini/answer/16275879?hl=ja&ref_topic=16079905)
+
+-
+9/13
+[Gemini アプリで音声概要を生成する](https://support.google.com/gemini/answer/16047373?hl=ja&ref_topic=16079905)
+
+-
+10/13
+[Gemini アプリでイラスト付きの storybook を作成する](https://support.google.com/gemini/answer/16434396?hl=ja&ref_topic=16079905)
+
+-
+11/13
+[Gemini アプリで学習ツールを使用する](https://support.google.com/gemini/answer/16448384?hl=ja&ref_topic=16079905)
+
+-
+12/13
+[Gemini とのチャット内で Gmail メッセージの下書きを作成する](https://support.google.com/gemini/answer/18741629?hl=ja&ref_topic=16079905)
+
+-
+13/13
+[Use Google Antigravity in the Gemini app on Mac](https://support.google.com/gemini/answer/18755601?hl=ja&ref_topic=16079905)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+18105289433449705441
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false
