@@ -1,7 +1,7 @@
 URL: https://help.openai.com/ja-jp/articles/20001732
 FINAL: https://help.openai.com/ja-jp/articles/20001732-set-up-and-use-your-dots-email
 STATUS: 200
-FETCHED: 2026-12-16T06:47:05+09:00
+FETCHED: 2026-12-16T12:47:22+09:00
 KIND: html
 
 ==== BODY ====
@@ -13,6 +13,9 @@ dot のメールの設定と使い方 | OpenAI Help Center
 (meta og:description: dot にメールアドレスを設定し、タスクを送信し、返信先を選ぶ方法をご紹介します。)
 
 [OpenAI Support](https://help.openai.com/ja-jp)
+
+Language日本語
+[ログイン](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fja-jp%252Farticles%252F20001732-set-up-and-use-your-dots-email)
 
 - [All Collections](https://help.openai.com/ja-jp)
 
@@ -28,7 +31,7 @@ dot のメールの設定と使い方 | OpenAI Help Center
 
 dot にメールアドレスを設定し、タスクを送信し、返信先を選ぶ方法をご紹介します。
 
-更新日: 4 hours ago
+更新日: 5 hours ago
 
 dot には専用のメールアドレスを設定できます。メールでタスクを依頼したり、スレッドや添付ファイルを転送したり、手伝ってほしいやり取りの CC に追加したりできます。Gmail や Outlook の受信トレイを接続する必要はありません。
 

@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/20001732
 FINAL: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
 STATUS: 200
-FETCHED: 2026-12-16T06:47:04+09:00
+FETCHED: 2026-12-16T12:47:20+09:00
 KIND: html
 
 ==== BODY ====
@@ -14,6 +14,9 @@ Set up and use your dot’s email | OpenAI Help Center
 
 [OpenAI Support](https://help.openai.com/en)
 
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%252Farticles%252F20001732-set-up-and-use-your-dots-email)
+
 - [All Collections](https://help.openai.com/en)
 
 - [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
@@ -24,17 +27,17 @@ Set up and use your dot’s email | OpenAI Help Center
 
 Learn how to give your dot an email address, send it tasks, and choose who gets its replies.
 
-Updated: 4 hours ago
+Updated: 5 hours ago
 
 Your dot can have its own email address. Email it a task, forward it a thread or attachment, or CC it on a conversation you’d like help with. You don’t need to connect your Gmail or Outlook inbox.
 
 For example, forward a hotel confirmation and ask, “Remind me a day before the free cancellation period ends.” Your dot can read what you forward. Giving it an email address doesn’t give it access to the rest of your inbox.
 
-Only you can give your dot tasks by email. On Pro and Business, you can ask your dot to email other people and read their replies. We’re rolling out the same features on Plus. On Business, your workspace settings also apply. For a private reply, send or forward the message to your dot alone.
+Only you can give your dot tasks by email. On Plus, Pro, and Business, you can ask your dot to email other people and read their replies. On Business, your workspace settings also apply. For a private reply, send or forward the message to your dot alone.
 
 # Set up your dot’s email address
 
-Email is available on ChatGPT Pro and Business and is rolling out on ChatGPT Plus. For ChatGPT Enterprise, email is off by default during the admin preview. After the preview, we plan to turn it on by default for eligible workspaces unless an admin chooses to keep it off. There’s no confirmed end date for the preview.
+You can set up email for your dot on ChatGPT Plus, Pro, and Business. For ChatGPT Enterprise, email is off by default during the admin preview. After the preview, we plan to turn it on by default for eligible workspaces unless an admin chooses to keep it off. There’s no confirmed end date for the preview.
 
 Ask your dot in chat, “Set up an email address for yourself.” If setup is available in chat, you can choose and confirm an address there, including on your phone. To set up email from your dot’s profile on the web or in the ChatGPT desktop app, follow these steps.
 
@@ -94,7 +97,7 @@ If you forward that same thread to your dot alone, only you get the reply. Names
 
 ## Can my dot start a new email?
 
-Yes. Your dot can email you an update on a task you gave it in chat. If your dot can exchange email with other people, you can also ask it to start a new message. For example, “Use your own email address to ask Maya for an updated quote.” Your dot copies you unless you ask it not to. On Enterprise, your dot can start a new email only to you.
+Yes. Your dot can email you an update on a task you gave it in chat. On Plus, Pro, and Business, you can also ask your dot to start a new email to someone else. For example, “Use your own email address to ask Maya for an updated quote.” Your dot copies you unless you ask it not to. On Enterprise, your dot can start a new email only to you.
 
 ## What happens if someone else replies to the thread?
 
@@ -166,7 +169,7 @@ Under Contact info, open the more options menu (•••) next to your dot’s 
 
 ## I can’t set up email
 
-Make sure you’re in the account or workspace that owns your dot. In a workspace, you need permission to use both dots and your dot’s email. Email isn’t available for team dots, archived dots, or dots that run only on your computer. If you can’t set up email in chat, try your dot’s profile in a desktop browser or the ChatGPT desktop app. Email may not be available on your account yet.
+Make sure you’re in the account or workspace that owns your dot. In a workspace, you need permission to use both dots and your dot’s email. Email isn’t available for team dots, archived dots, or dots that run only on your computer. If you can’t set up email in chat, try your dot’s profile in a desktop browser or the ChatGPT desktop app.
 
 If you use ChatGPT Enterprise, check with your workspace admin. During the preview, you can set up email only if your admin turns it on and you have access to dots.
 

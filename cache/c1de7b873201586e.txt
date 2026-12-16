@@ -1,0 +1,142 @@
+URL: https://support.claude.com/en/?q=Claude%20Science
+FINAL: https://support.claude.com/en/?q=Claude%20Science
+STATUS: 200
+FETCHED: 2026-12-16T12:47:35+09:00
+KIND: html
+
+==== BODY ====
+Search results: Claude Science | Claude Help Center
+(meta og:title: Search results: Claude Science | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=Claude%20Science#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for Claude Science
+
+- [Get started with Claude ScienceSee the Claude Science migration FAQ for how to get your app work and add it to Claude… Claude Science (beta) adds tools for scientific research to Claude, like writing and running analysis… For everything else, see the Claude Science documentation](https://support.claude.com/en/articles/16563838-get-started-with-claude-science)
+
+- [Claude Team plan for scientistsEvery seat includes everything in Claude Team:
+Claude Science, Claude Code, and Claude Cowork… Central billing and administration
+Single sign-on (SSO)
+This plan includes Claude Science… An Owner or Primary Owner needs to turn it on in Organization settings > Claude Science](https://support.claude.com/en/articles/16634237-claude-team-plan-for-scientists)
+
+- [Set a default model for your organizationNew conversations in chat, Cowork, Claude Code, Claude for Office, Claude Design, and Claude Science… This setting applies in chat, Cowork, Claude Code, Claude for Office, Claude Design, and Claude Science… cloud sessions or to Claude Code in Claude Desktop](https://support.claude.com/en/articles/15330088-set-a-default-model-for-your-organization)
+
+- [Why Claude switched models in your conversation with Sonnet 5.5the web
+Claude Mobile
+Claude Desktop
+Claude Cowork
+Claude Code
+Claude… Design
+Claude for Microsoft 365
+Claude Tag
+Claude Science
+Important: If you're… Because its cybersecurity capabilities are a substantial step up from Claude Sonnet 5's, Claude Sonnet](https://support.claude.com/en/articles/17161993-why-claude-switched-models-in-your-conversation-with-sonnet-5-5)
+
+- [Unified Claude Coverage for HIPAA customersand external websites
+New artifacts, Claude for Microsoft 365, Claude Design, and Claude Science… for Microsoft 365: "Let Claude work across apps"
+Office Agents
+Claude Design and Claude… Move from Claude Code and Cowork (local mode)](https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers)
+
+- [Why Claude switched models in your conversation with Opus 5 or Opus 5.5Claude on the web
+Claude Mobile
+Claude Desktop
+Claude Cowork
+Claude Code… Claude Design
+Claude for Microsoft 365
+Claude Tag
+Claude Science
+Important:… Claude Opus 5 and Opus 5.5 improve on Claude Opus 4.8 across the board](https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5-or-opus-5-5)
+
+- [Anthropic's AI for Science ProgramPlease note that you can access the Claude model family immediately via API by simply creating a Claude… Note that these credits are for API use and do not apply to the Claude web app… Who is eligible for the AI for Science Program?](https://support.claude.com/en/articles/11199177-anthropic-s-ai-for-science-program)
+
+- [Use Claude’s chat search and memory to build on previous contextThis doesn’t apply to Claude products that have their own memory, like Claude Tag and Claude Science… This does not apply to Claude products that have their own memory, like Claude Tag and Claude Science… One memory across chat, Claude Duet, and Claude Cowork
+What Claude remembers from your chats is available](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context)
+
+- [Claude Enterprise consumption guideIt works in chat, Claude Cowork, Claude Code, Claude for Microsoft 365, Claude Design, and Claude Science… Claude Enterprise gives your organization access to powerful AI across chat, Claude Code, Claude Cowork… This setting applies to new conversations in chat, Claude Cowork, the unified Claude experience, Claude](https://support.claude.com/en/articles/14782391-claude-enterprise-consumption-guide)
+
+- [Claude Code on Console to Enterprise migrationClaude Console (API) → Claude Enterprise… Capability
+Claude Console/API
+Claude Enterprise
+Claude Code cloud sessions, including… This guide is built for teams migrating from Console-based Claude Code access to Claude Enterprise](https://support.claude.com/en/articles/14128775-claude-code-on-console-to-enterprise-migration)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)

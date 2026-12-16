@@ -1,7 +1,7 @@
 URL: https://gemini.google/jp/release-notes/?hl=ja
 FINAL: https://gemini.google/jp/release-notes/?hl=ja
 STATUS: 200
-FETCHED: 2026-12-16T06:47:01+09:00
+FETCHED: 2026-12-16T12:47:12+09:00
 KIND: html
 
 ==== BODY ====
@@ -105,17 +105,17 @@ Canvas
 
 ## 2026.12.15
 
-### Try computer use in the Gemini app for Mac for free
+### Gemini アプリ for Mac でコンピュータの使用を無料で試す
 
 -
 
-What: Offload tedious, multi-step desktop chores without giving up your screen. Computer use in the Gemini app for Mac is expanding beyond paid plans so free users can have Gemini handle repetitive work across local files, desktop apps, and the web—like pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos. Everything runs in its own virtual display so your screen and cursor stay free, while you choose which apps Gemini can access, watch live in chat, stop anytime in one click, and confirm sensitive actions.
+内容: 画面を切り替えることなく、デスクトップでの面倒なマルチステップの作業を自動化できます。Mac 版 Gemini アプリの「コンピュータの使用」機能が、有料プラン以外でも利用できるようになりました。ローカル ファイル、デスクトップ アプリ、ウェブを横断する反復作業を Gemini に無料で任せることができます。たとえば、PDF から仕様を抽出してウェブフォームに入力し、配送見積もりを比較する、写真エディタでポートレートを一括編集する、写真フォルダから価格を確認して再販出品の下書きを作成するといった作業が可能です。すべてが独自の仮想ディスプレイで実行されるため、画面とカーソルは自由に使用できます。Gemini がアクセスできるアプリを選択し、チャットでライブを確認し、ワンクリックでいつでも停止し、機密性の高いアクションを確認できます。
 
 Rolling out free of charge in English to personal Google accounts (18+) in the U.S., India, Japan, and Korea. Download the app at [gemini.google/desktop](https://gemini.google/desktop/).
 
 -
 
-Why: Repetitive desktop work often spans local files, apps, and web portals that take dozens of clicks. Expanding computer use to free users lets more people on Mac offload everyday digital chores while staying focused and in control.
+理由: デスクトップでの反復作業は、ローカル ファイル、アプリ、ウェブポータルにまたがることが多く、何十回もクリックする必要があります。コンピュータの使用を無料で拡大することで、Mac ユーザーは集中力とコントロールを維持しながら、日常的なデジタル作業をオフロードできるようになります。
 
 ### Connect Apple Mail, Notes, Reminders, Calendar, and Messages in the Gemini app for Mac
 

@@ -1,0 +1,283 @@
+URL: https://claude.com/changelog/rss.xml
+FINAL: https://claude.com/changelog/rss.xml
+STATUS: 200
+FETCHED: 2026-12-16T12:47:31+09:00
+KIND: xml
+
+==== BODY ====
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Claude changelog</title>
+    <link>https://claude.com/changelog</link>
+    <description>New features, improvements and fixes across Claude.</description>
+    <language>en</language>
+    <lastBuildDate>Tue, 15 Dec 2026 03:10:08 GMT</lastBuildDate>
+    <atom:link href="https://claude.com/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Design is now built into Claude</title>
+      <link>https://claude.com/changelog/claude-design-built-into-claude</link>
+      <guid>https://claude.com/changelog/claude-design-built-into-claude</guid>
+      <pubDate>Tue, 15 Dec 2026 03:10:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Home is now available in Organization settings</title>
+      <link>https://claude.com/changelog/home-in-organization-settings</link>
+      <guid>https://claude.com/changelog/home-in-organization-settings</guid>
+      <pubDate>Mon, 14 Dec 2026 21:37:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>Plugins API is now generally available</title>
+      <link>https://claude.com/changelog/plugins-api-is-generally-available</link>
+      <guid>https://claude.com/changelog/plugins-api-is-generally-available</guid>
+      <pubDate>Mon, 14 Dec 2026 20:16:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tags on chats and sessions are now in beta</title>
+      <link>https://claude.com/changelog/tags-on-chats-and-sessions-beta</link>
+      <guid>https://claude.com/changelog/tags-on-chats-and-sessions-beta</guid>
+      <pubDate>Mon, 14 Dec 2026 19:43:27 GMT</pubDate>
+    </item>
+    <item>
+      <title>Mobile restrictions cover browsers, notifications, and calls</title>
+      <link>https://claude.com/changelog/mobile-restrictions-cover-browsers</link>
+      <guid>https://claude.com/changelog/mobile-restrictions-cover-browsers</guid>
+      <pubDate>Mon, 14 Dec 2026 19:38:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Move chats into projects</title>
+      <link>https://claude.com/changelog/move-chats-into-projects</link>
+      <guid>https://claude.com/changelog/move-chats-into-projects</guid>
+      <pubDate>Mon, 14 Dec 2026 19:30:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>SharePoint lists and OneNote now in Claude Desktop on third-party (3P)</title>
+      <link>https://claude.com/changelog/desktop-sharepoint-onenote</link>
+      <guid>https://claude.com/changelog/desktop-sharepoint-onenote</guid>
+      <pubDate>Mon, 14 Dec 2026 19:20:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Desktop adds new AWS and Google Cloud providers</title>
+      <link>https://claude.com/changelog/desktop-two-new-inference-providers</link>
+      <guid>https://claude.com/changelog/desktop-two-new-inference-providers</guid>
+      <pubDate>Mon, 14 Dec 2026 19:05:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Model router now available in beta</title>
+      <link>https://claude.com/changelog/auto-model-router-beta</link>
+      <guid>https://claude.com/changelog/auto-model-router-beta</guid>
+      <pubDate>Mon, 14 Dec 2026 16:19:29 GMT</pubDate>
+      <media:content url="https://assets.claude.com/7532f93e9988f2244464b5c7cadfbe8d7e67633c.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Ask Claude for a Home Screen widget</title>
+      <link>https://claude.com/changelog/home-screen-widgets-from-claude</link>
+      <guid>https://claude.com/changelog/home-screen-widgets-from-claude</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <media:content url="https://assets.claude.com/93434662a47d12f8b6b07c07d7fc98f1f927b103.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Ask about your VS Code terminal</title>
+      <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
+      <guid>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</guid>
+      <pubDate>Mon, 14 Dec 2026 02:59:29 GMT</pubDate>
+      <media:content url="https://assets.claude.com/de521a73817aa092ac7eed5e1c55b39c40cb39ef.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Also shipped this week: December 7–11</title>
+      <link>https://claude.com/changelog/also-shipped-december-7-2026</link>
+      <guid>https://claude.com/changelog/also-shipped-december-7-2026</guid>
+      <pubDate>Sun, 13 Dec 2026 21:43:47 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude status page uptime now measured by successful requests</title>
+      <link>https://claude.com/changelog/status-page-uptime-from-requests</link>
+      <guid>https://claude.com/changelog/status-page-uptime-from-requests</guid>
+      <pubDate>Fri, 11 Dec 2026 16:26:48 GMT</pubDate>
+      <media:content url="https://assets.claude.com/7ff38b3e4d4aa919520d768c287391983636aa54.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Dispatch in Claude Cowork is now retired</title>
+      <link>https://claude.com/changelog/dispatch-is-now-retired</link>
+      <guid>https://claude.com/changelog/dispatch-is-now-retired</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Request full Microsoft 365 files</title>
+      <link>https://claude.com/changelog/request-full-microsoft-365-files</link>
+      <guid>https://claude.com/changelog/request-full-microsoft-365-files</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Bringing QuickBooks Financial Platform into Claude</title>
+      <link>https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude</link>
+      <guid>https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude</guid>
+      <pubDate>Fri, 11 Dec 2026 03:18:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Computer use in Claude Code is now in beta on Team and Enterprise</title>
+      <link>https://claude.com/changelog/computer-use-in-claude-code-team-enterprise</link>
+      <guid>https://claude.com/changelog/computer-use-in-claude-code-team-enterprise</guid>
+      <pubDate>Thu, 10 Dec 2026 21:21:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>Admin API for project tags is now available</title>
+      <link>https://claude.com/changelog/project-tags-admin-api-beta</link>
+      <guid>https://claude.com/changelog/project-tags-admin-api-beta</guid>
+      <pubDate>Thu, 10 Dec 2026 21:21:03 GMT</pubDate>
+    </item>
+    <item>
+      <title>Enterprise organizations can now delete Claude Tag sessions</title>
+      <link>https://claude.com/changelog/delete-claude-tag-sessions</link>
+      <guid>https://claude.com/changelog/delete-claude-tag-sessions</guid>
+      <pubDate>Thu, 10 Dec 2026 21:20:46 GMT</pubDate>
+    </item>
+    <item>
+      <title>Custom data retention now covers most Cowork scheduled task runs</title>
+      <link>https://claude.com/changelog/retention-covers-scheduled-task-runs</link>
+      <guid>https://claude.com/changelog/retention-covers-scheduled-task-runs</guid>
+      <pubDate>Thu, 10 Dec 2026 21:20:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>People you share Claude Docs with can now export them</title>
+      <link>https://claude.com/changelog/docs-export-any-access</link>
+      <guid>https://claude.com/changelog/docs-export-any-access</guid>
+      <pubDate>Thu, 10 Dec 2026 21:20:18 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Duet is out of research preview</title>
+      <link>https://claude.com/changelog/claude-duet-out-of-research-preview</link>
+      <guid>https://claude.com/changelog/claude-duet-out-of-research-preview</guid>
+      <pubDate>Thu, 10 Dec 2026 18:47:29 GMT</pubDate>
+      <media:content url="https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Accept artifact invites with your existing Claude account</title>
+      <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
+      <guid>https://claude.com/changelog/accept-artifact-invites-existing-account</guid>
+      <pubDate>Thu, 10 Dec 2026 18:41:50 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Mythos 5.2 is now available in AWS GovCloud (US)</title>
+      <link>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</link>
+      <guid>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</guid>
+      <pubDate>Thu, 10 Dec 2026 17:25:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>Local code reviews in Claude Code now follow REVIEW.md</title>
+      <link>https://claude.com/changelog/code-review-follows-review-md</link>
+      <guid>https://claude.com/changelog/code-review-follows-review-md</guid>
+      <pubDate>Thu, 10 Dec 2026 17:18:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Admins can now lock effort level in Claude Code</title>
+      <link>https://claude.com/changelog/lock-effort-level</link>
+      <guid>https://claude.com/changelog/lock-effort-level</guid>
+      <pubDate>Thu, 10 Dec 2026 17:12:32 GMT</pubDate>
+    </item>
+    <item>
+      <title>Owners can now limit linked GitHub accounts in Claude Code on the web</title>
+      <link>https://claude.com/changelog/github-org-link-limits</link>
+      <guid>https://claude.com/changelog/github-org-link-limits</guid>
+      <pubDate>Thu, 10 Dec 2026 17:12:24 GMT</pubDate>
+    </item>
+    <item>
+      <title>Local tools are now available in Claude Code cloud sessions</title>
+      <link>https://claude.com/changelog/local-folders-in-cloud-sessions</link>
+      <guid>https://claude.com/changelog/local-folders-in-cloud-sessions</guid>
+      <pubDate>Thu, 10 Dec 2026 17:09:39 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ask Claude from inside an artifact, now in beta</title>
+      <link>https://claude.com/changelog/ask-claude-inside-artifacts-beta</link>
+      <guid>https://claude.com/changelog/ask-claude-inside-artifacts-beta</guid>
+      <pubDate>Thu, 10 Dec 2026 16:08:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>New Look is now available in Claude Code for VS Code</title>
+      <link>https://claude.com/changelog/vs-code-new-look</link>
+      <guid>https://claude.com/changelog/vs-code-new-look</guid>
+      <pubDate>Thu, 10 Dec 2026 15:48:49 GMT</pubDate>
+    </item>
+    <item>
+      <title>Cowork usage tags are now in beta on third-party clouds</title>
+      <link>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</link>
+      <guid>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</guid>
+      <pubDate>Thu, 10 Dec 2026 15:41:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Compliance API now shows Microsoft Purview sensitivity labels in beta</title>
+      <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
+      <guid>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</guid>
+      <pubDate>Thu, 10 Dec 2026 15:39:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>Add connectors from your terminal</title>
+      <link>https://claude.com/changelog/add-connectors-from-your-terminal</link>
+      <guid>https://claude.com/changelog/add-connectors-from-your-terminal</guid>
+      <pubDate>Thu, 10 Dec 2026 15:10:35 GMT</pubDate>
+      <media:content url="https://assets.claude.com/f13731cf6353b6ca28412bb0ac6abf1b0d89af40.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Auto mode for custom tools in Claude Managed Agents</title>
+      <link>https://claude.com/changelog/auto-mode-for-custom-tools</link>
+      <guid>https://claude.com/changelog/auto-mode-for-custom-tools</guid>
+      <pubDate>Thu, 10 Dec 2026 14:48:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Workload Authorization Grant is now available in beta</title>
+      <link>https://claude.com/changelog/workload-authorization-grant-beta</link>
+      <guid>https://claude.com/changelog/workload-authorization-grant-beta</guid>
+      <pubDate>Thu, 10 Dec 2026 12:43:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Organization settings has a new menu</title>
+      <link>https://claude.com/changelog/new-menu-in-organization-settings</link>
+      <guid>https://claude.com/changelog/new-menu-in-organization-settings</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Manage connector requests through the APIs</title>
+      <link>https://claude.com/changelog/admins-can-now-audit-connectors</link>
+      <guid>https://claude.com/changelog/admins-can-now-audit-connectors</guid>
+      <pubDate>Thu, 10 Dec 2026 05:25:25 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude now saves files to SharePoint and OneDrive faster</title>
+      <link>https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster</link>
+      <guid>https://claude.com/changelog/claude-saves-files-to-sharepoint-and-onedrive-faster</guid>
+      <pubDate>Thu, 10 Dec 2026 00:17:37 GMT</pubDate>
+    </item>
+    <item>
+      <title>IP Allowlist API is now available in beta</title>
+      <link>https://claude.com/changelog/ip-allowlist-api-beta</link>
+      <guid>https://claude.com/changelog/ip-allowlist-api-beta</guid>
+      <pubDate>Wed, 09 Dec 2026 20:11:58 GMT</pubDate>
+    </item>
+    <item>
+      <title>Explore is now in beta</title>
+      <link>https://claude.com/changelog/explore-is-now-in-beta</link>
+      <guid>https://claude.com/changelog/explore-is-now-in-beta</guid>
+      <pubDate>Wed, 09 Dec 2026 18:01:03 GMT</pubDate>
+      <media:content url="https://assets.claude.com/a5144a8351e83030473429e2ac6b380b4757dde5.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Centralized management is now generally available</title>
+      <link>https://claude.com/changelog/centralized-management-is-generally-available</link>
+      <guid>https://claude.com/changelog/centralized-management-is-generally-available</guid>
+      <pubDate>Wed, 09 Dec 2026 15:57:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Async tools let Claude keep working while tools run</title>
+      <link>https://claude.com/changelog/async-tools-keep-claude-working</link>
+      <guid>https://claude.com/changelog/async-tools-keep-claude-working</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Unified Claude now works with your own encryption keys</title>
+      <link>https://claude.com/changelog/unified-claude-works-with-cmek</link>
+      <guid>https://claude.com/changelog/unified-claude-works-with-cmek</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
