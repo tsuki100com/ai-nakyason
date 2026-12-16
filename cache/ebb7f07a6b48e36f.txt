@@ -1,0 +1,119 @@
+URL: https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/
+FINAL: https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/
+STATUS: 200
+FETCHED: 2026-12-16T12:56:56+09:00
+KIND: html
+
+==== BODY ====
+Google、Windows版Geminiに小窓とフォルダ連携　日本も対象｜なきゃそん！AIニュース
+
+(meta description: Googleは2026年12月15日、Windows版Geminiアプリに小さなチャット画面・ウィンドウの共有・フォルダの接続を加えると発表しました。日本も対象です。Mac版でWordやPowerPoint形式の資料を作る機能とあわせてまとめます。)
+
+(meta og:title: Google、Windows版Geminiに小窓とフォルダ連携　日本も対象｜なきゃそん！AIニュース)
+
+(meta og:description: Googleは2026年12月15日、Windows版Geminiアプリに小さなチャット画面・ウィンドウの共有・フォルダの接続を加えると発表しました。日本も対象です。Mac版でWordやPowerPoint形式の資料を作る機能とあわせてまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新機能](https://ai.nakyason.com/category/feature/) › Google、Windows版Geminiに小窓とフォルダ連携　日本も対象
+
+[新機能](https://ai.nakyason.com/category/feature/)
+
+# Google、Windows版Geminiに小窓とフォルダ連携　日本も対象
+
+なきゃそん！編集部　(time:2026-12-16T12:54:00+09:00) 2026年12月16日 12:54 公開
+
+発表：2026年12月15日（米国時間）
+
+Googleは2026年12月15日（米国時間）、パソコン用のGeminiアプリに新機能を加えると発表しました。Windows版では作業中のアプリの上に小さなチャット画面を出せます。パソコン内のフォルダをつないで整理や書き直しを頼むことも可能です。Mac版にはWordやPowerPoint形式の資料を作る機能が加わります。
+
+## 要点
+
+- Windows版はAlt＋Gで小さなチャット画面を出せる
+
+- 開いているウィンドウを見せながら手順や改善点を聞ける
+
+- フォルダをつなぐとファイルの整理や表の更新を任せられる
+
+- Mac版はチャットからWord・Excel・PowerPoint・PDFなどの形式で資料を作れる
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。小さなチャット画面とウィンドウの共有は全世界が対象。Mac版のチャットでの資料作成も同じ。フォルダを使う機能で対象外とされた地域に日本は入っていない
+
+- 日本語対応：[パソコン版の案内](https://gemini.google/jp/desktop/?hl=ja)によるとアプリはGeminiが対応するすべての言語で使える。[対応言語](https://support.google.com/gemini/answer/13575153?hl=ja)には日本語がある。新機能ごとの対応は発表に記載なし
+
+- 料金：発表に記載なし。Geminiアプリには[使用量の上限](https://support.google.com/gemini/answer/16275805?hl=ja)がある
+
+- 対象のプラン：小さなチャット画面とウィンドウの共有は仕事用のアカウントを含む全利用者。フォルダの接続は18歳以上の個人のGoogleアカウント
+
+- いつから：順に提供中。自分のアプリに届く時期は発表に記載なし
+
+## Windows版で必要なもの
+
+[Windows版のヘルプ](https://support.google.com/gemini/answer/18263854?hl=ja)によると、Windows 10以降と8GB以上のメモリが必要です。アプリは[公式のダウンロードページ](https://gemini.google/jp/desktop/?hl=ja)から入れられます。
+
+フォルダをつなぐ機能は「タスク」に切り替えて使います。発表ではダウンロードしたファイルの整理やメモの文書化が例に挙がりました。作業はパソコンのほかの部分と切り離した場所で進み自動でバックアップも取ります。
+
+## Mac版の資料作成
+
+Mac版では作った資料がチャットの隣にタブで開きます。GoogleドキュメントとスプレッドシートならログインしなおさずにGeminiの中で編集が可能です。つないだフォルダの中身から資料を作る機能は18歳以上の個人のGoogleアカウントが対象になります。
+
+[Mac版のヘルプ](https://support.google.com/gemini/answer/17208717?hl=ja)は失うと困るファイルをつながないよう呼びかけています。Geminiが作業したファイルは元に戻せない場合があるためです。
+
+## 情報源
+
+[Mini chat, connected local folders, and screen sharing come to the Gemini app for Windows ほか1件（Geminiアプリ リリースノート・2026年12月15日）](https://gemini.google/release-notes/)
+
+確認日時：2026年12月16日 12:54（日本時間）
+
+[#Google](https://ai.nakyason.com/company/google/)#Gemini#Geminiアプリ#Windows#Mac
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Google%E3%80%81Windows%E7%89%88Gemini%E3%81%AB%E5%B0%8F%E7%AA%93%E3%81%A8%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E9%80%A3%E6%90%BA%E3%80%80%E6%97%A5%E6%9C%AC%E3%82%82%E5%AF%BE%E8%B1%A1&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fgoogle-gemini-desktop-mini-chat-folders%2F)
+
+## 会社から探す
+
+[#Google7](https://ai.nakyason.com/company/google/)[#Anthropic5](https://ai.nakyason.com/company/anthropic/)[#OpenAI5](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-plus-dot-email/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-16T12:54:00+09:00) 2026年12月16日 12:54
+
+### [OpenAI、ChatGPT Plusの「dot」にメール機能　転送で用事を依頼](https://ai.nakyason.com/articles/openai-chatgpt-plus-dot-email/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/)
+
+[日本での提供](https://ai.nakyason.com/category/japan/)(time:2026-12-16T06:55:00+09:00) 2026年12月16日 06:55
+
+### [Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）](https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-15T08:46:00+09:00) 2026年12月15日 08:46
+
+### [Anthropic、Claudeでホーム画面のウィジェットを作れるように](https://ai.nakyason.com/articles/anthropic-claude-home-screen-widgets/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/google-gemini-agent-consumer/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-15T08:46:00+09:00) 2026年12月15日 08:46
+
+### [Google、Geminiアプリに新エージェント　日本は対象外](https://ai.nakyason.com/articles/google-gemini-agent-consumer/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Google、Windows版Geminiに小窓とフォルダ連携　日本も対象", "description": "Googleは2026年12月15日、Windows版Geminiアプリに小さなチャット画面・ウィンドウの共有・フォルダの接続を加えると発表しました。日本も対象です。Mac版でWordやPowerPoint形式の資料を作る機能とあわせてまとめます。", "datePublished": "2026-12-16T12:54:00+09:00", "dateModified": "2026-12-16T12:54:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-feature.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/", "isBasedOn": "https://gemini.google/release-notes/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新機能", "item": "https://ai.nakyason.com/category/feature/"}, {"@type": "ListItem", "position": 3, "name": "Google、Windows版Geminiに小窓とフォルダ連携　日本も対象", "item": "https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/"}]}]

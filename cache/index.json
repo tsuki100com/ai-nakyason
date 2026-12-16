@@ -1390,5 +1390,29 @@
   "chars": 11342,
   "truncated": false,
   "file": "cache/b4e5a12100ef2a99.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/",
+  "fetched": "2026-12-16T12:56:56+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/",
+  "content_type": "text/html",
+  "title": "Google、Windows版Geminiに小窓とフォルダ連携　日本も対象｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 6179,
+  "truncated": false,
+  "file": "cache/ebb7f07a6b48e36f.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-chatgpt-plus-dot-email/": {
+  "url": "https://ai.nakyason.com/articles/openai-chatgpt-plus-dot-email/",
+  "fetched": "2026-12-16T12:56:58+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-plus-dot-email/",
+  "content_type": "text/html",
+  "title": "OpenAI、ChatGPT Plusの「dot」にメール機能　転送で用事を依頼｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 6061,
+  "truncated": false,
+  "file": "cache/15e87e7e90ae6d3c.txt"
  }
 }
