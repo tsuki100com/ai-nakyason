@@ -1,2 +1,24 @@
-id: 20261216T034433-f0b96e92
-sources
+id: 20261216T034655-607fdcab
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/
+https://gemini.google/overview/music-generation/
+https://gemini.google/jp/overview/music-generation/?hl=ja
+https://gemini.google/jp/release-notes/?hl=ja
+https://gemini.google/release-notes/
+https://support.google.com/gemini/?hl=ja
+https://support.google.com/gemini/?hl=en
+https://blog.google/rss/
+https://deepmind.google/models/lyria/
+https://help.openai.com/articles/20001732
+https://help.openai.com/en/articles/20001732
+https://help.openai.com/ja-jp/articles/20001732
+https://help.openai.com/en/?q=dot%20email
+https://help.openai.com/ja-jp?q=dot
+https://claude.com/changelog/rss.xml
+https://claude.com/product/claude-science
+https://claude.com/changelog/claude-profiles-on-max-plans
+https://claude.com/changelog/voice-conversations-in-claude-code
+https://support.claude.com/en/?q=Claude%20Science
+https://support.claude.com/ja/?q=Claude%20Science
+https://support.claude.com/sitemap.xml
+https://www.anthropic.com/news/risk-report-updates
