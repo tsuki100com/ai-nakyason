@@ -1,2 +1,4 @@
-id: 20261216T104434-833e94ab
-sources
+id: 20261216T104652-31d65387
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+https://claude.com/changelog/design-and-slides-desktop-3p-generally-available
+https://support.claude.com/en/?q=Claude%20Science
