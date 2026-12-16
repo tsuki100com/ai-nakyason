@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/?q=Claude%20Science
 FINAL: https://support.claude.com/en/?q=Claude%20Science
 STATUS: 200
-FETCHED: 2026-12-16T12:47:35+09:00
+FETCHED: 2026-12-16T19:47:05+09:00
 KIND: html
 
 ==== BODY ====

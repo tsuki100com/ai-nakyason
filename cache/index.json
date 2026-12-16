@@ -650,7 +650,7 @@
  },
  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-  "fetched": "2026-12-16T12:47:05+09:00",
+  "fetched": "2026-12-16T19:47:02+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
   "content_type": "text/html; charset=utf-8",
@@ -1135,7 +1135,7 @@
  },
  "https://support.claude.com/en/?q=Claude%20Science": {
   "url": "https://support.claude.com/en/?q=Claude%20Science",
-  "fetched": "2026-12-16T12:47:35+09:00",
+  "fetched": "2026-12-16T19:47:05+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/?q=Claude%20Science",
   "content_type": "text/html; charset=utf-8",
@@ -1414,5 +1414,17 @@
   "chars": 6061,
   "truncated": false,
   "file": "cache/15e87e7e90ae6d3c.txt"
+ },
+ "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available": {
+  "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+  "fetched": "2026-12-16T19:47:04+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Design and Slides are now generally available in Claude Desktop on 3P | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22636,
+  "truncated": false,
+  "file": "cache/0b532a5aefda0249.txt"
  }
 }
