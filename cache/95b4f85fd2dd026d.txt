@@ -1,0 +1,124 @@
+URL: https://support.claude.com/en/articles/16563838-get-started-with-claude-science
+FINAL: https://support.claude.com/en/articles/16563838-get-started-with-claude-science
+STATUS: 200
+FETCHED: 2026-12-17T06:48:22+09:00
+KIND: html
+
+==== BODY ====
+Get started with Claude Science | Claude Help Center
+(meta og:title: Get started with Claude Science | Claude Help Center)
+
+[Skip to main content](https://support.claude.com/en/articles/16563838-get-started-with-claude-science#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+[All Collections](https://support.claude.com/en/)[Claude](https://support.claude.com/en/collections/4078531-claude)[Features and capabilities](https://support.claude.com/en/collections/18031719-features-and-capabilities)Get started with Claude Science
+
+# Get started with Claude Science
+
+(time:2026-12-11T00:29:04Z) Updated this week
+
+Copy for LLM
+
+Can't sign in to the standalone Claude Science desktop app, or can't find your projects, chats, or files? See the [Claude Science migration FAQ](https://claude.com/docs/claude-science/migration-faq#get-your-work-after-app-access-ends) for how to get your app work and add it to Claude.
+
+Claude Science (beta) adds tools for scientific research to Claude, like writing and running analysis code, searching scientific databases, and connecting to remote compute. Results are saved with a record of how each was made. Access is moving from the standalone desktop app into Claude, so you can use it at [claude.ai/science](https://claude.ai/science).
+
+It's rolling out on Pro, Max, Ultra, Team, and Enterprise plans. On Team and Enterprise, an Owner or Primary Owner needs to turn it on in [Organization settings > Claude Science](https://claude.ai/admin-settings/claude-science).
+
+If you used the standalone Claude Science app before, see the [migration FAQs](https://claude.com/docs/claude-science/migration-faq) to bring your work over. For everything else, see the [Claude Science documentation](https://claude.com/docs/claude-science-in-claude/overview).
+
+Did this answer your question?
+Disappointed ReactionNeutral ReactionSmiley Reaction
+
+## Related Articles
+
+- [Get started with Claude for Education at your university (for Owners/Admins)](https://support.claude.com/en/articles/11139094-get-started-with-claude-for-education-at-your-university-for-owners-admins)
+
+- [Get started with 1Password for Claude](https://support.claude.com/en/articles/15936181-get-started-with-1password-for-claude)
+
+- [Move from standalone Claude Design to Claude](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)
+
+- [Move from Claude Enterprise to Claude Desktop on a cloud provider](https://support.claude.com/en/articles/18426225-move-from-claude-enterprise-to-claude-desktop-on-a-cloud-provider)
+
+- [Install and use Claude Duet for Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/en/","name":"All Collections","position":1},{"@type":"ListItem","item":"https://support.claude.com/en/collections/4078531-claude","name":"Claude","position":2},{"@type":"ListItem","item":"https://support.claude.com/en/collections/18031719-features-and-capabilities","name":"Features and capabilities","position":3},{"@type":"ListItem","name":"Get started with Claude Science","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Get started with Claude Science","inLanguage":"en","publisher":{"@type":"Organization","name":"Claude Help Center"},"url":"https://support.claude.com/en/articles/16563838-get-started-with-claude-science","dateModified":"2026-12-11T00:29:04Z"}

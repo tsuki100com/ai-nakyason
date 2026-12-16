@@ -1,0 +1,269 @@
+URL: https://support.google.com/gemininotebook/answer/17670842?hl=ja
+FINAL: https://support.google.com/gemininotebook/answer/17670842?hl=ja
+STATUS: 200
+FETCHED: 2026-12-17T06:48:16+09:00
+KIND: html
+
+==== BODY ====
+Gemini Notebook の使用量上限を管理する - パソコン - NotebookLM ヘルプ
+(meta description: Gemini Notebook にはコンピュート量に基づく使用量上限があり、それによって機能を使用できる量が決まります。上限は、プロンプトの複雑さ、使用するモデルと機能、チャットの長さ、特定の機能などを考慮して設定されます。使用量上限に達した場合は、5 時間ごとに割り当てがリセットされるため、しばらくしてから再度お試しください。週単位の上限に達するまで、この割り当てが適用されます。または、Gemi)
+[メイン コンテンツにスキップ](https://support.google.com/gemininotebook/answer/17670842?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[NotebookLM ヘルプ](https://support.google.com/gemininotebook)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemininotebook/answer/17670842%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemininotebook/?hl=ja)[
+- NotebookLM
+](https://notebook.google/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+[NotebookLM](https://notebook.google/)
+
+# Gemini Notebook の使用量上限を管理する
+
+Gemini Notebook にはコンピュート量に基づく使用量上限があり、それによって機能を使用できる量が決まります。上限は、プロンプトの複雑さ、使用するモデルと機能、チャットの長さ、特定の機能などを考慮して設定されます。使用量上限に達した場合は、5 時間ごとに割り当てがリセットされるため、しばらくしてから再度お試しください。週単位の上限に達するまで、この割り当てが適用されます。または、Gemini Notebook をアップグレードして AI の上限を引き上げることもできます。
+
+[Gemini Notebook をアップグレードする](https://support.google.com/gemininotebook/answer/16213268)方法をご覧ください。
+
+## Gemini Notebook のアクセスと上限
+
+重要:
+
+- Gemini Notebook の上限は変更される場合があります。本機能へのアクセスは、テスト、試験運用、提供状況に応じて、変更または制限される場合があります。
+
+- Gemini Notebook の使用量上限は、すべてのユーザーに最適なエクスペリエンスを提供できるようにするためのものです。そのため、特定の時間枠内に実行できるプロンプトや会話の回数、一部の機能の使用量を制限しなければならない場合があります。
+
+### 使用量上限
+
+プラン
+上限
+
+プランなし
+標準の上限
+
+AI Plus
+標準の 2 倍
+
+AI Pro
+標準の 4 倍
+
+AI Ultra
+サブスクリプションに応じて AI Pro の 5 倍または 20 倍
+
+## AI の使用量と 1 週間の上限を確認する
+
+- デバイスで [Gemini Notebook](https://notebook.google.com/) を開きます。
+
+- 右上の [設定] [使用量] を選択します。
+
+### 使用量上限が表示されるその他の場所
+
+- Gemini Notebook チャット: チャットの下部に、残りの使用量と上限がリセットされるタイミングを示すメッセージが表示されます。次に例を示します。
+
+- 「AI の使用量上限に近づいています。上限は午後 3 時にリセットされます」
+
+- 「上限に達しました。すべての機能は午後 3 時以降にご利用いただけます」
+
+- スタジオでの生成画面: Gemini Notebook の下部に、AI の予想使用費用が表示されます。バーが埋まるほど、予想費用が高くなります。
+
+## Gemini Notebook で「後で生成」する
+
+重要: 現在、この機能はウェブでのみご利用いただけます。
+
+AI の上限に達した場合でも、生成を後で行うよう設定できるようになりました。後で生成する場合は数時間かかることがありますが、通知を有効にしている場合、完了時に通知が届きます。
+
+- デバイスで [Gemini Notebook](https://notebook.google.com/) を開きます。
+
+- Studio パネルで、アーティファクトを選択します。
+
+- 下部にある [後で生成] を選択します。
+
+## Gemini Notebook でアップグレードして使用量上限を増やす
+
+上限がリセットされるまで待てない場合は、Google AI サブスクリプション プランをアップグレードできます。
+
+- デバイスで [Gemini Notebook](https://notebook.google.com/) を開きます。
+
+- チャットまたはスタジオでの生成画面で、[アップグレード] を選択します。
+
+- 画面上の指示に沿って操作します。
+
+## 関連資料
+
+- [Gemini Notebook をアップグレードする](https://support.google.com/gemininotebook/answer/16213268)
+
+- [Gemini Notebook でチャットを使用する](https://support.google.com/gemininotebook/answer/16179559)
+
+- [Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563)
+
+- [ノートブックの新しいソースを追加または検索する](https://support.google.com/gemininotebook/answer/16215270)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+[パソコン](https://support.google.com/gemininotebook/answer/17670842?hl=ja&co=GENIE.Platform%3DDesktop) [Android スマートフォン、Android タブレット](https://support.google.com/gemininotebook/answer/17670842?hl=ja&co=GENIE.Platform%3DAndroid)[iPhone と iPad](https://support.google.com/gemininotebook/answer/17670842?hl=ja&co=GENIE.Platform%3DiOS)
+その他
+
+true
+
+## [ヘルプ](https://support.google.com/gemininotebook?hl=ja#topic=16164070)
+
+-
+1/22
+[Gemini Notebook の詳細](https://support.google.com/gemininotebook/answer/16164461?hl=ja&ref_topic=16164070)
+
+-
+2/22
+[Gemini Notebook の使用量上限を管理する](https://support.google.com/gemininotebook/answer/17670842?hl=ja#)
+
+-
+3/22
+[Gemini Notebook でチャットを使用する](https://support.google.com/gemininotebook/answer/16179559?hl=ja&ref_topic=16164070)
+
+-
+4/22
+[Gemini Notebook でアプリ連携を利用、管理する](https://support.google.com/gemininotebook/answer/18784282?hl=ja&ref_topic=16164070)
+
+-
+5/22
+[Gemini Notebook でノートブックを作成する](https://support.google.com/gemininotebook/answer/16206563?hl=ja&ref_topic=16164070)
+
+-
+6/22
+[ノートブックの新しいソースを追加または検索する](https://support.google.com/gemininotebook/answer/16215270?hl=ja&ref_topic=16164070)
+
+-
+7/22
+[Gemini Notebook でメモを作成、追加する](https://support.google.com/gemininotebook/answer/16262519?hl=ja&ref_topic=16164070)
+
+-
+8/22
+[Gemini Notebook でマインドマップを使用する](https://support.google.com/gemininotebook/answer/16212283?hl=ja&ref_topic=16164070)
+
+-
+9/22
+[Gemini Notebook で音声解説を生成する](https://support.google.com/gemininotebook/answer/16212820?hl=ja&ref_topic=16164070)
+
+-
+10/22
+[Gemini Notebook で動画解説を生成する](https://support.google.com/gemininotebook/answer/16454555?hl=ja&ref_topic=16164070)
+
+-
+11/22
+[Gemini Notebook でフラッシュカードまたはクイズを生成する](https://support.google.com/gemininotebook/answer/16958963?hl=ja&ref_topic=16164070)
+
+-
+12/22
+[Gemini Notebook でインフォグラフィックを生成する](https://support.google.com/gemininotebook/answer/16758265?hl=ja&ref_topic=16164070)
+
+-
+13/22
+[Gemini Notebook でスライド資料を生成する](https://support.google.com/gemininotebook/answer/16757456?hl=ja&ref_topic=16164070)
+
+-
+14/22
+[Gemini Notebook でレポートを生成する](https://support.google.com/gemininotebook/answer/18323649?hl=ja&ref_topic=16164070)
+
+-
+15/22
+[Gemini Notebook で公開ノートブックとおすすめノートブックを利用する](https://support.google.com/gemininotebook/answer/16322204?hl=ja&ref_topic=16164070)
+
+-
+16/22
+[Gemini Notebook コミュニティに参加する](https://support.google.com/gemininotebook/answer/16268096?hl=ja&ref_topic=16164070)
+
+-
+17/22
+[Gemini Notebook モバイルアプリを使ってみる](https://support.google.com/gemininotebook/answer/16296687?hl=ja&ref_topic=16164070)
+
+-
+18/22
+[Gemini アプリの Notebooks](https://support.google.com/gemininotebook/answer/17003757?hl=ja&ref_topic=16164070)
+
+-
+19/22
+[Gemini Notebook のプライバシーと利用規約](https://support.google.com/gemininotebook/answer/17004255?hl=ja&ref_topic=16164070)
+
+-
+20/22
+[Google 検索の AI モードでのノートブックについて](https://support.google.com/gemininotebook/answer/17513891?hl=ja&ref_topic=16164070)
+
+-
+21/22
+[Gemini Notebook でサイトを生成する](https://support.google.com/gemininotebook/answer/18945748?hl=ja&ref_topic=16164070)
+
+-
+22/22
+[Generate comics in Gemini Notebook](https://support.google.com/gemininotebook/answer/19048732?hl=ja&ref_topic=16164070)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 català‎dansk‎Deutsch‎eesti‎English‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیहिन्दी‎தமிழ்‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+13815583609196891974
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+false
+
+false
+
+false
+
+false
+
+false

@@ -1,0 +1,100 @@
+URL: https://support.claude.com/ja/articles/16563838-get-started-with-claude-science
+FINAL: https://support.claude.com/ja/articles/16563838-claude-science%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B
+STATUS: 200
+FETCHED: 2026-12-17T06:48:24+09:00
+KIND: html
+
+==== BODY ====
+Claude Scienceを始める | Anthropicヘルプセンター
+(meta og:title: Claude Scienceを始める | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/16563838-claude-science%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claude](https://support.claude.com/ja/collections/4078531-claude)[機能と能力](https://support.claude.com/ja/collections/18031719-機能と能力)Claude Scienceを始める
+
+# Claude Scienceを始める
+
+(time:2026-12-11T00:30:13Z) 今週アップデートされました
+
+LLM 用コピー
+
+スタンドアロン版Claude Scienceデスクトップアプリにサインインできない、またはプロジェクト、チャット、ファイルが見つからない場合は、[Claude Science移行FAQ](https://claude.com/docs/claude-science/migration-faq#get-your-work-after-app-access-ends)を参照して、アプリの作業を取得してClaudeに追加する方法を確認してください。
+
+Claude Science（ベータ版）は、分析コードの作成と実行、科学データベースの検索、リモートコンピュートへの接続など、科学研究用のツールをClaudeに追加します。結果は各結果の作成方法の記録とともに保存されます。スタンドアロンデスクトップアプリからClaudeへのアクセスが移行しているため、[claude.ai/science](https://claude.ai/science)で使用できます。
+
+Pro、Max、Ultra、Team、Enterpriseプランでロールアウト中です。TeamおよびEnterpriseでは、オーナーまたはプライマリオーナーが[組織設定 > Claude Science](https://claude.ai/admin-settings/claude-science)で有効にする必要があります。
+
+以前スタンドアロン版Claude Scienceアプリを使用していた場合は、[移行FAQ](https://claude.com/docs/claude-science/migration-faq)を参照して作業を移行してください。その他については、[Claude Scienceドキュメント](https://claude.com/docs/claude-science-in-claude/overview)を参照してください。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claude Design でデザインシステムを設定する](https://support.claude.com/ja/articles/14604397-claude-design-でデザインシステムを設定する)
+
+- [Claude Designを始める](https://support.claude.com/ja/articles/14604416-claude-designを始める)
+
+- [Claude Dataを始める](https://support.claude.com/ja/articles/17454700-claude-dataを始める)
+
+- [Claude Motionを始める](https://support.claude.com/ja/articles/17454997-claude-motionを始める)
+
+- [Claude Sheetsを始める](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/4078531-claude","name":"Claude","position":2},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/18031719-機能と能力","name":"機能と能力","position":3},{"@type":"ListItem","name":"Claude Scienceを始める","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Claude Scienceを始める","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/16563838-claude-scienceを始める","dateModified":"2026-12-11T00:30:13Z"}

@@ -1,0 +1,344 @@
+URL: https://support.google.com/gemininotebook/answer/16213268?hl=ja
+FINAL: https://support.google.com/gemininotebook/answer/16213268?hl=ja
+STATUS: 200
+FETCHED: 2026-12-17T06:48:19+09:00
+KIND: html
+
+==== BODY ====
+Gemini Notebook のプランに関する詳細 - NotebookLM ヘルプ
+(meta description: Gemini Notebook をアップグレードすると、Google AI プラン、Google Cloud、または対象となる)
+[メイン コンテンツにスキップ](https://support.google.com/gemininotebook/answer/16213268?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[NotebookLM ヘルプ](https://support.google.com/gemininotebook)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemininotebook/answer/16213268%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemininotebook/?hl=ja)[
+- NotebookLM
+](https://notebook.google/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+[NotebookLM](https://notebook.google/)
+
+# Gemini Notebook のプランに関する詳細
+
+Gemini Notebook をアップグレードすると、[Google AI プラン](https://one.google.com/about/ai-premium/)、[Google Cloud](https://cloud.google.com/resources/notebooklm-enterprise?sjid=4840678451071865222-NC&hl=ja)、または対象となる [Google Workspace プラン](https://support.google.com/gemininotebook/answer/16337734)を通じて、使用量上限の引き上げを含む追加機能を利用できるようになります。
+
+[Gemini Notebook の使用量上限を管理する方法](https://support.google.com/gemininotebook/answer/17670842)
+
+## Google AI プランにおけるプレミアム機能の詳細
+
+ 
+
+AI プランなしの Gemini Notebook
+
+Gemini Notebook in Plus
+
+Gemini Notebook in Pro
+
+Gemini Notebook in Ultra（20 TB プラン）
+
+Gemini Notebook in Ultra（30 TB プラン）
+
+ユーザーの要件
+
+アップグレード方法
+
+ 
+
+詳細: [G1](https://support.google.com/googleone/answer/9003633?sjid=13573268693365001414-NA) または [Workspace](https://support.google.com/a/answer/15095586?sjid=13573268693365001414-NA)。
+
+Gmail アカウントを使用して無料で登録する。
+
+または、[対象となる Workspace または Workspace for Education のライセンスを使用して登録する](https://support.google.com/gemininotebook/answer/16337734?hl=ja&ref_topic=16175214&sjid=6383615620517546190-NA)。
+
+[Google AI Plus](https://one.google.com/ai?utm_source=notebooklm&utm_medium=web&utm_campaign=upgrade_page) プランに登録する。
+
+[Google AI Pro](https://one.google.com/ai?utm_source=notebooklm&utm_medium=web&utm_campaign=upgrade_page) プランに登録する。
+
+または、[対象となる Workspace または Workspace for Education のライセンスを使用して登録する](https://support.google.com/gemininotebook/answer/16337734?hl=ja&ref_topic=16175214&sjid=6383615620517546190-NA)。
+
+[Google AI Ultra](https://one.google.com/ai?utm_source=notebooklm&utm_medium=web&utm_campaign=upgrade_page) プランに登録する。
+
+または、[対象となる Workspace または Workspace for Education のライセンスを使用して登録する](https://support.google.com/gemininotebook/answer/16337734?hl=ja&ref_topic=16175214&sjid=6383615620517546190-NA)。
+
+利用可能な国や地域
+
+Gemini Notebook は、[対応している国または地域](https://support.google.com/gemininotebook/answer/16164461#notebooklmcountries)において、法定年齢（または[お住まいの国で適用される年齢](https://support.google.com/accounts/answer/1350409?sjid=12486508145488360696-NA)）に達したすべてのユーザーがブラウザで利用できます。
+
+詳しくは、[Gemini Notebook モバイルアプリが対応している国や地域](https://support.google.com/gemininotebook/answer/16296687?sjid=15971369145674768503-NA#Supportedcountriesandterritories)をご覧ください。
+
+Gemini Notebook は、[Google AI Plus が利用可能な地域](https://support.google.com/googleone/answer/16548195?hl=ja#zippy=)において、Plus にアクセスできるブラウザで利用できます。
+
+詳しくは、[Gemini Notebook モバイルアプリが対応している国や地域](https://support.google.com/gemininotebook/answer/16296687?sjid=15971369145674768503-NA#Supportedcountriesandterritories)をご覧ください。
+
+Gemini Notebook は、[Google AI Pro が利用可能な地域](https://support.google.com/googleone/answer/16476811?hl=ja#zippy=%2Clist-of-countries-where-google-ai-pro-is-supported%2Clist-of-countries-regions-where-google-ai-pro-is-supported)において、Pro にアクセスできるブラウザで利用できます。
+
+詳しくは、[Gemini Notebook モバイルアプリが対応している国や地域](https://support.google.com/gemininotebook/answer/16296687?sjid=15971369145674768503-NA#Supportedcountriesandterritories)をご覧ください。
+
+Gemini Notebook は、[Google AI Ultra を利用できる国や地域](https://support.google.com/gemini/answer/16275805?hl=ja#ultra_countries&zippy=%2Cwhere-google-ai-pro-google-ai-ultra-are-available)において、Ultra にアクセスできるブラウザで利用できます。
+
+詳しくは、[Gemini Notebook モバイルアプリが対応している国や地域](https://support.google.com/gemininotebook/answer/16296687?sjid=15971369145674768503-NA#Supportedcountriesandterritories)をご覧ください。
+
+使用量上限（変更される場合があります）
+
+ノートブック
+
+100 件 / 1 ユーザー
+
+200 件 / 1 ユーザー
+
+500 件 / 1 ユーザー
+
+500 件 / 1 ユーザー
+
+500 件 / 1 ユーザー
+
+メモ以外のすべてのソース
+
+50 件 / 1 ノートブック
+
+100 件 / 1 ノートブック
+
+300 件 / 1 ノートブック
+
+500 件 / 1 ノートブック
+
+600 件 / 1 ノートブック
+
+メモのソース
+500 件 / 1 ノートブック
+500 件 / 1 ノートブック
+500 件 / 1 ノートブック
+600 件 / 1 ノートブック
+600 件 / 1 ノートブック
+
+プレミアム機能
+
+カスタム チャット、分析、高度な共有
+
+高度な共有は、有料ユーザーのみ利用できます。カスタム チャットと分析は、すべてのユーザーが利用可能です。
+
+Gemini モデル
+
+Gemini モデルへのアクセス権
+
+Gemini モデルへのアクセス権
+
+Gemini モデルへの上位アクセス権
+
+Gemini モデルへの最上位アクセス権
+
+Gemini モデルへの最上位アクセス権
+
+主要機能への早期アクセス
+
+標準
+
+早期
+
+優先
+
+優先
+
+優先
+
+透かしの削除
+
+×
+
+×
+
+○*
+
+○*
+
+○*
+
+* インド、韓国、ベトナムにお住まいの場合は、目に見える透かしが自動的に適用されます。
+
+追加情報:
+
+適用される利用規約
+
+[プランに適用される利用規約の詳細](https://support.google.com/gemininotebook/answer/16179536?hl=ja&ref_topic=16179690&sjid=13573268693365001414-NA)
+
+データの取り扱い
+
+ 
+
+お客様のデータは保護されており、フィードバックを提供しない限り、Gemini Notebook のトレーニングに使用されることはありません。改善のためのフィードバックをお寄せいただいた場合、Google は、クエリ、アップロード、モデルの回答など、そのやり取りの全容を確認させていただく場合があります。 [詳細](https://support.google.com/gemininotebook/answer/16179536)
+
+また、安全性と信頼性を確保するため、不正行為、不正使用、技術的な問題の防止を目的として、お客様のデータを処理する場合があります。
+
+Google Workspace または Google Workspace for Education のユーザー。Gemini Notebook でのアップロード、クエリ、モデルの回答は、高評価または低評価のフィードバックを提供した場合でも、人間のレビュアーによる確認は行われず、AI モデルのトレーニングにも使用されません。
+
+- ノートブックを共有しても、共同編集者のソースの上限は変わりません。
+
+- 1 日あたりの利用枠が割り当てられているプランの場合、利用枠は 24 時間ごとにリセットされます。1 か月あたりの利用枠は 30 日ごとにリセットされます。
+
+- ノートブックに初めてソースを追加した際、レポート、フラッシュカード、インフォグラフィック、スライド資料、音声解説、動画解説が自動的に作成される場合があります。これらが生成されるのは 1 回で、使用量上限には影響しません。
+
+- アップグレード プランで Gemini Notebook を使用しているかどうかは、ユーザー インターフェースのユーザー プロフィール画像の横にバッジが表示されているかどうかでご確認いただけます。
+
+## Google Cloud によるアップグレード
+
+ 
+
+Google Cloud を介した企業向け Gemini Notebook
+
+ユーザーの要件
+
+プランやライセンスの要件
+
+Cloud 管理者から以下のいずれかのプランへのアクセス権を付与されている場合、Gemini Notebook を利用できます。
+
+- Gemini Notebook for Enterprise
+
+- Gemini Enterprise Standard
+
+- Gemini Enterprise Plus
+
+- Gemini Enterprise Frontline
+
+[企業向け Gemini Notebook の詳細](https://cloud.google.com/resources/notebooklm-enterprise)
+
+機能と提供状況
+
+使用量上限の引き上げ
+
+音声解説、動画解説、レポートなどのノートブック アーティファクトの使用量上限が 5 倍以上引き上げられます。ノートブックを共有しても、共同編集者の使用量上限は変わりません。
+
+プレミアム機能
+
+高度な共有
+
+VPC-SC、IAM コントロール、エンタープライズ級のデータ保護などの追加のプライバシーとセキュリティ機能。
+
+対応している国と言語
+
+Gemini Notebook は、[対応している国または地域](https://support.google.com/gemininotebook/answer/16164461#notebooklmcountries)において、法定年齢（または[お住まいの国で適用される年齢](https://support.google.com/accounts/answer/1350409?sjid=12486508145488360696-NA)）に達したすべてのユーザーがブラウザで利用できます。
+
+詳しくは、[Gemini Notebook モバイルアプリが対応している国や地域](https://support.google.com/gemininotebook/answer/16296687?sjid=15971369145674768503-NA#Supportedcountriesandterritories)をご覧ください。
+
+適用される利用規約とデータの取り扱い
+
+適用される利用規約
+
+[Google Cloud Platform / SecOps 利用規約](https://cloud.google.com/terms)
+
+データ保護とデータの使用方法
+
+エンタープライズ級のデータ保護
+
+Google Cloud の[プライバシー ポリシー](https://cloud.google.com/terms/cloud-privacy-notice)では、Gemini Notebook のご利用時に Google Cloud がユーザーデータをどのように取り扱うかについて説明しています。
+
+アップロードされたファイルは GCP プロジェクト内に残ります。データのリージョン指定が尊重されます。
+
+さらに、すべてのファイル、チャット、モデル出力は、人間のレビュアーが確認することも、生成 AI モデルの改善に使用されることもありません。
+
+## Google Workspace プランによるアップグレード
+
+対象となる Workspace エディションでは、アクセス権が拡張される場合があります。詳しくは、[仕事用または学校用の Google アカウントで Gemini Notebook を使用する](https://support.google.com/gemininotebook/answer/16337734)をご覧ください。
+
+## 生成したコンテンツに透かしは入りますか？
+
+- Veo、Omni、Nano Banana を使用して Gemini Notebook で生成されるすべての出力には、SynthID の目に見えない透かしが入れられます。SynthID は、デジタル透かしを直接埋め込むことで AI 生成コンテンツを識別します。
+
+- AI 生成コンテンツをさらに識別しやすくするため、生成された画像や動画には目に見える透かしが追加されます。Google One AI Pro または Ultra のサブスクリプションをご利用の対象ユーザーは、プロフィール写真の下のプルダウン メニューにある [目に見える透かし] の切り替えボタンで、この設定を管理できます。インド、韓国、ベトナムにお住まいの場合は、目に見える透かしが自動的に適用されます。
+
+## 関連資料
+
+- [Gemini Notebook の詳細](https://support.google.com/gemininotebook/answer/16164461)
+
+- [仕事用または学校用の Google アカウントで Gemini Notebook を使用する](https://support.google.com/gemininotebook/answer/16337734)
+
+- [Gemini Notebook の使用量上限を管理する](https://support.google.com/gemininotebook/answer/17670842)
+
+- [問題を報告する、一般的なフィードバックを送信する](https://support.google.com/gemininotebook/answer/16179536)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+true
+
+## [ヘルプ](https://support.google.com/gemininotebook?hl=ja#topic=16175214)
+
+-
+1/2
+[Gemini Notebook のプランに関する詳細](https://support.google.com/gemininotebook/answer/16213268?hl=ja#)
+
+-
+2/2
+[仕事用または学校用の Google アカウントで Gemini Notebook を使用する](https://support.google.com/gemininotebook/answer/16337734?hl=ja&ref_topic=16175214)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 català‎dansk‎Deutsch‎eesti‎English‎español‎español (Latinoamérica)‎Filipino‎français‎français (Canada)‎hrvatski‎Indonesia‎italiano‎latviešu‎lietuvių‎magyar‎Nederlands‎norsk‎polski‎português‎português (Brasil)‎română‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎čeština‎Ελληνικά‎български‎русский‎српски‎українська‎‏עברית‏العربية‏فارسیहिन्दी‎தமிழ்‎മലയാളം‎ไทย‎中文（简体）‎中文（繁體）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+10824689158289442647
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+false
+
+false
+
+false
+
+false
+
+false
