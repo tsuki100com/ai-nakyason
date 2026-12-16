@@ -786,6 +786,78 @@
       "date": "2026-12-15",
       "title": "Design and Slides are now generally available in Claude Desktop on 3P",
       "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "date": "2026-12-16",
+      "title": "Advancing Claude for Microsoft 365",
+      "result": "記事にした（anthropic-claude-for-outlook-ga）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
+      "date": "2026-12-16",
+      "title": "Claude for PowerPoint now builds slides in parallel",
+      "result": "記事にした（anthropic-claude-for-outlook-ga）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-for-word-redlining",
+      "date": "2026-12-16",
+      "title": "Claude for Word now lists its redlines in one place",
+      "result": "記事にした（anthropic-claude-for-outlook-ga）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "date": "2026-12-16",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "result": "記事にした（google-gemini-notebook-immersive-audio）"
+    },
+    {
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "date": "2026-12-16",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "result": "載せない（防御の専門家向け）"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "date": "2026-12-16",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
+      "date": "2026-12-16",
+      "title": "Sign in to plugins with your Claude account",
+      "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+      "date": "2026-12-16",
+      "title": "OpenTelemetry for the Claude Platform is generally available",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/rust-sdk-for-claude-api",
+      "date": "2026-12-16",
+      "title": "Rust SDK for the Claude API is now available",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/security-center-covers-microsoft-365",
+      "date": "2026-12-16",
+      "title": "Security center now covers Claude for Microsoft 365",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available",
+      "date": "2026-12-16",
+      "title": "MCP tunnels are now generally available on Claude Enterprise",
+      "result": "載せない（企業向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/desktop-3p-mcp-file-transfers",
+      "date": "2026-12-16",
+      "title": "You can now send and save files with managed MCP servers",
+      "result": "載せない（管理者向け）"
     }
   ]
 }
