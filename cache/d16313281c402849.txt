@@ -1,7 +1,7 @@
 URL: https://blog.google/innovation-and-ai/products/gemini-notebook/rss/
 FINAL: https://blog.google/innovation-and-ai/products/gemini-notebook/rss/
 STATUS: 200
-FETCHED: 2026-12-16T19:44:56+09:00
+FETCHED: 2026-12-16T19:51:46+09:00
 KIND: xml
 
 ==== BODY ====
