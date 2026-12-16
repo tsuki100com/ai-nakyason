@@ -1,16 +1,15 @@
-id: 20261216T214804-30951611
-https://support.google.com/gemininotebook/answer/17670842?hl=en
-https://support.google.com/gemininotebook/answer/17670842?hl=ja
-https://support.google.com/gemininotebook/answer/16213268?hl=en
-https://support.google.com/gemininotebook/answer/16213268?hl=ja
-https://support.google.com/gemininotebook/answer/16296687?hl=en
-https://support.claude.com/en/articles/16563838-get-started-with-claude-science
-https://support.claude.com/ja/articles/16563838-get-started-with-claude-science
-https://claude.com/docs/claude-science/migration-faq
-https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook
-https://claude.com/changelog/claude-for-word-redlining
-https://support.google.com/gemini/answer/15274899?hl=en
-https://www.anthropic.com/supported-countries
-https://claude.com/pricing
-https://gemini.google/overview/music-generation/
-https://gemini.google/overview/gemini-live/
+id: 20261216T215125-64960842
+https://claude.com/resources/articles/claude-for-microsoft-365-enterprise
+https://claude.com/docs/office-agents/outlook
+https://claude.com/docs/office-agents/overview
+https://claude.com/docs/office-agents
+https://claude.com/docs/ja/office-agents/outlook
+https://claude.com/changelog/security-center-covers-microsoft-365
+https://claude.com/resources/articles/claude-science-easier-to-use-and-share
+https://support.google.com/gemininotebook/answer/16164461?hl=ja
+https://support.google.com/gemininotebook/answer/16261963?hl=ja
+https://support.google.com/gemininotebook/answer/16337734?hl=ja
+https://support.claude.com/ja/?q=Microsoft%20365
+https://support.claude.com/en/?q=Outlook%20add-in
+https://claude.com/ja-jp/claude-for-microsoft-365
+https://claude.com/ja/claude-for-microsoft-365
