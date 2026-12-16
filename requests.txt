@@ -1,3 +1,2 @@
-id: 20261216T035647-924263e6
-https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/
-https://ai.nakyason.com/articles/openai-chatgpt-plus-dot-email/
+id: 20261216T104434-833e94ab
+sources
