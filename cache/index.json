@@ -1882,5 +1882,29 @@
   "chars": 14706,
   "truncated": false,
   "file": "cache/23d8f73632ac748f.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/",
+  "fetched": "2026-12-17T06:57:09+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/",
+  "content_type": "text/html",
+  "title": "Anthropic、Outlook版Claudeを正式公開　日本でも有料プランで｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5893,
+  "truncated": false,
+  "file": "cache/3ff3f3faf4593e62.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/",
+  "fetched": "2026-12-17T06:57:10+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/",
+  "content_type": "text/html",
+  "title": "Google、Gemini Notebookに音楽つきの音声解説　数週間かけ提供｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 6019,
+  "truncated": false,
+  "file": "cache/29121ae7b67d864b.txt"
  }
 }
