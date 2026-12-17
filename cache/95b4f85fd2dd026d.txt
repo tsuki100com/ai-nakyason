@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/16563838-get-started-with-claude-science
 FINAL: https://support.claude.com/en/articles/16563838-get-started-with-claude-science
 STATUS: 200
-FETCHED: 2026-12-17T06:48:22+09:00
+FETCHED: 2026-12-17T12:49:24+09:00
 KIND: html
 
 ==== BODY ====

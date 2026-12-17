@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/answer/16275805?hl=en
 FINAL: https://support.google.com/gemini/answer/16275805?hl=en
 STATUS: 200
-FETCHED: 2026-12-16T12:49:36+09:00
+FETCHED: 2026-12-17T12:49:15+09:00
 KIND: html
 
 ==== BODY ====
@@ -1037,7 +1037,7 @@ Google apps
 
 Main menu
 
-14738170223212155950
+8136428903332670436
 
 true
 
