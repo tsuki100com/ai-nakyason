@@ -1,2 +1,16 @@
-id: 20261217T034441-2c143b0e
-sources
+id: 20261217T034630-f91a7378
+https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace
+https://support.google.com/gemini/?hl=ja
+https://support.google.com/gemini/?hl=en
+https://support.google.com/gemini/answer/15274899?hl=ja
+https://support.google.com/gemini/answer/15274899?hl=en
+https://gemini.google/overview/music-generation/
+https://claude.com/product/claude-science
+https://claude.com/changelog/rss.xml
+https://support.claude.com/en/?q=Claude%20Science
+https://support.claude.com/ja/?q=Claude%20Science
+https://support.claude.com/sitemap.xml
+https://help.openai.com/en/?q=Read%20Aloud
+https://blog.google/innovation-and-ai/models-and-research/rss/
