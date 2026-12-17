@@ -2038,5 +2038,41 @@
   "chars": 13127,
   "truncated": false,
   "file": "cache/bfdfe75ef0bdc913.txt"
+ },
+ "https://aistudio.google.com/docs/live-api/capabilities": {
+  "url": "https://aistudio.google.com/docs/live-api/capabilities",
+  "fetched": "2026-12-17T12:50:42+09:00",
+  "status": 200,
+  "final_url": "https://aistudio.google.com/docs/live-api/capabilities",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Live API capabilities guide - Gemini API | Google AI Studio",
+  "kind": "html-raw",
+  "chars": 101766,
+  "truncated": false,
+  "file": "cache/b6b8476b5acc4bc0.txt"
+ },
+ "https://support.google.com/gemini/answer/14579026?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/14579026?hl=ja",
+  "fetched": "2026-12-17T12:50:44+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/14579026?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini モバイルアプリの利用要件 - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 11560,
+  "truncated": false,
+  "file": "cache/83a6c5a3483d6bc5.txt"
+ },
+ "https://support.google.com/gemini/answer/15274899?hl=ja&co=GENIE.Platform%3DiOS": {
+  "url": "https://support.google.com/gemini/answer/15274899?hl=ja&co=GENIE.Platform%3DiOS",
+  "fetched": "2026-12-17T12:50:45+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/15274899?hl=ja&co=GENIE.Platform%3DiOS",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini Live で自然に会話する - iPhone と iPad - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 11980,
+  "truncated": false,
+  "file": "cache/b9f4d0afba265b1f.txt"
  }
 }
