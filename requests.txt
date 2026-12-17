@@ -1,3 +1,2 @@
-id: 20261217T035513-411657b7
-https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/
-https://ai.nakyason.com/articles/google-lyria-4-music/
+id: 20261217T104437-88f357c3
+sources
