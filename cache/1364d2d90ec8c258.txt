@@ -1,7 +1,7 @@
 URL: https://support.claude.com/sitemap.xml
 FINAL: https://support.claude.com/sitemap.xml
 STATUS: 200
-FETCHED: 2026-12-17T06:47:23+09:00
+FETCHED: 2026-12-17T12:46:57+09:00
 KIND: sitemap
 
 ==== BODY ====

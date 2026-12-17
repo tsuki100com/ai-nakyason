@@ -1,7 +1,7 @@
 URL: https://support.claude.com/ja/?q=Claude%20Science
 FINAL: https://support.claude.com/ja/?q=Claude%20Science
 STATUS: 200
-FETCHED: 2026-12-16T12:47:37+09:00
+FETCHED: 2026-12-17T12:46:55+09:00
 KIND: html
 
 ==== BODY ====
@@ -75,7 +75,7 @@ Claude Science、Claude Code、Claude Cowork
 一元管理と管理機能… シングルサインオン（SSO）
 このプランにはClaude Scienceが含まれます。… オーナーまたはプライマリオーナーが組織設定 > Claude Scienceで有効にする必要があります。](https://support.claude.com/ja/articles/16634237-科学者向けclaudeチームプラン)
 
-- [組織のデフォルトモデルを設定するその後、チャット、Cowork、Claude Code、Claude for Office、Claude Design、およびClaude Scienceの新しい会話は、選択したモデルで開始します。… この設定はチャット、Cowork、Claude Code、Claude for Office、Claude Design、およびClaude Scienceに適用されます。… モデルの管理設定はターミナルまたはIDEのローカルClaude Codeセッションにのみ適用され、クラウドセッションまたはClaude DesktopのClaude Codeには適用されません。](https://support.claude.com/ja/articles/15330088-組織のデフォルトモデルを設定する)
+- [組織のデフォルトモデルを設定するその後、チャット、Cowork、Claude Code、Claude for Office、Claude Design、およびClaude Scienceの新しい会話は、選択したモデルで開始します。… この設定はチャット、Cowork、Claude Code、Claude for Office、Claude Design、およびClaude Scienceに適用されます。… モデルの管理設定は、クラウドセッションやClaude DesktopのClaude Codeではなく、ターミナルまたはIDEのローカルClaude Codeセッションにのみ適用されます。](https://support.claude.com/ja/articles/15330088-組織のデフォルトモデルを設定する)
 
 - [Claude が Sonnet 5.5 との会話でモデルを切り替えた理由ウェブ上の Claude
 Claude Mobile
@@ -88,11 +88,14 @@ Claude Tag
 Claude Science
 重要：Claude API を使用している… Claude Fable 5.1 については、Claude が Fable 5 または Fable 5.1 との会話でモデルを切り替えた理由をご覧ください。](https://support.claude.com/ja/articles/17161993-claude-が-sonnet-5-5-との会話でモデルを切り替えた理由)
 
-- [HIPAA顧客向けの統合Claude対応、Claude for Microsoft 365、Claude Design、およびClaude Science
-VS CodeおよびJetBrains用のClaude Code拡張機能… for Microsoft 365: 「Claudeをアプリ全体で動作させる」
-Office Agents
-Claude DesignおよびClaude Science… Code(ローカルモード): ターミナルおよびClaude DesktopのコードタブのClaude Code
-Cowork(ローカルモード): Claude DesktopのCowork](https://support.claude.com/ja/articles/17318731-hipaa顧客向けの統合claude対応)
+- [HIPAA顧客向けの統合Claude対応for Microsoft 365、Claude Design、Claude Science
+VS Code と JetBrains の Claude Code 拡張機能
+クラウドプロバイダー… Code(ローカルモード): ターミナルおよびClaude DesktopのコードタブのClaude Code
+Cowork(ローカルモード): Claude DesktopのCowork… およびClaude Science
+各製品の専用ページ
+クラウドセッション共有とコンピュータアクセス
+共有: データとプライバシー > 共有
+コンピュータアクセス](https://support.claude.com/ja/articles/17318731-hipaa顧客向けの統合claude対応)
 
 - [ClaudeがOpus 5またはOpus 5.5との会話でモデルを切り替えた理由Claude Desktop
 Claude Cowork
@@ -110,8 +113,8 @@ Claude Mobile](https://support.claude.com/ja/articles/16049681-claudeがopus-5�
 - [Claude Enterprise 利用ガイドチャット、Claude Cowork、Claude Code、Claude for Microsoft 365、Claude Design、およびClaude Scienceで機能します。… Claude Enterprise により、組織は Chat、Claude Code、Claude Cowork、Claude Design、および Microsoft 365、Chrome、Slack… この設定は、チャット、Claude Cowork、統合Claude体験、Claude Code（CLI 2.1.199以降）、およびClaude for Microsoft 365の新しい会話に適用されます](https://support.claude.com/ja/articles/14782391-claude-enterprise-利用ガイド)
 
 - [Claude Compliance API統合を始めるClaude Enterprise:
-会話コンテンツ（チャット、アップロードされたファイル、プロジェクトを含む）
-Cowork（Claude、Claude Desktop、Claude… Claude for Microsoft 365アドイン（Excel、Word、PowerPoint、Outlook）およびClaude Science（ベータ版）からのセッションコンテンツ。… 全体にClaude CodeおよびClaude Coworkを含むClaude スイートの既存カバレッジを拡張します。](https://support.claude.com/ja/articles/15167101-claude-compliance-api統合を始める)
+チャット、アップロードされたファイル、プロジェクトを含む会話コンテンツ
+Cowork（Claude、Claude Desktop、Claude… Claude Compliance APIはClaude Enterpriseプランおよびclaude Platformカスタマーが利用できます。… Microsoft 365アドイン（Excel、Word、PowerPoint、Outlook）およびClaude Scienceからのセッションコンテンツ（ベータ版）。](https://support.claude.com/ja/articles/15167101-claude-compliance-api統合を始める)
 
 - [Claudeのチャット検索とメモリを使用して以前のコンテキストを構築するこれは Claude Tag や Claude Science など、独自のメモリを持つ Claude 製品には適用されません。… これはClaudeタグやClaudeサイエンスなど、独自のメモリを持つClaudeプロダクトには適用されません。一部のプロジェクトも独自のプロジェクトメモリを使用し続けます。… オフになっている場合は、設定 > あなたのClaude（またはClaude Mobileの設定 > 機能）でオンにしてください。](https://support.claude.com/ja/articles/11817273-claudeのチャット検索とメモリを使用して以前のコンテキストを構築する)
 

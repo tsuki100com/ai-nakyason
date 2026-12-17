@@ -1,7 +1,7 @@
 URL: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 FINAL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
 STATUS: 200
-FETCHED: 2026-12-17T06:47:12+09:00
+FETCHED: 2026-12-17T12:46:40+09:00
 KIND: html
 
 ==== BODY ====

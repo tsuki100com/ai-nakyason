@@ -1,0 +1,374 @@
+URL: https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace
+FINAL: https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace
+STATUS: 200
+FETCHED: 2026-12-17T12:46:42+09:00
+KIND: html
+
+==== BODY ====
+Easier agentic building with Antigravity for Workspace users | Google Workspace Blog
+(meta description: Discover Google Antigravity and the new AI discovery hub now in Google Workspace, making it simpler for technical teams to build with AI models.)
+
+(meta og:title: Easier agentic building with Antigravity for Workspace users | Google Workspace Blog)
+
+(meta og:description: Discover Google Antigravity and the new AI discovery hub now in Google Workspace, making it simpler for technical teams to build with AI models.)
+
+[Jump to Content](https://workspace.google.com/blog/product-announcements/#content)
+
+[
+
+Workspace](https://workspace.google.com/)
+
+[Blog](https://workspace.google.com/blog)
+
+[Contact sales ](https://workspace.google.com/contact/?source=gafb-blog_article-globalnav-en)[Get started ](https://workspace.google.com/business/signup/welcome?hl=en&source=gafb-blog_article-globalnav-en)
+
+[
+
+Workspace](https://workspace.google.com/)
+
+[Blog](https://workspace.google.com/blog)
+
+- [Topics]
+
+- [Product Announcements](https://workspace.google.com/blog/product-announcements)
+
+- [AI and Machine Learning](https://workspace.google.com/blog/ai-machine-learning)
+
+- [Productivity and Collaboration](https://workspace.google.com/blog/productivity-collaboration)
+
+- [Identity and Security](https://workspace.google.com/blog/identity-and-security)
+
+- [Future of Work](https://workspace.google.com/blog/future-of-work)
+
+- [Hybrid Work](https://workspace.google.com/blog/hybrid-work)
+
+- [Customer Stories](https://workspace.google.com/blog/customer-stories)
+
+- [Developers and Practitioners](https://workspace.google.com/blog/developers-practitioners)
+
+- [Partners](https://workspace.google.com/blog/partners)
+
+- [Events](https://workspace.google.com/blog/events)
+
+- [Public Sector](https://workspace.google.com/blog/public-sector)
+
+- [Product News]
+
+- [Gmail](https://workspace.google.com/blog/gmail)
+
+- [Meet](https://workspace.google.com/blog/meet)
+
+- [Chat](https://workspace.google.com/blog/chat-spaces)
+
+- [Drive](https://workspace.google.com/blog/drive)
+
+- [Docs](https://workspace.google.com/blog/docs)
+
+- [Sheets](https://workspace.google.com/blog/sheets)
+
+- [Vids](https://workspace.google.com/blog/google-vids)
+
+[Contact sales ](https://workspace.google.com/contact/?source=gafb-blog_article-globalnav-en)[Get started ](https://workspace.google.com/business/signup/welcome?hl=en&source=gafb-blog_article-globalnav-en)
+
+Product Announcements
+
+#
+Google Antigravity and new AI discovery hub come to Google Workspace
+
+December 16, 2026
+
+- [](https://x.com/intent/tweet?text=Google%20Antigravity%20and%20new%20AI%20discovery%20hub%20come%20to%20Google%20Workspace%20@GoogleWorkspace&url=https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace)
+
+- [](https://www.linkedin.com/shareArticle?mini=true&url=https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace&title=Google%20Antigravity%20and%20new%20AI%20discovery%20hub%20come%20to%20Google%20Workspace)
+
+- [](https://www.facebook.com/sharer/sharer.php?caption=Google%20Antigravity%20and%20new%20AI%20discovery%20hub%20come%20to%20Google%20Workspace&u=https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace)
+
+- [](mailto:?subject=Google%20Antigravity%20and%20new%20AI%20discovery%20hub%20come%20to%20Google%20Workspace&body=Check%20out%20this%20article%20on%20the%20Cloud%20Blog:%0A%0AGoogle%20Antigravity%20and%20new%20AI%20discovery%20hub%20come%20to%20Google%20Workspace%0A%0ADiscover%20Google%20Antigravity%20and%20the%20new%20AI%20discovery%20hub%20now%20in%20Google%20Workspace,%20making%20it%20simpler%20for%20technical%20teams%20to%20build%20with%20AI%20models.%0A%0Ahttps://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace)
+
+Chandu Thota
+
+VP, Engineering, Google Workspace
+
+Varun Mohan
+
+Senior Director, Engineering, Google DeepMind
+
+Try Google Workspace at No Cost
+
+Get a business email, all the storage you need, video conferencing, and more.
+[SIGN UP ](https://workspace.google.com/business/signup/welcome?source=gafb-blog_article-body-en)
+
+Over the past few weeks, we have been focused on bringing [Google Antigravity](https://antigravity.google/) and Gemini 4 Neon directly to Google Workspace. Following [last week's](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) gradual rollout of the Gemini agent and the introduction of minis, we are now making it simpler for technical teams to build with our latest AI models and coding agents using their existing work accounts.
+
+Today, we are rolling out two updates for Workspace customers: Simpler user access to Antigravity with straightforward admin controls, and the new AI discovery hub, which gives users a clear view of their approved AI tools.
+
+## Flexible plans for teams
+
+Starting today, eligible Workspace customers can purchase Antigravity through Gemini for business via a [Team plan](https://antigravity.google/pricing/?tab=business) (Standard or Premium), opt-in pay-as-you-go prepaid credits, or a combination of both.
+
+For those who already know our individual plans, the structure will look familiar. Team Standard includes generous Gemini model entitlements for Antigravity usage, comparable to Google AI Pro; and Team Premium includes 5x the quota of Team Standard with Antigravity entitlements, comparable to Google AI Ultra ($100/month). Both include access to Gemini under one seat, so teams do not need to manage separate subscriptions.
+
+Organizations will soon be able to mix and match Team Standard and Premium licenses across users, for example, Standard for everyday work along with Premium for developers running heavier agent workflows. Customers that prefer to pay strictly for usage can turn on pay-as-you-go credits with no additional seat fee.
+
+When a busy sprint pushes usage past a Team plan's included quota, work does not have to stop. Organizations can opt into pay-as-you-go prepaid credits so overages, and third-party AI model usage, draw automatically from a prepaid balance. Third-party models are turned off by default across all plans and are available on a pay-as-you-go basis only after an administrator enables prepaid credits and allows third-party model usage (not available on Workspace Business Starter or Enterprise Starter plans). Because usage stays within prepaid credits (with optional monthly auto-reload caps), administrators can keep spend predictable.
+
+## Simpler to use, with no Google Cloud setup
+
+We also wanted to remove the setup overhead that can slow teams down. Using Antigravity with a Workspace account beyond the limited starter quota no longer requires opening the Google Cloud console, creating a project, or configuring IAM permissions.
+
+Once a Workspace administrator enables a Team plan or turns on pay-as-you-go prepaid credits, developers can simply download or update the Antigravity desktop app (minimum version 2.41.1) or the Antigravity CLI (minimum version 1.5.31) and sign in with their existing Workspace account. From there, they can work with coding agents in their repositories and terminals across the editor, Agent Manager view, and parallel workflows.
+
+Developers can now easily sign in to Antigravity with their existing Workspace account and use it without a Google Cloud setup.
+
+If an organization has not yet turned on a Team plan or prepaid credits, developers can send a quick upgrade request directly from Antigravity. Their Workspace administrator receives an email with a direct link to enable a Team plan or add prepaid credits in a few clicks.
+
+Antigravity is available today for eligible Workspace customers as an additional Google service under [updated Antigravity terms](https://antigravity.google/terms) and the [Google Privacy Policy](https://antigravity.google/privacy). Your Workspace content is not used to train foundational Gemini models without explicit permission. We are working to bring full Google Cloud terms and additional enterprise compliance controls soon.
+
+## Manage settings and budgets in the admin console
+
+Administrators can now manage Antigravity developer controls and budgets in [Gemini’s admin console](https://gemini.admin.google.com/), including the ability to:
+
+- Manage developer settings: Choose allowed AI models, set permission presets (including sandboxing), and configure built-in browser and MCP server controls organization-wide in one place.
+
+- Control prepaid budgets and usage: Turn on pay-as-you-go prepaid credits, set optional monthly auto-reload limits, and review usage (note: Workspace seat licensing and assignments remain in the [Google Admin console](https://admin.google.com/)).
+
+- Share downloads with developers: Share Antigravity desktop and CLI downloads directly with developers (note: [turning Antigravity access on or off](https://admin.google.com/ac/managedsettings/923893674115/codeassist), along with core Workspace identity, directory, and security controls, remains in the Google Admin console).
+
+From Gemini’s admin console, administrators can configure Antigravity developer controls, manage pay-as-you-go usage and prepaid credits, and share desktop downloads with their developers.
+
+## See what is available in the AI discovery hub
+
+To help users in eligible Workspace organizations easily find and use Antigravity and other available AI apps and features, we are rolling out the [AI discovery hub](https://workspace.google.com/discover/ai), where they can:
+
+- Open approved AI apps in one place: Launch AI apps directly from the hub, including Antigravity, Gemini, and Gemini Notebook.
+
+- Find built-in Workspace AI features: See capabilities already available in everyday Workspace apps, such as "Help me write" in Docs, live speech translation in Meet, and Audio Overviews in Drive, with direct links to try them.
+
+- Check active models and plan access: View the featured Google AI model alongside other Google and third-party models enabled by their organization.
+
+The AI discovery hub gives users one view of available AI apps like Google Antigravity, built-in Workspace AI features, and enabled models.
+
+## Get started today
+
+Team plans and pay-as-you-go credits are available to Workspace Business and Enterprise customers who buy directly from Google on automatic online billing. Invoiced, reseller-managed, and legacy Workspace accounts are not supported at this time; please read the [documentation](https://knowledge.workspace.google.com/p/workspace-ai-payg-eligibility).
+
+Here is how to get started today:
+
+- For developers: Download or update to the Antigravity desktop app (minimum version 2.41.1) or the Antigravity CLI (minimum version 1.5.31) at [antigravity.google/download](https://antigravity.google/download) and sign in with a Workspace account. If the organization has not yet purchased a Team plan or turned on prepaid credits, use the in-app prompt to send an administrator a setup link. View available AI apps in the [AI discovery hub](https://workspace.google.com/discover/ai).
+
+- For existing Workspace administrators: Use the [Google Admin console](https://admin.google.com/) to [turn Antigravity access on or off](https://admin.google.com/ac/managedsettings/923893674115/codeassist), add seats on a Team plan (Standard or Premium), and view the organization's AI footprint. Access Gemini’s [admin console](https://gemini.admin.google.com/) (or read the [documentation](https://knowledge.workspace.google.com/p/agy-admin)) to configure Antigravity developer controls and, optionally, turn on pay-as-you-go prepaid credits.
+
+- For new teams and larger enterprises: Compare plans and sign up online at [antigravity.google/pricing](https://antigravity.google/pricing/?tab=business).
+
+Posted in
+
+- [Product Announcements](https://workspace.google.com/blog/product-announcements)
+
+- [AI and Machine Learning](https://workspace.google.com/blog/ai-and-machine-learning)
+
+Related articles
+
+[
+
+Product Announcements
+
+### Google named a Leader in the 2026–2027 IDC MarketScape for Worldwide Team Collaboration Applications
+
+By Vishnu Nath • 3-minute read
+
+](https://workspace.google.com/blog/product-announcements/google-named-a-leader-in-the-20262027-idc-marketscape-for-worldwide-team-collaboration-applications)
+
+[
+
+Product Announcements
+
+### Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace
+
+By Yulie Kwon Kim • 8-minute read
+
+](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace)
+
+[
+
+Product Announcements
+
+### December Workspace Drops: AI Inbox in Gmail, longer, sharper videos in Vids, one-prompt deck editing in Slides, and more
+
+By The Google Workspace Team • 3-minute read
+
+](https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more)
+
+[
+
+Product Announcements
+
+### Built for trust and control: New AI agent protections and developer tools in Google Workspace
+
+By Yulie Kwon Kim • 4-minute read
+
+](https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace)
+
+### Footer Links
+
+#### Follow us
+
+- [](https://www.x.com/googleworkspace)
+
+- [](https://www.youtube.com/channel/UCBmwzQnSoj9b6HzNmFrg_yw)
+
+- [](https://www.linkedin.com/showcase/googleworkspace)
+
+- [](https://www.instagram.com/googleworkspace/)
+
+- [](https://www.facebook.com/googleworkspace/)
+
+- [](https://goo.gle/3xj0b2F)
+
+#### Included applications[Included applications](https://workspace.google.com/features/)
+
+- [Gmail](https://workspace.google.com/products/gmail/)
+
+- [Meet](https://workspace.google.com/products/meet/)
+
+- [Chat](https://workspace.google.com/products/chat/)
+
+- [Calendar](https://workspace.google.com/products/calendar/)
+
+- [Drive](https://workspace.google.com/products/drive/)
+
+- [Docs](https://workspace.google.com/products/docs/)
+
+- [Sheets](https://workspace.google.com/products/sheets/)
+
+- [Slides](https://workspace.google.com/products/slides/)
+
+- [Forms](https://workspace.google.com/products/forms/)
+
+- [Sites](https://workspace.google.com/products/sites/)
+
+- [Keep](https://workspace.google.com/products/keep/)
+
+- [Apps Script](https://workspace.google.com/products/apps-script/)
+
+#### Security and management[Security and management](https://workspace.google.com/security/)
+
+- [Admin](https://workspace.google.com/products/admin/)
+
+- [Endpoint](https://workspace.google.com/products/admin/endpoint/)
+
+- [Vault](https://workspace.google.com/products/vault/)
+
+- [Work Insights](https://workspace.google.com/products/workinsights/)
+
+#### Solutions[Solutions](https://workspace.google.com/solutions/)
+
+- [New Business](https://workspace.google.com/business/new-business/)
+
+- [Small Business](https://workspace.google.com/business/small-business/)
+
+- [Enterprise](https://workspace.google.com/enterprise/)
+
+- [Retail](https://workspace.google.com/industries/retail/)
+
+- [Manufacturing](https://workspace.google.com/industries/manufacturing/)
+
+- [Professional Services](https://workspace.google.com/industries/professional-services/)
+
+- [Technology](https://workspace.google.com/industries/technology/)
+
+- [Healthcare](https://workspace.google.com/industries/healthcare/)
+
+- [Government](https://workspace.google.com/industries/government/)
+
+- [Education](https://edu.google.com/products/workspace-for-education/education-fundamentals/)
+
+- [Nonprofits](https://www.google.com/nonprofits/)
+
+- [Artificial Intelligence](https://workspace.google.com/solutions/ai/)
+
+#### Pricing[Pricing](https://workspace.google.com/pricing.html)
+
+- [Compare pricing plans](https://workspace.google.com/pricing.html)
+
+#### Add-ons[Add-ons]
+
+- [Gemini for Workspace](https://workspace.google.com/solutions/ai/)
+
+- [Meet hardware](https://workspace.google.com/products/meet-hardware/)
+
+- [Google Voice](https://workspace.google.com/products/voice/)
+
+- [AppSheet](https://about.appsheet.com/home/)
+
+#### Resources[Resources](https://workspace.google.com/faq/)
+
+- [Working remotely](https://workspace.google.com/resources/working-remotely/)
+
+- [Security](https://workspace.google.com/security/)
+
+- [Customer Stories](https://workspace.google.com/customers/)
+
+- [FAQs](https://workspace.google.com/faq/)
+
+- [Partners](https://cloud.withgoogle.com/partners/?products=GOOGLE_WORKSPACE_PRODUCT)
+
+- [Marketplace](https://workspace.google.com/marketplace/)
+
+- [Integrations](https://workspace.google.com/integrations/)
+
+- [Training & Certification](https://workspace.google.com/training/)
+
+- [Refer Google Workspace](https://workspace.google.com/landing/partners/referral/)
+
+#### Learning and support[Learning and support](https://workspace.google.com/support/)
+
+- [Admin Help](https://support.google.com/a/#topic=29157)
+
+- [Setup and Deployment Center](https://support.google.com/a/answer/6365252)
+
+- [Learning Center for Users](https://support.google.com/a/users#topic=11499463)
+
+- [Forums for Admins](https://productforums.google.com/forum/#!forum/apps)
+
+- [Google Workspace Dashboard](https://www.google.com/appsstatus)
+
+- [What's New in Google Workspace](https://workspace.google.com/whatsnew/)
+
+- [Find a Google Workspace Partner](https://www.google.com/a/partnersearch/)
+
+- [Join the community of IT Admins](https://www.googlecloudcommunity.com/gc/Google-Workspace/ct-p/google-workspace)
+
+- [Press](https://cloud.google.com/press/)
+
+#### More from Google[More from Google]
+
+- [Google Cloud](https://cloud.google.com/)
+
+- [Google Domains](https://domains.google.com/about/?utm_source=googleappsforwork&utm_medium=referral&utm_campaign=googlepromos)
+
+- [Chrome Enterprise](https://chromeenterprise.google/)
+
+- [Google Business Solutions](https://www.google.com/services/)
+
+- [Google Ads](https://ads.google.com/home/?subid=us-en-xs-aw-z-a-dyn-accounts_wsft!o3)
+
+- [Business Messages](https://businessmessages.google/)
+
+- [Join User Studies](https://userresearch.google.com/?reserved=0&utm_source=gsuite.google.com&Q_Language=en&utm_medium=own_srch&utm_campaign=Global-GSuite&utm_term=0&utm_content=0&productTag=gafw&campaignDate=nov18&pType=bprof&referral_code=ug422768)
+
+[](https://www.google.com/)
+
+- [About Google](https://about.google/intl/en/)
+
+- [Google Products](https://about.google.com/products/)
+
+- [Privacy](https://myaccount.google.com/privacypolicy?hl=en-US)
+
+- [Terms](https://myaccount.google.com/termsofservice?hl=en-US)
+
+- [Cookies management controls](https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace#)
+
+- Language‪English‬‪Deutsch‬‪Français‬‪한국어‬‪日本語‬
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace","headline":"Easier agentic building with Antigravity for Workspace users","description":"Discover Google Antigravity and the new AI discovery hub now in Google Workspace, making it simpler for technical teams to build with AI models.","image":"https://storage.googleapis.com/gweb-cloudblog-publish/images/antigravity_workspace_blog_header_2436x120.max-2500x2500.png","author":[{"@type":"Person","name":"Chandu Thota","url":""},{"@type":"Person","name":"Varun Mohan","url":""}],"datePublished":"2026-12-16","publisher":{"@type":"Organization","name":"Google Cloud","logo":{"@type":"ImageObject","url":"https://www.gstatic.com/cgc/google-cloud-logo.svg"}},"url":"https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace","keywords":["Product Announcements","AI and Machine Learning"],"timeRequired":"PT4M"}

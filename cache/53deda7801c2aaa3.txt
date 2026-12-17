@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/?hl=ja
 FINAL: https://support.google.com/gemini/?hl=ja
 STATUS: 200
-FETCHED: 2026-12-17T06:47:24+09:00
+FETCHED: 2026-12-17T12:46:44+09:00
 KIND: html
 
 ==== BODY ====
@@ -172,6 +172,8 @@ Gemini アプリを[管理する方法](https://support.google.com/gemini/answer
 [Ask Gemini to handle your everyday phone calls on your Pixel phone](https://support.google.com/gemini/answer/18336420?hl=ja&ref_topic=14554810)
 
 [Gemini Live のシンプルガイドで説明を音声で聞く](https://support.google.com/gemini/answer/18365638?hl=ja&ref_topic=14554810)
+
+[Run background tasks and get proactive help in Gemini Live](https://support.google.com/gemini/answer/19051762?hl=ja&ref_topic=14554810)
 
 ### Gemini アプリで作成、学習、調査を行う
 
@@ -385,7 +387,7 @@ Google アプリ
 
 メインメニュー
 
-3633667398327070885
+6305283172289749830
 
 true
 

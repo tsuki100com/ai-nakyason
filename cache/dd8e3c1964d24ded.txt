@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/answer/15274899?hl=ja
 FINAL: https://support.google.com/gemini/answer/15274899?hl=ja
 STATUS: 200
-FETCHED: 2026-12-15T06:49:24+09:00
+FETCHED: 2026-12-17T12:46:47+09:00
 KIND: html
 
 ==== BODY ====
@@ -466,60 +466,64 @@ true
 ## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=14554810)
 
 -
-1/14
+1/15
 [Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/14554984?hl=ja&ref_topic=14554810)
 
 -
-2/14
+2/15
 [Gemini モバイルアプリを使ってできること](https://support.google.com/gemini/answer/14579631?hl=ja&ref_topic=14554810)
 
 -
-3/14
+3/15
 [Gemini モバイルアプリの利用要件](https://support.google.com/gemini/answer/14579026?hl=ja&ref_topic=14554810)
 
 -
-4/14
+4/15
 [スマートフォンがロックされているときに Gemini モバイルアプリでできること](https://support.google.com/gemini/answer/14576209?hl=ja&ref_topic=14554810)
 
 -
-5/14
+5/15
 [Gemini Live で自然に会話する](https://support.google.com/gemini/answer/15274899?hl=ja#)
 
 -
-6/14
+6/15
 [Android デバイスで Gemini アプリを管理、削除する](https://support.google.com/gemini/answer/16938321?hl=ja&ref_topic=14554810)
 
 -
-7/14
+7/15
 [イヤホン（ヘッドフォン）で Gemini を利用する](https://support.google.com/gemini/answer/15456140?hl=ja&ref_topic=14554810)
 
 -
-8/14
+8/15
 [スクリーン アクションを使って Gemini モバイルアプリとチャットする](https://support.google.com/gemini/answer/15850607?hl=ja&ref_topic=14554810)
 
 -
-9/14
+9/15
 [Gemini ウィジェットを追加する、カスタマイズする](https://support.google.com/gemini/answer/16179553?hl=ja&ref_topic=14554810)
 
 -
-10/14
+10/15
 [スマートウォッチで Gemini を使用する](https://support.google.com/gemini/answer/16401122?hl=ja&ref_topic=14554810)
 
 -
-11/14
+11/15
 [特定の Android アプリで複数のステップからなるタスクを処理するよう Gemini にリクエストする](https://support.google.com/gemini/answer/16940971?hl=ja&ref_topic=14554810)
 
 -
-12/14
+12/15
 [メモリ容量の少ない Android デバイスで Gemini モバイルアプリを使ってみる](https://support.google.com/gemini/answer/17079170?hl=ja&ref_topic=14554810)
 
 -
-13/14
+13/15
 [Ask Gemini to handle your everyday phone calls on your Pixel phone](https://support.google.com/gemini/answer/18336420?hl=ja&ref_topic=14554810)
 
 -
-14/14
+14/15
 [Gemini Live のシンプルガイドで説明を音声で聞く](https://support.google.com/gemini/answer/18365638?hl=ja&ref_topic=14554810)
+
+-
+15/15
+[Run background tasks and get proactive help in Gemini Live](https://support.google.com/gemini/answer/19051762?hl=ja&ref_topic=14554810)
 
 ©2026 Google
 
@@ -544,7 +548,7 @@ Google アプリ
 
 メインメニュー
 
-10706372456063561811
+8612709631314613438
 
 true
 

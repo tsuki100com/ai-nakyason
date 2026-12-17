@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/rss.xml
 FINAL: https://claude.com/changelog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-17T06:47:31+09:00
+FETCHED: 2026-12-17T12:46:53+09:00
 KIND: xml
 
 ==== BODY ====
@@ -12,8 +12,20 @@ KIND: xml
     <link>https://claude.com/changelog</link>
     <description>New features, improvements and fixes across Claude.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:50:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:21:43 GMT</lastBuildDate>
     <atom:link href="https://claude.com/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>You can now send and save files with managed MCP servers</title>
+      <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
+      <guid>https://claude.com/changelog/desktop-3p-mcp-file-transfers</guid>
+      <pubDate>Wed, 16 Dec 2026 15:21:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Docs links can now open without an account</title>
+      <link>https://claude.com/changelog/claude-docs-links-open-without-an-account</link>
+      <guid>https://claude.com/changelog/claude-docs-links-open-without-an-account</guid>
+      <pubDate>Wed, 16 Dec 2026 02:11:04 GMT</pubDate>
+    </item>
     <item>
       <title>Claude profiles now available on Max plans</title>
       <link>https://claude.com/changelog/claude-profiles-on-max-plans</link>

@@ -141,62 +141,27 @@
  },
  "https://support.google.com/gemini/?hl=ja": {
   "url": "https://support.google.com/gemini/?hl=ja",
-  "fetched": "2026-12-17T06:47:24+09:00",
+  "fetched": "2026-12-17T12:46:44+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/?hl=ja",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 16848,
+  "chars": 16986,
   "truncated": false,
   "file": "cache/53deda7801c2aaa3.txt"
  },
  "https://support.google.com/gemini/?hl=en": {
   "url": "https://support.google.com/gemini/?hl=en",
-  "fetched": "2026-12-17T06:47:26+09:00",
+  "fetched": "2026-12-17T12:46:46+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/?hl=en",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini Apps Help",
   "kind": "html",
-  "chars": 19227,
+  "chars": 19365,
   "truncated": false,
   "file": "cache/c2edc5659352b9ca.txt"
- },
- "https://blog.google/innovation-and-ai/rss/": {
-  "url": "https://blog.google/innovation-and-ai/rss/",
-  "fetched": "2026-12-14T12:46:32+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/rss/",
-  "content_type": "application/xml; charset=utf-8",
-  "kind": "xml",
-  "chars": 31009,
-  "truncated": false,
-  "file": "cache/cf9317806382fd53.txt"
- },
- "https://claude.com/changelog/vs-code-reads-terminal-and-tabs": {
-  "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
-  "fetched": "2026-12-14T12:46:35+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Ask about your VS Code terminal | Claude by Anthropic",
-  "kind": "html",
-  "chars": 22562,
-  "truncated": false,
-  "file": "cache/37b82e6ec4f87ee6.txt"
- },
- "https://claude.com/changelog/also-shipped-december-7-2026": {
-  "url": "https://claude.com/changelog/also-shipped-december-7-2026",
-  "fetched": "2026-12-14T12:46:36+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/also-shipped-december-7-2026",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Also shipped this week: December 7–11 | Claude by Anthropic",
-  "kind": "html",
-  "chars": 23669,
-  "truncated": false,
-  "file": "cache/7fd87e5a35947409.txt"
  },
  "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
@@ -410,25 +375,25 @@
  },
  "https://support.google.com/gemini/answer/15274899?hl=ja": {
   "url": "https://support.google.com/gemini/answer/15274899?hl=ja",
-  "fetched": "2026-12-15T06:49:24+09:00",
+  "fetched": "2026-12-17T12:46:47+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/15274899?hl=ja",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini Live で自然に会話する - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 14663,
+  "chars": 14808,
   "truncated": false,
   "file": "cache/dd8e3c1964d24ded.txt"
  },
  "https://support.google.com/gemini/answer/15274899?hl=en": {
   "url": "https://support.google.com/gemini/answer/15274899?hl=en",
-  "fetched": "2026-12-17T06:48:29+09:00",
+  "fetched": "2026-12-17T12:46:48+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/15274899?hl=en",
   "content_type": "text/html; charset=UTF-8",
   "title": "Talk naturally with Gemini Live - Android phone & tablet - Gemini Apps Help",
   "kind": "html",
-  "chars": 19394,
+  "chars": 19543,
   "truncated": false,
   "file": "cache/a8bfcd268d9726b5.txt"
  },
@@ -650,7 +615,7 @@
  },
  "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-  "fetched": "2026-12-17T06:47:14+09:00",
+  "fetched": "2026-12-17T12:46:41+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
   "content_type": "text/html; charset=utf-8",
@@ -746,7 +711,7 @@
  },
  "https://gemini.google/overview/music-generation/": {
   "url": "https://gemini.google/overview/music-generation/",
-  "fetched": "2026-12-17T06:48:33+09:00",
+  "fetched": "2026-12-17T12:46:49+09:00",
   "status": 200,
   "final_url": "https://gemini.google/overview/music-generation/",
   "content_type": "text/html; charset=utf-8",
@@ -806,7 +771,7 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-17T06:47:23+09:00",
+  "fetched": "2026-12-17T12:46:57+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
@@ -1088,18 +1053,18 @@
  },
  "https://claude.com/changelog/rss.xml": {
   "url": "https://claude.com/changelog/rss.xml",
-  "fetched": "2026-12-17T06:47:31+09:00",
+  "fetched": "2026-12-17T12:46:53+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/rss.xml",
   "content_type": "application/rss+xml; charset=utf-8",
   "kind": "xml",
-  "chars": 14656,
+  "chars": 15297,
   "truncated": false,
   "file": "cache/d88fd9b20cb5a64c.txt"
  },
  "https://claude.com/product/claude-science": {
   "url": "https://claude.com/product/claude-science",
-  "fetched": "2026-12-17T06:47:18+09:00",
+  "fetched": "2026-12-17T12:46:51+09:00",
   "status": 200,
   "final_url": "https://claude.com/product/claude-science",
   "content_type": "text/html; charset=utf-8",
@@ -1135,7 +1100,7 @@
  },
  "https://support.claude.com/en/?q=Claude%20Science": {
   "url": "https://support.claude.com/en/?q=Claude%20Science",
-  "fetched": "2026-12-17T06:47:22+09:00",
+  "fetched": "2026-12-17T12:46:54+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/?q=Claude%20Science",
   "content_type": "text/html; charset=utf-8",
@@ -1147,13 +1112,13 @@
  },
  "https://support.claude.com/ja/?q=Claude%20Science": {
   "url": "https://support.claude.com/ja/?q=Claude%20Science",
-  "fetched": "2026-12-16T12:47:37+09:00",
+  "fetched": "2026-12-17T12:46:55+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/ja/?q=Claude%20Science",
   "content_type": "text/html; charset=utf-8",
   "title": "検索結果: Claude Science | Anthropicヘルプセンター",
   "kind": "html",
-  "chars": 5205,
+  "chars": 5201,
   "truncated": false,
   "file": "cache/e686924b85035fa0.txt"
  },
@@ -1441,7 +1406,7 @@
  },
  "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-  "fetched": "2026-12-17T06:47:12+09:00",
+  "fetched": "2026-12-17T12:46:40+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
   "content_type": "text/html; charset=utf-8",
@@ -1906,5 +1871,40 @@
   "chars": 6019,
   "truncated": false,
   "file": "cache/29121ae7b67d864b.txt"
+ },
+ "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace": {
+  "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+  "fetched": "2026-12-17T12:46:42+09:00",
+  "status": 200,
+  "final_url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Easier agentic building with Antigravity for Workspace users | Google Workspace Blog",
+  "kind": "html",
+  "chars": 19968,
+  "truncated": false,
+  "file": "cache/46249991485dcd07.txt"
+ },
+ "https://help.openai.com/en/?q=Read%20Aloud": {
+  "url": "https://help.openai.com/en/?q=Read%20Aloud",
+  "fetched": "2026-12-17T12:46:58+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/?q=Read%20Aloud",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 4761,
+  "truncated": false,
+  "file": "cache/c7bd28c65b758f0a.txt"
+ },
+ "https://blog.google/innovation-and-ai/models-and-research/rss/": {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/rss/",
+  "fetched": "2026-12-17T12:47:01+09:00",
+  "status": 200,
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/rss/",
+  "content_type": "application/xml; charset=utf-8",
+  "kind": "xml",
+  "chars": 34067,
+  "truncated": false,
+  "file": "cache/34b4e7e63490da8d.txt"
  }
 }

@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/answer/15274899?hl=en
 FINAL: https://support.google.com/gemini/answer/15274899?hl=en
 STATUS: 200
-FETCHED: 2026-12-17T06:48:29+09:00
+FETCHED: 2026-12-17T12:46:48+09:00
 KIND: html
 
 ==== BODY ====
@@ -464,60 +464,64 @@ true
 ## [Help](https://support.google.com/gemini?hl=en#topic=14554810)
 
 -
-1 of 14
+1 of 15
 [Get started with the Gemini mobile app](https://support.google.com/gemini/answer/14554984?hl=en&ref_topic=14554810)
 
 -
-2 of 14
+2 of 15
 [What you can do with your Gemini mobile app](https://support.google.com/gemini/answer/14579631?hl=en&ref_topic=14554810)
 
 -
-3 of 14
+3 of 15
 [Gemini mobile app availability](https://support.google.com/gemini/answer/14579026?hl=en&ref_topic=14554810)
 
 -
-4 of 14
+4 of 15
 [How your Gemini mobile app can help when your phone is locked](https://support.google.com/gemini/answer/14576209?hl=en&ref_topic=14554810)
 
 -
-5 of 14
+5 of 15
 [Talk naturally with Gemini Live](https://support.google.com/gemini/answer/15274899?hl=en#)
 
 -
-6 of 14
+6 of 15
 [Manage or delete the Gemini app on your Android device](https://support.google.com/gemini/answer/16938321?hl=en&ref_topic=14554810)
 
 -
-7 of 14
+7 of 15
 [Use Gemini on your headphones](https://support.google.com/gemini/answer/15456140?hl=en&ref_topic=14554810)
 
 -
-8 of 14
+8 of 15
 [Use screen actions to chat with the Gemini mobile app](https://support.google.com/gemini/answer/15850607?hl=en&ref_topic=14554810)
 
 -
-9 of 14
+9 of 15
 [Add & customize your Gemini widget](https://support.google.com/gemini/answer/16179553?hl=en&ref_topic=14554810)
 
 -
-10 of 14
+10 of 15
 [Use Gemini on your smartwatch](https://support.google.com/gemini/answer/16401122?hl=en&ref_topic=14554810)
 
 -
-11 of 14
+11 of 15
 [Ask Gemini to handle your multi-step tasks in select Android apps](https://support.google.com/gemini/answer/16940971?hl=en&ref_topic=14554810)
 
 -
-12 of 14
+12 of 15
 [Get Started with the Gemini mobile app on lower-memory Android devices](https://support.google.com/gemini/answer/17079170?hl=en&ref_topic=14554810)
 
 -
-13 of 14
+13 of 15
 [Ask Gemini to handle your everyday phone calls on your Pixel phone](https://support.google.com/gemini/answer/18336420?hl=en&ref_topic=14554810)
 
 -
-14 of 14
+14 of 15
 [Get audio descriptions with Guided Vision in Gemini Live](https://support.google.com/gemini/answer/18365638?hl=en&ref_topic=14554810)
+
+-
+15 of 15
+[Run background tasks and get proactive help in Gemini Live](https://support.google.com/gemini/answer/19051762?hl=en&ref_topic=14554810)
 
 ©2026 Google
 
@@ -542,7 +546,7 @@ Google apps
 
 Main menu
 
-2465770223029740458
+5003624703477671349
 
 true
 
