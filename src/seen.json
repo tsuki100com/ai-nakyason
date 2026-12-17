@@ -906,6 +906,48 @@
       "date": "2026-12-17",
       "title": "PerfectTed is making AI everyone’s advantage",
       "result": "載せない（事例紹介）"
+    },
+    {
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "date": "2026-12-17",
+      "title": "Dictate with quick write",
+      "result": "記事にした（anthropic-claude-quick-write）"
+    },
+    {
+      "url": "https://claude.com/changelog/connect-multiple-google-accounts",
+      "date": "2026-12-16",
+      "title": "Connect multiple Google accounts",
+      "result": "記事にした（anthropic-claude-multiple-google-accounts）"
+    },
+    {
+      "url": "https://claude.com/changelog/smart-reports-mcp",
+      "date": "2026-12-17",
+      "title": "Smart Reports MCP is now available in beta",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta",
+      "date": "2026-12-17",
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "result": "載せない（企業向け）"
+    },
+    {
+      "url": "https://www.anthropic.com/conjectures",
+      "date": "2026-12-17",
+      "title": "Introducing Claude Conjectures",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-17",
+      "title": "Global post-election report",
+      "result": "載せない（選挙対策の報告）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-15-read-aloud",
+      "date": "2026-12-15",
+      "title": "Updated voices in Read Aloud",
+      "result": "載せない（日本向けの記載なし）"
     }
   ]
 }
