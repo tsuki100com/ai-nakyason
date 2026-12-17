@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/rss.xml
 FINAL: https://claude.com/changelog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-17T12:46:53+09:00
+FETCHED: 2026-12-17T19:47:09+09:00
 KIND: xml
 
 ==== BODY ====
@@ -12,13 +12,56 @@ KIND: xml
     <link>https://claude.com/changelog</link>
     <description>New features, improvements and fixes across Claude.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:21:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:28:20 GMT</lastBuildDate>
     <atom:link href="https://claude.com/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sign in to plugins with your Claude account</title>
+      <link>https://claude.com/changelog/sign-in-with-claude-is-now-available</link>
+      <guid>https://claude.com/changelog/sign-in-with-claude-is-now-available</guid>
+      <pubDate>Wed, 16 Dec 2026 18:28:20 GMT</pubDate>
+      <media:content url="https://assets.claude.com/d6ee657024f0ded5463ffd405fa1c170b96be584.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Claude for PowerPoint now builds slides in parallel</title>
+      <link>https://claude.com/changelog/claude-for-powerpoint-parallel-slides</link>
+      <guid>https://claude.com/changelog/claude-for-powerpoint-parallel-slides</guid>
+      <pubDate>Wed, 16 Dec 2026 17:53:48 GMT</pubDate>
+    </item>
+    <item>
+      <title>MCP tunnels are now generally available on Claude Enterprise</title>
+      <link>https://claude.com/changelog/mcp-tunnels-is-generally-available</link>
+      <guid>https://claude.com/changelog/mcp-tunnels-is-generally-available</guid>
+      <pubDate>Wed, 16 Dec 2026 17:38:33 GMT</pubDate>
+    </item>
     <item>
       <title>You can now send and save files with managed MCP servers</title>
       <link>https://claude.com/changelog/desktop-3p-mcp-file-transfers</link>
       <guid>https://claude.com/changelog/desktop-3p-mcp-file-transfers</guid>
       <pubDate>Wed, 16 Dec 2026 15:21:43 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude for Word now lists its redlines in one place</title>
+      <link>https://claude.com/changelog/claude-for-word-redlining</link>
+      <guid>https://claude.com/changelog/claude-for-word-redlining</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>OpenTelemetry for the Claude Platform is generally available</title>
+      <link>https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available</link>
+      <guid>https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Rust SDK for the Claude API is now available</title>
+      <link>https://claude.com/changelog/rust-sdk-for-claude-api</link>
+      <guid>https://claude.com/changelog/rust-sdk-for-claude-api</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Security center now covers Claude for Microsoft 365</title>
+      <link>https://claude.com/changelog/security-center-covers-microsoft-365</link>
+      <guid>https://claude.com/changelog/security-center-covers-microsoft-365</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Claude Docs links can now open without an account</title>

@@ -1,7 +1,7 @@
 URL: https://claude.com/product/claude-science
 FINAL: https://claude.com/product/claude-science
 STATUS: 200
-FETCHED: 2026-12-17T12:46:51+09:00
+FETCHED: 2026-12-17T19:47:07+09:00
 KIND: html
 
 ==== BODY ====

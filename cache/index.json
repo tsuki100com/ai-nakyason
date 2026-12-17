@@ -24,7 +24,7 @@
  },
  "https://www.anthropic.com/news": {
   "url": "https://www.anthropic.com/news",
-  "fetched": "2026-12-17T19:44:53+09:00",
+  "fetched": "2026-12-17T19:47:10+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/news",
   "content_type": "text/html; charset=utf-8",
@@ -771,7 +771,7 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-17T12:46:57+09:00",
+  "fetched": "2026-12-17T19:47:06+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
@@ -1053,18 +1053,18 @@
  },
  "https://claude.com/changelog/rss.xml": {
   "url": "https://claude.com/changelog/rss.xml",
-  "fetched": "2026-12-17T12:46:53+09:00",
+  "fetched": "2026-12-17T19:47:09+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/rss.xml",
   "content_type": "application/rss+xml; charset=utf-8",
   "kind": "xml",
-  "chars": 15297,
+  "chars": 17692,
   "truncated": false,
   "file": "cache/d88fd9b20cb5a64c.txt"
  },
  "https://claude.com/product/claude-science": {
   "url": "https://claude.com/product/claude-science",
-  "fetched": "2026-12-17T12:46:51+09:00",
+  "fetched": "2026-12-17T19:47:07+09:00",
   "status": 200,
   "final_url": "https://claude.com/product/claude-science",
   "content_type": "text/html; charset=utf-8",
