@@ -1,12 +1,4 @@
-id: 20261217T034949-ca60a2a5
-https://deepmind.google/models/model-cards/gemini-live-1
-https://aistudio.google.com/docs/live-api
-https://aistudio.google.com/docs/models/gemini-live-1
-https://gemini.google/overview/gemini-live/?hl=ja
-https://gemini.google/jp/overview/gemini-live/?hl=ja
-https://gemini.google/jp/subscriptions/?hl=ja
-https://deepmind.google/models/lyria/
-https://aistudio.google.com/docs/music-generation
-https://gemini.google/jp/overview/music-generation/?hl=ja
-https://support.google.com/labs/?hl=en
-https://support.google.com/labs/?hl=ja
+id: 20261217T035033-8b127b21
+https://aistudio.google.com/docs/live-api/capabilities
+https://support.google.com/gemini/answer/14579026?hl=ja
+https://support.google.com/gemini/answer/15274899?hl=ja&co=GENIE.Platform%3DiOS
