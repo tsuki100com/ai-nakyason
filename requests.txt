@@ -1,16 +1,14 @@
-id: 20261217T034630-f91a7378
-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
-https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
-https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace
-https://support.google.com/gemini/?hl=ja
-https://support.google.com/gemini/?hl=en
-https://support.google.com/gemini/answer/15274899?hl=ja
-https://support.google.com/gemini/answer/15274899?hl=en
-https://gemini.google/overview/music-generation/
-https://claude.com/product/claude-science
-https://claude.com/changelog/rss.xml
-https://support.claude.com/en/?q=Claude%20Science
-https://support.claude.com/ja/?q=Claude%20Science
-https://support.claude.com/sitemap.xml
-https://help.openai.com/en/?q=Read%20Aloud
-https://blog.google/innovation-and-ai/models-and-research/rss/
+id: 20261217T034858-bc07f566
+https://support.google.com/gemini/answer/19051762?hl=ja
+https://support.google.com/gemini/answer/19051762?hl=en
+https://support.google.com/gemini/answer/16901237?hl=ja
+https://support.google.com/gemini/answer/16901237?hl=en
+https://support.google.com/gemini/answer/16275805?hl=ja
+https://support.google.com/gemini/answer/16275805?hl=en
+https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/
+https://flowmusic.google/
+https://support.google.com/flowmusic/?hl=ja
+https://support.google.com/flowmusic/?hl=en
+https://support.google.com/gemini/answer/13575153?hl=ja
+https://blog.google/intl/ja-jp/
+https://support.claude.com/en/articles/16563838-get-started-with-claude-science
