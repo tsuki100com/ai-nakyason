@@ -858,6 +858,42 @@
       "date": "2026-12-16",
       "title": "You can now send and save files with managed MCP servers",
       "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "result": "記事にした（google-gemini-live-1-voice-model）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "date": "2026-12-16",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "result": "記事にした（google-gemini-live-1-voice-model）"
+    },
+    {
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "result": "記事にした（google-lyria-4-music）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "date": "2026-12-15",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "result": "記事にした（google-lyria-4-music）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "date": "2026-12-15",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "result": "記事にした（google-lyria-4-music）"
+    },
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
+      "date": "2026-12-16",
+      "title": "Google Antigravity and new AI discovery hub come to Google Workspace",
+      "result": "載せない（企業・開発者向け）"
     }
   ]
 }
