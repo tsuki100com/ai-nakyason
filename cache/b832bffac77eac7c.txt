@@ -1,7 +1,7 @@
 URL: https://news.microsoft.com/source/tag/ai/
 FINAL: https://news.microsoft.com/source/tag/ai/
 STATUS: 200
-FETCHED: 2026-12-17T12:45:04+09:00
+FETCHED: 2026-12-17T19:44:31+09:00
 KIND: html
 
 ==== BODY ====
