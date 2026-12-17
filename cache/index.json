@@ -198,30 +198,6 @@
   "truncated": false,
   "file": "cache/168a9e5f1766b015.txt"
  },
- "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits": {
-  "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
-  "fetched": "2026-12-15T06:49:21+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Understanding ChatGPT and Codex shared usage limits | OpenAI Help Center",
-  "kind": "html",
-  "chars": 4044,
-  "truncated": false,
-  "file": "cache/f55d6a349d5bfb43.txt"
- },
- "https://help.openai.com/ja-jp/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits": {
-  "url": "https://help.openai.com/ja-jp/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
-  "fetched": "2026-12-15T06:49:23+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/ja-jp/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
-  "content_type": "text/html; charset=utf-8",
-  "title": "ChatGPT と Codex の利用上限について | OpenAI Help Center",
-  "kind": "html",
-  "chars": 1521,
-  "truncated": false,
-  "file": "cache/689e176ab013815f.txt"
- },
  "https://support.google.com/gemini/answer/15274899?hl=ja": {
   "url": "https://support.google.com/gemini/answer/15274899?hl=ja",
   "fetched": "2026-12-17T12:46:47+09:00",
@@ -2187,5 +2163,29 @@
   "chars": 11937,
   "truncated": false,
   "file": "cache/ad954617c40a6087.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-quick-write/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-quick-write/",
+  "fetched": "2026-12-18T06:54:58+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-quick-write/",
+  "content_type": "text/html",
+  "title": "Anthropic、Claudeの音声入力を他のアプリでも　日本の無料版も｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5917,
+  "truncated": false,
+  "file": "cache/45ec7774e4409793.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/",
+  "fetched": "2026-12-18T06:54:59+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/",
+  "content_type": "text/html",
+  "title": "Anthropic、Claudeに複数のGoogleアカウント　日本の無料版も｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5859,
+  "truncated": false,
+  "file": "cache/5126cb77a3173de6.txt"
  }
 }
