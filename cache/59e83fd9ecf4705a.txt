@@ -1,0 +1,94 @@
+URL: https://support.claude.com/ja/?q=multiple%20Google%20accounts
+FINAL: https://support.claude.com/ja/?q=multiple%20Google%20accounts
+STATUS: 200
+FETCHED: 2026-12-18T06:47:30+09:00
+KIND: html
+
+==== BODY ====
+検索結果: multiple Google accounts | Anthropicヘルプセンター
+(meta og:title: 検索結果: multiple Google accounts | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=multiple%20Google%20accounts#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# multiple Google accounts の検索結果：10 件
+
+- [Google Workspace SSO セットアップステップ 1 — Google Admin でカスタム SAML アプリを追加… ユーザーを既存のアカウントに保つには、Google が Claude に現在のアドレスを送信し続けるように設定します。… 重要： これは Google ディレクトリ同期（SCIM）では機能しません。SCIM は常にプライマリメールを送信します。](https://support.claude.com/ja/articles/13917884-google-workspace-sso-セットアップ)
+
+- [Google Workspace コネクタを使用する個別のコネクタを管理
+ライブ編集では、Gmail、Google Calendar、Google Driveと並行して、個別のGoogle Docs、Google Sheets、Google Slides… Google ドキュメント、Google シート、Google スライドの名前で依頼するか、既存の Google ファイルへのリンクを貼り付けてください。… Google Workspace コネクタ（Gmail、Google カレンダー、Google ドライブ）は、Claude と Claude Desktop のすべてのユーザーが利用できます。](https://support.claude.com/ja/articles/10166901-google-workspace-コネクタを使用する)
+
+- [Google Workspace SSO/SCIM メールアドレスの不一致Google Workspace では、SCIM 自動プロビジョニングと SAML SSO が異なるメールアドレス値を送信する可能性があります。… Google Workspace アカウントにはプライマリメールアドレスがあり、複数のエイリアスがある場合があります。… Google が新しいアドレスを送信している間に同期すると、元のアカウントが組織から削除される可能性があります。](https://support.claude.com/ja/articles/13917817-google-workspace-sso-scim-メールアドレスの不一致)
+
+- [Google Docs、Sheets、Slides で Claude を使用するClaude for Google Workspace は、Google Docs、Google Sheets、Google Slides に Claude サイドバーを追加します。… また、Google Workspace Marketplace アプリをインストールできる Google アカウントが必要です。… あなたまたは管理者がネイティブGoogle チャートのシート権限を付与しない限り、Googleはこれを強制します。](https://support.claude.com/ja/articles/16951679-google-docs-sheets-slides-で-claude-を使用する)
+
+- [Consoleアカウントにログインする「Googleで続行」をクリックして、Googleアカウントの認証情報を使用してConsoleにログインします。モーダルが開き、Googleのメールアドレスとパスワードを入力できます。… 「Googleで続行」を使用してログインしたくなくなりました。Googleアカウントへのアクセスを取り消すにはどうすればよいですか？… 以前Googleを使用して認証した場合は、以下の手順に従ってGoogleアカウントをConsoleからリンク解除し、今後はメール送信されたログインリンクのみを使用できます。](https://support.claude.com/ja/articles/13371040-consoleアカウントにログインする)
+
+- [Claude アカウントにログインする「Google で続行」をクリックして、Google アカウントの認証情報を使用して Claude にログインします。モーダルが開き、Google メールアドレスとパスワードを入力できます。… 「Google で続行」を使用してログインしたくなくなりました。Google アカウントへのアクセスを取り消すにはどうすればよいですか?… 「Google でのサインインの使用を停止」ボタンをクリックします。
+Google ログインで問題が発生している場合も、これらの手順に従う必要があります。](https://support.claude.com/ja/articles/13189465-claude-アカウントにログインする)
+
+- [共有チャットの公開リンクGoogleなどの検索エンジンが共有チャットをインデックスできますか？… この記事では、誰がそれを見ることができるか、何が含まれているか、公開リンクがGoogleなどの検索エンジンとどのように相互作用するかについて説明します。… すべての共有チャットページには「noindex」命令が含まれており、これはGoogleおよび他の検索エンジンに検索結果にページを表示しないよう指示する標準的な方法です。](https://support.claude.com/ja/articles/16762437-共有チャットの公開リンク)
+
+- [サイバー検証プログラム「Access on linked accounts」の下でティアを有効にします。… Access on linked accountsの下で、ティアを有効にします。… Access on linked accountsの下で、そのプラットフォームのティアを有効にします。](https://support.claude.com/ja/articles/14604842-サイバー検証プログラム)
+
+- [Team および Enterprise プランでビジュアルおよびインタラクティブコンテンツを使用するマップと天気コンテンツはGoogle Mapsによって提供されています。ユーザーのプロンプトはGoogleに送信されません。代わりに、Claudeはクエリを汎用検索リクエストに変換します。… Googleに送信されるデータはGoogleのプライバシーポリシーの対象となります。
+画像検索結果はBing Image Searchによって提供されています。… Googleによってあなたの情報はどのように処理されますか？](https://support.claude.com/ja/articles/13663666-team-および-enterprise-プランでビジュアルおよびインタラクティブコンテンツを使用する)
+
+- [クラウドプロバイダーの比較Google Cloud。データ処理は Google Cloud によって管理されます。… Google は、Agent Platform を通じた Claude が FedRAMP High の要件を満たしていると述べています。どのモデルが対象かを Google に確認してください。… 概要の 公共部門セクションは Amazon Bedrock と Google Cloud にのみ適用されます。](https://support.claude.com/ja/articles/18466110-クラウドプロバイダーの比較)
+
+[](https://support.claude.com/ja/)

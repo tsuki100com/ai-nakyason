@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/?q=Read%20Aloud
 FINAL: https://help.openai.com/en/?q=Read%20Aloud
 STATUS: 200
-FETCHED: 2026-12-17T12:46:58+09:00
+FETCHED: 2026-12-18T06:47:31+09:00
 KIND: html
 
 ==== BODY ====
@@ -47,8 +47,6 @@ LanguageEnglish
 
 - [ChatGPT for TeachersLearn who can use ChatGPT for Teachers, how to get started, and how to set up a school or district workspace.](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers)
 
-- [Managing usage with GPT-6 Astra in ChatGPT and CodexUnderstand model choices, usage allowances, and Ultrafast in ChatGPT and Codex.](https://help.openai.com/en/articles/20001516-managing-usage-with-gpt-6-astra-in-chatgpt-and-codex)
-
 - [How to use the OpenAI API for Q&A or to build a chatbot?Learn how to use embeddings and the Chat Completions API to build a question-answering application.](https://help.openai.com/en/articles/6643167-how-to-use-the-openai-api-for-qa-or-to-build-a-chatbot)
 
 - [ChatGPT and Kakao - Announcement at if(kakao)25Learn what the ChatGPT and Kakao partnership announcement means for KakaoTalk, account access, and privacy.](https://help.openai.com/en/articles/12316469-chatgpt-and-kakao-announcement-at-ifkakao25)
@@ -64,5 +62,7 @@ LanguageEnglish
 - [Sharing conversations and scheduled tasks in ChatGPTLearn how to create, manage, and delete shared links to ChatGPT conversations and scheduled tasks.](https://help.openai.com/en/articles/7925741-sharing-conversations-and-scheduled-tasks-in-chatgpt)
 
 - [Deep research in ChatGPTPlan, research, and synthesize complex questions into a documented report.](https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt)
+
+- [ChatGPT for Kakao: Overview and Kakao ToolsLearn how to use ChatGPT in KakaoTalk, link your account, and access Kakao Tools.](https://help.openai.com/en/articles/12677933-chatgpt-for-kakao-overview-and-kakao-tools)
 
 [ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

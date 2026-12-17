@@ -1,0 +1,131 @@
+URL: https://support.claude.com/en/?q=multiple%20Google%20accounts
+FINAL: https://support.claude.com/en/?q=multiple%20Google%20accounts
+STATUS: 200
+FETCHED: 2026-12-18T06:47:28+09:00
+KIND: html
+
+==== BODY ====
+Search results: multiple Google accounts | Claude Help Center
+(meta og:title: Search results: multiple Google accounts | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=multiple%20Google%20accounts#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for multiple Google accounts
+
+- [Google Workspace SSO/SCIM email mismatchGoogle Workspace accounts have a primary email and may have multiple aliases… Ghost accounts (wrong-email seats): The originally provisioned accounts with the incorrect email may… In the Google Admin console, go to the app's Auto-provisioning settings](https://support.claude.com/en/articles/13917817-google-workspace-sso-scim-email-mismatch)
+
+- [Use Google Workspace connectorsYou can add multiple Google Drive files to provide Claude with comprehensive context… Claude Free, Pro, Max, Ultra, and when using Claude Code with those accounts) and you have chosen to… Can I add multiple files to a single chat?
+Yes](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
+
+- [Google Workspace SSO setupTo keep users on their existing accounts, set up Google to keep sending Claude their current addresses… Step 1 — Add a custom SAML app in Google Admin… users land in new, empty accounts](https://support.claude.com/en/articles/13917884-google-workspace-sso-setup)
+
+- [Log in to your Console accountI have multiple Console accounts – how can I switch between them?… Continue with Google… If you're a member of multiple Console organizations tied to the same email address, follow these steps](https://support.claude.com/en/articles/13371040-log-in-to-your-console-account)
+
+- [Set up multiple identity providers and split domainsConnect multiple identity providers… Multiple identity providers and split domains are available for parent organizations enrolled in Centralized… When to use multiple identity providers
+For example, Northwind Traders, a fictional parent organization](https://support.claude.com/en/articles/18246779-set-up-multiple-identity-providers-and-split-domains)
+
+- [Use Claude in Google Docs, Sheets, and SlidesClaude for Google Workspace adds a Claude sidebar to Google Docs, Google Sheets, and Google Slides… You also need a Google account that is allowed to install Google Workspace Marketplace apps… Docs, Google Sheets, and Google Slides](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides)
+
+- [Claim and migrate accounts on your domainFor subscriptions bought through Google Play, we ask Google Play to cancel them and refund the unused… or migrate existing accounts… People should check Google Play, and cancel there if their plan is still active](https://support.claude.com/en/articles/14625619-claim-and-migrate-accounts-on-your-domain)
+
+- [Log in to your Claude accountI have multiple accounts – how can I switch between them?… Continue with Google… Can I use my Claude account across multiple devices?](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account)
+
+- [Microsoft 365 connector security guideWork or school accounts… Personal Microsoft accounts… Restrict access
+The connector provides multiple layers of access control to address your security requirements](https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide)
+
+- [Restrict verified-domain connectors to your EnterpriseCalendar
+Google Docs
+Google Drive
+Google Sheets
+Google Slides
+HubSpot… This setting leaves Claude accounts where they are, and makes it so that only Claude accounts in your… connectors:
+Airtable
+Asana
+Atlassian
+Box
+Canva
+Figma
+Gmail
+Google](https://support.claude.com/en/articles/15402193-restrict-verified-domain-connectors-to-your-enterprise)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
