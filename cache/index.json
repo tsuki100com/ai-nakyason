@@ -2091,5 +2091,101 @@
   "chars": 26457,
   "truncated": false,
   "file": "cache/98485e87b11cdb2c.txt"
+ },
+ "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop": {
+  "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+  "fetched": "2026-12-18T06:49:04+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Use quick write in Claude Desktop | Claude Help Center",
+  "kind": "html",
+  "chars": 11812,
+  "truncated": false,
+  "file": "cache/50c1e1e077152675.txt"
+ },
+ "https://support.claude.com/ja/articles/18981055-use-quick-write-in-claude-desktop": {
+  "url": "https://support.claude.com/ja/articles/18981055-use-quick-write-in-claude-desktop",
+  "fetched": "2026-12-18T06:49:06+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Desktopでクイック書き込みを使用する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 8589,
+  "truncated": false,
+  "file": "cache/08a4fc99df3af92f.txt"
+ },
+ "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac": {
+  "url": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac",
+  "fetched": "2026-12-18T06:49:07+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Use quick entry with Claude Desktop on Mac | Claude Help Center",
+  "kind": "html",
+  "chars": 12127,
+  "truncated": false,
+  "file": "cache/90c84fb83168c72e.txt"
+ },
+ "https://support.claude.com/en/articles/10065433-install-claude-desktop": {
+  "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop",
+  "fetched": "2026-12-18T06:49:09+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/10065433-install-claude-desktop",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Install Claude Desktop | Claude Help Center",
+  "kind": "html",
+  "chars": 15790,
+  "truncated": false,
+  "file": "cache/032381da9de0294a.txt"
+ },
+ "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors": {
+  "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+  "fetched": "2026-12-18T06:49:10+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Use Google Workspace connectors | Claude Help Center",
+  "kind": "html",
+  "chars": 21162,
+  "truncated": false,
+  "file": "cache/6d86e7cfc7e0eb03.txt"
+ },
+ "https://support.claude.com/ja/articles/10166901-use-google-workspace-connectors": {
+  "url": "https://support.claude.com/ja/articles/10166901-use-google-workspace-connectors",
+  "fetched": "2026-12-18T06:49:11+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/10166901-google-workspace-%E3%82%B3%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Google Workspace コネクタを使用する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 14590,
+  "truncated": false,
+  "file": "cache/eb0a65abc1e2e50f.txt"
+ },
+ "https://www.anthropic.com/legal/supported-regions": {
+  "url": "https://www.anthropic.com/legal/supported-regions",
+  "fetched": "2026-12-18T06:49:13+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/legal/supported-regions",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Supported Regions Policy \\ Anthropic",
+  "kind": "html",
+  "chars": 5094,
+  "truncated": false,
+  "file": "cache/91455cd4550342a3.txt"
+ },
+ "https://support.claude.com/ja/articles/10065433-install-claude-desktop": {
+  "url": "https://support.claude.com/ja/articles/10065433-install-claude-desktop",
+  "fetched": "2026-12-18T06:49:14+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/10065433-claude-desktop%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Desktopをインストール | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 11937,
+  "truncated": false,
+  "file": "cache/ad954617c40a6087.txt"
  }
 }

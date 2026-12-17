@@ -1,0 +1,258 @@
+URL: https://support.claude.com/ja/articles/18981055-use-quick-write-in-claude-desktop
+FINAL: https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B
+STATUS: 200
+FETCHED: 2026-12-18T06:49:06+09:00
+KIND: html
+
+==== BODY ====
+Claude Desktopでクイック書き込みを使用する | Anthropicヘルプセンター
+(meta og:title: Claude Desktopでクイック書き込みを使用する | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)[一般](https://support.claude.com/ja/collections/17879568-一般)Claude Desktopでクイック書き込みを使用する
+
+# Claude Desktopでクイック書き込みを使用する
+
+(time:2026-12-17T20:14:25Z) 今日アップデートされました
+
+LLM 用コピー
+
+クイック書き込みを使用すると、キーを押しながら話すだけで、ほぼすべてのアプリでカーソル位置にテキストが入力されます。さらに2つのキーで、作業中の場所でClaudeに書き込み、編集、または回答させることができます。
+
+クイック書き込みはFree、Pro、Max、Ultraプランでベータ版です。macOS 14以降、Windows、またはX11搭載Linux（Waylandは非対応）でClaude Desktop 19.28495.0以降が必要です。
+
+## クイック書き込みを設定する
+
+クイック書き込みをオンにするには：
+
+-
+
+Claude Desktopで、設定 > デスクトップアプリ（または古い設定レイアウトの設定 > システムのこのコンピュータ）に移動します。
+
+-
+
+クイック書き込みの下で、どこでも音声入力をオンにします。
+
+-
+
+送信される内容に関する通知を読んで、「了解しました。」をクリックします。
+
+-
+
+macOSで、求められたときにアクセシビリティとマイクへのアクセスを許可します。
+
+クイック書き込みがオンの間、Claudeはどのキーを押したかを確認しますが、入力内容は保持しません。停止するには、どこでも音声入力をオフにします。
+
+## クイック書き込みを使用する
+
+テキストを入力したい場所をクリックし、キーを押したままにして、完了したら離します。
+
+-
+
+音声入力：右Command（macOS）または右Ctrl（WindowsおよびLinux）を押しながら話します。入力したテキストはそのまま入力されるか、音声入力をクリーンアップがオンの場合はClaudeが最初にクリーンアップします。入力できる場所がない場合は、クリップボードにコピーされます。
+
+-
+
+私のために書く：Claudeに必要なことを伝えると、ドラフトまたは編集を行います。
+
+-
+
+話す：右Command + 右Option（macOS）または右Ctrl + 右Shift（WindowsおよびLinux）を押しながら、「木曜日でいいと返信して。」など、希望することを言います。
+
+-
+
+入力：右Option（macOS）または右Alt（WindowsおよびLinux）を押しながら、リクエストを入力します。
+
+キャンセルするにはEscを押します。Claudeが音声入力をクリーンアップしている場合、Escは入力したテキストをそのまま入力します。音声入力は2分後に自動的に停止します。
+
+最初にテキストを選択して、Claudeに変更させたり、それについての質問に答えさせたりします。置換はプレーンテキストなので、選択内容のリンク、太字、その他の書式は失われます。
+
+短い新しいテキストは通常すぐに入力されます。それ以外の場合は、プレビューまたは回答カードが表示されます。
+
+リクエストとクリーンアップされた音声入力はチャット履歴に表示されませんが、使用制限にカウントされます。Claudeは間違いを犯す可能性があり、画面上のテキストがそれに影響を与える可能性があるため、結果を確認してください。使用するアプリの利用規約に従う責任はあなたにあります。
+
+## 設定を変更する
+
+設定 > デスクトップアプリのクイック書き込みの下でキーを変更またはオフにします。ここで音声入力をクリーンアップをオンまたはオフにしたり、認識する単語を追加したり、モデルを選択したり、Claudeが入力してはいけないアプリをリストアップしたりできます。
+
+## あなたのデータ
+
+### 送信される内容
+
+音声入力またはClaudeへの話しかけのためにキーを押すと、最大30個の認識する単語がすぐに送信されます。周囲の人の声を含むオーディオは0.7秒後に送信されます。音声入力をクリーンアップがオンの場合、音声入力したテキスト、認識する単語、アプリの種類もClaudeに送信されます。
+
+Claudeへのリクエストには以下が含まれます：
+
+-
+
+あなたのリクエスト
+
+-
+
+選択したテキスト、またはクイック書き込みが最後に挿入したテキスト
+
+-
+
+入力フィールドに貼り付けたもの
+
+-
+
+許可したウィンドウテキスト
+
+-
+
+認識する単語
+
+-
+
+アカウント指示
+
+-
+
+アプリの種類
+
+-
+
+モデルの選択
+
+### 保持される内容
+
+オーディオは保存されません。音声入力されたテキストも、Claudeがクリーンアップするか、その後Claudeに処理させない限り保存されません。設定 > プライバシーで保存された音声入力を見つけて削除できます。
+
+クイック書き込みリストは、削除するまで、各リクエストまたはクリーンアップされた音声入力、ソーステキスト、応答、日付、アプリの種類、結果の種類を保持します。クリップボード内容、画像、またはウィンドウテキストは保持しません。
+
+また、貼り付けたもの、許可したウィンドウテキストを含む、完全なリクエストまたはクリーンアップされた音声入力の記録を、リストから削除した場合でも、限定された期間保持します。キャンセルされたリクエストは保存される可能性があります。安全システムでフラグが付けられたリクエストは、削除した場合でも、より長く保持される可能性があります。[データの保存期間](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)の詳細をご覧ください。
+
+### モデルトレーニング
+
+クイック書き込みリクエストと音声入力は、安全レビューのためにフラグが付けられない限り、AIモデルの改善に協力する設定に関係なく、モデルのトレーニングに使用されません。安全レビューのためにフラグが付けられたコンテンツは、[プライバシーセンター](https://privacy.claude.com/)に記載されているとおりに処理されます。
+
+### 使用情報
+
+Claude Desktopは結果、キー、アプリの種類、押下時間、文字数を記録しますが、アプリの名前や、話したこと、選択したこと、または書いたことは記録しません。
+
+リスト内のリクエストを表示または削除するには：
+
+-
+
+設定 > プライバシーに移動します。
+
+-
+
+あなたのデータ > クイック書き込み > 管理に移動します。
+
+クイック書き込み設定、ウィンドウ読み取りに関する保存された回答、認識する単語はコンピュータに保存されます。同じコンピュータユーザープロファイル内のClaudeアカウント間で共有されます。
+
+## よくある質問
+
+### クイック書き込みが機能しない場所はどこですか？
+
+ターミナル、パスワードマネージャー、セキュアフィールド、入力しないリスト内のアプリ、またはテキストフィールド以外には入力されません。コードエディタでは、1行以上のテキストに対してコピーボタンが提供されます。
+
+Claude Desktopでは、プレビューまたは埋め込みページでは機能せず、アーティファクトとシークレットチャットでは音声入力のみが機能します。
+
+Google Docsでは、変更したいテキストを入力フィールドに貼り付けます。
+
+### Claudeは画面を見ることができますか？
+
+クイック書き込みはスクリーンショットを撮りません。何も選択されていない場合、Claudeはウィンドウのテキストを読むことを求める可能性があり、あなたが「はい」と言った場合のみそうします。「常に」はそのアプリのすべてのウィンドウ、またはそのサイトのすべてのページをカバーします。ウィンドウテキストには他の人のメッセージが含まれる可能性があります。
+
+設定で回答を変更するか、「しない」を選択できます。
+
+クイック書き込みは、パスワードフィールド、パスワードマネージャーが非表示としてマークしたクリップボードエントリ、または認識されるブラウザのプライベートウィンドウを読まないように設計されています。macOSおよびWindowsでは、ブラウザのclaude.aiまたはclaude.comページを読むことはありません。そこで選択したテキストはリクエストとともに送信されます。
+
+### キーを押しても何も起こらないのはなぜですか？
+
+他のキーを押さずに少し長く押し続けます。どこでも音声入力がオンになっているか、キーがオフに設定されていないか、Claudeがマイクアクセスを持っているか、オンラインであるかを確認します。
+
+設定にクイック書き込みが表示されない場合は、プランを確認するか、Claude Desktopを更新するか、コンピュータが管理されているかどうかを確認してください。[管理されたコンピュータでクイック書き込みを制御する](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop#h_4097e36d61)方法の詳細をご覧ください。
+
+### クイック書き込みとクイックエントリはどう違いますか？
+
+クイックエントリはMac上のどこからでもClaudeとのチャットを開始します。クイック書き込みは使用しているアプリのカーソル位置に入力し、チャットを開始しません。[MacでClaude Desktopのクイックエントリを使用する](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac)方法の詳細をご覧ください。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claude Desktopをインストール](https://support.claude.com/ja/articles/10065433-claude-desktopをインストール)
+
+- [Claude Mobileで音声入力を使用する](https://support.claude.com/ja/articles/10065434-claude-mobileで音声入力を使用する)
+
+- [Android で Claude ウィジェットを使用する](https://support.claude.com/ja/articles/10534883-android-で-claude-ウィジェットを使用する)
+
+- [Claude Desktopのエンタープライズ構成](https://support.claude.com/ja/articles/12622667-claude-desktopのエンタープライズ構成)
+
+- [Mac で Claude Desktop のクイックエントリを使用する](https://support.claude.com/ja/articles/12626668-mac-で-claude-desktop-のクイックエントリを使用する)
+
+このページ
+
+- [クイック書き込みを設定する](https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_ee1b85accf)
+
+- [クイック書き込みを使用する](https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_082429f966)
+
+- [設定を変更する](https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_e31b8191ad)
+
+- [あなたのデータ](https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_afb4c8038f)
+
+- [よくある質問](https://support.claude.com/ja/articles/18981055-claude-desktop%E3%81%A7%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E6%9B%B8%E3%81%8D%E8%BE%BC%E3%81%BF%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_16256ac464)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/16163169-claude-desktop","name":"Claude Desktop","position":2},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/17879568-一般","name":"一般","position":3},{"@type":"ListItem","name":"Claude Desktopでクイック書き込みを使用する","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Claude Desktopでクイック書き込みを使用する","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/18981055-claude-desktopでクイック書き込みを使用する","dateModified":"2026-12-17T20:14:25Z"}

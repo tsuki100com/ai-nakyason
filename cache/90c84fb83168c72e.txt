@@ -1,0 +1,404 @@
+URL: https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac
+FINAL: https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac
+STATUS: 200
+FETCHED: 2026-12-18T06:49:07+09:00
+KIND: html
+
+==== BODY ====
+Use quick entry with Claude Desktop on Mac | Claude Help Center
+(meta og:title: Use quick entry with Claude Desktop on Mac | Claude Help Center)
+
+[Skip to main content](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+[All Collections](https://support.claude.com/en/)[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)[General](https://support.claude.com/en/collections/17879568-general)Use quick entry with Claude Desktop on Mac
+
+# Use quick entry with Claude Desktop on Mac
+
+(time:2026-12-17T17:53:13Z) Updated today
+
+Copy for LLM
+
+Quick entry is a redesigned experience for Claude Desktop on Mac that lets you access Claude instantly from anywhere on your computer. With quick entry, you can start chats, capture screenshots, share application windows, and use voice dictation to interact with Claude without navigating away from your current task.
+
+Quick entry is available to all Claude users (Free, Pro, Max, Ultra, Team, and Enterprise plans) using Claude Desktop on macOS.
+
+## Key features
+
+Quick entry includes three main capabilities:
+
+-
+
+Instant access: Double-tap the Option key to open Claude from any app.
+
+-
+
+Visual context: Capture screenshots or click application windows to share what you're working on.
+
+-
+
+Voice input: Press Caps Lock to dictate your message to Claude with real-time transcription.
+
+## System requirements
+
+To use quick entry, you need:
+
+-
+
+macOS 12 or later for quick entry features
+
+-
+
+macOS 14 or later for voice dictation
+
+-
+
+Claude Desktop installed and running (can be in the background)
+
+## Setting up quick entry
+
+When you first open the updated version of Claude Desktop, you'll see a prompt to enable quick entry shortcuts.
+
+### Enable the chat shortcut
+
+-
+
+Check the box for Turn on shortcut in the quick entry prompt.
+
+-
+
+Click "Continue."
+
+-
+
+Double-tap the Option key to test the shortcut.
+
+-
+
+Moving forward, manage this in Settings > Desktop app (or Settings > System, under This computer, in the older Settings layout).
+
+Once enabled, double-tapping Option will open a text box where you can type your message and start a new chat. You can also click "New chat" to see your five most recent conversations.
+
+[](https://downloads.intercomcdn.com/i/o/lupk8zyo/1893088365/2ca4b782dda90abea1fe5f4150af/CleanShot+2025-12-18+at+13_14_30%402x.png?expires=1797616800&signature=0a30c6dbd8e27b0623cb4fbe51e4798a657c3b07e59d8afd6cd3aad3600afb97&req=dSguFcl2lYJZXPMW3nq%2BgSB7eY9Fu%2BVLi%2FXZdG996eMie%2BQ%2BkEeAeOlqgF1M%0A4gugHWlBZn5aBn7pte6nnMrasUs%3D%0A)
+
+### Enable the Dictate a new chat message shortcut (optional)
+
+The voice dictation shortcut is disabled by default because it takes over your Caps Lock key.
+
+To enable voice dictation:
+
+-
+
+Check the box for Turn on shortcut in the voice dictation prompt.
+
+-
+
+Click "Continue."
+
+-
+
+Press Caps Lock once to start dictating.
+
+-
+
+Press Caps Lock again when you're finished speaking.
+
+-
+
+Click the arrow to send your transcribed message to Claude.
+
+-
+
+Moving forward, manage this in Settings > Desktop app (or Settings > System, under This computer, in the older Settings layout).
+
+## Using quick entry
+
+### Start a quick conversation
+
+-
+
+Double-tap the Option key from any application.
+
+-
+
+Type your message in the text box that appears.
+
+-
+
+Click the arrow icon or press Enter to send your message to Claude.
+
+### Capture a screenshot
+
+-
+
+Open quick entry by double-tapping the Option key.
+
+-
+
+A "Drag to take a screenshot" prompt will appear by your cursor.
+
+-
+
+Click and drag to select the area of your screen you want to screenshot.
+
+-
+
+The screenshot will be attached to your message to Claude.
+
+### Share an application window
+
+-
+
+Open quick entry by double-tapping the Option key.
+
+-
+
+Click an application window to attach its contents to your message.
+
+-
+
+Add any additional context or questions.
+
+-
+
+Send your message to Claude.
+
+### Use voice dictation
+
+-
+
+Press Caps Lock to start dictating (if enabled).
+
+-
+
+Speak your message—you'll see your words transcribed in real-time.
+
+-
+
+Press Caps Lock again to stop dictating.
+
+-
+
+Review your transcribed message.
+
+-
+
+Click the arrow to send it to Claude.
+
+## Customizing shortcuts
+
+You can customize quick entry shortcuts in your Claude Desktop settings.
+
+-
+
+Open Claude Desktop.
+
+-
+
+Go to Settings > Desktop app (or Settings > System, under This computer, in the older Settings layout).
+
+-
+
+Choose from the following next to Quick access shortcut:
+
+-
+
+Double-tap Option (default)
+
+-
+
+Option + Space
+
+-
+
+Custom keyboard shortcut
+
+-
+
+Click the dropdown next to Dictate a new chat message to:
+
+-
+
+Enable Caps Lock for voice input
+
+-
+
+Set a custom keyboard shortcut
+
+-
+
+Disable the shortcut entirely
+
+## Permissions
+
+Quick entry requires certain macOS permissions to function:
+
+-
+
+Screen recording: Required to capture screenshots and share application windows.
+
+-
+
+Accessibility: Required for quick entry functionality.
+
+-
+
+Speech recognition: Required for voice dictation (macOS 14+ only).
+
+You can review or change these permissions in System Settings > Privacy & Security.
+
+## Common use cases
+
+Quick entry is designed for moments when you need Claude's help without breaking your flow:
+
+-
+
+Code review: Share error messages or application windows directly with Claude for debugging assistance.
+
+-
+
+Quick answers: Get instant assistance from Claude without switching away from your current task.
+
+-
+
+Research and writing: Capture screenshots while browsing and ask contextual questions.
+
+-
+
+Brainstorming: Use voice dictation for hands-free ideation while thinking or moving around.
+
+## FAQ
+
+### Do I need to keep Claude Desktop open to use quick entry?
+
+Yes. Claude Desktop needs to be running on your Mac, but it can run in the background. You don't need to have the Claude window visible.
+
+### Can I use quick entry on Windows?
+
+No. Quick entry is currently only available for macOS users. Windows users can still access Claude Desktop, but without the quick entry features. On Free, Pro, Max, and Ultra plans, you can use quick write (beta) to dictate or ask Claude to write in almost any app. Learn more about [using quick write in Claude Desktop](https://support.claude.com/en/articles/18981055).
+
+### Is my voice recorded when I use dictation?
+
+Voice dictation transcribes your speech to text in real-time. The transcribed text is sent to Claude as part of your message, just like any other text input.
+
+### Can I disable quick entry after enabling it?
+
+Yes. You can disable quick entry shortcuts at any time in Settings > Desktop app (or Settings > System, under This computer, in the older Settings layout). You can turn off the quick access shortcut, the Dictate a new chat message shortcut, or both.
+
+### What if the shortcuts conflict with other apps?
+
+You can customize the quick access shortcut to use Option + Space or create a custom keyboard shortcut that doesn't conflict with your other applications. The Dictate a new chat message shortcut can use Caps Lock or a custom keyboard shortcut, or be disabled.
+
+Did this answer your question?
+Disappointed ReactionNeutral ReactionSmiley Reaction
+
+## Related Articles
+
+- [Install Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop)
+
+- [Use Claude app intents, shortcuts, and widgets on iOS](https://support.claude.com/en/articles/10263469-use-claude-app-intents-shortcuts-and-widgets-on-ios)
+
+- [Enterprise configuration for Claude Desktop](https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop)
+
+- [Install and use Claude Duet for Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac)
+
+- [Use quick write in Claude Desktop](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)
+
+On this page
+
+- [Key features](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_e042a18d9b)
+
+- [System requirements](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_0f5073bb3e)
+
+- [Setting up quick entry](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_fb5dc5ae07)
+
+- [Using quick entry](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_b220480ee0)
+
+- [Customizing shortcuts](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_979a26fd56)
+
+- [Permissions](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_f36d1cf7b6)
+
+- [Common use cases](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_292d7a9df2)
+
+- [FAQ](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac#h_e38c50ac80)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/en/","name":"All Collections","position":1},{"@type":"ListItem","item":"https://support.claude.com/en/collections/16163169-claude-desktop","name":"Claude Desktop","position":2},{"@type":"ListItem","item":"https://support.claude.com/en/collections/17879568-general","name":"General","position":3},{"@type":"ListItem","name":"Use quick entry with Claude Desktop on Mac","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Use quick entry with Claude Desktop on Mac","inLanguage":"en","publisher":{"@type":"Organization","name":"Claude Help Center"},"url":"https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac","dateModified":"2026-12-17T17:53:13Z"}
