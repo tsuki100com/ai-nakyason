@@ -1,0 +1,119 @@
+URL: https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/
+FINAL: https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/
+STATUS: 200
+FETCHED: 2026-12-17T12:55:29+09:00
+KIND: html
+
+==== BODY ====
+Google、新音声モデルをGemini Liveに搭載　日本のスマホも｜なきゃそん！AIニュース
+
+(meta description: Googleは2026年12月16日（米国時間）、音声会話のAIモデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表しました。スマホのGemini Liveで何が変わるか、日本語対応と料金をまとめます。)
+
+(meta og:title: Google、新音声モデルをGemini Liveに搭載　日本のスマホも｜なきゃそん！AIニュース)
+
+(meta og:description: Googleは2026年12月16日（米国時間）、音声会話のAIモデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表しました。スマホのGemini Liveで何が変わるか、日本語対応と料金をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新モデル](https://ai.nakyason.com/category/model/) › Google、新音声モデルをGemini Liveに搭載　日本のスマホも
+
+[新モデル](https://ai.nakyason.com/category/model/)
+
+# Google、新音声モデルをGemini Liveに搭載　日本のスマホも
+
+なきゃそん！編集部　(time:2026-12-17T12:53:00+09:00) 2026年12月17日 12:53 公開
+
+発表：2026年12月16日（米国時間）
+
+Googleは2026年12月16日（米国時間）音声で会話するAIの新モデルを2つ発表しました。「Gemini Live 1」と「Gemini Live Duplex 1」です。このうちGemini Live 1はスマホのGeminiアプリの音声会話「Gemini Live」に入ります。
+
+## 要点
+
+- Gemini Live 1は声が温かくはっきりして長い会話でも安定する
+
+- 調べものや作業の途中でも会話が自然に続く
+
+- スマホのGeminiアプリで順に使えるようになる
+
+- 同時に聞いて話せるGemini Live Duplex 1は今のところ開発者向け
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。[Geminiモバイルアプリの対応国](https://support.google.com/gemini/answer/14579026?hl=ja)に日本が入っている
+
+- 日本語対応：対応。[開発者向けの資料](https://aistudio.google.com/docs/live-api/capabilities)にあるGemini Live 1の対応言語に日本語がある
+
+- 料金：新モデルの追加料金は発表に記載なし。Gemini Liveは[無料で提供](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)されている
+
+- 対象のプラン：有料プランの条件は発表に記載なし。一部の機能は設定や契約が必要
+
+- いつから：2026年12月16日（米国時間）から順に提供
+
+## 会話はどう変わるか
+
+Googleは声の質を文章の読み上げ専用モデルに匹敵する水準まで高めたと説明しています。「Let me look that up for you.（お調べします）」のような決まり文句の繰り返しも減らしました。
+
+Gemini Live 1はGemini Liveの大きな更新も支えています。話しながら複数の用事を頼める機能で、会話を終えたあとも作業が続きます。[この機能のヘルプ](https://support.google.com/gemini/answer/19051762?hl=ja)によると対象は18歳以上の個人アカウントで履歴をオンにした人です。
+
+## もう1つのモデルは同時に聞いて話す
+
+Gemini Live Duplex 1は見る・聞く・話すを同時にこなします。利用者が話している間に相づちを打ち、間違いに気づけば途中で口をはさみます。ただし主に英語に合わせて作られたモデルです。
+
+試せる場所は開発者向けの「Google AI Studio」とAPIになります。スマホのGemini Liveに入る時期は発表に書かれていません。
+
+## 情報源
+
+[Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1（Google公式ブログ・2026年12月16日）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+
+確認日時：2026年12月17日 12:50（日本時間）
+
+[#Google](https://ai.nakyason.com/company/google/)#Gemini#Gemini Live
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Google%E3%80%81%E6%96%B0%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%87%E3%83%AB%E3%82%92Gemini%20Live%E3%81%AB%E6%90%AD%E8%BC%89%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%AE%E3%82%B9%E3%83%9E%E3%83%9B%E3%82%82&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fgoogle-gemini-live-1-voice-model%2F)
+
+## 会社から探す
+
+[#Google10](https://ai.nakyason.com/company/google/)[#Anthropic6](https://ai.nakyason.com/company/anthropic/)[#OpenAI5](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/google-lyria-4-music/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-17T12:53:00+09:00) 2026年12月17日 12:53
+
+### [Google、作曲AI「Lyria 4」発表　Geminiは最上位プランから](https://ai.nakyason.com/articles/google-lyria-4-music/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-17T06:54:00+09:00) 2026年12月17日 06:54
+
+### [Google、Gemini Notebookに音楽つきの音声解説　数週間かけ提供](https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-16T12:54:00+09:00) 2026年12月16日 12:54
+
+### [Google、Windows版Geminiに小窓とフォルダ連携　日本も対象](https://ai.nakyason.com/articles/google-gemini-desktop-mini-chat-folders/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/)
+
+[日本での提供](https://ai.nakyason.com/category/japan/)(time:2026-12-16T06:55:00+09:00) 2026年12月16日 06:55
+
+### [Google、Mac版GeminiのPC操作を無料に　日本も対象（英語）](https://ai.nakyason.com/articles/google-gemini-mac-computer-use-free/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Google、新音声モデルをGemini Liveに搭載　日本のスマホも", "description": "Googleは2026年12月16日（米国時間）、音声会話のAIモデル「Gemini Live 1」と「Gemini Live Duplex 1」を発表しました。スマホのGemini Liveで何が変わるか、日本語対応と料金をまとめます。", "datePublished": "2026-12-17T12:53:00+09:00", "dateModified": "2026-12-17T12:53:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-model.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/", "isBasedOn": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新モデル", "item": "https://ai.nakyason.com/category/model/"}, {"@type": "ListItem", "position": 3, "name": "Google、新音声モデルをGemini Liveに搭載　日本のスマホも", "item": "https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/"}]}]

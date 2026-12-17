@@ -2074,5 +2074,29 @@
   "chars": 11980,
   "truncated": false,
   "file": "cache/b9f4d0afba265b1f.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/",
+  "fetched": "2026-12-17T12:55:29+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/",
+  "content_type": "text/html",
+  "title": "Google、新音声モデルをGemini Liveに搭載　日本のスマホも｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 6082,
+  "truncated": false,
+  "file": "cache/d1452633707df68e.txt"
+ },
+ "https://ai.nakyason.com/articles/google-lyria-4-music/": {
+  "url": "https://ai.nakyason.com/articles/google-lyria-4-music/",
+  "fetched": "2026-12-17T12:55:30+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-lyria-4-music/",
+  "content_type": "text/html",
+  "title": "Google、作曲AI「Lyria 4」発表　Geminiは最上位プランから｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5883,
+  "truncated": false,
+  "file": "cache/3960b5767b7cb3de.txt"
  }
 }
