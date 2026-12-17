@@ -704,12 +704,12 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-17T19:47:06+09:00",
+  "fetched": "2026-12-18T06:46:39+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
   "kind": "sitemap",
-  "chars": 88526,
+  "chars": 88525,
   "truncated": false,
   "file": "cache/1364d2d90ec8c258.txt"
  },
@@ -2031,5 +2031,41 @@
   "chars": 5883,
   "truncated": false,
   "file": "cache/3960b5767b7cb3de.txt"
+ },
+ "https://claude.com/changelog": {
+  "url": "https://claude.com/changelog",
+  "fetched": "2026-12-18T06:46:38+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Changelog | Claude by Anthropic",
+  "kind": "html",
+  "chars": 28045,
+  "truncated": false,
+  "file": "cache/c9f9f4414357c08d.txt"
+ },
+ "https://www.anthropic.com/news/claude-conjectures": {
+  "url": "https://www.anthropic.com/news/claude-conjectures",
+  "fetched": "2026-12-18T06:46:42+09:00",
+  "status": 404,
+  "final_url": "https://www.anthropic.com/news/claude-conjectures",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Not Found \\ Anthropic",
+  "kind": "html-raw",
+  "chars": 80531,
+  "truncated": false,
+  "file": "cache/3d04903fbdead954.txt"
+ },
+ "https://support.claude.com/en/?q=dictation": {
+  "url": "https://support.claude.com/en/?q=dictation",
+  "fetched": "2026-12-18T06:46:43+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=dictation",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: dictation | Claude Help Center",
+  "kind": "html",
+  "chars": 5674,
+  "truncated": false,
+  "file": "cache/c5b3f52eb137e724.txt"
  }
 }

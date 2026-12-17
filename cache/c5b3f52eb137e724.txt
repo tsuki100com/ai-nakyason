@@ -1,0 +1,120 @@
+URL: https://support.claude.com/en/?q=dictation
+FINAL: https://support.claude.com/en/?q=dictation
+STATUS: 200
+FETCHED: 2026-12-18T06:46:43+09:00
+KIND: html
+
+==== BODY ====
+Search results: dictation | Claude Help Center
+(meta og:title: Search results: dictation | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=dictation#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for dictation
+
+- [Use dictation on Claude MobileTap "Voice and dictation," then "Language" under Dictation… Get started with dictation… Dictation is different from voice mode](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile)
+
+- [Use quick entry with Claude Desktop on MacTo enable voice dictation:
+Check the box for Turn on shortcut in the voice dictation prompt… Is my voice recorded when I use dictation?… Voice dictation transcribes your speech to text in real-time](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac)
+
+- [Use the Claude widget on AndroidVoice dictation
+Tap the microphone button to start a new chat and begin voice dictation… features directly from your home screen, allowing you to start new chats, capture images, and use voice dictation… A camera button for capturing and sharing images with Claude
+A microphone button for voice dictation](https://support.claude.com/en/articles/10534883-use-the-claude-widget-on-android)
+
+- [Use quick write in Claude DesktopYour words are typed as you said them, or tidied up by Claude first if Clean up dictation is on… If Claude is cleaning up your dictation, Esc types your words as you said them… Dictation stops by itself after two minutes](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)
+
+- [Share your voice recordings with AnthropicSharing voice recordings is available on Free, Pro, Max, and Ultra plans, for voice mode and dictation… doesn't appear on the web or in Claude Desktop, and we don't keep recordings from voice mode or dictation… If you'd like to help us improve voice mode and dictation, you can choose to share your voice recordings](https://support.claude.com/en/articles/17644704-share-your-voice-recordings-with-anthropic)
+
+- [Use voice modeWhat's the difference between dictation and voice mode?… In Claude Cowork, dictation is available but voice mode isn't… It doesn't turn off dictation or read aloud](https://support.claude.com/en/articles/11101966-use-voice-mode)
+
+- [Use Claude app intents, shortcuts, and widgets on iOSThe widget includes buttons for:
+Starting a new chat
+Instantly opening the app in dictation… Tap the microphone button to instantly open the app in dictation mode, allowing you to start speaking](https://support.claude.com/en/articles/10263469-use-claude-app-intents-shortcuts-and-widgets-on-ios)
+
+- [Get started with Claude WhiteboardsDictation uses your language settings in Claude](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards)
+
+- [Use Claude for Education at your universityMobile apps offer additional features like photo analysis and voice dictation](https://support.claude.com/en/articles/11139144-use-claude-for-education-at-your-university)
+
+- [Install Claude DesktopDictation in chats works, but the Dictate a new chat message shortcut isn't available](https://support.claude.com/en/articles/10065433-install-claude-desktop)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
