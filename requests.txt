@@ -1,4 +1,3 @@
-id: 20261217T035033-8b127b21
-https://aistudio.google.com/docs/live-api/capabilities
-https://support.google.com/gemini/answer/14579026?hl=ja
-https://support.google.com/gemini/answer/15274899?hl=ja&co=GENIE.Platform%3DiOS
+id: 20261217T035513-411657b7
+https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/
+https://ai.nakyason.com/articles/google-lyria-4-music/
