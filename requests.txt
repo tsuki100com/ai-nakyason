@@ -1,2 +1,5 @@
-id: 20261217T214432-13e33631
-sources
+id: 20261217T214622-65d66d14
+https://claude.com/changelog
+https://support.claude.com/sitemap.xml
+https://www.anthropic.com/news/claude-conjectures
+https://support.claude.com/en/?q=dictation
