@@ -1,2 +1,5 @@
-id: 20261217T104437-88f357c3
-sources
+id: 20261217T104657-9dc58240
+https://support.claude.com/sitemap.xml
+https://claude.com/product/claude-science
+https://claude.com/changelog/rss.xml
+https://www.anthropic.com/news
