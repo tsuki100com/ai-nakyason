@@ -1,5 +1,11 @@
-id: 20261217T214622-65d66d14
-https://claude.com/changelog
-https://support.claude.com/sitemap.xml
-https://www.anthropic.com/news/claude-conjectures
-https://support.claude.com/en/?q=dictation
+id: 20261217T214714-a29cb82d
+https://claude.com/changelog/dictate-with-quick-write
+https://claude.com/changelog/connect-multiple-google-accounts
+https://support.claude.com/en/?q=quick%20write
+https://support.claude.com/ja/?q=quick%20write
+https://support.claude.com/en/?q=multiple%20Google%20accounts
+https://support.claude.com/ja/?q=multiple%20Google%20accounts
+https://help.openai.com/en/?q=Read%20Aloud
+https://help.openai.com/ja-jp?q=Read%20Aloud
+https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes
+https://www.anthropic.com/conjectures
