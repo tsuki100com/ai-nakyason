@@ -1,9 +1,3 @@
-id: 20261217T214851-ce8de160
-https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop
-https://support.claude.com/ja/articles/18981055-use-quick-write-in-claude-desktop
-https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac
-https://support.claude.com/en/articles/10065433-install-claude-desktop
-https://support.claude.com/en/articles/10166901-use-google-workspace-connectors
-https://support.claude.com/ja/articles/10166901-use-google-workspace-connectors
-https://www.anthropic.com/legal/supported-regions
-https://support.claude.com/ja/articles/10065433-install-claude-desktop
+id: 20261217T215443-ee0d9f9e
+https://ai.nakyason.com/articles/anthropic-claude-quick-write/
+https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/
