@@ -1,14 +1,12 @@
-id: 20261217T034858-bc07f566
-https://support.google.com/gemini/answer/19051762?hl=ja
-https://support.google.com/gemini/answer/19051762?hl=en
-https://support.google.com/gemini/answer/16901237?hl=ja
-https://support.google.com/gemini/answer/16901237?hl=en
-https://support.google.com/gemini/answer/16275805?hl=ja
-https://support.google.com/gemini/answer/16275805?hl=en
-https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/
-https://flowmusic.google/
-https://support.google.com/flowmusic/?hl=ja
-https://support.google.com/flowmusic/?hl=en
-https://support.google.com/gemini/answer/13575153?hl=ja
-https://blog.google/intl/ja-jp/
-https://support.claude.com/en/articles/16563838-get-started-with-claude-science
+id: 20261217T034949-ca60a2a5
+https://deepmind.google/models/model-cards/gemini-live-1
+https://aistudio.google.com/docs/live-api
+https://aistudio.google.com/docs/models/gemini-live-1
+https://gemini.google/overview/gemini-live/?hl=ja
+https://gemini.google/jp/overview/gemini-live/?hl=ja
+https://gemini.google/jp/subscriptions/?hl=ja
+https://deepmind.google/models/lyria/
+https://aistudio.google.com/docs/music-generation
+https://gemini.google/jp/overview/music-generation/?hl=ja
+https://support.google.com/labs/?hl=en
+https://support.google.com/labs/?hl=ja
