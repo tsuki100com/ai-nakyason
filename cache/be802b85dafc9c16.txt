@@ -1,7 +1,7 @@
 URL: https://ai.meta.com/blog/
 FINAL: https://ai.meta.com/blog/
 STATUS: 200
-FETCHED: 2026-12-17T06:44:53+09:00
+FETCHED: 2026-12-17T12:41:30+09:00
 KIND: html
 
 ==== BODY ====
@@ -24,9 +24,9 @@ AI at Meta Blog
 
 - [About](https://ai.meta.com/blog/#)
 
-- [AI Developers](https://developer.meta.com/ai/?utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_AI-developers_07242026&utm_content=nav_AI-developers)
+- [AI Developers](https://dev.meta.ai/?utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_AI-developers_07242026&utm_content=nav_AI-developers)
 
-- [Try Muse](https://applink.muse.ai/?pt=10684&pid=ai_meta_site&utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_try-muse_09082026&utm_content=nav_try-muse_09082026&ct=nav_try-muse_09082026&referrer=utm_source%3Dai_meta_site%26utm_medium%3Dweb%26utm_campaign%3Dnav_try-muse_09082026%26utm_content%3Dnav_try-muse_09082026)
+- [Try Muse](https://muse.ai/?utm_source=ai_meta_site&utm_medium=web&utm_campaign=nav_palette-try-muse_12162026&utm_content=nav_palette-try-muse_12162026)
 
 - [](https://ai.meta.com/)
 
@@ -90,7 +90,7 @@ Jun 29, 2026
 
 [Assistant](https://ai.meta.com/meta-ai/assistant/)
 
-[Media Generation](https://ai.meta.com/meta-ai/media-generation/)
+[Media Generation](https://ai.meta.com/media-generation/)
 
 [Muse](https://ai.meta.com/muse/)
 
@@ -148,7 +148,7 @@ Resources
 
 Meta AI
 
-[Meta AI](https://ai.meta.com/meta-ai/assistant/)[Assistant](https://ai.meta.com/meta-ai/assistant/)[Media Generation](https://ai.meta.com/meta-ai/media-generation/)
+[Meta AI](https://ai.meta.com/meta-ai/assistant/)[Assistant](https://ai.meta.com/meta-ai/assistant/)[Media Generation](https://ai.meta.com/media-generation/)
 
 Muse
 
