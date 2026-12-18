@@ -2283,5 +2283,53 @@
   "chars": 4515,
   "truncated": false,
   "file": "cache/98bf9bcef52126a0.txt"
+ },
+ "https://support.claude.com/en/?q=live%20translation": {
+  "url": "https://support.claude.com/en/?q=live%20translation",
+  "fetched": "2026-12-18T19:48:53+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=live%20translation",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: live translation | Claude Help Center",
+  "kind": "html",
+  "chars": 5790,
+  "truncated": false,
+  "file": "cache/20bb46763967c01b.txt"
+ },
+ "https://support.claude.com/ja/?q=live%20translation": {
+  "url": "https://support.claude.com/ja/?q=live%20translation",
+  "fetched": "2026-12-18T19:48:55+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/?q=live%20translation",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: live translation | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 2238,
+  "truncated": false,
+  "file": "cache/440be9d98dfa56f2.txt"
+ },
+ "https://claude.com/changelog/claude-docs-links-open-without-an-account": {
+  "url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+  "fetched": "2026-12-18T19:48:56+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Docs links can now open without an account | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22295,
+  "truncated": false,
+  "file": "cache/9cee8819e4379d36.txt"
+ },
+ "https://claude.com/changelog/desktop-turn-off-memory": {
+  "url": "https://claude.com/changelog/desktop-turn-off-memory",
+  "fetched": "2026-12-18T19:48:58+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/desktop-turn-off-memory",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Memory controls for Claude Desktop on third-party (3P) | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22051,
+  "truncated": false,
+  "file": "cache/165e6165d13e2d77.txt"
  }
 }

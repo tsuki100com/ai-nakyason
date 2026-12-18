@@ -1,0 +1,127 @@
+URL: https://support.claude.com/en/?q=live%20translation
+FINAL: https://support.claude.com/en/?q=live%20translation
+STATUS: 200
+FETCHED: 2026-12-18T19:48:53+09:00
+KIND: html
+
+==== BODY ====
+Search results: live translation | Claude Help Center
+(meta og:title: Search results: live translation | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=live%20translation#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for live translation
+
+- [Use live translationStart a live translation… Note: Live translation counts toward your regular usage limits… Live translation supports the same languages as voice mode](https://support.claude.com/en/articles/19080023-use-live-translation)
+
+- [Available beta and research preview featuresClaude Meetings
+Meetings
+Beta
+Quick write
+Claude Desktop
+Beta
+Live… translation
+Voice
+Beta
+Note: Availability varies by plan](https://support.claude.com/en/articles/14503520-available-beta-and-research-preview-features)
+
+- [Use voice modeTo talk in person with someone who speaks another language, you can use live translation on your phone… Learn more about live translation](https://support.claude.com/en/articles/11101966-use-voice-mode)
+
+- [Use live artifacts in Claude CoworkTo make changes, republish the live artifact as a new artifact:
+Open the live artifact and click… Find your live artifacts… Update a live artifact](https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork)
+
+- [Get started with Claude DataShare live results with your organization… Without live sharing, a shared dashboard loads its data with each person's own connections… Important: Live sharing runs on your access to the data source](https://support.claude.com/en/articles/17454700-get-started-with-claude-data)
+
+- [Artifacts admin guide for Team and Enterprise plansManage certified queries and live sharing… If you turn live sharing back on, editors usually need to share again… End it: End one share, or turn off live sharing for everyone](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)
+
+- [What are artifacts and how do I use them?Live artifacts from Claude Cowork… With live sharing, the sharer approves the queries up front instead of each time they run… Artifacts made in Claude Cowork before August 19, 2026 are live artifacts](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+
+- [Create surveys for your organizationYou can add or remove questions before the survey goes live… (text)
+When a survey is live, users in the audience see the survey at a natural break in their… The Surveys table lists every survey by status (Live, Scheduled, or Closed), along with its audience,](https://support.claude.com/en/articles/16764057-create-surveys-for-your-organization)
+
+- [Use Claude MeetingsIt takes the notes, answers questions, and builds artifacts, such as docs, whiteboards, and slides, live… It's live and shows Claude's current state… The page has the live transcript, the chat, and everything Claude has made](https://support.claude.com/en/articles/18325154-use-claude-meetings)
+
+- [Use Google Workspace connectorsClaude can edit Google Docs, Sheets, and Slides live in a pane beside the chat, on Claude on the web… Google Docs, Sheets, and Slides
+Edit files live in a pane beside the chat… Live editing for Docs, Sheets, and Slides uses the same Claude for Google Drive app](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)
