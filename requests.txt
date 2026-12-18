@@ -1,3 +1,2 @@
-id: 20261218T104920-abadf7d3
-https://support.claude.com/en/articles/19080023-use-live-translation
-https://support.claude.com/en/articles/11101966-use-voice-mode
+id: 20261218T214436-653562a4
+sources
