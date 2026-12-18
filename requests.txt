@@ -1,7 +1,6 @@
-id: 20261218T214818-8634cfbe
-https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
-https://help.openai.com/en/articles/7947663-chatgpt-supported-countries
-https://gemini.google/release-notes/
-https://support.google.com/gemini/answer/16275805?hl=ja
-https://support.google.com/gemini/answer/16275805?hl=en
-https://claude.com/changelog/secure-form-pins-and-api-keys
+id: 20261218T214903-66a76758
+https://support.google.com/gemini/answer/18648722?hl=ja
+https://support.google.com/gemini/answer/18648722?hl=en
+https://support.google.com/gemini/answer/13575153?hl=ja
+https://support.google.com/gemini/answer/19051148?hl=ja
+https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
