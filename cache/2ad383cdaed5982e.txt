@@ -1,0 +1,125 @@
+URL: https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/
+FINAL: https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/
+STATUS: 200
+FETCHED: 2026-12-18T12:54:56+09:00
+KIND: html
+
+==== BODY ====
+OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も｜なきゃそん！AIニュース
+
+(meta description: OpenAIは2026年12月17日、Apple Watch向けのChatGPTアプリを公開しました。アシスタント「dot」と手首でメッセージや通話ができます。対象のプランと必要なもの、使えない場合をまとめます。)
+
+(meta og:title: OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も｜なきゃそん！AIニュース)
+
+(meta og:description: OpenAIは2026年12月17日、Apple Watch向けのChatGPTアプリを公開しました。アシスタント「dot」と手首でメッセージや通話ができます。対象のプランと必要なもの、使えない場合をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新機能](https://ai.nakyason.com/category/feature/) › OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も
+
+[新機能](https://ai.nakyason.com/category/feature/)
+
+# OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も
+
+なきゃそん！編集部　(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52 公開
+
+発表：2026年12月17日（米国時間）
+
+OpenAIは2026年12月17日（米国時間）、Apple Watch向けの新しいChatGPTアプリを公開しました。使えるのは「dot」とのやり取りです。dotは会話をしていない間も頼まれた作業を進めるChatGPTのアシスタントで、手首からメッセージや通話ができます。
+
+## 要点
+
+- dotからのメッセージを読んで文字や音声入力で返信できる
+
+- アプリの中でdotと音声通話ができる
+
+- 一度サインインすればiPhoneが近くになくても使える
+
+- ふつうのChatGPTの会話はApple Watchでは使えない
+
+- dotが1日にこなせる作業量の上限を一時的に引き上げている
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：世界で提供。dotの対応地域の18歳以上が条件。ChatGPTの[対応国の一覧](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)には日本がある。dotだけの対応国の一覧は示されていない
+
+- 日本語対応：発表に記載なし。[dotのヘルプ](https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot)には日本語版がある
+
+- 料金：dotはPlusの料金に含まれる。1日の作業量には上限がある。Apple Watch版の追加料金は発表に記載なし
+
+- 対象のプラン：Plus・Pro・Business。無料プランは対象に入っていない。EnterpriseとEduとHealthcareも対象外。会社のシングルサインオン（SSO）が必須のワークスペースでも使えない
+
+- いつから：2026年12月17日に発表。Plusのdotは順に提供中のため、まだ届いていないアカウントもある
+
+## 必要なものと始め方
+
+必要なのはwatchOS 26以降のApple Watchと、最新のChatGPTアプリを入れたiPhoneです。先にiPhoneでdotの設定を済ませておきます。
+
+Apple WatchでChatGPTを開いたら「Sign in with iPhone」を選びます。続けてiPhoneの側でサインインを許可すれば完了です。アプリが見当たらないときは、iPhoneの「Watch」アプリから入れられます（[Apple Watchのヘルプ・英語](https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch)）。
+
+## 作業量の上限は一時的に引き上げ中
+
+dotが1日にこなせる作業量の上限は今だけ高くなっています。終わる時期は示されていません。今後下がる可能性があります（[dotのヘルプ](https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot)）。
+
+## 使う前に知っておきたいこと
+
+iPhoneを置いて出かけるときは、時計がWi-Fiかモバイル通信につながっている必要があります。
+
+通知はiPhoneから届きます。時計だけがネットにつながっていても、iPhoneがオフラインだと届きません。「Advanced Account Security」をオンにしているとサインインできません。通常の多要素認証なら使えます。
+
+## 情報源
+
+[Your dot on Apple Watch（ChatGPT リリースノート・2026年12月17日）](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+確認日時：2026年12月18日 12:50（日本時間）
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)#ChatGPT#dot#Apple Watch
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=OpenAI%E3%80%81Apple%20Watch%E7%89%88ChatGPT%E5%85%AC%E9%96%8B%E3%80%80%E3%80%8Cdot%E3%80%8D%E3%81%A8%E9%80%9A%E8%A9%B1%E3%82%82&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fopenai-chatgpt-dot-apple-watch%2F)
+
+## 会社から探す
+
+[#Google10](https://ai.nakyason.com/company/google/)[#Anthropic9](https://ai.nakyason.com/company/anthropic/)[#OpenAI6](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [Anthropic、Claudeの表計算とホワイトボードを無料版にも　日本も](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T06:52:00+09:00) 2026年12月18日 06:52
+
+### [Anthropic、Claudeに複数のGoogleアカウント　日本の無料版も](https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-quick-write/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T06:52:00+09:00) 2026年12月18日 06:52
+
+### [Anthropic、Claudeの音声入力を他のアプリでも　日本の無料版も](https://ai.nakyason.com/articles/anthropic-claude-quick-write/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-17T06:54:00+09:00) 2026年12月17日 06:54
+
+### [Anthropic、Outlook版Claudeを正式公開　日本でも有料プランで](https://ai.nakyason.com/articles/anthropic-claude-for-outlook-ga/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も", "description": "OpenAIは2026年12月17日、Apple Watch向けのChatGPTアプリを公開しました。アシスタント「dot」と手首でメッセージや通話ができます。対象のプランと必要なもの、使えない場合をまとめます。", "datePublished": "2026-12-18T12:52:00+09:00", "dateModified": "2026-12-18T12:52:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-feature.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/", "isBasedOn": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新機能", "item": "https://ai.nakyason.com/category/feature/"}, {"@type": "ListItem", "position": 3, "name": "OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も", "item": "https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/"}]}]

@@ -2235,5 +2235,29 @@
   "chars": 26572,
   "truncated": false,
   "file": "cache/7737e173e31a5988.txt"
+ },
+ "https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/": {
+  "url": "https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/",
+  "fetched": "2026-12-18T12:54:55+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/",
+  "content_type": "text/html",
+  "title": "Anthropic、Claudeの表計算とホワイトボードを無料版にも　日本も｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 6044,
+  "truncated": false,
+  "file": "cache/bbb5ef5b60619d1e.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/": {
+  "url": "https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/",
+  "fetched": "2026-12-18T12:54:56+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/",
+  "content_type": "text/html",
+  "title": "OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 6192,
+  "truncated": false,
+  "file": "cache/2ad383cdaed5982e.txt"
  }
 }
