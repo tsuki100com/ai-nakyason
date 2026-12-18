@@ -1,10 +1,4 @@
-id: 20261218T034713-dc359e0b
-https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets
-https://support.claude.com/ja/articles/18324300-claude-sheetsを始める
-https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards
-https://support.claude.com/ja/articles/18324319-claude-whiteboardsを始める
-https://support.claude.com/en/articles/9547008-share-artifacts
-https://help.openai.com/en/articles/7947663-chatgpt-supported-countries
-https://help.openai.com/en/articles/20001732
-https://www.anthropic.com/legal/supported-regions
-https://support.claude.com/en/articles/17454997-get-started-with-claude-motion
+id: 20261218T034919-73116f1d
+https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch
+https://help.openai.com/ja-jp/articles/20001746-using-your-dot-on-apple-watch
+https://claude.com/resources/articles/sheets-whiteboards-data
