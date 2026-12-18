@@ -948,6 +948,42 @@
       "date": "2026-12-15",
       "title": "Updated voices in Read Aloud",
       "result": "載せない（日本向けの記載なし）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "date": "2026-12-17",
+      "title": "Claude Sheets is now generally available",
+      "result": "記事にした（anthropic-claude-sheets-whiteboards）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-whiteboards-is-now-generally-available",
+      "date": "2026-12-17",
+      "title": "Claude Whiteboards is now generally available",
+      "result": "記事にした（anthropic-claude-sheets-whiteboards）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-motion-is-now-generally-available",
+      "date": "2026-12-17",
+      "title": "Claude Motion is now generally available",
+      "result": "載せない（企業・チーム向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+      "date": "2026-12-17",
+      "title": "Claude Data certified queries and live sharing now generally available",
+      "result": "載せない（企業・チーム向け）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-17-dot-apple-watch",
+      "date": "2026-12-17",
+      "title": "Your dot on Apple Watch",
+      "result": "記事にした（openai-chatgpt-dot-apple-watch）"
+    },
+    {
+      "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+      "date": "2026-12-16",
+      "title": "Five concerns about AI and work, and what the evidence shows so far",
+      "result": "載せない（研究・調査）"
     }
   ]
 }
