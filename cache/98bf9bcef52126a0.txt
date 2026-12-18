@@ -1,0 +1,119 @@
+URL: https://support.claude.com/ja/?q=%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89
+FINAL: https://support.claude.com/ja/?q=%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89
+STATUS: 200
+FETCHED: 2026-12-18T19:48:08+09:00
+KIND: html
+
+==== BODY ====
+検索結果: 音声モード | Anthropicヘルプセンター
+(meta og:title: 検索結果: 音声モード | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# 音声モード の検索結果：10 件
+
+- [音声モードを使用するClaudeは音声モードを初めて開始するときに選択できるいくつかの音声オプションを提供します。各言語には独自の音声があります。… 音声モードはテキストチャットで選択したものとは異なる努力レベルを使用できます。音声モード中にモデルセレクターに努力が表示される場合は、そこで変更できます。… 音声モードを使用すると、Claudeと完全な音声会話ができます。](https://support.claude.com/ja/articles/11101966-音声モードを使用する)
+
+- [好みの言語でClaudeを使用する方法音声モードには独自の言語設定があり、表示言語とは別です。音声モードでClaudeが話す言語と聞く言語を変更するには、設定 > 機能に移動し、音声 > 話す言語を見つけて言語を選択します。… 音声がない場合は、設定 > 一般に移動し、音声 > 言語を選択します。詳細は音声モードを使用するをご覧ください。… 音声モードの言語](https://support.claude.com/ja/articles/10769299-好みの言語でclaudeを使用する方法)
+
+- [ライブ翻訳を使用するあなたの言語は、音声モードに設定した言語として開始されます。音声モードの詳細をご覧ください。
+注：ライブ翻訳は通常の使用制限にカウントされます。… ライブ翻訳は音声モードと同じ言語に対応しています。完全なリストについては、音声モードを使用するを参照してください。… あなたと相手の両方の発言をテキストに変換した後、音声録音の共有を選択している場合でも、オーディオを削除します。会話はチャット履歴にテキストとして保存されます。](https://support.claude.com/ja/articles/19080023-ライブ翻訳を使用する)
+
+- [Apple Watch で Claude を使用する会話中は、ミュート、音量変更、会話終了、または設定を開いて音声、言語、速度、またはモデルを変更できます。音楽や電話が割り込んで会話が自動的に続行されない場合は、「再開」をタップします。… 音声モードの詳細をご覧ください。… 英語では、Claude は接続されたツールについて音声で質問することもあり、「はい」または「いいえ」と言えます。](https://support.claude.com/ja/articles/18637277-apple-watch-で-claude-を使用する)
+
+- [音声録音をAnthropicと共有するデフォルトでは、ボイスモード会話または音声入力プロンプトの音声は保持されません。音声がテキストに変換され、録音は削除され、テキストはチャット履歴に保存されます。… 録音を使用して音声を再現したり、音声から本人確認を行ったりすることはありません。
+保存されると、共有した各録音とそのトランスクリプトは、独自のキーで暗号化されます。… 音声録音の共有は、Free、Pro、Max、Ultraプランでボイスモードと音声入力に対応しています。](https://support.claude.com/ja/articles/17644704-音声録音をanthropicと共有する)
+
+- [Claude Mobileで音声入力を使用する「音声と音声入力」をタップし、音声入力の下の「言語」をタップします。
+希望する言語を選択します。
+デフォルトでは、音声入力をテキストに変換した後、音声録音は削除されます。… 音声入力はボイスモードとは異なります。音声入力は音声をテキストに変換して、テキストプロンプトを送信でき、Claudeはテキストで返信します。ボイスモードは完全な音声会話です。… Free、Pro、Max、およびUltraプランでは、音声入力とボイスモードの改善に役立てるために、音声入力の録音を共有することを選択できます。](https://support.claude.com/ja/articles/10065434-claude-mobileで音声入力を使用する)
+
+- [コスト コードでプロジェクト タグを使用して支出を追跡するClaude Design
+Slack と Microsoft Teams の Claude
+Claude Meetings
+アーティファクト
+音声… モード
+Claude API または Claude コンソール
+Amazon Bedrock、Google Cloud Vertex AI、ゲートウェイ、または API キーを通](https://support.claude.com/ja/articles/18251257-コスト-コードでプロジェクト-タグを使用して支出を追跡する)
+
+- [商用顧客向けビジネスアソシエイト契約（BAA）ただし、Anthropicが組織に対して明示的に認可している場合を除きます
+対応しています
+音声入力、文字起こし、音声モード、読み上げ
+利用可能です
+✅… ファイル作成とコード実行
+Anthropic BAAの対象サービスとしてカバーされています*
+ネットワークアクセスと外部ウェブサイトの使用を除く
+音声
+✅… ファイル作成とコード実行
+対象（ネットワーク/外部サイト除く）
+音声
+BAA対象
+ウェブ検索
+BAA対象
+リサーチ](https://support.claude.com/ja/articles/8114513-商用顧客向けビジネスアソシエイト契約-baa)
+
+- [Claude Motionを始める音声付きのビデオを追加または録画した場合、アニメーションはその音声を保持します。使用権を持つビデオのみを追加してください。… 音楽と音声… 韓国では、エクスポートされたビデオに「AI生成音声」ラベルも表示されます。「Send to」で共有するビデオにはボイスオーバーは含まれません。](https://support.claude.com/ja/articles/17454997-claude-motionを始める)
+
+- [Claude Code パワーユーザーのヒント音声入力
+プロンプトを入力する代わりに、音声で指示できます。Claude Codeチームのコーディングのほとんどは音声で行われています。… CLI：/voiceを実行してスペースバーを押し続けます
+デスクトップ：音声ボタン（マイクアイコン）を押します
+iOS：システム設定で音声入力を有効にします
+macOS… 音声は入力の約3倍速く、結果としてプロンプトがより詳細になります。](https://support.claude.com/ja/articles/14554000-claude-code-パワーユーザーのヒント)
+
+[](https://support.claude.com/ja/)
