@@ -1,3 +1,5 @@
-id: 20261218T104739-870aa2e9
-https://support.claude.com/en/?q=voice%20mode%20languages
-https://support.claude.com/ja/?q=%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89
+id: 20261218T104838-ac83c61b
+https://support.claude.com/en/?q=live%20translation
+https://support.claude.com/ja/?q=live%20translation
+https://claude.com/changelog/claude-docs-links-open-without-an-account
+https://claude.com/changelog/desktop-turn-off-memory
