@@ -1,3 +1,2 @@
-id: 20261217T215443-ee0d9f9e
-https://ai.nakyason.com/articles/anthropic-claude-quick-write/
-https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/
+id: 20261218T034434-14cfc114
+sources
