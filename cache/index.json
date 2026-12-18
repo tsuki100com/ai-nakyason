@@ -305,18 +305,6 @@
   "truncated": false,
   "file": "cache/1364d2d90ec8c258.txt"
  },
- "https://claude.com/product/design": {
-  "url": "https://claude.com/product/design",
-  "fetched": "2026-12-16T06:48:43+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/product/design",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude Design | More than an AI design assistant",
-  "kind": "html",
-  "chars": 36490,
-  "truncated": false,
-  "file": "cache/a763a9a65db5bc8f.txt"
- },
  "https://support.google.com/gemini/answer/17011627?hl=en": {
   "url": "https://support.google.com/gemini/answer/17011627?hl=en",
   "fetched": "2026-12-16T12:48:40+09:00",
@@ -799,13 +787,13 @@
  },
  "https://support.google.com/gemini/answer/13575153?hl=ja": {
   "url": "https://support.google.com/gemini/answer/13575153?hl=ja",
-  "fetched": "2026-12-17T12:49:21+09:00",
+  "fetched": "2026-12-19T06:49:19+09:00",
   "status": 200,
   "final_url": "https://support.google.com/gemini/answer/13575153?hl=ja",
   "content_type": "text/html; charset=UTF-8",
   "title": "Gemini ウェブアプリを利用できる言語と国 / 地域 - Gemini アプリ ヘルプ",
   "kind": "html",
-  "chars": 8789,
+  "chars": 8790,
   "truncated": false,
   "file": "cache/ef62359783dab363.txt"
  },
@@ -2401,5 +2389,53 @@
   "chars": 22360,
   "truncated": false,
   "file": "cache/1958d3e4bc0a2b69.txt"
+ },
+ "https://support.google.com/gemini/answer/18648722?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/18648722?hl=ja",
+  "fetched": "2026-12-19T06:49:16+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/18648722?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Gemini モデルについて - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 8722,
+  "truncated": false,
+  "file": "cache/143124bec5b9e241.txt"
+ },
+ "https://support.google.com/gemini/answer/18648722?hl=en": {
+  "url": "https://support.google.com/gemini/answer/18648722?hl=en",
+  "fetched": "2026-12-19T06:49:17+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/18648722?hl=en",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "About Gemini models - Android phone & tablet - Gemini Apps Help",
+  "kind": "html",
+  "chars": 11053,
+  "truncated": false,
+  "file": "cache/70353d8ea1e8ceab.txt"
+ },
+ "https://support.google.com/gemini/answer/19051148?hl=ja": {
+  "url": "https://support.google.com/gemini/answer/19051148?hl=ja",
+  "fetched": "2026-12-19T06:49:20+09:00",
+  "status": 200,
+  "final_url": "https://support.google.com/gemini/answer/19051148?hl=ja",
+  "content_type": "text/html; charset=UTF-8",
+  "title": "Use & manage your agent in Gemini Apps - Computer - Gemini アプリ ヘルプ",
+  "kind": "html",
+  "chars": 20554,
+  "truncated": false,
+  "file": "cache/4b32deaa0a7cec1c.txt"
+ },
+ "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus": {
+  "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+  "fetched": "2026-12-19T06:49:22+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+  "content_type": "text/html; charset=utf-8",
+  "title": "What is ChatGPT Plus? | OpenAI Help Center",
+  "kind": "html",
+  "chars": 9472,
+  "truncated": false,
+  "file": "cache/45850327379fe149.txt"
  }
 }

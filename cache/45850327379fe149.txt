@@ -1,0 +1,183 @@
+URL: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+FINAL: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+STATUS: 200
+FETCHED: 2026-12-19T06:49:22+09:00
+KIND: html
+
+==== BODY ====
+What is ChatGPT Plus? | OpenAI Help Center
+(meta og:title: What is ChatGPT Plus? | OpenAI Help Center)
+
+(meta description: Learn what’s included with ChatGPT Plus, how to choose a reasoning level, and where to check your usage.)
+
+(meta og:description: Learn what’s included with ChatGPT Plus, how to choose a reasoning level, and where to check your usage.)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%252Farticles%252F6950777-what-is-chatgpt-plus)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- What is ChatGPT Plus?
+
+# What is ChatGPT Plus?
+
+Learn what’s included with ChatGPT Plus, how to choose a reasoning level, and where to check your usage.
+
+Updated: 20 hours ago
+
+ChatGPT Plus gives you more access to models and tools than Free. As [Chat and Work come together](https://help.openai.com/articles/20001733) on Plus, you can ask ChatGPT to summarize a report and then turn it into slides in the same chat. If you see separate Chat and Work tabs, select Work to create the slides.
+
+Select the model name in the message box to [see which models and reasoning levels you can use](https://help.openai.com/articles/20001354). If you’re looking for an older model, see [Retiring GPT-4o and other ChatGPT models](https://help.openai.com/articles/20001051).
+
+ChatGPT Plus is a subscription plan that provides enhanced access to the ChatGPT web app for $20/month.
+
+# Benefits of ChatGPT Plus
+
+-
+Priority access during high-traffic periods: Fewer interruptions even when demand is high.
+
+-
+Higher usage limits: Plus includes more usage than Free. How much you can do depends on the model and the task.
+
+-
+Advanced reasoning: Start on Instant for a quick answer. When Chat and Work are together, ChatGPT can use higher reasoning automatically or ask if you’d like to switch. You can also choose a level yourself or switch back to Instant.
+
+-
+Faster response speeds: Enjoy quicker replies in conversations.
+
+-
+Dots: Plus includes dots for users aged 18 and older in supported regions. You can ask your dot to help with ongoing tasks, like checking your calendar each morning and flagging changes. See [Getting started with your dot](https://help.openai.com/articles/20001530) for availability.
+
+-
+Expanded features include:
+
+-
+[Voice conversations](https://help.openai.com/articles/20001274)
+
+-
+[Image generation](https://help.openai.com/articles/11084440)
+
+-
+File uploads and analysis
+
+-
+[Deep research](https://help.openai.com/articles/10500283) where available
+
+# Subscription Details
+
+-
+Price: $20/month (billed monthly).
+
+-
+Platform: ChatGPT Plus is available on the ChatGPT website and supported apps.
+
+-
+Not included: API usage is separate and billed independently. See [API pricing](https://openai.com/api/pricing/).
+
+# How do I sign up?
+
+-
+Sign in to [ChatGPT](https://chatgpt.com/).
+
+-
+Select your profile icon, then Upgrade Plan.
+
+-
+Select Get Plus.
+
+# Usage Limits
+
+As this change rolls out, ChatGPT and Codex share one Plus allowance. Higher reasoning, advanced models, Voice, and image generation count toward it. A deep research report can also use your allowance, even if you start on Instant.
+
+Text chats on Instant are unlimited, subject to abuse safeguards, and don’t use your allowance. For example, asking for logo ideas on Instant doesn’t count. Generating the logo does. You can keep chatting on Instant after you reach a shared limit. Learn [what counts toward your usage on Plus](https://help.openai.com/en/articles/20001733).
+
+Open Settings > Usage to check your five-hour and weekly limits. You need usage left in both periods to use your shared allowance. A five-hour reset doesn’t refill your weekly allowance. If Chat still shows a separate limit for a feature, follow the reset time in that notice.
+
+Using your included allowance doesn’t cost extra. If you reach a shared limit, you can [wait for it to reset](https://help.openai.com/articles/20001625) or use credits for eligible tasks where available. See [Plus credit rates](https://help.openai.com/articles/12642688).
+
+## Why can’t I send a message on Instant after reaching my limit?
+
+If you reach your shared usage limit, selecting Instant may not re-enable Send in that chat. If you see Continue with Instant, select it. Otherwise, start a new chat on Instant in ChatGPT. Starting a new chat doesn’t reset your allowance or restart a paused task.
+
+## Use Plus with participating tools
+
+Eligible Plus subscribers can authorize participating tools to use their included OpenAI allowance through Sign in with ChatGPT. Signing in and sharing your allowance are separate choices: the tool can use your allowance only after you approve the request to share it. This does not permit sharing your account credentials or reselling access.
+
+Connecting an app doesn’t give you a second allowance. After you reach your limit, a participating app can use your available credits only if you’ve allowed it to do so. This is different from API usage billed to an OpenAI API account, which is not included in Plus.
+
+See [Using your ChatGPT plan in other apps and sites](https://help.openai.com/articles/20001542) to manage access and check app usage.
+
+# Billing and Invoices
+
+For Apple App Store or Google Play purchases, check your store purchase history for receipts and manage your subscription in that store. If you subscribed on the web, follow these steps to manage your plan or [find an invoice](https://help.openai.com/articles/12356340):
+
+-
+Sign in to [ChatGPT](https://chatgpt.com/) on the web.
+
+-
+Open your profile menu and select Settings > Billing.
+
+-
+Under Invoices, select View next to an invoice. To stop renewals, select Cancel under Cancel plan.
+
+-
+If you don’t see your plan, check that you’re signed in to the account you used to subscribe. Your billing email may be different from your sign-in email.
+
+## Troubleshooting: Charged but still on Free plan
+
+If you paid for Plus or Pro but see Free, check that you’re in your personal workspace before subscribing again. Then check how you signed in.
+
+-
+Before signing out, check the email on the ChatGPT account associated with your subscription. If you’re still signed in on the web, go to Settings > Account. For help identifying your account and sign-in method, see: [Troubleshooting ChatGPT sign-in](https://help.openai.com/articles/7426629).
+
+-
+If you signed up with Apple and selected Hide My Email, your ChatGPT account may use an @privaterelay.appleid.com address. Select Continue with Apple and use the same Apple account to access it.
+
+-
+For an Apple App Store purchase, open Settings in the ChatGPT iOS app and select Restore purchases. If you don’t see it, check Account. For a Google Play purchase, check that your subscription is active in the Google account you used to pay. Then [sign in to the original ChatGPT account](https://help.openai.com/articles/20001056).
+
+-
+After confirming the account email and sign-in method, sign out on the device where you see the Free plan, then sign back in to the ChatGPT account associated with your subscription.
+
+-
+If you were charged but still can’t find the account with your subscription, or the correct account still shows Free, [contact OpenAI Support](https://help.openai.com/articles/6614161). Include the purchase date, where you subscribed, and your receipt or order reference. Don’t share your full card number or security code.
+
+### Canceling your subscription
+
+Cancel where you subscribed: on chatgpt.com, in your Apple subscriptions, or in Google Play. See [how to cancel your ChatGPT subscription](https://help.openai.com/articles/7232927).
+
+### Refunds
+
+Canceling stops future renewals. It doesn’t automatically refund a charge. For an App Store purchase, request a refund from Apple. For a web or Google Play purchase, sign in to the account that was charged and contact Support through the Help Center. See [refund eligibility and processing times](https://help.openai.com/articles/7232895) for your purchase method.
+
+### Tax IDs and exemptions
+
+For a web subscription, you can [update your tax ID or VAT ID](https://help.openai.com/articles/9038389) for future invoices. Eligible organizations can also [request a U.S. sales tax exemption](https://help.openai.com/articles/7232908).
+
+### Is there an annual plan available?
+
+Currently, we do not support annual billing or the option to pay for multiple months in advance for ChatGPT Plus subscriptions.
+
+# Is there a ChatGPT Pro version?
+
+Yes. [ChatGPT Pro](https://help.openai.com/articles/9793128) includes more usage than Plus.
+
+With shared usage, Plus has both five-hour and weekly limits. Pro has a weekly limit only.
+
+Compare models, speeds, and usage allowances in [About ChatGPT Pro tiers](https://help.openai.com/articles/9793128).
+
+# Data Privacy
+
+OpenAI may use conversations to improve model performance and safety. You can opt out of having your data used for training at any time. If you would like to do so, please refer to our help article here: [Data controls in ChatGPT](https://help.openai.com/articles/7730893).
+
+For more information, see our [Privacy Policy](https://openai.com/privacy) and [Terms of Use](https://openai.com/terms).
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

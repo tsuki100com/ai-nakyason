@@ -1,0 +1,351 @@
+URL: https://support.google.com/gemini/answer/18648722?hl=en
+FINAL: https://support.google.com/gemini/answer/18648722?hl=en
+STATUS: 200
+FETCHED: 2026-12-19T06:49:17+09:00
+KIND: html
+
+==== BODY ====
+About Gemini models - Android phone & tablet - Gemini Apps Help
+(meta description: When you use Gemini Apps, different Gemini models can provide the best experience based on your specific needs, whether you want quick everyday answers or in-depth analysis for complex problems. Some)
+[Skip to main content](https://support.google.com/gemini/answer/18648722?hl=en#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini Apps Help](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/en/about/products?tab=uh)
+
+[Sign in](https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=http://support.google.com/gemini/answer/18648722%3Fhl%3Den&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google Help](https://support.google.com/)
+
+[
+- Help Center
+](https://support.google.com/gemini/?hl=en)[
+- Community
+](https://support.google.com/gemini/community?hl=en&help_center_link=CJKd8ggSMEFib3V0IEdlbWluaSBtb2RlbHMgLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)[
+- Gemini Apps
+](https://gemini.google.com/)
+
+[
+- Privacy Policy
+](https://www.google.com/intl/en/privacy.html)[
+- Terms of Service
+](https://www.google.com/accounts/TOS)[
+- Submit feedback
+]
+
+Send feedback on...
+
+This help content & information
+
+General Help Center experience
+
+CloseNext
+
+- [Help Center](https://support.google.com/gemini/?hl=en)
+
+- [Community](https://support.google.com/gemini/community?hl=en&help_center_link=CJKd8ggSMEFib3V0IEdlbWluaSBtb2RlbHMgLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)
+
+- [Privacy Hub](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini Apps](https://gemini.google.com/)
+
+Notification
+
+[Learn how](https://support.google.com/gemini/answer/13275745) to manage your Gemini App
+
+# About Gemini models
+
+When you use Gemini Apps, different Gemini models can provide the best experience based on your specific needs, whether you want quick everyday answers or in-depth analysis for complex problems. Some models are only available with Google AI plans. [Learn how to manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446).
+
+Important: The info below is accurate if your access to Gemini is through a personal Google Account. If your access to Gemini is through a work or school account, model and feature availability will depend on your Workspace license.  [Learn about Gemini Apps with a work or school account](https://support.google.com/gemini/answer/14620100).
+
+## Overview of Gemini models
+
+Google offers several Gemini models designed for different types of tasks:
+
+- Gemini Helium: A high-speed, capable model that balances performance and responsiveness.
+
+- Gemini Neon: Frontier-level intelligence, with high performance for deeper analysis and complex workflows.
+
+- Gemini Carbon: Our strongest model designed for advanced coding and your hardest, long-horizon problems.
+
+## Model availability 
+
+Access to specific Gemini models, thinking levels, and task features varies depending on your plan and your remaining available usage. The information below is subject to change without notice.
+
+Google AI plan
+Available models (Chats)
+Available models (Tasks)
+
+No Google AI plan
+
+- Auto*
+
+- Helium
+
+Google AI Plus
+
+- Auto*
+
+- Helium
+
+- Helium
+
+Google AI Pro
+
+- Auto*
+
+- Helium
+
+- Neon
+
+- Helium
+
+- Neon
+
+Google AI Ultra
+
+- Auto*
+
+- Helium
+
+- Neon
+
+- Carbon
+
+- Helium
+
+- Neon
+
+- Carbon
+
+*When you use Auto, Gemini will select Helium or a fast, lightweight model, as well as the appropriate thinking level for each prompt, while conserving your usage.
+
+Tip:  In your ongoing agent chat, Gemini uses Helium by default and adjusts based on the complexity of your prompts and available models based on your plan. [Learn how to use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148).
+
+## Thinking levels
+
+When you manually select a model, you can adjust the depth of reasoning the model uses to generate responses:
+
+- Low: Provides fast, concise answers for straightforward queries.
+
+- Medium: Balances processing speed and reasoning depth for everyday tasks.
+
+- High: Allows the model to carefully process and reason through complex, multistep prompts.
+
+Tips:  
+
+- More advanced models and higher thinking levels require more of your usage. [Learn more about Gemini Apps limits](https://support.google.com/gemini/answer/16275805).
+
+- If you have a Google AI plan and reach your usage limit, your chats will continue with our fast, lightweight model. 
+
+- You can also choose to upgrade or purchase AI credits to continue with a more advanced model.[ Learn more about AI credits.](https://support.google.com/googleone/answer/16287445)
+
+## []Auto model selection
+
+Gemini Apps uses auto model selection to decide the best model for your prompt.
+
+Your prompts are automatically routed between Helium and our fast, lightweight model with the most appropriate thinking level to deliver the best possible response and preserve your usage.
+
+Tips: 
+
+- To use more advanced models, select them manually. 
+
+- To access more advanced models, upgrade to a Google AI plan. [Learn how to manage your Google AI plan](https://support.google.com/gemini/answer/14517446?).
+
+## []Manually switch models
+
+If you have a Google AI plan you can manually switch models in both Chat Mode and Task Mode. [Learn more about Tasks in Gemini apps](https://support.google.com/gemini/answer/17094507).
+
+Tip: Manual model selection isn’t available in your ongoing agent chat. [Learn how to use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148).
+
+Switch your model in Chat Mode or Task Mode
+
+- On your Android phone or tablet, visit [gemini.google.com](https://gemini.google.com) or open the Gemini mobile app .
+
+- At the bottom of the chat box, tap the current selected model .
+
+- Tap the model you want to use.
+
+- Higher-tier models marked with a lock icon require an eligible plan upgrade
+
+- (Optional) Select your preferred thinking level: 
+
+- Low
+
+- Medium 
+
+- High
+
+Gemini will continue to use that model and thinking level during the current conversation including if you later return to that same conversation.
+
+Tip:  If you don’t select a thinking level when you manually select a model, it will default to Low.
+
+## Related resources
+
+- [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961)
+
+- [What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668)
+
+- [Use Gemini Apps](https://support.google.com/gemini/answer/13275745)
+
+- [Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805)
+
+- [Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446)
+
+[Android phone & tablet](https://support.google.com/gemini/answer/18648722?hl=en&co=GENIE.Platform%3DAndroid) [Computer](https://support.google.com/gemini/answer/18648722?hl=en&co=GENIE.Platform%3DDesktop)[iPhone & iPad](https://support.google.com/gemini/answer/18648722?hl=en&co=GENIE.Platform%3DiOS)
+More
+
+## Need more help?
+
+### Try these next steps:
+
+[
+
+Post to the help community Get answers from community members
+](https://support.google.com/gemini/community?hl=en&help_center_link=CJKd8ggSMEFib3V0IEdlbWluaSBtb2RlbHMgLSBBbmRyb2lkIHBob25lICZhbXA7IHRhYmxldA)
+
+true
+
+## [Help](https://support.google.com/gemini?hl=en#topic=13194540)
+
+-
+1 of 21
+[Use Gemini Apps](https://support.google.com/gemini/answer/13275745?hl=en&ref_topic=13194540)
+
+-
+2 of 21
+[What you need to sign in to Gemini Apps](https://support.google.com/gemini/answer/13278668?hl=en&ref_topic=13194540)
+
+-
+3 of 21
+[About Gemini models](https://support.google.com/gemini/answer/18648722?hl=en#)
+
+-
+4 of 21
+[Gemini Apps limits & feature availability](https://support.google.com/gemini/answer/16275805?hl=en&ref_topic=13194540)
+
+-
+5 of 21
+[Find & manage your recent chats in Gemini Apps](https://support.google.com/gemini/answer/13666746?hl=en&ref_topic=13194540)
+
+-
+6 of 21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=en&ref_topic=13194540)
+
+-
+7 of 21
+[Use & manage Connected Apps in Gemini](https://support.google.com/gemini/answer/13695044?hl=en&ref_topic=13194540)
+
+-
+8 of 21
+[Manage your Google AI plan from Gemini Apps](https://support.google.com/gemini/answer/14517446?hl=en&ref_topic=13194540)
+
+-
+9 of 21
+[Where you can use the Gemini web app](https://support.google.com/gemini/answer/13575153?hl=en&ref_topic=13194540)
+
+-
+10 of 21
+[Attach & analyze files in Gemini Apps](https://support.google.com/gemini/answer/14903178?hl=en&ref_topic=13194540)
+
+-
+11 of 21
+[Organize your projects with notebooks in Gemini Apps](https://support.google.com/gemini/answer/16972047?hl=en&ref_topic=13194540)
+
+-
+12 of 21
+[Schedules in Gemini Apps](https://support.google.com/gemini/answer/16316416?hl=en&ref_topic=13194540)
+
+-
+13 of 21
+[Verify AI-generated images, videos, and audio](https://support.google.com/gemini/answer/16722517?hl=en&ref_topic=13194540)
+
+-
+14 of 21
+[Import from other AI platforms to Gemini Apps](https://support.google.com/gemini/answer/16868299?hl=en&ref_topic=13194540)
+
+-
+15 of 21
+[Learn about generative AI](https://support.google.com/gemini/answer/13954172?hl=en&ref_topic=13194540)
+
+-
+16 of 21
+[Learn in creative ways with generative AI](https://support.google.com/gemini/answer/15216790?hl=en&ref_topic=13194540)
+
+-
+17 of 21
+[Guide your child's Gemini Apps experience](https://support.google.com/gemini/answer/16109150?hl=en&ref_topic=13194540)
+
+-
+18 of 21
+[Use the Gemini app on Mac](https://support.google.com/gemini/answer/17011627?hl=en&ref_topic=13194540)
+
+-
+19 of 21
+[Use the Gemini app for Windows](https://support.google.com/gemini/answer/18263854?hl=en&ref_topic=13194540)
+
+-
+20 of 21
+[Customize your Gemini chats experience](https://support.google.com/gemini/answer/18736938?hl=en&ref_topic=13194540)
+
+-
+21 of 21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=en&ref_topic=13194540)
+
+©2026 Google
+
+- [Privacy Policy](https://www.google.com/intl/en/privacy.html)
+
+- [Terms of Service](https://www.google.com/accounts/TOS)
+
+Language Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎日本語‎한국어‎ English‎
+
+Enable Dark Mode
+
+Send feedback on...
+This help content & information General Help Center experience
+
+Search
+
+Clear search
+
+Close search
+
+Google apps
+
+Main menu
+
+14605191191059424970
+
+true
+
+Search Help Center
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false

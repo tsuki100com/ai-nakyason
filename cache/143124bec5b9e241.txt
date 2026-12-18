@@ -1,0 +1,349 @@
+URL: https://support.google.com/gemini/answer/18648722?hl=ja
+FINAL: https://support.google.com/gemini/answer/18648722?hl=ja
+STATUS: 200
+FETCHED: 2026-12-19T06:49:16+09:00
+KIND: html
+
+==== BODY ====
+Gemini モデルについて - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ
+(meta description: Gemini アプリを使用すると、日常的な質問に対する迅速な回答や、複雑な問題に対する詳細な分析など、特定のニーズに基づいて、さまざまな Gemini モデルが最適なエクスペリエンスを提供します。一部のモデルは、Google AI プランでのみご利用いただけます。Gemini アプリで Google AI のプランを管理する方法をご覧ください。 重要: 以下の情報は、個人の Google アカウ)
+[メイン コンテンツにスキップ](https://support.google.com/gemini/answer/18648722?hl=ja#hcfe-content)
+
+[](https://support.google.com/?tab=uu)
+
+[Gemini アプリ ヘルプ](https://support.google.com/gemini)
+
+[](https://www.google.com/intl/ja/about/products?tab=uh)
+
+[ログイン](https://accounts.google.com/ServiceLogin?hl=ja&passive=true&continue=http://support.google.com/gemini/answer/18648722%3Fhl%3Dja&ec=GAZAdQ)
+
+[](https://support.google.com/?tab=uu)
+
+[Google ヘルプ](https://support.google.com/)
+
+[
+- ヘルプ センター
+](https://support.google.com/gemini/?hl=ja)[
+- コミュニティ
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CJKd8ggSVkdlbWluaSDjg6Ljg4fjg6vjgavjgaTjgYTjgaYgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)[
+- Gemini アプリ
+](https://gemini.google.com/)
+
+[
+- プライバシー ポリシー
+](https://www.google.com/intl/ja/privacy.html)[
+- 利用規約
+](https://www.google.com/accounts/TOS)[
+- フィードバックを送信
+]
+
+送信するフィードバックの内容...
+
+このヘルプ コンテンツと情報
+
+ヘルプセンター全般
+
+まとめ次へ
+
+- [ヘルプ センター](https://support.google.com/gemini/?hl=ja)
+
+- [コミュニティ](https://support.google.com/gemini/community?hl=ja&help_center_link=CJKd8ggSVkdlbWluaSDjg6Ljg4fjg6vjgavjgaTjgYTjgaYgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)
+
+- [プライバシー ハブ](https://support.google.com/gemini/announcements/15294201)
+
+[Gemini アプリ](https://gemini.google.com/)
+
+通知
+
+Gemini アプリを[管理する方法](https://support.google.com/gemini/answer/13275745)
+
+# Gemini モデルについて
+
+Gemini アプリを使用すると、日常的な質問に対する迅速な回答や、複雑な問題に対する詳細な分析など、特定のニーズに基づいて、さまざまな Gemini モデルが最適なエクスペリエンスを提供します。一部のモデルは、Google AI プランでのみご利用いただけます。[Gemini アプリで Google AI のプランを管理する方法](https://support.google.com/gemini/answer/14517446)をご覧ください。
+
+重要: 以下の情報は、個人の Google アカウントで Gemini にアクセスしている場合に適用されます。仕事用または学校用のアカウントで Gemini にアクセスしている場合、モデルと機能の利用可否は Workspace ライセンスによって異なります。詳しくは、[仕事用または学校用のアカウントで Gemini アプリを利用する](https://support.google.com/gemini/answer/14620100)をご覧ください。
+
+## Gemini モデルの概要
+
+Google は、それぞれタイプの異なるタスクに対応できるよう設計された複数の Gemini モデルを提供しています。
+
+- Gemini 4 Helium: 標準チャットモードと Task モードの両方で、パフォーマンスと応答性のバランスが取れた、高速で高性能なモデル
+
+- Gemini 4 Neon: 最先端のインテリジェンスを備え、詳細な分析や複雑なワークフローに対応する高パフォーマンス モデル
+
+- Gemini 4 Carbon: 高度なコーディングや、最も困難で長期的な問題に対応するために設計された Google の最強モデル
+
+## モデルの利用
+
+特定の Gemini モデル、思考レベル、タスク機能へのアクセスは、プランと残りの使用量によって異なります。以下の情報は予告なく変更される場合があります。
+
+Google AI のプラン
+利用可能なモデル（チャット）
+利用可能なモデル（Task）
+
+Google AI プランなし
+
+- 自動モード*
+
+- Helium
+
+Google AI Plus
+
+- 自動モード*
+
+- Helium
+
+- Helium
+
+Google AI Pro
+
+- 自動モード*
+
+- Helium
+
+- Neon
+
+- Helium
+
+- Neon
+
+Google AI Ultra
+
+- 自動モード*
+
+- Helium
+
+- Neon
+
+- Carbon
+
+- Helium
+
+- Neon
+
+- Carbon
+
+*自動モードを使用すると、Gemini は Helium または高速で軽量なモデルを選択し、各プロンプトに適切な思考レベルを適用しながら使用量を節約します。
+
+## 思考レベル
+
+モデルを手動で選択する場合は、モデルが回答を生成する際の推論の深さを調整できます。
+
+- 低: シンプルなクエリに対して、迅速かつ簡潔な回答を提供する。
+
+- 中: 処理速度と推論の深さのバランスに優れ、日常的なタスクに適している。
+
+- 高: 複雑な複数ステップのプロンプトを慎重に処理して推論できる。
+
+ヒント:
+
+- モデルが高度で思考レベルが高いほど、使用量は多くなります。詳しくは、[Gemini アプリの上限](https://support.google.com/gemini/answer/16275805)をご覧ください。
+
+- Google AI プランをご利用で、使用量上限に達した場合、チャットは高速で軽量なモデルで続行されます。
+
+- アップグレードするか、AI クレジットを購入して、より高度なモデルを引き続き使用することもできます。詳しくは、[AI クレジット](https://support.google.com/googleone/answer/16287445)をご覧ください。
+
+## []モデルの自動選択
+
+Gemini アプリは、モデルの自動選択を使用して、プロンプトに最適なモデルを決定します。
+
+最適な回答を提供しつつ使用量を節約できるよう、プロンプトに最も適切な思考レベルが適用され、Helium または高速で軽量なモデルの間で自動的にルーティングされます。
+
+ヒント:
+
+- より高性能なモデルを使用するには、手動で選択してください。
+
+- より高性能なモデルにアクセスするには、Google AI プランにアップグレードしてください。詳しくは、[Google AI プランの管理方法](https://support.google.com/gemini/answer/14517446?)をご覧ください。
+
+## []モデルを手動で切り替える
+
+Google AI プランをご利用の場合は、チャットモードとタスクモードの両方でモデルを手動で切り替えることができます。[Gemini アプリのタスクについての説明](https://support.google.com/gemini/answer/17094507)をご覧ください。
+
+チャットモードまたはタスクモードでモデルを切り替える
+
+- Android スマートフォンまたはタブレットで、[gemini.google.com](https://gemini.google.com) にアクセスするか、Gemini モバイルアプリ を開きます。
+
+- チャット ボックスの下部にある、現在選択されているモデル をタップします。
+
+- 使用するモデルをタップします。
+
+- 鍵アイコンが付いている上位モデルを使用するには、対象となるプランへのアップグレードが必要です
+
+- （省略可）適用する思考レベルを選択します。
+
+- 低
+
+- 中
+
+- 高
+
+Gemini は、現在の会話中（後で同じ会話に戻った場合も含む）に、そのモデルと思考レベルを引き続き使用します。
+
+ヒント: モデルを手動で選択する際、思考レベルを指定しないとデフォルトで [低] に設定されます。
+
+## 関連資料
+
+- [Gemini アプリのプライバシー ハブ](https://support.google.com/gemini/answer/13594961)
+
+- [Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668)
+
+- [Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745)
+
+- [Gemini アプリの上限と機能の提供状況](https://support.google.com/gemini/answer/16275805)
+
+- [Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446)
+
+このページには、AI 技術を使用して翻訳されたコンテンツが含まれている場合があります。AI 翻訳には誤りが含まれている可能性があります。
+
+[Android スマートフォン、Android タブレット](https://support.google.com/gemini/answer/18648722?hl=ja&co=GENIE.Platform%3DAndroid) [パソコン](https://support.google.com/gemini/answer/18648722?hl=ja&co=GENIE.Platform%3DDesktop)[iPhone と iPad](https://support.google.com/gemini/answer/18648722?hl=ja&co=GENIE.Platform%3DiOS)
+その他
+
+## さらにサポートが必要な場合
+
+### 次の手順をお試しください。
+
+[
+
+ヘルプ コミュニティに投稿する コミュニティ メンバーから回答を得る
+](https://support.google.com/gemini/community?hl=ja&help_center_link=CJKd8ggSVkdlbWluaSDjg6Ljg4fjg6vjgavjgaTjgYTjgaYgLSBBbmRyb2lkIOOCueODnuODvOODiOODleOCqeODs-OAgUFuZHJvaWQg44K_44OW44Os44OD44OI)
+
+true
+
+## [ヘルプ](https://support.google.com/gemini?hl=ja#topic=13194540)
+
+-
+1/21
+[Gemini アプリを使用する](https://support.google.com/gemini/answer/13275745?hl=ja&ref_topic=13194540)
+
+-
+2/21
+[Gemini アプリへのログインに必要なもの](https://support.google.com/gemini/answer/13278668?hl=ja&ref_topic=13194540)
+
+-
+3/21
+[Gemini モデルについて](https://support.google.com/gemini/answer/18648722?hl=ja#)
+
+-
+4/21
+[Google AI のサブスクリプション プランに応じた Gemini アプリの使用量上限とアップグレード](https://support.google.com/gemini/answer/16275805?hl=ja&ref_topic=13194540)
+
+-
+5/21
+[Gemini アプリで最近のチャットを確認、管理する](https://support.google.com/gemini/answer/13666746?hl=ja&ref_topic=13194540)
+
+-
+6/21
+[Use & manage your agent in Gemini Apps](https://support.google.com/gemini/answer/19051148?hl=ja&ref_topic=13194540)
+
+-
+7/21
+[Gemini でアプリ連携を利用、管理する](https://support.google.com/gemini/answer/13695044?hl=ja&ref_topic=13194540)
+
+-
+8/21
+[Gemini アプリで Google AI のプランを管理する](https://support.google.com/gemini/answer/14517446?hl=ja&ref_topic=13194540)
+
+-
+9/21
+[Gemini ウェブアプリを利用できる言語と国 / 地域](https://support.google.com/gemini/answer/13575153?hl=ja&ref_topic=13194540)
+
+-
+10/21
+[Gemini アプリでファイルを添付して分析する](https://support.google.com/gemini/answer/14903178?hl=ja&ref_topic=13194540)
+
+-
+11/21
+[Gemini アプリのノートブックでプロジェクトを整理する](https://support.google.com/gemini/answer/16972047?hl=ja&ref_topic=13194540)
+
+-
+12/21
+[Gemini アプリのスケジュール](https://support.google.com/gemini/answer/16316416?hl=ja&ref_topic=13194540)
+
+-
+13/21
+[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja&ref_topic=13194540)
+
+-
+14/21
+[他の AI プラットフォームから Gemini アプリにインポートする](https://support.google.com/gemini/answer/16868299?hl=ja&ref_topic=13194540)
+
+-
+15/21
+[生成 AI の詳細](https://support.google.com/gemini/answer/13954172?hl=ja&ref_topic=13194540)
+
+-
+16/21
+[生成 AI を使ってクリエイティブに学習する](https://support.google.com/gemini/answer/15216790?hl=ja&ref_topic=13194540)
+
+-
+17/21
+[お子様による Gemini アプリの利用をサポートする](https://support.google.com/gemini/answer/16109150?hl=ja&ref_topic=13194540)
+
+-
+18/21
+[Mac で Gemini アプリを使用する](https://support.google.com/gemini/answer/17011627?hl=ja&ref_topic=13194540)
+
+-
+19/21
+[Windows 向け Gemini アプリを使用する](https://support.google.com/gemini/answer/18263854?hl=ja&ref_topic=13194540)
+
+-
+20/21
+[Gemini とのチャット エクスペリエンスをカスタマイズする](https://support.google.com/gemini/answer/18736938?hl=ja&ref_topic=13194540)
+
+-
+21/21
+[Ask Gemini to make phone calls to businesses](https://support.google.com/gemini/answer/18961634?hl=ja&ref_topic=13194540)
+
+©2026 Google
+
+- [プライバシー ポリシー](https://www.google.com/intl/ja/privacy.html)
+
+- [利用規約](https://www.google.com/accounts/TOS)
+
+言語 Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎galego‎hrvatski‎Indonesia‎isiZulu‎italiano‎Kiswahili‎latviešu‎lietuvių‎magyar‎Melayu‎Nederlands‎norsk‎o‘zbek‎polski‎português‎português (Brasil)‎română‎shqip‎slovenčina‎slovenščina‎suomi‎svenska‎Tiếng Việt‎Türkçe‎íslenska‎čeština‎Ελληνικά‎беларуская‎български‎македонски‎монгол‎русский‎српски‎українська‎қазақ тілі‎հայերեն‎‏עברית‏اردو‏العربية‏فارسیनेपाली‎मराठी‎हिन्दी‎অসমীয়া‎বাংলা‎ਪੰਜਾਬੀ‎ଓଡ଼ିଆ‎தமிழ்‎తెలుగు‎ไทย‎ລາວ‎ქართული‎አማርኛ‎ខ្មែរ‎中文（简体）‎中文（繁體）‎中文（香港）‎한국어‎ 日本語‎
+
+ダークモードを有効にする
+
+送信するフィードバックの内容...
+このヘルプ コンテンツと情報 ヘルプセンター全般
+
+検索
+
+検索をクリア
+
+検索を終了
+
+Google アプリ
+
+メインメニュー
+
+325055912290818912
+
+true
+
+ヘルプセンターを検索
+
+false
+
+true
+
+true
+
+true
+
+true
+
+true
+
+5295044
+
+false
+
+false
+
+false
+
+false
+
+false
