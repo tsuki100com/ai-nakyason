@@ -1,0 +1,125 @@
+URL: https://support.claude.com/en/?q=Claude%20Sheets
+FINAL: https://support.claude.com/en/?q=Claude%20Sheets
+STATUS: 200
+FETCHED: 2026-12-18T12:46:37+09:00
+KIND: html
+
+==== BODY ====
+Search results: Claude Sheets | Claude Help Center
+(meta og:title: Search results: Claude Sheets | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=Claude%20Sheets#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for Claude Sheets
+
+- [Get started with Claude SheetsHow Claude Sheets differs from Claude for Excel… Claude Sheets is a spreadsheet built into Claude… Claude Sheets puts a spreadsheet inside Claude](https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets)
+
+- [Use Claude in Google Docs, Sheets, and SlidesClaude for Google Workspace adds a Claude sidebar to Google Docs, Google Sheets, and Google Slides… Open a Google Docs, Sheets, or Slides file and go to Extensions > Claude > “Open Claude":
+The… Do I need to install Claude separately for Docs, Sheets, and Slides?
+No](https://support.claude.com/en/articles/16951679-use-claude-in-google-docs-sheets-and-slides)
+
+- [Share artifactsIf you were invited to a doc made with Claude Docs or a sheet made with Claude Sheets, you can ask Claude… Docs and sheets are different: people you invite to a doc or sheet can ask their own Claude to work on… Older docs and all sheets open only for people signed in to Claude](https://support.claude.com/en/articles/9547008-share-artifacts)
+
+- [Respond to an Enterprise domain claim on your Claude accountIf your organization has set up Claude Enterprise, they may claim your existing personal Claude account… The notification is a banner at the top of Claude, on the web and in Claude Desktop, titled "Choose what… Most importantly, custom skills, Claude Sheets, Cowork tasks in the cloud, and your connected apps are](https://support.claude.com/en/articles/14625626-respond-to-an-enterprise-domain-claim-on-your-claude-account)
+
+- [Find and join a Team or Enterprise organizationFor example, custom skills, Claude Sheets, and your connected apps don't… Join when you already have a personal Claude account… When someone signs up for Claude with a work email address that matches a discoverable organization,](https://support.claude.com/en/articles/13566435-find-and-join-a-team-or-enterprise-organization)
+
+- [What are artifacts and how do I use them?Sheets: Spreadsheets Claude builds with you, with formulas across tabs, that you and Claude edit in the… Learn more in Get started with Claude Sheets… Ask Claude from inside an artifact (beta)](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them)
+
+- [Move your personal Claude account to a Team or Enterprise organizationClaude Sheets. Export any docs or sheets you want to keep before you migrate… Claude Code's memory
+Claude Code cloud sessions (web, scheduled tasks, and mobile)
+Claude… Export any Claude Docs or Claude Sheets you want to keep](https://support.claude.com/en/articles/9267400-move-your-personal-claude-account-to-a-team-or-enterprise-organization)
+
+- [Artifacts admin guide for Team and Enterprise plansPeople invited to a doc made with Claude Docs or a sheet made with Claude Sheets can also ask their own… Team and Enterprise plans only
+Sheets
+Build spreadsheets with Claude, with formulas across… Older docs and all sheets open only for people signed in to Claude](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans)
+
+- [Use Google Workspace connectorsClaude can edit Google Docs, Sheets, and Slides live in a pane beside the chat, on Claude on the web… Edit Google Docs, Sheets, and Slides live
+Turn on the Docs, Sheets, and Slides connectors… Live editing for Docs, Sheets, and Slides uses the same Claude for Google Drive app](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
+
+- [Claude Code on Console to Enterprise migrationClaude Console (API) → Claude Enterprise… Capability
+Claude Console/API
+Claude Enterprise
+Claude Code cloud sessions, including… This guide is built for teams migrating from Console-based Claude Code access to Claude Enterprise](https://support.claude.com/en/articles/14128775-claude-code-on-console-to-enterprise-migration)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)

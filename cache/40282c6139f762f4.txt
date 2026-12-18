@@ -1,7 +1,7 @@
 URL: https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes
 FINAL: https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes
 STATUS: 200
-FETCHED: 2026-12-18T06:47:43+09:00
+FETCHED: 2026-12-18T12:46:31+09:00
 KIND: html
 
 ==== BODY ====
@@ -31,7 +31,7 @@ Language日本語
 
 ChatGPT の最新の更新情報とリリースノートをご確認ください。
 
-更新日: 3 hours ago
+更新日: 1 hour ago
 
 # November 30, 2026
 

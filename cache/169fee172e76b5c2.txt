@@ -1,0 +1,104 @@
+URL: https://support.claude.com/ja/?q=Claude%20Sheets
+FINAL: https://support.claude.com/ja/?q=Claude%20Sheets
+STATUS: 200
+FETCHED: 2026-12-18T12:46:39+09:00
+KIND: html
+
+==== BODY ====
+検索結果: Claude Sheets | Anthropicヘルプセンター
+(meta og:title: 検索結果: Claude Sheets | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=Claude%20Sheets#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# Claude Sheets の検索結果：10 件
+
+- [Claude Sheetsを始めるClaude SheetsとClaude for Excelの違い… Claude Sheetsの仕組み… 組織のClaude Sheetsをオンにする](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める)
+
+- [Google Docs、Sheets、Slides で Claude を使用するGoogle Docs、Sheets、または Slides ファイルを開き、拡張機能 > Claude > 「Claude を開く」に移動します：
+初回時、Google は Claude… Claude for Google Workspace は、Google Docs、Google Sheets、Google Slides に Claude サイドバーを追加します。… Docs、Sheets、Slidesに対してClaudeを個別にインストールする必要がありますか？
+いいえ。](https://support.claude.com/ja/articles/16951679-google-docs-sheets-slides-で-claude-を使用する)
+
+- [Claudeアカウントでエンタープライズドメインクレームに対応する組織がClaude Enterpriseを設定している場合、既存の個人用Claudeアカウント（Free、Pro、Max、またはUltra）をクレームできます。… 通知はClaudeの上部にバナーとして表示され、ウェブとClaude Desktopの両方で、「個人データに何が起こるかを選択してください。」というタイトルが付いています。… 最も重要なのは、カスタムスキル、Claude Sheets、クラウド内のCoworkタスク、および接続されたアプリは個人アカウントに残ります。データを移動するには、組織内のシートが必要です。](https://support.claude.com/ja/articles/14625626-claudeアカウントでエンタープライズドメインクレームに対応する)
+
+- [チームまたはエンタープライズ組織を検索して参加するたとえば、カスタムスキル、Claude Sheets、接続されたアプリは移動しません。… 既に個人用Claudeアカウントがある場合に参加する… 誰かが検出可能な組織と一致する仕事用メールアドレスでClaudeにサインアップすると、サインアップフロー中に参加するオプションが表示されます。](https://support.claude.com/ja/articles/13566435-チームまたはエンタープライズ組織を検索して参加する)
+
+- [個人用Claudeアカウントをチームまたはエンタープライズ組織に移動するClaude Codeのメモリ
+Claude Codeクラウドセッション（ウェブ、スケジュール済みタスク、モバイル）
+2026年8月14日前に移動されたClaudeデザインシステム… 保持したいClaude DocsまたはClaude Sheetsをエクスポートしてください。ドキュメントをエクスポートできます。… Claude Sheets。移動前に保持したいドキュメントまたはシートをエクスポートしてください。](https://support.claude.com/ja/articles/9267400-個人用claudeアカウントをチームまたはエンタープライズ組織に移動する)
+
+- [Claude for Android でホーム画面ウィジェットを作成するDocs（Google Sheets は動作します）、Claude Data、および Claude Code セッションを開始するコネクタ
+キーが必要なサイト
+現在地。… これらのウィジェットは、新しいチャットを開始する Claude ウィジェットとは別です。詳細はAndroid で Claude ウィジェットを使用するをご覧ください。… Claude は最新の Opus または Sonnet モデルで最高のウィジェットを作成します。
+チャットで Claude にウィジェットをリクエストします。](https://support.claude.com/ja/articles/18999073-claude-for-android-でホーム画面ウィジェットを作成する)
+
+- [Claude Code on Console から Enterprise への移行Claude Console (API) → Claude Enterprise… 機能
+Claude Console/API
+Claude Enterprise
+Claude Mobile を含む Claude Code クラウドセッション… このガイドは、Console ベースの Claude Code アクセスから Claude Enterprise に移行するチームを対象としています。](https://support.claude.com/ja/articles/14128775-claude-code-on-console-から-enterprise-への移行)
+
+- [Claude Coworkとチャットは1つのClaudeClaude Designはブランドに合ったビジュアルとモックアップを作成し、Claude Slidesはプレゼンテーションを作成し、Claude Docsはあなたとチームで作成するライブドキュメントを… ブラウジング: Claudeは、Claude Desktopに組み込まれたブラウザまたはClaude in Chromeを通じた独自のChromeブラウザを使用して、サイトを開き、ページを読み、クリック… Claudeはローカルファイル、組み込みブラウザ、コンピュータの使用にアクセスするには、Claude Desktopを開く必要があります。](https://support.claude.com/ja/articles/16761823-claude-coworkとチャットは1つのclaude)
+
+- [アーティファクトを共有する注：Claude for iOS または Claude for Android では共有設定を変更できません。Claude ウェブまたは Claude Desktop を使用してください。… Claude Docsで作成されたドキュメントまたはClaude Sheetsで作成されたシートに招待された場合、Claudeに一緒に作業するよう依頼できます。… Claude Code については、Claude Code Docs の成果物ドキュメントを参照してください。](https://support.claude.com/ja/articles/9547008-アーティファクトを共有する)
+
+- [Claude Code FAQ詳細については、Claude Docsを参照してください：
+Claude Code GitHub Actions
+Claude Code GitLab CI/CD
+これは… 動的ワークフロー（Claude Enterpriseプランで利用可能）により、Claudeは大規模なエンジニアリングタスク（マイグレーション、監査、コードベース全体のバグ検出）を単一のClaude Code… Claude Codeについてさらに詳しく知りたい場合は、こちらのClaude Docsをご覧ください：Claude Code overview。](https://support.claude.com/ja/articles/12386420-claude-code-faq)
+
+[](https://support.claude.com/ja/)
