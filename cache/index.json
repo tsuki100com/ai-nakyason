@@ -2199,5 +2199,41 @@
   "chars": 13579,
   "truncated": false,
   "file": "cache/b0201acae2ac37a8.txt"
+ },
+ "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch": {
+  "url": "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch",
+  "fetched": "2026-12-18T12:49:40+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Using your dot on Apple Watch | OpenAI Help Center",
+  "kind": "html",
+  "chars": 4861,
+  "truncated": false,
+  "file": "cache/75425f33b7803fe3.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001746-using-your-dot-on-apple-watch": {
+  "url": "https://help.openai.com/ja-jp/articles/20001746-using-your-dot-on-apple-watch",
+  "fetched": "2026-12-18T12:49:41+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001746-using-your-dot-on-apple-watch",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Using your dot on Apple Watch | OpenAI Help Center",
+  "kind": "html",
+  "chars": 4878,
+  "truncated": false,
+  "file": "cache/ab2e48cc0a608eaf.txt"
+ },
+ "https://claude.com/resources/articles/sheets-whiteboards-data": {
+  "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+  "fetched": "2026-12-18T12:49:43+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Whiteboards, Claude Sheets, and Claude Data | Claude by Anthropic",
+  "kind": "html",
+  "chars": 26572,
+  "truncated": false,
+  "file": "cache/7737e173e31a5988.txt"
  }
 }

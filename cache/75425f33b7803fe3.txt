@@ -1,0 +1,118 @@
+URL: https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch
+FINAL: https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch
+STATUS: 200
+FETCHED: 2026-12-18T12:49:40+09:00
+KIND: html
+
+==== BODY ====
+Using your dot on Apple Watch | OpenAI Help Center
+(meta og:title: Using your dot on Apple Watch | OpenAI Help Center)
+
+(meta description: Learn how to sign in with your iPhone, switch workspaces, and manage ChatGPT notifications on your Apple Watch.)
+
+(meta og:description: Learn how to sign in with your iPhone, switch workspaces, and manage ChatGPT notifications on your Apple Watch.)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%252Farticles%252F20001746-using-your-dot-on-apple-watch)
+
+- [All Collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- Using your dot on Apple Watch
+
+# Using your dot on Apple Watch
+
+Learn how to sign in with your iPhone, switch workspaces, and manage ChatGPT notifications on your Apple Watch.
+
+Updated: 1 hour ago
+
+# Overview
+
+With the ChatGPT app on your Apple Watch, you can read messages from your dot, send typed or dictated messages, and start an in-app voice call with your dot. Regular ChatGPT conversations aren’t available on Apple Watch.
+
+On supported watch faces, you can add shortcuts called complications to open a chat with your dot, dictate a message, or start a voice call.
+
+## Availability
+
+The Apple Watch app comes with ChatGPT for iPhone, so you may see it on your watch even if your account isn’t eligible.
+
+You can use your dot on Apple Watch if you’re 18 or older and have access to dots on ChatGPT Plus, Pro, or Business in a supported region.
+
+If you can use your dot on another device but can’t sign in on Apple Watch, check your workspace and security settings.
+
+-
+At launch, the watch app doesn’t support ChatGPT Enterprise, Edu, or Healthcare workspaces or any workspace that requires single sign-on (SSO).
+
+-
+You currently can’t sign in on Apple Watch if [Advanced Account Security](https://help.openai.com/articles/20001221) is turned on. You can use standard multi-factor authentication (MFA).
+
+# Set up ChatGPT on your Apple Watch
+
+You need an Apple Watch running watchOS 26 or later and the latest version of ChatGPT on your paired iPhone.
+
+You also need an active dot. If you haven’t [set up your dot](https://help.openai.com/articles/20001530) yet, open ChatGPT on your iPhone. Select the Dot tab or open Dots in the sidebar and follow the prompts.
+
+## Install the app
+
+Depending on your settings, ChatGPT may install automatically on your Apple Watch when you update the iPhone app. If you don’t see ChatGPT on your watch, install it from your iPhone.
+
+-
+Open the Watch app on your iPhone.
+
+-
+Go to My Watch > Apps.
+
+-
+Under Available Apps, select Install next to ChatGPT.
+
+## Sign in with your iPhone
+
+-
+Open ChatGPT on your Apple Watch and select Sign in with iPhone.
+
+-
+Open ChatGPT on your iPhone and approve the sign-in request.
+
+-
+If prompted on your watch, choose the workspace where you use your dot.
+
+If your watch asks you to set up your dot, finish setup on your iPhone, then select Retry on your watch.
+
+# FAQ
+
+## How do I add a shortcut to my watch face?
+
+Touch and hold your watch face, then tap Edit. Swipe left to the complications screen. Tap a slot and turn the Digital Crown to choose a ChatGPT shortcut for chat, dictation, or calls. If you don’t see a complications screen, try a different watch face.
+
+## Can I call my dot’s phone number from my Apple Watch?
+
+No. Your dot’s phone number is for text messages only. To talk to your dot, start a voice call in the ChatGPT app on your Apple Watch. Voice calls use your internet connection.
+
+## Do I need a cellular plan for my Apple Watch?
+
+No. Your Apple Watch can connect through your iPhone or over Wi-Fi. Once you’ve signed in, you can send messages and make in-app voice calls without your iPhone nearby if your watch has a Wi-Fi or cellular connection.
+
+## How do I switch workspaces?
+
+Open ChatGPT on your Apple Watch. Touch and hold the app’s home screen, then sign out. Sign back in and choose a different workspace. You’ll stay signed in on your iPhone.
+
+## Why do I get notifications on my iPhone instead of my watch?
+
+Your Apple Watch mirrors ChatGPT notifications from your iPhone. Your paired iPhone needs to be online for notifications to reach your watch, even if your watch has its own internet connection.
+
+-
+If your iPhone is unlocked, notifications usually appear on your iPhone.
+
+-
+If your iPhone is locked or asleep, notifications usually appear on your Apple Watch as long as your watch is unlocked.
+
+To change your ChatGPT notification settings, open the Watch app on your iPhone, go to My Watch > Notifications, and adjust the settings for ChatGPT.
+
+## Was this article helpful?
+
+Submit
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences
