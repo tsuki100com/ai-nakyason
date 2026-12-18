@@ -1,5 +1,3 @@
-id: 20261218T104838-ac83c61b
-https://support.claude.com/en/?q=live%20translation
-https://support.claude.com/ja/?q=live%20translation
-https://claude.com/changelog/claude-docs-links-open-without-an-account
-https://claude.com/changelog/desktop-turn-off-memory
+id: 20261218T104920-abadf7d3
+https://support.claude.com/en/articles/19080023-use-live-translation
+https://support.claude.com/en/articles/11101966-use-voice-mode
