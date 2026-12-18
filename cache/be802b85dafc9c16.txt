@@ -1,7 +1,7 @@
 URL: https://ai.meta.com/blog/
 FINAL: https://ai.meta.com/blog/
 STATUS: 200
-FETCHED: 2026-12-18T19:45:33+09:00
+FETCHED: 2026-12-19T06:38:28+09:00
 KIND: html
 
 ==== BODY ====
