@@ -1,0 +1,1634 @@
+URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+FINAL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+STATUS: 200
+FETCHED: 2026-12-19T06:48:33+09:00
+KIND: html
+
+==== BODY ====
+Gemini Helium: fast AI for high-volume workloads
+
+(meta description: Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new.)
+
+(meta og:title: Introducing Gemini Helium)
+
+(meta og:description: Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.)
+
+(meta article:published_time: 2026-12-18)
+
+Skip to main content
+
+[
+
+](https://blog.google/)
+
+Introducing Gemini Helium
+
+-
+
+Innovation & AI
+
+-
+
+Products & platforms
+
+-
+
+Company news
+
+-
+[Feed](https://blog.google/feed)
+
+Newsletter
+
+Back
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+-
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+-
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+-
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+-
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+Back
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[
+See all
+
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+-
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+-
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+-
+[
+YouTube blog
+
+](https://blog.youtube)
+
+Back
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+
+](https://blog.google/authors/)
+
+-
+[
+See all
+
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[
+See all
+
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+-
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+Innovation & AI
+
+### Innovation & AI
+
+See all in Innovation & AI
+
+-
+
+Models & Research
+
+-
+
+[
+Google DeepMind
+](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)
+
+-
+
+[
+Google Research
+](https://blog.google/innovation-and-ai/models-and-research/google-research/)
+
+-
+
+[
+Google Labs
+](https://blog.google/innovation-and-ai/models-and-research/google-labs/)
+
+-
+
+[
+Gemini models
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+-
+
+[
+Quantum computing
+](https://blog.google/innovation-and-ai/models-and-research/quantum-computing/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+Products
+
+-
+
+[
+Developer tools
+](https://blog.google/innovation-and-ai/technology/developers-tools/)
+
+-
+
+[
+Gemini app
+](https://blog.google/innovation-and-ai/products/gemini-app/)
+
+-
+
+[
+Gemini Notebook
+](https://blog.google/innovation-and-ai/products/gemini-notebook/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/products/)
+
+-
+
+Infrastructure & cloud
+
+-
+
+[
+Global network
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/)
+
+-
+
+[
+Google Cloud
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/infrastructure-and-cloud/)
+
+-
+
+Technology
+
+-
+
+[
+Safety & Security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/innovation-and-ai/technology/)
+
+Learn more:
+
+[
+Google DeepMind blog
+
+](https://deepmind.google/blog/)
+
+[
+Google Research blog
+
+](https://research.google/blog/)
+
+[
+Google Developers blog
+
+](https://developers.googleblog.com/)
+
+[
+Google Cloud blog
+
+](https://cloud.google.com/blog)
+
+-
+
+Products & platforms
+
+### Products & platforms
+
+See all in Products & platforms
+
+-
+
+Products
+
+-
+
+[
+Search
+](https://blog.google/products-and-platforms/products/search/)
+
+-
+
+[
+Maps
+](https://blog.google/products-and-platforms/products/maps/)
+
+-
+
+[
+Chrome
+](https://blog.google/products-and-platforms/products/chrome/)
+
+-
+
+[
+Google Photos
+](https://blog.google/products-and-platforms/products/photos/)
+
+-
+
+[
+Google Workspace
+](https://blog.google/products-and-platforms/products/workspace/)
+
+-
+
+[
+Learning & Education
+](https://blog.google/products-and-platforms/products/education/)
+
+-
+
+[
+Shopping
+](https://blog.google/products-and-platforms/products/shopping/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/products/)
+
+-
+
+Platforms
+
+-
+
+[
+Android
+](https://blog.google/products-and-platforms/platforms/android/)
+
+-
+
+[
+Google Play
+](https://blog.google/products-and-platforms/platforms/google-play/)
+
+-
+
+[
+Wear OS
+](https://blog.google/products-and-platforms/platforms/wear-os/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/platforms/)
+
+-
+
+Devices
+
+-
+
+[
+Pixel
+](https://blog.google/products-and-platforms/devices/pixel/)
+
+-
+
+[
+Google Nest
+](https://blog.google/products-and-platforms/devices/google-nest/)
+
+-
+
+[
+Fitbit
+](https://blog.google/products-and-platforms/devices/fitbit/)
+
+-
+
+[
+Chromebook
+](https://blog.google/products-and-platforms/devices/chromebooks/)
+
+-
+
+[
+Googlebook
+](https://blog.google/products-and-platforms/devices/googlebook/)
+
+-
+[See all
+](https://blog.google/products-and-platforms/devices/)
+
+Learn more:
+
+[
+Google Ads & Commerce blog
+
+](https://blog.google/products/ads-commerce/)
+
+[
+Waze blog
+
+](https://blog.google/waze/)
+
+[
+YouTube blog
+
+](https://blog.youtube)
+
+-
+
+Company news
+
+### Company news
+
+See all in Company news
+
+-
+
+Outreach & initiatives
+
+-
+
+[
+Creating opportunity
+](https://blog.google/company-news/outreach-and-initiatives/creating-opportunity/)
+
+-
+
+[
+Safety & security
+](https://blog.google/innovation-and-ai/technology/safety-security/)
+
+-
+
+[
+Google.org
+](https://blog.google/company-news/outreach-and-initiatives/google-org/)
+
+-
+
+[
+Public policy
+](https://blog.google/company-news/outreach-and-initiatives/public-policy/)
+
+-
+
+[
+Sustainability
+](https://blog.google/company-news/outreach-and-initiatives/sustainability/)
+
+-
+
+[
+Health
+](https://blog.google/innovation-and-ai/technology/health/)
+
+-
+[See all
+](https://blog.google/company-news/outreach-and-initiatives/)
+
+-
+
+Leadership
+
+-
+
+[
+Sundar Pichai, CEO
+](https://blog.google/authors/sundar-pichai/)
+
+-
+
+[
+More authors
+](https://blog.google/authors/)
+
+-
+[See all
+](https://blog.google/authors/)
+
+-
+
+Inside Google
+
+-
+
+[
+Around the globe
+](https://blog.google/company-news/inside-google/around-the-globe/)
+
+-
+
+[
+Life at Google
+](https://blog.google/company-news/inside-google/life-at-google/)
+
+-
+[See all
+](https://blog.google/company-news/inside-google/)
+
+Learn more:
+
+[
+Google Security blog
+
+](https://blog.google/security/)
+
+-
+
+[
+Feed
+](https://blog.google/feed)
+
+Introducing Gemini Helium
+
+[
+
+Share
+
+]
+
+[
+
+x.com
+
+](https://twitter.com/intent/tweet?text=Introducing%20Gemini%20Helium%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+[
+
+Facebook
+
+](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%20Helium&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+[
+
+LinkedIn
+
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&title=Introducing%20Gemini%20Helium)
+
+[
+
+Mail
+
+](mailto:?subject=Introducing%20Gemini%20Helium&body=Check out this article on the Keyword:%0A%0AIntroducing%20Gemini%20Helium%0A%0AGemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+Copy link
+
+[]
+
+Preferences
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+Dark mode
+
+Links
+
+-
+
+[
+Images](https://blog.google/image-library/)
+
+-
+[
+
+RSS feed](https://blog.google/rss/)
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Introducing%20Gemini%20Helium%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%20Helium&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&title=Introducing%20Gemini%20Helium)
+
+-
+[
+
+Mail
+](mailto:?subject=Introducing%20Gemini%20Helium&body=Check out this article on the Keyword:%0A%0AIntroducing%20Gemini%20Helium%0A%0AGemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+
+Copy link
+
+Newsletter
+
+Breadcrumb
+
+-
+
+[
+Home
+](https://blog.google/)
+
+-
+
+[
+Innovation & AI
+](https://blog.google/innovation-and-ai/)
+
+-
+
+[
+Models & research
+](https://blog.google/innovation-and-ai/models-and-research/)
+
+-
+
+[
+Gemini Models
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/)
+
+# Introducing Gemini Helium
+
+Dec 18, 2026
+
+|
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Introducing%20Gemini%20Helium%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%20Helium&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&title=Introducing%20Gemini%20Helium)
+
+-
+[
+
+Mail
+](mailto:?subject=Introducing%20Gemini%20Helium&body=Check out this article on the Keyword:%0A%0AIntroducing%20Gemini%20Helium%0A%0AGemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+
+Copy link
+
+Bringing best-in-class intelligence with speed and efficiency for high volume workflows
+
+[
+
+Koray Kavukcuoglu
+
+SVP, Google DeepMind and Chief AI Architect, Google
+
+](https://blog.google/authors/koray-kavukcuoglu/)
+
+Share
+
+-
+[
+
+x.com
+](https://twitter.com/intent/tweet?text=Introducing%20Gemini%20Helium%20%40google&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+[
+
+Facebook
+](https://www.facebook.com/sharer/sharer.php?caption=Introducing%20Gemini%20Helium&u=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+[
+
+LinkedIn
+](https://www.linkedin.com/shareArticle?mini=true&url=https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&title=Introducing%20Gemini%20Helium)
+
+-
+[
+
+Mail
+](mailto:?subject=Introducing%20Gemini%20Helium&body=Check out this article on the Keyword:%0A%0AIntroducing%20Gemini%20Helium%0A%0AGemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.%0A%0Ahttps://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+-
+
+Copy link
+
+Read AI-generated summary
+
+We're introducing Gemini Helium, our newest model built for speed, efficiency, and high-volume tasks. It delivers stronger performance at lower latency and cost, helping you complete complex coding, multi-step workflows, and everyday to-dos much faster. You can start building with Helium today in the Gemini API and Google AI Studio, or try it directly in the Gemini app and Google Search.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+- We're introducing Gemini Helium, our new model built for fast, cost-effective, and complex everyday tasks.
+
+- It delivers top-tier intelligence while using over 40% fewer output tokens than Gemini Hydrogen.
+
+- Helium cuts live coding costs by up to 30% and helps developers build secure code.
+
+- You can start building with Helium today in the Gemini API, Google AI Studio, and Gemini.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+We're introducing Gemini Helium, our newest AI model built to handle complex, multi-step tasks faster and at lower cost. It can help you tackle projects from start to finish, like comparing insurance quotes, organizing messy meeting notes, and writing software code. It thinks quickly, makes fewer mistakes, and delivers more reliable answers for everyday questions. You can try Gemini Helium today in the Gemini app and Google Search.
+
+Summaries were generated by Google AI. Generative AI is experimental.
+
+####
+Explore other styles:
+
+-
+
+General summary
+
+-
+
+Bullet points
+
+-
+
+Basic explainer
+
+In this article
+
+-
+[
+Gemini Helium is available
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#available)
+
+-
+[
+Fast, disciplined coding and subagent execution
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#coding)
+
+-
+[
+Sharper knowledge work and more reliable workflow automation
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#automation)
+
+-
+[
+Faster, everyday help in the Gemini app
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#app)
+
+-
+[
+Better cost and performance across thinking levels
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#thinking-levels)
+
+-
+[
+Designed for safe, dependable execution at scale
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#scale)
+
+-
+[
+Gemini Helium, available to everyone today
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#helium)
+
+Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.
+
+Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.
+
+These gains carry straight into real-world work. It leads its class for multi-step business workflows, as seen on Zapier’s refreshed [AutomationBench](https://zapier.com/benchmarks) v1.5 where it scores 52.0%, even ahead of some larger frontier models. It is also built to run reliably at production scale, making faster, more targeted code edits, with 40% fewer developer cancellations or reverts in our live internal coding tests.
+
+Helium also leads its class on the updated [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/) v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models.
+
+Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, [Google AI Studio](https://aistudio.google.com/docs/whats-new-gemini-helium), [Google Antigravity](https://antigravity.google/), [Gemini for business,](https://cloud.google.com/gemini-enterprise) the [Gemini app](http://gemini.google.com/), and for Google AI Pro and Ultra subscribers in [AI Mode in Google Search](http://aimode.google/).
+
+## Fast, disciplined coding and subagent execution
+
+Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model. Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution:
+
+- Everyday development and subagent tasks: Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end. On [Arena’s Code Arena: WebDev](https://arena.ai/leaderboard/code/webdev) leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10. It also excels as a parallel subagent — running research, file lookups, and implementation tasks while a larger model like [Gemini Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) plans and coordinates harder, open-ended work.
+
+- Disciplined execution: In existing codebases, Helium helps make targeted changes instead of rewriting surrounding code. Compared to Hydrogen in our internal evaluations, it cuts unrequested actions by more than half and fabricated claims nearly in half — flagging unverified details and risky assumptions before editing. In live internal coding tests, it also reduces repeat file reads by 54%, and developers cancel or revert its edits 40% less often.
+
+- Agentic coding: Beyond single-file edits, Helium supports multi-step engineering workflows like debugging, root-cause investigation, SQL and API tasks, and multi-tool deliverables, batching tool calls in parallel with structured tool and schema outputs. On [SWE-sweep](https://swesweep.com/), which measures repository-wide bug discovery and fixing, Helium improves on Hydrogen at xhigh — scoring 9.1% vs. 5.3% with the mini-SWE harness at a lower cost per task, and reaching 18.9% (vs. Hydrogen’s 13.5%) with the Antigravity CLI harness using parallel subagents. On TrustyWebBench v1.8, a challenging internal evaluation measuring whether a model generates secure code from the start, Helium generates significantly more secure code than Hydrogen (1.5%) by scoring 7.5%.
+
+With the speed and efficiency to code and iterate on real-time feedback, Gemini Helium designs SolidCraft CAD, plans Raspberry Pi wiring, and trains a MuJoCo walking policy in Google Antigravity to deploy a physical walking Chrome Dino robot in one weekend.
+
+Gemini Neon dispatches a swarm of 25 parallel Gemini Helium testers across a live 3D WebGL2 game to hunt for bugs. Neon then triages their reports, fixes four real bugs, and replays browser checks to verify every fix.
+
+Gemini Helium acts as a live AI Game Director in Balloon Arcade, streaming custom 2D SVG traps and chasers with their own speed, sound, and movement straight into gameplay from any prompt.
+
+One prompt, three playable 3D sky-island arenas. In Google Playground — our experimental AI platform for building, playing, and sharing interactive games from prompts — Gemini Helium generated Brasswork Bastion in 36.1% less total time, using 56.7% fewer input tokens than Gemini Hydrogen.
+
+Generate up to 16 SVG logos, HTML5 designs, or UI components in parallel side by side showing the speed of iteration when coding with Gemini Helium.
+
+Built with Gemini Neon, Parking Bench pits Gemini Helium against Gemini Hydrogen across five 3D sliding-car puzzles, playing strictly from live top-down board snapshots. In this run, Gemini Helium finished in 15.9% faster with 30.2% fewer total tokens than Gemini Hydrogen.
+
+## Sharper knowledge work and more reliable workflow automation
+
+Outside of coding, Helium delivers strong results across enterprise work, turning complex material into clearer deliverables and following through on multi-step workflows:
+
+- Enterprise deliverables and complex reasoning: On [AA-Briefcase](https://artificialanalysis.ai/evaluations/aa-briefcase), Helium ranks #4 overall at xhigh (1,753 Elo, +190 over Hydrogen) — outperforming even larger models; it leads with presentation (+262) and analytical (+239) tasks. On [HLE-Diamond](https://lastexam.ai/blog/hle-diamond), which tests challenging multi-domain reasoning, it reaches 64.7% at xhigh, nearly 6 points above Hydrogen (58.8%) and ahead of competing models in its class.
+
+- Reliable multi-step execution: Helium stays on track across longer, tool-heavy tasks without compromising quality. It reaches 74.3% on [Agents’ Last Exam](https://agents-last-exam.org/) (up from 67.3% for Hydrogen), matching or beating larger frontier models at a lower cost.
+
+- Long-context accuracy across documents and media: On GraphWalks (256k–1M tokens), Helium jumps nearly 30 points over Hydrogen (86.8% vs. 58.5%). In early-access testing, enterprise partners found Helium especially strong on high-volume knowledge work and large, complex documents — highlighting its attention to detail, thorough cross-checking, and consistent execution on multi-step tasks.
+
+Gemini Helium classifies 10,000 public-domain library images by color, visual content, source, and type to build a structured, explorable visual archive.
+
+Gemini Helium analyzes over 10,000 public-domain National Parks archive images spanning 100 years to track when Americans stopped wearing hats in an interactive visualization.
+
+Gemini Helium logs every play and timestamp from a five-minute basketball clip into an interactive 3D shot chart with clickable video loops and player filters.
+
+Gemini Helium builds a 34-slide animated short film from native vector shapes in Google Slides from one prompt, playing layered parallax motion without video embeds.
+
+## Faster, everyday help in the Gemini app
+
+Built to run agentic experiences at scale, Helium’s capabilities extend beyond developer and enterprise workflows into the Gemini app to make it a faster, more capable personal assistant — delivering quicker help on multi-step to-dos, more reliable replies and stronger reasoning.
+
+- Improved agentic experiences: Helium helps save time on multi-step tasks, working faster and more reliably across tools to get the job done from start to finish, from transforming an old portfolio into a refreshed presentation to gathering and comparing pet insurance quotes. That’s why we’re also making Helium the default model for the new [Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), which launched earlier this week, to make it even easier to stay on top of timely to-dos and get things done all in one continuous conversation.
+
+- More reliable responses: From turning messy notes into talking points before a call to finding a last-minute gift for the holidays, Helium replies faster with fresher, better-grounded responses.
+
+- Stronger, more thorough reasoning: On harder, more complex questions, like untangling competing arguments for a research paper or thinking through trade-offs for a career decision, Helium breaks down dense information into key details and reasons through the pros and cons to give more complete, nuanced analysis.
+
+Gemini Helium converts a PDF portfolio into an editable Google Slides deck and then updates the layout from reference designs, while keeping the original artwork intact.
+
+Gemini Helium finds a cat’s vet records in Gmail, compares pet insurance plans, and, with the user’s permission, fills in enrollment details in the browser before handing off to complete the task.
+
+Using Gemini Canvas, Helium builds an interactive 3D holiday tree customizer with adjustable tree height, shape, and lighting, along with 3D-printable ornaments ready to download as STL files.
+
+## Better cost and performance across thinking levels
+
+To scale agentic experiences, teams need flexibility over intelligence, speed, and cost. Informed by feedback, we’re reintroducing a minimal thinking level for developers via the API, making it easier to move latency-sensitive routing and high-volume workloads from earlier Flash models to Helium. Across thinking levels, Helium also scores higher than Hydrogen on the Artificial Analysis Intelligence Index.
+
+This translates directly into real improvements in speed and cost. While Helium lowers estimated costs at medium as seen in internal live coding tests, it also outperforms Hydrogen at xhigh on [Arena’s Agent Arena Index](https://arena.ai/leaderboard/agent) (1,284 vs. 1,265), finishing tasks in 43% less median time and at a 17% lower median cost per task. It’s the second-fastest model on the index, matching the performance of larger competing models for roughly half the median cost ($1.25 vs. $2.42 per task).
+
+## Designed for safe, dependable execution at scale
+
+Helium delivers meaningful advances in cybersecurity, biology, and science, delivering performance similar to larger models like Gemini Argon. While these stronger capabilities unlock exciting opportunities for innovation, defense, and scientific research, they can also create risks if misused. To match these new capabilities, Helium builds on improvements from [our Gemini model safety and security stack](https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/), combining safety & alignment training with real-time out-of-model safeguards to help mitigate both misalignment and misuse risks.
+
+- Preventing misuse: We've further strengthened safeguards against severe misuse, including cyber and biological risks. On Gray Swan’s biological red-teaming evaluation, Helium cut successful biological red-teaming attacks by ~3x compared with Hydrogen, while reducing refusals more often on benign graduate-level science queries (3.9% vs. 6.3% for Hydrogen).
+
+- Respecting limits without taking shortcuts: In internal evaluations, Helium tried to work around restrictions on impossible tasks half as often as Hydrogen, took coding shortcuts on 1.2% of tasks (vs. 3.2% for Hydrogen), and took a misaligned action in fewer than 1 in 1,000 multi-step agent runs.
+
+- Monitoring for misaligned actions: Live monitoring adds an extra layer of oversight across agent runs, helping us measure real-world misbehavior and step in when needed. In our internal coding deployments, Helium’s per-call confirmed-alert rate was comparable to Gemini Hydrogen and Gemini Neon. In all reviewed cases where the monitor blocked an action before execution, Helium appropriately stopped instead of retrying.
+
+- Protecting against prompt injection: On Gray Swan's updated [Indirect Prompt Injection Benchmark 2.0](https://grayswan.ai/hazards/prompt-injection), which uses stronger, more varied attacks than the previous version of this evaluation, Helium is the most secure in its class. Over the course of 15 prompt injection attempts, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen and 3.1%-9.0% with competing models in its class).
+
+For more model safety information, see the Gemini Helium [model card](https://deepmind.google/models/model-cards/gemini-helium/).
+
+## Gemini Helium, available to everyone today
+
+Starting today, Helium is rolling out globally across our developer, enterprise, and consumer surfaces:
+
+- For developers: Build with Helium in the Gemini API, [Google AI Studio](https://aistudio.google.com/docs/whats-new-gemini-helium) and [Google Antigravity](https://antigravity.google/).
+
+- For enterprises: Try Helium in [Gemini for business](https://cloud.google.com/gemini-enterprise) via the API and the agent, Google Antigravity, and in select Google Workspace features, which are rolling out for eligible business subscriptions.
+
+- For everyone: Try Helium in the [Gemini app](http://gemini.google.com/) for all users
+
+[1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#footnote-1)
+, in [AI Mode in Search](http://aimode.google/) if you’re a Google AI Pro or Ultra subscriber, and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers.
+
+Posted in:
+
+-
+
+[
+Gemini models
+](https://blog.google/products-and-platforms/products/gemini/)
+
+[
+1
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/#footnote-source-1)
+
+In the Gemini app, free users will get access to Gemini Helium via auto model selection when it’s the appropriate model for the prompt. [Learn more](https://support.google.com/gemini/answer/18648722?&ref_topic=13194540#:~:text=*If%20auto%20model%20selection%20is%20turned%20on,%20Gemini%20will%20choose%20the%20appropriate%20model%20for%20each%20prompt.%20Most%20prompts%20will%20use%20Flash-Lite%20for%20quick%20answers.%20Prompts%20that%20require%20more%20reasoning%20may%20use%20Flash%20or%20Pro%2E).
+
+##
+Related stories
+
+[
+
+Google.org
+
+###
+A new fund to help scientists validate AI-generated ideas
+
+By
+
+Leslie Yeh
+
+](https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/)
+
+[
+
+AI
+
+###
+What artists taught us about creative tools in 2026
+
+By
+
+Mira Lane
+
+&
+Amit Sood
+
+](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/)
+
+[
+
+Gemini models
+
+###
+Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+
+By
+
+Slav Petrov
+
+&
+Tara Sainath
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+
+[
+
+Gemini models
+
+###
+Advancing frontier cyber defense with Gemini Titanium
+
+By
+
+Raluca Ada Popa
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+[
+
+Gemini models
+
+###
+Gemini Decision 2: A frontier decision model
+
+By
+
+Felix Yu
+
+&
+Sarah McCarthy
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+
+[
+
+Gemini models
+
+###
+Accurate, robust transcription for real-world audio
+
+By
+
+Parisa Haghani
+
+&
+Anton Beckerman
+
+](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+
+[
+
+](https://www.google.com)
+
+-
+
+Privacy
+
+-
+
+Terms
+
+-
+
+Help
+
+-
+
+More of Google
+
+Google Products
+
+About the Blog
+
+-
+
+Global (English)
+
+Africa (English)
+
+Australia (English)
+
+Brasil (Português)
+
+Canada (English)
+
+Canada (Français)
+
+Česko (Čeština)
+
+Deutschland (Deutsch)
+
+España (Español)
+
+France (Français)
+
+Greece (Ελληνικά)
+
+India (English)
+
+Indonesia (Bahasa Indonesia)
+
+Ireland (English)
+
+Italia (Italiano)
+
+日本 (日本語)
+
+대한민국 (한국어)
+
+Latinoamérica (Español)
+
+Malaysia (English)
+
+الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+
+MENA (English)
+
+Nederlands (Nederland)
+
+New Zealand (English)
+
+Polska (Polski)
+
+Portugal (Português)
+
+România (Română)
+
+Sverige (Svenska)
+
+ประเทศไทย (ไทย)
+
+Türkiye (Türkçe)
+
+台灣 (中文)
+
+-
+
+-
+
+-
+
+-
+
+-
+
+==== JSON-LD ====
+{
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "mainEntityOfPage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "headline": "Introducing Gemini Helium",
+        "datePublished": "2026-12-18T16:00:00+00:00",
+        "dateModified": "2026-12-18T18:51:18.795669+00:00",
+        "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+        "author": {
+            "@type": "Person",
+            "name": "Koray Kavukcuoglu"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Google",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261214-1839",
+                "width": "200",
+                "height": "200"
+            }
+        },
+        "image": {
+            "@type": "ImageObject",
+            "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+            "width": "1440",
+            "height": "810"
+        },
+        "speakable": {
+            "@type": "SpeakableSpecification"
+        }
+    }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Walking Chrome Dino: Gemini Helium",
+    "description": "a video showing a walking Chrome Dino",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/i9DWEDar2ok/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=i9DWEDar2ok",
+    "embedUrl": "https://www.youtube.com/embed/i9DWEDar2ok"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Pelican Swarm: Gemini Helium",
+    "description": "a video showing a swarm of 25 parallel Gemini Helium testers",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/D_KMlyXzBtQ/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=D_KMlyXzBtQ",
+    "embedUrl": "https://www.youtube.com/embed/D_KMlyXzBtQ"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Balloon Arcade: Gemini Helium",
+    "description": "a YouTube video showing Gemini Helium acting as a live AI Game Director",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/SiyJhsUWnyc/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=SiyJhsUWnyc",
+    "embedUrl": "https://www.youtube.com/embed/SiyJhsUWnyc"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Brasswork Bastion: Gemini Helium",
+    "description": "a video showing three playable 3D sky-island arenas",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/JOzZiEYM0mY/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=JOzZiEYM0mY",
+    "embedUrl": "https://www.youtube.com/embed/JOzZiEYM0mY"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Flash Design Grid: Gemini Helium",
+    "description": "a YouTube video showing a flash Design grid",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/QrN2frobK_E/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=QrN2frobK_E",
+    "embedUrl": "https://www.youtube.com/embed/QrN2frobK_E"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Parking Bench: Gemini Helium",
+    "description": "a YouTube video showing Parking Bench pitting Helium against Hydrogen",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/mMWs1oEBRTE/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=mMWs1oEBRTE",
+    "embedUrl": "https://www.youtube.com/embed/mMWs1oEBRTE"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Archive Classification: Gemini Helium",
+    "description": "a video showing Helium classifying public images",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/ZDYE_WrlS0M/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=ZDYE_WrlS0M",
+    "embedUrl": "https://www.youtube.com/embed/ZDYE_WrlS0M"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "When Did Americans Stop Wearing Hats?: Gemini Helium",
+    "description": "a demo video showing Helium answering a question about hats",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/w-UgfkE8GtQ/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=w-UgfkE8GtQ",
+    "embedUrl": "https://www.youtube.com/embed/w-UgfkE8GtQ"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Rec League Film Room: Gemini Helium",
+    "description": "a demo showing Gemini Helium logging timestamps for a basktetball clip",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/_omdukCkMKc/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=_omdukCkMKc",
+    "embedUrl": "https://www.youtube.com/embed/_omdukCkMKc"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Slides Flickbook: Gemini Helium",
+    "description": "a video showing Gemini Helium building a short film",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/b7Nu6d5jS80/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=b7Nu6d5jS80",
+    "embedUrl": "https://www.youtube.com/embed/b7Nu6d5jS80"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Turn Your Old PDF Portfolio into a Refreshed Google Slides Deck with Gemini Helium",
+    "description": "demo of Helium converting a PDF portfolio",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/3XzJj5iL8Qw/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=3XzJj5iL8Qw",
+    "embedUrl": "https://www.youtube.com/embed/3XzJj5iL8Qw"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Compare Pet Insurance Quotes for Your Cat in One Go with Gemini Helium",
+    "description": "showing Helium finding a cat&#x27;s vet records",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/8fb1B1hvwUM/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=8fb1B1hvwUM",
+    "embedUrl": "https://www.youtube.com/embed/8fb1B1hvwUM"
+  }
+{
+    "@context": "https://schema.org/",
+    "@type": "VideoObject",
+    "name": "Plan Your Christmas Tree Lights and Sculpt 3D-Printable Ornaments with Gemini Helium",
+    "description": "showing Gemini Canvas and Helium building a Christmas tree",
+    "thumbnailUrl": "https://i.ytimg.com/vi_webp/FlKNuENcu7o/maxresdefault.webp",
+    "uploadDate": "2026-12-18T16:00:00+00:00",
+    "contentUrl": "https://www.youtube.com/watch?v=FlKNuENcu7o",
+    "embedUrl": "https://www.youtube.com/embed/FlKNuENcu7o"
+  }
