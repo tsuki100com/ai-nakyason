@@ -1002,6 +1002,84 @@
       "date": "2026-12-17",
       "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
       "result": "載せない（政策・調査）"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date": "2026-12-18",
+      "title": "Introducing Gemini Helium",
+      "result": "記事にした（google-gemini-helium）"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "result": "記事にした（openai-chatgpt-gpt-live-1-2-video）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-18-live-1-2",
+      "date": "2026-12-18",
+      "title": "Live 1.2, video, and screen sharing in ChatGPT Voice",
+      "result": "記事にした（openai-chatgpt-gpt-live-1-2-video）"
+    },
+    {
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "result": "載せない（開発の裏話）"
+    },
+    {
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "title": "Market beyond your means",
+      "result": "載せない（企業の販促担当向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code",
+      "date": "2026-12-18",
+      "title": "The self-hosted Agent Proxy for Claude Code is now available in beta",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "date": "2026-12-18",
+      "title": "Saved logins for Claude's browser tasks",
+      "result": "載せない（米国だけの提供）"
+    },
+    {
+      "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+      "date": "2026-12-18",
+      "title": "Auto mode changes on February 16, 2027",
+      "result": "載せない（開発者・管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/secure-form-pins-and-api-keys",
+      "date": "2026-12-18",
+      "title": "You can now enter PINs and API keys in a secure form",
+      "result": "載せない（影響が小さい）"
+    },
+    {
+      "url": "https://claude.com/changelog/claude-finds-verification-codes",
+      "date": "2026-12-18",
+      "title": "Have Claude find verification codes on Team plans",
+      "result": "載せない（チーム向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/project-tags-is-now-generally-available",
+      "date": "2026-12-18",
+      "title": "Project tags is now generally available",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/government-usage-and-spend-views",
+      "date": "2026-12-17",
+      "title": "Usage and estimated spend views are now available in Claude for Government",
+      "result": "載せない（管理者向け）"
     }
   ]
 }
