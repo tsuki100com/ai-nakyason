@@ -1,0 +1,68 @@
+URL: https://help.openai.com/en/?q=GPT-Live-1.2
+FINAL: https://help.openai.com/en/?q=GPT-Live-1.2
+STATUS: 200
+FETCHED: 2026-12-19T06:46:41+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%253Fq%253DGPT-Live-1.2)
+
+## Search results for: GPT-Live-1.2
+
+- [Troubleshooting GPTsDiagnose common GPT issues related to performance, configuration, sharing, and workspace policies.](https://help.openai.com/en/articles/11325361-troubleshooting-gpts)
+
+- [GPTs in ChatGPTLearn what GPTs are in ChatGPT, what they can include, who can use and build them, and how they interact with privacy, workspaces, and the GPT Store.](https://help.openai.com/en/articles/8554407-gpts-in-chatgpt)
+
+- [ChatGPT Free Tier FAQChatGPT is free to use. Free tier users have access to a range of chat capabilities and tools. The default model and available limits can change over time.](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)
+
+- [What is ChatGPT Go?Learn about ChatGPT Go, a paid subscription plan.](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)
+
+- [Configuring actions in GPTsHow to connect your GPT to external APIs using actions, including setup, authentication, and schema configuration.](https://help.openai.com/en/articles/9442513-configuring-actions-in-gpts)
+
+- [OpenAI open-weight models (gpt-oss)Learn about OpenAI’s open‑weight models (gpt-oss) and where to get support.](https://help.openai.com/en/articles/11870455-openai-open-weight-models-gpt-oss)
+
+- [Migrating from GPT-4.x to GPT-6 LunaEvaluate GPT-6 Luna, compare cost and performance, and plan your migration from GPT-4.x.](https://help.openai.com/en/articles/20001600-migrating-from-gpt-4x-to-gpt-6-luna)
+
+- [ChatGPT Enterprise and API Platform for FedRAMPLearn about supported features and functionality for ChatGPT and the API with FedRAMP compliance.](https://help.openai.com/en/articles/20001070-chatgpt-enterprise-and-api-platform-for-fedramp)
+
+- [What is ChatGPT?Commonly asked questions about ChatGPT.](https://help.openai.com/en/articles/6783457-what-is-chatgpt)
+
+- [Sharing and publishing GPTsHow to share a GPT with your workspace, specific users, or by link, and what’s required to publish it to the GPT Store.](https://help.openai.com/en/articles/8798878-sharing-and-publishing-gpts)
+
+- [Creating and editing GPTsLearn who can create GPTs and how to configure, test, update, and manage GPTs in ChatGPT.](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts)
+
+- [GPT-Rosalind for life sciences researchLearn about GPT-Rosalind, request access for your organization or academic lab, and get help with setup.](https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research)
+
+- [Crisis helpline support in ChatGPTIf you ever think you might be in danger or unable to stay safe, contacting a crisis helpline or emergency services right away is the best next step.](https://help.openai.com/en/articles/12677603-crisis-helpline-support-in-chatgpt)
+
+- [Custom GPT retirement and migration FAQLearn how to prepare for custom GPT retirement, migrate a GPT you created, and find out what changes if you use someone else's GPT.](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq)
+
+- [Troubleshooting ChatGPT Error MessagesCommon error messages in ChatGPT and how to resolve them](https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages)
+
+- [Retiring Advanced and Standard Voice in ChatGPTAdvanced and Standard Voice retired on December 11, 2026.](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt)
+
+- [What is ChatGPT: FAQGet started with ChatGPT and find answers about conversations, available plans and privacy.](https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq)
+
+- [1-800-ChatGPT - Calling and Messaging ChatGPT with your phoneLearn how to call or message ChatGPT by phone, including availability, usage limits, privacy, and troubleshooting.](https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone)
+
+- [Managing GPT access in Enterprise and Edu workspacesHow GPT access, collaboration, and usage are managed within Enterprise and Edu workspaces.](https://help.openai.com/en/articles/8555535-managing-gpt-access-in-enterprise-and-edu-workspaces)
+
+- [ChatGPT capabilities overviewLearn about ChatGPT’s tools for working with text, images, files, audio, video, and data.](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

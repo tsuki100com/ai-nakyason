@@ -1,7 +1,7 @@
 URL: https://support.google.com/gemini/?hl=ja
 FINAL: https://support.google.com/gemini/?hl=ja
 STATUS: 200
-FETCHED: 2026-12-17T12:46:44+09:00
+FETCHED: 2026-12-19T06:46:59+09:00
 KIND: html
 
 ==== BODY ====
@@ -241,7 +241,7 @@ Gemini アプリを[管理する方法](https://support.google.com/gemini/answer
 
 [メールで Gemini のタスクを割り当てて追跡する](https://support.google.com/gemini/answer/18745518?hl=ja&ref_topic=17122162)
 
-[Assign & track Gemini tasks through text message](https://support.google.com/gemini/answer/18941404?hl=ja&ref_topic=17122162)
+[テキスト メッセージで Gemini のタスクを割り当てて追跡する](https://support.google.com/gemini/answer/18941404?hl=ja&ref_topic=17122162)
 
 [Mac の Gemini アプリでタスクを割り当てる](https://support.google.com/gemini/answer/17208717?hl=ja&ref_topic=17122162)
 
@@ -387,7 +387,7 @@ Google アプリ
 
 メインメニュー
 
-6305283172289749830
+13014416499355692826
 
 true
 

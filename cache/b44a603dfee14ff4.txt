@@ -1,18 +1,18 @@
-URL: https://claude.com/changelog/claude-design-built-into-claude
-FINAL: https://claude.com/changelog/claude-design-built-into-claude
+URL: https://claude.com/changelog/saved-logins-for-browser-tasks
+FINAL: https://claude.com/changelog/saved-logins-for-browser-tasks
 STATUS: 200
-FETCHED: 2026-12-16T06:46:53+09:00
+FETCHED: 2026-12-19T06:47:03+09:00
 KIND: html
 
 ==== BODY ====
-Claude Design is now built into Claude | Claude by Anthropic
-(meta description: You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.)
+Saved logins for Claude's browser tasks | Claude by Anthropic
+(meta description: You can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.)
 
-(meta og:title: Claude Design is now built into Claude)
+(meta og:title: Saved logins for Claude's browser tasks)
 
-(meta og:description: You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.)
+(meta og:description: You can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.)
 
-[Skip to main content](https://claude.com/changelog/claude-design-built-into-claude#main-content)
+[Skip to main content](https://claude.com/changelog/saved-logins-for-browser-tasks#main-content)
 
 [](https://claude.com/)
 
@@ -272,7 +272,7 @@ Help choosing
 
 - [Changelog](https://claude.com/changelog)/
 
-- Claude Design is now built into Claude
+- Saved logins for Claude's browser tasks
 
 Explore here
 
@@ -284,99 +284,93 @@ Ask questions about this page
 
 Copy as markdown
 
-Dec 14, 2026
+[Beta](https://claude.com/changelog?stage=beta)Dec 18, 2026
 
-# Claude Design is now built into Claude
+# Saved logins for Claude's browser tasks
 
-You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.
+You can now save a login once, and on later visits Claude's cloud browser can sign in to that site for you.
 
 Product[Claude](https://claude.com/changelog?product=claude)
 
-Feature[Artifacts](https://claude.com/changelog?feature=artifacts)[Design](https://claude.com/changelog?feature=design)
+Feature[Browser and computer use](https://claude.com/changelog?feature=browser-and-computer-use)
 
-Account type[Individual](https://claude.com/changelog?account=individual)[Team](https://claude.com/changelog?account=team)[Enterprise](https://claude.com/changelog?account=enterprise)
+Account type[Individual](https://claude.com/changelog?account=individual)
 
 Related links
 
-- [Open Artifacts](https://claude.ai/artifacts)
-
-- [Help Center](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude#h_1d425b60a1)
+- [Help Center](https://support.claude.com/en/articles/19073289)
 
 ShareCopy link
 
-[Claude Design](https://claude.com/product/design) now works inside Claude, so you can start a design in any chat, in Claude Code, or from the Artifacts page, and new designs open on a full canvas.
+You can now save a login so Claude can sign in for you next time. The browser enters your password, and password fields are hidden from Claude.
 
-Claude Design is available on Free, Pro, Max, Ultra, Team, and Enterprise plans.
+To start, select Save for next time when you sign in to a site during a browser task.
 
-Since designing no longer needs a separate site, we closed claude.ai/design on December 14, 2026, and going there now opens Claude.
+By default, saved passwords are locked with your passkey, and you approve each sign-in. You can also set a login to Always allow, so Claude can sign in without asking in most cases. For those logins, Anthropic holds the encryption key and can open the password. Some logins can't be saved, including many banks and single sign-on providers.
 
-If you still have projects from that site, the [Help Center](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude#h_1d425b60a1) covers how to move or download them before they're deleted. Chats and comments from claude.ai/design don't move over and can no longer be read.
+Saved logins are in beta and rolling out gradually on Pro, Max, and Ultra plans in the US. They work in the cloud browser (beta) on web, Mac, and iOS, in Claude and Claude Duet. [Learn more in the Help Center](https://support.claude.com/en/articles/19073289).
 
 ## Earlier updates
 
-Dec 14, 2026
+Dec 18, 2026
 
-Dec 14, 2026
-## [Home is now available in Organization settings](https://claude.com/changelog/home-in-organization-settings)
+Dec 18, 2026
+## [Auto mode changes on February 16, 2027](https://claude.com/changelog/auto-mode-changes-february-16)
 
-Home puts next steps for your organization on one page.
+Update your Claude products and check any gateway you use before February 16, 2027, to keep using auto mode.
 
-[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)[Team](https://claude.com/changelog?account=team)+1
+[Deprecated](https://claude.com/changelog?stage=deprecated)[Claude Code](https://claude.com/changelog?product=claude-code)[Engineering](https://claude.com/changelog?department=engineering)+1
 
-Dec 14, 2026
-## [Plugins API is now generally available](https://claude.com/changelog/plugins-api-is-generally-available)
+Dec 18, 2026
+## [You can now enter PINs and API keys in a secure form](https://claude.com/changelog/secure-form-pins-and-api-keys)
 
-Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.
+During a browser task, you can now enter PINs and API keys in a secure form instead of the chat.
 
-[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Plugins](https://claude.com/changelog?feature=plugins)+3
+[Browser and computer use](https://claude.com/changelog?feature=browser-and-computer-use)[Claude](https://claude.com/changelog?product=claude)[Enterprise](https://claude.com/changelog?account=enterprise)+2
 
-Dec 14, 2026
-## [Move chats into projects](https://claude.com/changelog/move-chats-into-projects)
+Dec 18, 2026
+## [Have Claude find verification codes on Team plans](https://claude.com/changelog/claude-finds-verification-codes)
 
-You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.
+On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.
 
-[Beta](https://claude.com/changelog?stage=beta)[Projects](https://claude.com/changelog?feature=projects)[Claude](https://claude.com/changelog?product=claude)+1
+[Browser and computer use](https://claude.com/changelog?feature=browser-and-computer-use)[Claude](https://claude.com/changelog?product=claude)[Individual](https://claude.com/changelog?account=individual)+1
 
-Dec 14, 2026
-## [Ask Claude for a Home Screen widget](https://claude.com/changelog/home-screen-widgets-from-claude)
+Dec 18, 2026
+## [Project tags is now generally available](https://claude.com/changelog/project-tags-is-now-generally-available)
 
-In the Claude app for iPhone, iPad, and Android, you can now ask Claude for a personal Home Screen widget, in beta on Pro, Max, and Ultra plans.
+Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.
 
-[Beta](https://claude.com/changelog?stage=beta)[Claude](https://claude.com/changelog?product=claude)[Mobile](https://claude.com/changelog?surface=mobile)+1
+[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)+5
 
-Dec 14, 2026
-## [Model router now available in beta](https://claude.com/changelog/auto-model-router-beta)
+Dec 17, 2026
 
-Admins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.
+Dec 17, 2026
+## [Claude Sheets is now generally available](https://claude.com/changelog/claude-sheets-is-generally-available)
 
-[Beta](https://claude.com/changelog?stage=beta)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)+3
+Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.
 
-Dec 13, 2026
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
 
-Dec 13, 2026
-## [Ask about your VS Code terminal](https://claude.com/changelog/vs-code-reads-terminal-and-tabs)
+Dec 17, 2026
+## [Claude Whiteboards is now generally available](https://claude.com/changelog/claude-whiteboards-is-now-generally-available)
 
-You can now ask Claude why a build failed in VS Code without copying the terminal output into your prompt.
+Claude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available.
 
-[Claude Code](https://claude.com/changelog?product=claude-code)[IDE](https://claude.com/changelog?surface=ide)[Engineering](https://claude.com/changelog?department=engineering)+3
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
 
-Dec 12, 2026
+Dec 17, 2026
+## [Claude Motion is now generally available](https://claude.com/changelog/claude-motion-is-now-generally-available)
 
-Dec 12, 2026
-## [Also shipped this week: December 7–11](https://claude.com/changelog/also-shipped-december-7-2026)
+Claude Motion is now generally available on Team and Enterprise plans: animate your charts, text, shapes, and images, then change any word, number, or timing.
 
-Developers can now pick up where they left off in Claude Code, and admins get new controls for Claude Code and Claude Desktop on third-party (3P).
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+2
 
-[Claude](https://claude.com/changelog?product=claude)[Individual](https://claude.com/changelog?account=individual)[Team](https://claude.com/changelog?account=team)+1
+Dec 17, 2026
+## [Claude Data certified queries and live sharing now generally available](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga)
 
-Dec 11, 2026
+Certified queries and live sharing in Claude Data are now out of beta.
 
-Dec 11, 2026
-## [Dispatch in Claude Cowork is now retired](https://claude.com/changelog/dispatch-is-now-retired)
-
-Dispatch in Claude Cowork is now retired, and you can still save your Dispatch data from the Claude Desktop app for a limited time.
-
-[Deprecated](https://claude.com/changelog?stage=deprecated)[Claude](https://claude.com/changelog?product=claude)[Desktop](https://claude.com/changelog?surface=desktop)+3
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
 
 View more
 [All updates
@@ -818,4 +812,4 @@ English
 
 ==== JSON-LD ====
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Claude Design is now built into Claude"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Saved logins for Claude's browser tasks"}]}

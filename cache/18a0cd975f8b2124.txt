@@ -1,0 +1,68 @@
+URL: https://help.openai.com/en/?q=ChatGPT%20Voice%20video
+FINAL: https://help.openai.com/en/?q=ChatGPT%20Voice%20video
+STATUS: 200
+FETCHED: 2026-12-19T06:46:49+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%253Fq%253DChatGPT%252BVoice%252Bvideo)
+
+## Search results for: ChatGPT Voice video
+
+- [ChatGPT VoiceTalk with ChatGPT in real time, and share your camera or screen in eligible mobile Voice conversations.](https://help.openai.com/en/articles/20001274-chatgpt-voice)
+
+- [What is ChatGPT: FAQGet started with ChatGPT and find answers about conversations, available plans and privacy.](https://help.openai.com/en/articles/12677804-what-is-chatgpt-faq)
+
+- [1-800-ChatGPT - Calling and Messaging ChatGPT with your phoneLearn how to call or message ChatGPT by phone, including availability, usage limits, privacy, and troubleshooting.](https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone)
+
+- [Using ChatGPT in CarPlayUse ChatGPT in Apple CarPlay to start or resume voice conversations while you drive.](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay)
+
+- [ChatGPT for Kakao: Overview and Kakao ToolsLearn how to use ChatGPT in KakaoTalk, link your account, and access Kakao Tools.](https://help.openai.com/en/articles/12677933-chatgpt-for-kakao-overview-and-kakao-tools)
+
+- [What is ChatGPT Go?Learn about ChatGPT Go, a paid subscription plan.](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)
+
+- [ChatGPT RecordCapture and summarize meetings and voice notes with ChatGPT Record.](https://help.openai.com/en/articles/11487532-chatgpt-record)
+
+- [ChatGPT for TeachersLearn who can use ChatGPT for Teachers, how to get started, and how to set up a school or district workspace.](https://help.openai.com/en/articles/12844995-chatgpt-for-teachers)
+
+- [Retiring Advanced and Standard Voice in ChatGPTAdvanced and Standard Voice retired on December 11, 2026.](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt)
+
+- [Voice Dictation - FAQLearn what happens when you use dictation (the microphone icon) in ChatGPT to record an audio message.](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
+
+- [The ChatGPT home pageTry ChatGPT before creating an account.](https://help.openai.com/en/articles/9125172-the-chatgpt-home-page)
+
+- [What is ChatGPT?Commonly asked questions about ChatGPT.](https://help.openai.com/en/articles/6783457-what-is-chatgpt)
+
+- [What is ChatGPT Plus?Learn what’s included with ChatGPT Plus, how to choose a reasoning level, and where to check your usage.](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)
+
+- [ChatGPT release notesReview the latest updates and release notes for ChatGPT.](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+- [ChatGPT for TeensLearn how ChatGPT for Teens supports learning, creativity, and everyday life with age-appropriate protections and optional parental controls.](https://help.openai.com/en/articles/20001421-chatgpt-for-teens)
+
+- [ChatGPT macOS app release notesNotes on updates to the ChatGPT macOS app](https://help.openai.com/en/articles/9703738-chatgpt-macos-app-release-notes)
+
+- [ChatGPT for PowerPointUse ChatGPT in PowerPoint to create, edit, understand, and polish presentations.](https://help.openai.com/en/articles/20001242-chatgpt-for-powerpoint)
+
+- [Troubleshooting ChatGPT Error MessagesCommon error messages in ChatGPT and how to resolve them](https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages)
+
+- [ChatGPT capabilities overviewLearn about ChatGPT’s tools for working with text, images, files, audio, video, and data.](https://help.openai.com/en/articles/9260256-chatgpt-capabilities-overview)
+
+- [Windows App - Release NotesRelease notes for the ChatGPT Windows app](https://help.openai.com/en/articles/10003026-windows-app-release-notes)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences
