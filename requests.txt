@@ -1,2 +1,14 @@
-id: 20261218T034434-14cfc114
-sources
+id: 20261218T034612-351ba9fc
+https://claude.com/changelog/claude-sheets-is-generally-available
+https://claude.com/changelog/claude-whiteboards-is-now-generally-available
+https://claude.com/changelog/claude-motion-is-now-generally-available
+https://help.openai.com/en/articles/20001530
+https://help.openai.com/ja-jp/articles/20001530
+https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes
+https://help.openai.com/en/?q=Apple%20Watch
+https://help.openai.com/ja-jp?q=Apple%20Watch
+https://support.claude.com/en/?q=Claude%20Sheets
+https://support.claude.com/ja/?q=Claude%20Sheets
+https://support.claude.com/en/?q=Claude%20Whiteboards
+https://support.claude.com/en/?q=Claude%20Motion
+https://support.claude.com/sitemap.xml
