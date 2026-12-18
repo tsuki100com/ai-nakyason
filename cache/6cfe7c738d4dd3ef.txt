@@ -1,0 +1,121 @@
+URL: https://ai.nakyason.com/articles/google-gemini-helium/
+FINAL: https://ai.nakyason.com/articles/google-gemini-helium/
+STATUS: 200
+FETCHED: 2026-12-19T06:54:59+09:00
+KIND: html
+
+==== BODY ====
+Google、新モデル「Gemini Helium」公開　日本の無料版も｜なきゃそん！AIニュース
+
+(meta description: Googleは2026年12月18日（米国時間）、AIの新モデル「Gemini Helium」を発表しました。Geminiアプリでは無料の人も使えます。プランごとの選び方と使える量、日本での対応をまとめます。)
+
+(meta og:title: Google、新モデル「Gemini Helium」公開　日本の無料版も｜なきゃそん！AIニュース)
+
+(meta og:description: Googleは2026年12月18日（米国時間）、AIの新モデル「Gemini Helium」を発表しました。Geminiアプリでは無料の人も使えます。プランごとの選び方と使える量、日本での対応をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新モデル](https://ai.nakyason.com/category/model/) › Google、新モデル「Gemini Helium」公開　日本の無料版も
+
+[新モデル](https://ai.nakyason.com/category/model/)
+
+# Google、新モデル「Gemini Helium」公開　日本の無料版も
+
+なきゃそん！編集部　(time:2026-12-19T06:52:00+09:00) 2026年12月19日 06:52 公開
+
+発表：2026年12月18日（米国時間）
+
+Googleは2026年12月18日（米国時間）、AIの新モデル「Gemini Helium」を発表しました。Geminiアプリでは同じ日から世界で順に使えるようになります。無料の人も対象です。
+
+## 要点
+
+- これまでのGemini Hydrogenより答えが速く手順の多い作業に強い
+
+- 無料の人は質問に応じて自動でHeliumに切り替わる
+
+- モデルを自分で選べるのはGoogle AI Plus・Pro・Ultraの契約者
+
+- Google検索のAIモードではProとUltraの契約者が使える
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。提供は世界が対象で[Geminiウェブアプリの対応国](https://support.google.com/gemini/answer/13575153?hl=ja)に日本が入っている
+
+- 日本語対応：Geminiウェブアプリは日本語に対応。Heliumだけの対応言語は発表に記載なし
+
+- 料金：Geminiアプリでは無料でも使える。使える量には上限がある
+
+- 対象のプラン：無料を含むすべてのプラン。選び方はプランで違う
+
+- いつから：2026年12月18日（米国時間）から順に提供
+
+## プランごとの使い方
+
+[Geminiモデルのヘルプ](https://support.google.com/gemini/answer/18648722?hl=ja)によると、無料の人のチャットは「自動モード」で動きます。質問の内容に合わせてHeliumか軽いモデルが選ばれる形です。いつもHeliumが答えるわけではありません。
+
+有料プランの人はチャット欄の下にあるモデル名から切り替えられます。考える深さも「低・中・高」から選べます。何も選ばなければ「低」です。
+
+[使える量の上限](https://support.google.com/gemini/answer/16275805?hl=ja)は5時間ごとに戻り週の上限もあります。無料を基準にするとPlusは2倍でProは4倍です。上位のモデルや深く考える設定ほど多く消費します。
+
+## 何が得意になったか
+
+Googleは例として、会議前のメモの整理や古い作品集を新しい発表資料に作り直す作業を挙げています。論文の主張の比較のような難しい質問でも、利点と欠点を順に考えて答えるとの説明です。
+
+用事を任せる「Gemini agent」の標準モデルにもなりました。ただし[agentのヘルプ](https://support.google.com/gemini/answer/19051148?hl=ja)では対象が米国・オーストラリア・カナダ・韓国の4か国です。日本はまだ入っていません。
+
+## 情報源
+
+[Introducing Gemini Helium（Google公式ブログ・2026年12月18日）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+確認日時：2026年12月19日 06:49（日本時間）
+
+[#Google](https://ai.nakyason.com/company/google/)#Gemini#Gemini Helium
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Google%E3%80%81%E6%96%B0%E3%83%A2%E3%83%87%E3%83%AB%E3%80%8CGemini%20Helium%E3%80%8D%E5%85%AC%E9%96%8B%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%AE%E7%84%A1%E6%96%99%E7%89%88%E3%82%82&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fgoogle-gemini-helium%2F)
+
+## 会社から探す
+
+[#Google11](https://ai.nakyason.com/company/google/)[#Anthropic9](https://ai.nakyason.com/company/anthropic/)[#OpenAI7](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-19T06:52:00+09:00) 2026年12月19日 06:52
+
+### [OpenAI、ChatGPTの音声に新モデル　映像の共有は日本の有料版も](https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/google-lyria-4-music/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-17T12:53:00+09:00) 2026年12月17日 12:53
+
+### [Google、作曲AI「Lyria 4」発表　Geminiは最上位プランから](https://ai.nakyason.com/articles/google-lyria-4-music/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-17T12:53:00+09:00) 2026年12月17日 12:53
+
+### [Google、新音声モデルをGemini Liveに搭載　日本のスマホも](https://ai.nakyason.com/articles/google-gemini-live-1-voice-model/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[](https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-17T06:54:00+09:00) 2026年12月17日 06:54
+
+### [Google、Gemini Notebookに音楽つきの音声解説　数週間かけ提供](https://ai.nakyason.com/articles/google-gemini-notebook-immersive-audio/)
+
+[#Google](https://ai.nakyason.com/company/google/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Google、新モデル「Gemini Helium」公開　日本の無料版も", "description": "Googleは2026年12月18日（米国時間）、AIの新モデル「Gemini Helium」を発表しました。Geminiアプリでは無料の人も使えます。プランごとの選び方と使える量、日本での対応をまとめます。", "datePublished": "2026-12-19T06:52:00+09:00", "dateModified": "2026-12-19T06:52:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-model.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/google-gemini-helium/", "isBasedOn": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新モデル", "item": "https://ai.nakyason.com/category/model/"}, {"@type": "ListItem", "position": 3, "name": "Google、新モデル「Gemini Helium」公開　日本の無料版も", "item": "https://ai.nakyason.com/articles/google-gemini-helium/"}]}]

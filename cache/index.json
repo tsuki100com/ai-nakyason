@@ -365,30 +365,6 @@
   "truncated": false,
   "file": "cache/01319d7b36f73539.txt"
  },
- "https://support.claude.com/en/articles/14604416-get-started-with-claude-design": {
-  "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
-  "fetched": "2026-12-16T06:51:15+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Get started with Claude Design | Claude Help Center",
-  "kind": "html",
-  "chars": 23814,
-  "truncated": false,
-  "file": "cache/762ee8eaae84e158.txt"
- },
- "https://support.claude.com/ja/articles/14604416-get-started-with-claude-design": {
-  "url": "https://support.claude.com/ja/articles/14604416-get-started-with-claude-design",
-  "fetched": "2026-12-16T06:51:16+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/ja/articles/14604416-claude-design%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude Designを始める | Anthropicヘルプセンター",
-  "kind": "html",
-  "chars": 15408,
-  "truncated": false,
-  "file": "cache/d66ac46b1499823f.txt"
- },
  "https://support.google.com/gemini/answer/16275805?hl=en": {
   "url": "https://support.google.com/gemini/answer/16275805?hl=en",
   "fetched": "2026-12-19T06:48:39+09:00",
@@ -401,18 +377,6 @@
   "truncated": false,
   "file": "cache/6d774fb398060e90.txt"
  },
- "https://support.google.com/gemini/answer/18766567?hl=en": {
-  "url": "https://support.google.com/gemini/answer/18766567?hl=en",
-  "fetched": "2026-12-16T06:52:14+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/18766567?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Manage browser & app permissions for tasks in Gemini - Computer - Gemini Apps Help",
-  "kind": "html",
-  "chars": 12359,
-  "truncated": false,
-  "file": "cache/855ed9253a3cea1a.txt"
- },
  "https://www.anthropic.com/supported-countries": {
   "url": "https://www.anthropic.com/supported-countries",
   "fetched": "2026-12-17T06:48:30+09:00",
@@ -424,30 +388,6 @@
   "chars": 5094,
   "truncated": false,
   "file": "cache/ee541eb58836f886.txt"
- },
- "https://support.claude.com/en/articles/8461763-where-can-i-access-claude": {
-  "url": "https://support.claude.com/en/articles/8461763-where-can-i-access-claude",
-  "fetched": "2026-12-16T06:52:40+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/en/articles/8461763-where-can-i-access-claude",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Where can I access Claude? | Claude Help Center",
-  "kind": "html",
-  "chars": 6508,
-  "truncated": false,
-  "file": "cache/1960b65117cbf31c.txt"
- },
- "https://gemini.google/subscriptions/": {
-  "url": "https://gemini.google/subscriptions/",
-  "fetched": "2026-12-16T06:52:41+09:00",
-  "status": 200,
-  "final_url": "https://gemini.google/subscriptions/",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Google AI Pro & Ultra — get access to Gemini 4 Neon & more",
-  "kind": "html",
-  "chars": 48018,
-  "truncated": false,
-  "file": "cache/703e427faa46fab0.txt"
  },
  "https://flowmusic.google/": {
   "url": "https://flowmusic.google/",
@@ -2437,5 +2377,29 @@
   "chars": 9472,
   "truncated": false,
   "file": "cache/45850327379fe149.txt"
+ },
+ "https://ai.nakyason.com/articles/google-gemini-helium/": {
+  "url": "https://ai.nakyason.com/articles/google-gemini-helium/",
+  "fetched": "2026-12-19T06:54:59+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/google-gemini-helium/",
+  "content_type": "text/html",
+  "title": "Google、新モデル「Gemini Helium」公開　日本の無料版も｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5870,
+  "truncated": false,
+  "file": "cache/6cfe7c738d4dd3ef.txt"
+ },
+ "https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/": {
+  "url": "https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/",
+  "fetched": "2026-12-19T06:55:00+09:00",
+  "status": 200,
+  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/",
+  "content_type": "text/html",
+  "title": "OpenAI、ChatGPTの音声に新モデル　映像の共有は日本の有料版も｜なきゃそん！AIニュース",
+  "kind": "html",
+  "chars": 5809,
+  "truncated": false,
+  "file": "cache/409f8b9c366ee9ea.txt"
  }
 }
