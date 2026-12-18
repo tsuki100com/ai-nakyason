@@ -1,2 +1,16 @@
-id: 20261218T214436-653562a4
-sources
+id: 20261218T214621-946199e4
+https://openai.com/index/introducing-gpt-live-1-2
+https://help.openai.com/en/articles/20001274
+https://help.openai.com/ja-jp/articles/20001274
+https://help.openai.com/en/?q=GPT-Live-1.2
+https://help.openai.com/ja-jp?q=GPT-Live-1.2
+https://help.openai.com/en/?q=ChatGPT%20Voice%20video
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-helium/
+https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/
+https://blog.google/innovation-and-ai/rss/
+https://blog.google/rss/
+https://support.google.com/gemini/?hl=ja
+https://support.google.com/gemini/?hl=en
+https://gemini.google/release-notes/
+https://claude.com/changelog/saved-logins-for-browser-tasks
+https://openai.com/index/market-beyond-your-means
