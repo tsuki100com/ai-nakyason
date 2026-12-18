@@ -2331,5 +2331,29 @@
   "chars": 22051,
   "truncated": false,
   "file": "cache/165e6165d13e2d77.txt"
+ },
+ "https://support.claude.com/en/articles/19080023-use-live-translation": {
+  "url": "https://support.claude.com/en/articles/19080023-use-live-translation",
+  "fetched": "2026-12-18T19:49:32+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/19080023-use-live-translation",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Use live translation | Claude Help Center",
+  "kind": "html",
+  "chars": 7719,
+  "truncated": false,
+  "file": "cache/51b736d39fbe110f.txt"
+ },
+ "https://support.claude.com/en/articles/11101966-use-voice-mode": {
+  "url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+  "fetched": "2026-12-18T19:49:33+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Use voice mode | Claude Help Center",
+  "kind": "html",
+  "chars": 19691,
+  "truncated": false,
+  "file": "cache/d2c19835790c7cd3.txt"
  }
 }
