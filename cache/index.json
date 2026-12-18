@@ -686,12 +686,12 @@
  },
  "https://claude.com/changelog/rss.xml": {
   "url": "https://claude.com/changelog/rss.xml",
-  "fetched": "2026-12-17T19:47:09+09:00",
+  "fetched": "2026-12-18T19:47:07+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/rss.xml",
   "content_type": "application/rss+xml; charset=utf-8",
   "kind": "xml",
-  "chars": 17692,
+  "chars": 16810,
   "truncated": false,
   "file": "cache/d88fd9b20cb5a64c.txt"
  },
@@ -1734,13 +1734,13 @@
  },
  "https://claude.com/changelog": {
   "url": "https://claude.com/changelog",
-  "fetched": "2026-12-18T06:46:38+09:00",
+  "fetched": "2026-12-18T19:47:09+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog",
   "content_type": "text/html; charset=utf-8",
   "title": "Changelog | Claude by Anthropic",
   "kind": "html",
-  "chars": 28045,
+  "chars": 26571,
   "truncated": false,
   "file": "cache/c9f9f4414357c08d.txt"
  },

@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/rss.xml
 FINAL: https://claude.com/changelog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-17T19:47:09+09:00
+FETCHED: 2026-12-18T19:47:07+09:00
 KIND: xml
 
 ==== BODY ====
@@ -12,8 +12,39 @@ KIND: xml
     <link>https://claude.com/changelog</link>
     <description>New features, improvements and fixes across Claude.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:28:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:29:59 GMT</lastBuildDate>
     <atom:link href="https://claude.com/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Data certified queries and live sharing now generally available</title>
+      <link>https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga</link>
+      <guid>https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga</guid>
+      <pubDate>Thu, 17 Dec 2026 20:29:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>Smart Reports MCP is now available in beta</title>
+      <link>https://claude.com/changelog/smart-reports-mcp</link>
+      <guid>https://claude.com/changelog/smart-reports-mcp</guid>
+      <pubDate>Thu, 17 Dec 2026 20:15:54 GMT</pubDate>
+    </item>
+    <item>
+      <title>Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</title>
+      <link>https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta</link>
+      <guid>https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta</guid>
+      <pubDate>Thu, 17 Dec 2026 19:26:16 GMT</pubDate>
+    </item>
+    <item>
+      <title>Connect multiple Google accounts</title>
+      <link>https://claude.com/changelog/connect-multiple-google-accounts</link>
+      <guid>https://claude.com/changelog/connect-multiple-google-accounts</guid>
+      <pubDate>Thu, 17 Dec 2026 19:20:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>Dictate with quick write</title>
+      <link>https://claude.com/changelog/dictate-with-quick-write</link>
+      <guid>https://claude.com/changelog/dictate-with-quick-write</guid>
+      <pubDate>Thu, 17 Dec 2026 14:45:45 GMT</pubDate>
+      <media:content url="https://assets.claude.com/87d3809941efed2ffb9db6cd34dd8b32cbfbf965.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
     <item>
       <title>Sign in to plugins with your Claude account</title>
       <link>https://claude.com/changelog/sign-in-with-claude-is-now-available</link>
@@ -169,6 +200,12 @@ KIND: xml
       <pubDate>Mon, 14 Dec 2026 19:05:45 GMT</pubDate>
     </item>
     <item>
+      <title>MCP Tasks is now available in beta on Claude Managed Agents</title>
+      <link>https://claude.com/changelog/mcp-tasks-on-claude-managed-agents</link>
+      <guid>https://claude.com/changelog/mcp-tasks-on-claude-managed-agents</guid>
+      <pubDate>Mon, 14 Dec 2026 18:55:19 GMT</pubDate>
+    </item>
+    <item>
       <title>Model router now available in beta</title>
       <link>https://claude.com/changelog/auto-model-router-beta</link>
       <guid>https://claude.com/changelog/auto-model-router-beta</guid>
@@ -268,61 +305,6 @@ KIND: xml
       <link>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</link>
       <guid>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</guid>
       <pubDate>Thu, 10 Dec 2026 17:25:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Local code reviews in Claude Code now follow REVIEW.md</title>
-      <link>https://claude.com/changelog/code-review-follows-review-md</link>
-      <guid>https://claude.com/changelog/code-review-follows-review-md</guid>
-      <pubDate>Thu, 10 Dec 2026 17:18:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>Admins can now lock effort level in Claude Code</title>
-      <link>https://claude.com/changelog/lock-effort-level</link>
-      <guid>https://claude.com/changelog/lock-effort-level</guid>
-      <pubDate>Thu, 10 Dec 2026 17:12:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>Owners can now limit linked GitHub accounts in Claude Code on the web</title>
-      <link>https://claude.com/changelog/github-org-link-limits</link>
-      <guid>https://claude.com/changelog/github-org-link-limits</guid>
-      <pubDate>Thu, 10 Dec 2026 17:12:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>Local tools are now available in Claude Code cloud sessions</title>
-      <link>https://claude.com/changelog/local-folders-in-cloud-sessions</link>
-      <guid>https://claude.com/changelog/local-folders-in-cloud-sessions</guid>
-      <pubDate>Thu, 10 Dec 2026 17:09:39 GMT</pubDate>
-    </item>
-    <item>
-      <title>Ask Claude from inside an artifact, now in beta</title>
-      <link>https://claude.com/changelog/ask-claude-inside-artifacts-beta</link>
-      <guid>https://claude.com/changelog/ask-claude-inside-artifacts-beta</guid>
-      <pubDate>Thu, 10 Dec 2026 16:08:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>New Look is now available in Claude Code for VS Code</title>
-      <link>https://claude.com/changelog/vs-code-new-look</link>
-      <guid>https://claude.com/changelog/vs-code-new-look</guid>
-      <pubDate>Thu, 10 Dec 2026 15:48:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>Cowork usage tags are now in beta on third-party clouds</title>
-      <link>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</link>
-      <guid>https://claude.com/changelog/usage-tags-desktop-third-party-clouds-beta</guid>
-      <pubDate>Thu, 10 Dec 2026 15:41:55 GMT</pubDate>
-    </item>
-    <item>
-      <title>Compliance API now shows Microsoft Purview sensitivity labels in beta</title>
-      <link>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</link>
-      <guid>https://claude.com/changelog/compliance-api-sensitivity-labels-beta</guid>
-      <pubDate>Thu, 10 Dec 2026 15:39:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Add connectors from your terminal</title>
-      <link>https://claude.com/changelog/add-connectors-from-your-terminal</link>
-      <guid>https://claude.com/changelog/add-connectors-from-your-terminal</guid>
-      <pubDate>Thu, 10 Dec 2026 15:10:35 GMT</pubDate>
-      <media:content url="https://assets.claude.com/f13731cf6353b6ca28412bb0ac6abf1b0d89af40.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
     </item>
   </channel>
 </rss>
