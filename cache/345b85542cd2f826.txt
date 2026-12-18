@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/20001732
 FINAL: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
 STATUS: 200
-FETCHED: 2026-12-16T12:47:20+09:00
+FETCHED: 2026-12-18T12:48:10+09:00
 KIND: html
 
 ==== BODY ====
@@ -27,7 +27,7 @@ LanguageEnglish
 
 Learn how to give your dot an email address, send it tasks, and choose who gets its replies.
 
-Updated: 5 hours ago
+Updated: yesterday
 
 Your dot can have its own email address. Email it a task, forward it a thread or attachment, or CC it on a conversation you’d like help with. You don’t need to connect your Gmail or Outlook inbox.
 

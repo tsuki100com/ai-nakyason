@@ -1,7 +1,7 @@
 URL: https://www.anthropic.com/legal/supported-regions
 FINAL: https://www.anthropic.com/legal/supported-regions
 STATUS: 200
-FETCHED: 2026-12-18T06:49:13+09:00
+FETCHED: 2026-12-18T12:48:12+09:00
 KIND: html
 
 ==== BODY ====

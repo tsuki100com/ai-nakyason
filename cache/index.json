@@ -320,13 +320,13 @@
  },
  "https://help.openai.com/en/articles/20001732": {
   "url": "https://help.openai.com/en/articles/20001732",
-  "fetched": "2026-12-16T12:47:20+09:00",
+  "fetched": "2026-12-18T12:48:10+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
   "content_type": "text/html; charset=utf-8",
   "title": "Set up and use your dot’s email | OpenAI Help Center",
   "kind": "html",
-  "chars": 17444,
+  "chars": 17442,
   "truncated": false,
   "file": "cache/345b85542cd2f826.txt"
  },
@@ -943,7 +943,7 @@
  },
  "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries": {
   "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-  "fetched": "2026-12-16T12:50:19+09:00",
+  "fetched": "2026-12-18T12:48:09+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
   "content_type": "text/html; charset=utf-8",
@@ -1950,7 +1950,7 @@
  },
  "https://www.anthropic.com/legal/supported-regions": {
   "url": "https://www.anthropic.com/legal/supported-regions",
-  "fetched": "2026-12-18T06:49:13+09:00",
+  "fetched": "2026-12-18T12:48:12+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/legal/supported-regions",
   "content_type": "text/html; charset=utf-8",
@@ -2127,5 +2127,77 @@
   "chars": 6153,
   "truncated": false,
   "file": "cache/8206d53e9176c880.txt"
+ },
+ "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets": {
+  "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+  "fetched": "2026-12-18T12:48:02+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Get started with Claude Sheets | Claude Help Center",
+  "kind": "html",
+  "chars": 16089,
+  "truncated": false,
+  "file": "cache/1021cb2f74ba39a0.txt"
+ },
+ "https://support.claude.com/ja/articles/18324300-claude-sheetsを始める": {
+  "url": "https://support.claude.com/ja/articles/18324300-claude-sheetsを始める",
+  "fetched": "2026-12-18T12:48:03+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/18324300-claude-sheetsを始める",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Sheetsを始める | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 10465,
+  "truncated": false,
+  "file": "cache/b78ec3b4a713c6f9.txt"
+ },
+ "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards": {
+  "url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards",
+  "fetched": "2026-12-18T12:48:05+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Get started with Claude Whiteboards | Claude Help Center",
+  "kind": "html",
+  "chars": 11424,
+  "truncated": false,
+  "file": "cache/5040a91b39a3a21f.txt"
+ },
+ "https://support.claude.com/ja/articles/18324319-claude-whiteboardsを始める": {
+  "url": "https://support.claude.com/ja/articles/18324319-claude-whiteboardsを始める",
+  "fetched": "2026-12-18T12:48:06+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/18324319-claude-whiteboardsを始める",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude Whiteboardsを始める | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 7369,
+  "truncated": false,
+  "file": "cache/4057da20abd4db3d.txt"
+ },
+ "https://support.claude.com/en/articles/9547008-share-artifacts": {
+  "url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+  "fetched": "2026-12-18T12:48:07+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/9547008-share-artifacts",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Share artifacts | Claude Help Center",
+  "kind": "html",
+  "chars": 25964,
+  "truncated": false,
+  "file": "cache/7a037e1d16d86ff6.txt"
+ },
+ "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion": {
+  "url": "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion",
+  "fetched": "2026-12-18T12:48:13+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Get started with Claude Motion | Claude Help Center",
+  "kind": "html",
+  "chars": 13579,
+  "truncated": false,
+  "file": "cache/b0201acae2ac37a8.txt"
  }
 }

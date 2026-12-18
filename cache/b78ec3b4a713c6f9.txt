@@ -1,0 +1,348 @@
+URL: https://support.claude.com/ja/articles/18324300-claude-sheetsを始める
+FINAL: https://support.claude.com/ja/articles/18324300-claude-sheetsを始める
+STATUS: 200
+FETCHED: 2026-12-18T12:48:03+09:00
+KIND: html
+
+==== BODY ====
+Claude Sheetsを始める | Anthropicヘルプセンター
+(meta og:title: Claude Sheetsを始める | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claude](https://support.claude.com/ja/collections/4078531-claude)[機能と能力](https://support.claude.com/ja/collections/18031719-機能と能力)Claude Sheetsを始める
+
+# Claude Sheetsを始める
+
+(time:2026-12-17T20:03:40Z) 今日アップデートされました
+
+LLM 用コピー
+
+Claude Sheetsはクロードに組み込まれたスプレッドシートです。トラッカー、予算、またはモデルをリクエストすると、クロードが動作するシートを作成し、あなた、チーム、クロードが一緒に編集できます。このガイドでは、シートの作成、クロードでの操作、データのインポートとエクスポート、共有について説明します。
+
+Claude Sheetsはすべてのプラン（無料を含む）で利用できます。現在ロールアウト中のため、まだ表示されていない場合があります。Teamプランではデフォルトで有効になっています。ほとんどのEnterpriseの組織では、2027年1月6日にデフォルトで有効になります（所有者が既に設定を保存している場合を除く）。12月18日から、所有者は[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)で「Keep disabled」を選択して無効のままにすることができます。顧客管理暗号化キー（CMEK）またはOrganization全体のゼロデータ保持（ZDR）を使用している組織ではデフォルトで無効のままになり、HIPAA対応構成を持つ組織では利用できません。
+
+## Claude Sheetsの仕組み
+
+シートはあなたとクロードが同じセルで編集するアーティファクトです。クロードはタブを追加したり、タブ間で機能する数式を書いたり、書式設定と条件付き書式設定を適用したり、ドロップダウン、チェックボックス、グラフを追加したりできます。数式はセルに残るため、各数値がどのように計算されたかを確認できます。
+
+クロードがシートを変更すると、各編集が表示されるため、何が変わったかを確認できます。他のユーザーがシートにいる場合、全員が同じセルで同時に作業します。
+
+作成したすべてのシートはArtifactsタブに保存されます。[アーティファクトとその使用方法について詳しく学ぶ](https://support.claude.com/en/articles/17153992)。
+
+## Claude SheetsとClaude for Excelの違い
+
+Claude Sheetsはクロード内にスプレッドシートを配置します。Claude for ExcelとClaude for Google Workspaceは、これらのアプリに既に保存されているファイルにクロードをもたらします。
+
+トラッカー、予算、計画、クロードで構築・更新するモデルにはClaude Sheetsを使用してください。ファイルをExcelまたはGoogle Sheetsに保持する必要がある場合は、そこでClaude for ExcelまたはClaude for Google Workspaceを使用してください。ファイルをClaude Sheetsにインポートして、.xlsxとしてエクスポートすることもできます。
+
+## シートを作成する
+
+### チャットから
+
+任意のチャットでクロードにシートをリクエストしてください。例：
+
+-
+
+「所有者、日付、ステータスを含むキャンペーントラッカーを作成してください。」
+
+-
+
+「チームと四半期別の採用予算を作成してください。」
+
+-
+
+「これらのディールから来四半期を予測し、リスクのあるものにフラグを立ててください。」
+
+### Artifactsタブから
+
+-
+
+Artifactsタブに移動します。ライブラリが表示されている場合は、それを開いてタブが表示されている場合は「Artifacts」を選択してください。ページにテンプレートがない場合は、右上の「New」をクリックしてください。
+
+-
+
+「Sheets」タイルを選択します。
+
+-
+
+作成したいシートを説明するか、空白のシートから始めてください。
+
+### より良い結果を得るためのヒント
+
+シートの用途と追跡したい内容を説明してください。既に数値がある場合は、クロードに提供して、シートが独自のデータから構築されるようにしてください。
+
+## シートで作業する
+
+-
+
+クロードに質問：「予算残額の列を追加」または「期限切れのものをすべてハイライト」などの変更をリクエストしてください。
+
+-
+
+範囲について質問：セルを選択して、「この合計が先月より高いのはなぜですか？」などのクロードに質問してください。
+
+-
+
+直接編集：セルに入力し、数式を書き、データを自分でフォーマットしてください。Claude Sheetsには350以上の関数が含まれています。
+
+-
+
+コメント：チームのセルにコメントを追加してください。
+
+## シートを自分で編集する
+
+クロードに質問することなく、日常的なスプレッドシート作業を行うことができます：
+
+-
+
+並べ替え：セルを右クリックして並べ替えメニューを開きます。複数の列で並べ替えるには、「カスタム並べ替え」を選択してください。自分自身またはシートのすべてのユーザーのために並べ替えることができます。
+
+-
+
+フィルター：テーブル内のセルを右クリックして「フィルター」を選択してください。フィルターは自分にのみ適用されます。シートを編集できる場合は、フィルターをビューとして保存でき、シートを開くことができる誰もが選択できます。
+
+-
+
+検索と置換：Ctrl+H（MacではCmd+Shift+H）を押して、現在のタブ、すべてのタブ、または選択したセル内のテキストを検索して置換してください。数式の結果、ドロップダウン、チェックボックスはこの方法では変更できません。
+
+-
+
+グラフ：数値を含むセルを選択してから、ツールバーで「グラフを挿入」を選択するか、右クリックして「グラフを作成」を選択してください。グラフタイプを選択してシートに追加してください。
+
+-
+
+条件付き書式設定：セルを選択してから、ツールバーまたは右クリックメニューで「条件付き書式設定」を選択して、ルールに基づいてセルに色を付けてください。
+
+-
+
+ユーザー：TeamおよびEnterpriseプランでは、セルに@を入力してから、組織内のユーザーを選択してください。セルは複数のユーザーを保持できます：セルをクリックしてさらに追加してください。
+
+-
+
+ドロップダウン、チェックボックス、日付：セルを右クリックして「セルタイプ」を選択してから、「ドロップダウン」、「チェックボックス」、または「日付と時刻」を選択してください。日付をダブルクリックして日付ピッカーで変更してください（数式で計算されている場合を除く）。
+
+-
+
+行と列：行番号または列文字を右クリックして、固定、グループ化、移動、またはサイズ変更してください。セルをマージするには、それらを選択して右クリックし、「セルをマージ」を選択してください。
+
+-
+
+数値形式：ツールバーで「セルタイプ」を選択して、数値を通貨、パーセンテージ、日付などとして表示してください。
+
+-
+
+テーブル：Claude Sheetsがヘッダー行を持つセルのブロックをテーブルとして認識すると、ブロックにテーブルの外観を与え、スクロール時にヘッダーを表示したままにします。
+
+-
+
+セル履歴：セルを右クリックして「履歴を表示」を選択して、そのセルまたはその行への最近の編集、編集者、編集時刻を確認してください。
+
+-
+
+キーボードショートカット：セルを選択した状態で、Ctrl+/（MacではCmd+/）を押して完全なリストを表示してください。
+
+## シート内からクロードに質問する
+
+シートを編集できる場合、すべての変更についてチャットを使用する必要はありません：
+
+-
+
+平文で数式を書く：セルに=を入力して、必要な内容を説明してから、「この数式を書く」を選択してください。結果が表示されたら、「保持」または「破棄」を選択してください。「=sum B2 to B5」のような単純な場合、数式がすぐに表示される場合があり、選択できます。
+
+-
+
+エラーを修正：エラーを表示しているセルを選択してから、「クロードで修正」を選択してください。修正が表示されたら、「保持」または「破棄」を選択してください。代わりに「クロードに修正を依頼」が表示される場合は、チャットが開きます。
+
+-
+
+グラフを説明：データを選択して、「グラフを挿入」を選択し、必要なグラフを説明してから、「このグラフを作成」を選択してください。
+
+-
+
+ルールを説明：「条件付き書式設定」を選択して、「予算超過の場合は赤」などのルールを入力してから、「ルールを書く」を選択してください。
+
+-
+
+フィルターを説明：テーブル内のセルを右クリックして「フィルター」を選択し、「期限切れ」または「収益トップ10」などの表示する行を入力してください。
+
+-
+
+セルについて質問：セルを選択して右クリックし、「クロードに質問」を選択してください。
+
+-
+
+コメントをクロードに送信：コメントを書くときは、「クロードに送信」がチェックされていることを確認してください。
+
+注：クロードが作業を行うと、使用制限にカウントされます。TeamおよびEnterpriseプランでは、所有者またはプライマリ所有者が[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)でSheetsをオフにすることができます。コメントを含む一部のオプションは、組織外のユーザーには利用できません。
+
+## クロードの変更を元に戻す
+
+クロードが完了すると、クロードが更新した内容を示すカードが表示されます。「元に戻す」が表示されている場合は、それを選択してその変更のみを取り消してください。カードはシートに戻ってから数秒後、またはセルで作業を開始するとすぐに消えます。その後、バージョン履歴を使用して以前のバージョンを復元してください。これにより、その後に行われた編集も削除されます。
+
+## インポートとエクスポート
+
+データをシートに取り込むには、以下の方法があります：
+
+-
+
+CSVファイルをインポート
+
+-
+
+Google Sheetsからインポート
+
+-
+
+Excelからインポート
+
+-
+
+空白のシートから開始
+
+ExcelまたはGoogle Sheetsからの貼り付けも利用できます。シートをダウンロードするには、.xlsxまたはCSVファイルとしてエクスポートしてください。別のツールで作業を続けるには、「送信先」を使用してGoogle Sheets、Airtable、Smartsheet、monday.com、またはAsanaを選択してください。最初にツールを接続するよう求められる場合があります。
+
+## シートを共有する
+
+シートはプライベートで開始されます。共有するには、それを開いて「共有」をクリックしてください。「編集可能」アクセス権を持つ共有相手は、あなたとクロードと一緒に作業できます。組織外のユーザーはコメントを追加できません。彼らは自分のクロードに、あなたが与えたアクセス権の範囲内でシートで作業するよう依頼できます。「リンクを持つ誰でも」の場合、シートはクロードにサインインしている人のみに対して開き、表示のみできます。[アーティファクトの共有について詳しく学ぶ](https://support.claude.com/en/articles/9547008)。
+
+## 使用状況
+
+Claude Sheetsはクロードでの他の作業と同様に、プランの使用制限にカウントされます。[使用状況と長さの制限がどのように機能するかについて詳しく学ぶ](https://support.claude.com/en/articles/11647753)。
+
+## 組織のClaude Sheetsをオンにする
+
+このセクションはTeamおよびEnterpriseプランの所有者およびプライマリ所有者向けです。
+
+[Organization settings > Artifacts](https://claude.ai/admin-settings/artifacts)のTemplatesの下でClaude Sheetsをオンまたはオフにしてください。Teamプランではデフォルトで有効になっています。ほとんどのEnterpriseの組織では、2027年1月6日にデフォルトで有効になります（所有者が既に設定を保存している場合を除く）。Artifactsも組織に対してオンになっている必要があります。Enterpriseプランでは、Claude Sheetsがオンになると、カスタムロールはそれを特定のグループに制限できます。[TeamおよびEnterpriseプランのArtifacts管理者ガイドで詳しく学ぶ](https://support.claude.com/en/articles/16994751)。
+
+## 現在の制限
+
+Claude Sheetsは一般的なスプレッドシート作業をカバーしており、時間とともにさらに追加しています。
+
+-
+
+サイズ：シートは最大100万個の入力されたセルを保持できます。
+
+-
+
+グラフ：棒グラフ、折れ線グラフ、円グラフ、およびクロードが生成できるその他の幅広いグラフタイプが利用できます。
+
+-
+
+まだ利用できない機能：PDFエクスポート。
+
+-
+
+サポートされていないExcel機能：マクロ、VBA、Power Query、DAX、印刷レイアウト。
+
+-
+
+ライブデータ：ダッシュボードはシートをデータソースとして使用できますが、ドキュメントとデッキはできません。接続されたシートは接続されたアプリからデータを読み込み、更新できます。シートを開くことができる誰もが、ソースへのアクセス権がなくても、読み込まれたデータを見ることができます。
+
+-
+
+プラットフォーム：Web、デスクトップ、Claude for iOS、Claude for Android。
+
+-
+
+データコントロール：Claude SheetsはHIPAA対応構成を持つ組織では利用できません。顧客管理暗号化キー（CMEK）またはOrganization全体のゼロデータ保持（ZDR）を使用している組織ではデフォルトで無効になっています。Claude Codeのゼロデータ保持（ZDR）を使用している組織では、Claude SheetsはチャットとCoworkで利用でき、ゼロデータ保持の対象ではありません。Claude Codeでは利用できません。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claudeを始める](https://support.claude.com/ja/articles/8114491-claudeを始める)
+
+- [Claude Coworkを始める](https://support.claude.com/ja/articles/13345190-claude-coworkを始める)
+
+- [Claude Docsを始める](https://support.claude.com/ja/articles/16923645-claude-docsを始める)
+
+- [Google Docs、Sheets、Slides で Claude を使用する](https://support.claude.com/ja/articles/16951679-google-docs-sheets-slides-で-claude-を使用する)
+
+- [Claude Duetを始める](https://support.claude.com/ja/articles/17631495-claude-duetを始める)
+
+このページ
+
+- [Claude Sheetsの仕組み](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_bfa0cb4771)
+
+- [Claude SheetsとClaude for Excelの違い](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_43464732b8)
+
+- [シートを作成する](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_383d1844fc)
+
+- [シートで作業する](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_076a4c1e06)
+
+- [シートを自分で編集する](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_66fdc29165)
+
+- [シート内からクロードに質問する](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_6e27c6ae23)
+
+- [クロードの変更を元に戻す](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_e1a53fe314)
+
+- [インポートとエクスポート](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_8c560d28f6)
+
+- [シートを共有する](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_26c95dfaf5)
+
+- [使用状況](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_b376b0e8e5)
+
+- [組織のClaude Sheetsをオンにする](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_9e36be54cb)
+
+- [現在の制限](https://support.claude.com/ja/articles/18324300-claude-sheetsを始める#h_8dadbef96e)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/4078531-claude","name":"Claude","position":2},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/18031719-機能と能力","name":"機能と能力","position":3},{"@type":"ListItem","name":"Claude Sheetsを始める","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"Claude Sheetsを始める","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/18324300-claude-sheetsを始める","dateModified":"2026-12-17T20:03:40Z"}
