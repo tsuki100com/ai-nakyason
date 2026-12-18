@@ -1,3 +1,2 @@
-id: 20261218T035431-9832d91b
-https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/
-https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/
+id: 20261218T104442-a2cd55df
+sources
