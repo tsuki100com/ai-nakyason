@@ -1,7 +1,7 @@
 URL: https://blog.google/innovation-and-ai/products/gemini-app/rss/
 FINAL: https://blog.google/innovation-and-ai/products/gemini-app/rss/
 STATUS: 200
-FETCHED: 2026-12-18T12:44:54+09:00
+FETCHED: 2026-12-18T12:47:22+09:00
 KIND: xml
 
 ==== BODY ====
