@@ -1,6 +1,3 @@
-id: 20261219T214843-75a3ae81
-https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
-https://support.claude.com/ja/articles/18519800
-https://help.openai.com/articles/20001276
-https://chatgpt.com/download/
-https://help.openai.com/en/collections/9403039-macos-app
+id: 20261219T215412-80cc47dd
+https://ai.nakyason.com/articles/openai-chatgpt-intel-mac-support-end/
+https://ai.nakyason.com/articles/anthropic-claude-connector-file-transfer/
