@@ -1,4 +1,5 @@
-id: 20261219T104700-9f5f5fcb
+id: 20261219T104741-d4cd9992
+https://claude.com/changelog/request-work-in-voice-mode
+https://claude.com/changelog/web-search-on-by-default
+https://claude.com/changelog/your-library
 https://claude.com/changelog/more-voice-and-dictation-languages
-https://www.anthropic.com/engineering
-https://www.anthropic.com/news/risk-report-updates
