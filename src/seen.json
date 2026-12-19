@@ -1152,6 +1152,36 @@
       "date": "2026-12-17",
       "title": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea",
       "result": "載せない（日本は対象外）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#2026-12-18-intel-mac",
+      "date": "2026-12-18",
+      "title": "Support for Intel-based Macs ends January 15, 2027",
+      "result": "記事にした（openai-chatgpt-intel-mac-support-end）"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001756",
+      "date": "2026-12-18",
+      "title": "End of Intel Mac support for ChatGPT and Codex",
+      "result": "記事にした（openai-chatgpt-intel-mac-support-end）"
+    },
+    {
+      "url": "https://claude.com/changelog/files-now-work-with-connectors",
+      "date": "2026-12-18",
+      "title": "Transfer files with connectors",
+      "result": "記事にした（anthropic-claude-connector-file-transfer）"
+    },
+    {
+      "url": "https://claude.com/changelog/skills-from-mcp-servers-are-generally-available",
+      "date": "2026-12-18",
+      "title": "Skills from MCP servers are now generally available",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date": "2026-12-18",
+      "title": "Expanding our safeguards on AI research",
+      "result": "載せない（AI研究者向け）"
     }
   ]
 }
