@@ -1,0 +1,137 @@
+URL: https://ai.nakyason.com/articles/anthropic-claude-connector-file-transfer/
+FINAL: https://ai.nakyason.com/articles/anthropic-claude-connector-file-transfer/
+STATUS: 200
+FETCHED: 2026-12-20T06:54:27+09:00
+KIND: html
+
+==== BODY ====
+Anthropic、Claudeと連携アプリのファイル送受信を正式公開　日本も｜なきゃそん！AIニュース
+
+(meta description: Anthropicは2026年12月18日（米国時間）、Claudeにつないだアプリとファイルをやり取りできる機能を正式公開しました。日本で使えるプランとファイルの上限、使う前の注意点をまとめます。)
+
+(meta og:title: Anthropic、Claudeと連携アプリのファイル送受信を正式公開　日本も｜なきゃそん！AIニュース)
+
+(meta og:description: Anthropicは2026年12月18日（米国時間）、Claudeにつないだアプリとファイルをやり取りできる機能を正式公開しました。日本で使えるプランとファイルの上限、使う前の注意点をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新機能](https://ai.nakyason.com/category/feature/) › Anthropic、Claudeと連携アプリのファイル送受信を正式公開　日本も
+
+[新機能](https://ai.nakyason.com/category/feature/)
+
+# Anthropic、Claudeと連携アプリのファイル送受信を正式公開　日本も
+
+なきゃそん！編集部　(time:2026-12-20T06:51:00+09:00) 2026年12月20日 06:51 公開
+
+発表：2026年12月18日（米国時間）
+
+Anthropicは2026年12月18日（米国時間）、Claudeの新しいファイル送受信機能を正式公開しました。つないだアプリとの間でファイルをやり取りできます。Claudeが作った資料をクラウドの保存先に入れるといった作業をチャットで頼めます。
+
+## 要点
+
+- つないだアプリへファイルを送れる
+
+- アプリにあるファイルをチャットに保存できる
+
+- Pro・Max・Ultraはすぐ使え無料版には順に届く
+
+- 使えるのは開発元がファイルのやり取りに対応させたアプリだけ
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。[Claudeの提供国](https://www.anthropic.com/legal/supported-regions)に日本が入っている
+
+- 日本語対応：対応言語は発表に記載なし。[日本語のヘルプ](https://support.claude.com/ja/articles/18534325)はある
+
+- 料金：追加料金の記載なし
+
+- 対象のプラン：Pro・Max・Ultra。無料版はチャットだけで使え順に提供中。TeamとEnterpriseは管理者がオンにすると使えるが、データを米国外に置く設定などの組織は対象外
+
+- いつから：2026年12月18日（米国時間）に正式公開
+
+## 使い方
+
+ブラウザ版・パソコン用アプリ・スマホアプリとClaude Codeで使えます。シークレットチャットでは使えません。古いチャットで動かないときは新しいチャットで試してください。
+
+- [コネクタの一覧](https://claude.ai/directory)からアプリをつなぐ
+
+- 送りたいファイルをチャットに付けるかClaudeに作らせる
+
+- 「これを領収書フォルダに入れて」のように送り先を伝える
+
+- 確認が出たらファイルとアプリを見て許可する
+
+取り込むときも同じようにチャットで頼みます。対応アプリの一覧は発表に記載なしです。自分で追加したコネクタは対象外です。
+
+## ファイルの上限
+
+- チャットで送る：一度に10個で合計500MBまで。付けるファイルは1つ400MBまで
+
+- チャットに保存する：一度に10個で1つ500MBまで
+
+- 無料版：付けるファイルも保存するファイルも1つ30MBまで
+
+アプリ側でさらに小さい上限を決めていることもあります。フォルダごと送ることはできません。
+
+## 使う前の注意
+
+Claudeは各アプリへ最初のファイルを送る前に確認を求めます。2回目からは確認なしで送る場合があります。
+
+写真や動画には撮影場所などの情報が残っていることがあります。Claudeのチャットを消しても、送り先のアプリに入ったファイルは消えません。
+
+## 情報源
+
+[Transfer files with connectors（Claude公式の更新履歴・2026年12月18日）](https://claude.com/changelog/files-now-work-with-connectors)
+
+確認日時：2026年12月20日 06:50（日本時間）
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)#Claude#コネクタ
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Anthropic%E3%80%81Claude%E3%81%A8%E9%80%A3%E6%90%BA%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E9%80%81%E5%8F%97%E4%BF%A1%E3%82%92%E6%AD%A3%E5%BC%8F%E5%85%AC%E9%96%8B%E3%80%80%E6%97%A5%E6%9C%AC%E3%82%82&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fanthropic-claude-connector-file-transfer%2F)
+
+## 会社から探す
+
+[#Anthropic11](https://ai.nakyason.com/company/anthropic/)[#Google11](https://ai.nakyason.com/company/google/)[#OpenAI9](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/anthropic-claude-live-translation/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-19T12:52:00+09:00) 2026年12月19日 12:52
+
+### [Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから](https://ai.nakyason.com/articles/anthropic-claude-live-translation/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-19T12:52:00+09:00) 2026年12月19日 12:52
+
+### [OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料](https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [Anthropic、Claudeの表計算とホワイトボードを無料版にも　日本も](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も](https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Anthropic、Claudeと連携アプリのファイル送受信を正式公開　日本も", "description": "Anthropicは2026年12月18日（米国時間）、Claudeにつないだアプリとファイルをやり取りできる機能を正式公開しました。日本で使えるプランとファイルの上限、使う前の注意点をまとめます。", "datePublished": "2026-12-20T06:51:00+09:00", "dateModified": "2026-12-20T06:51:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-feature.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/anthropic-claude-connector-file-transfer/", "isBasedOn": "https://claude.com/changelog/files-now-work-with-connectors"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新機能", "item": "https://ai.nakyason.com/category/feature/"}, {"@type": "ListItem", "position": 3, "name": "Anthropic、Claudeと連携アプリのファイル送受信を正式公開　日本も", "item": "https://ai.nakyason.com/articles/anthropic-claude-connector-file-transfer/"}]}]
