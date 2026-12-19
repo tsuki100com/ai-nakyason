@@ -1,12 +1,6 @@
-id: 20261219T034719-705a045c
-https://help.openai.com/en/articles/20001745
-https://help.openai.com/ja-jp/articles/20001745
-https://openai.com/index/meet-skydive
-https://claude.com/changelog/claude-translates-face-to-face-conversations
-https://claude.com/changelog/more-voice-and-dictation-languages
-https://support.claude.com/en/?q=live%20translation
-https://support.claude.com/ja/?q=live%20translation
-https://support.claude.com/sitemap.xml
-https://help.openai.com/en/?q=Skydive%20free%20trial
-https://help.openai.com/en/?q=Skydive%20Windows
-https://help.openai.com/en/articles/20001275
+id: 20261219T034817-8230ad00
+https://help.openai.com/en/articles/20001753-skydive-holiday-promo
+https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo
+https://support.claude.com/en/articles/19080023-use-live-translation
+https://support.claude.com/ja/articles/19080023-use-live-translation
+https://www.anthropic.com/legal/supported-regions
