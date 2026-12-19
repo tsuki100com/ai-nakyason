@@ -1,2 +1,14 @@
-id: 20261219T034427-d546341a
-sources
+id: 20261219T034621-c51bed79
+https://help.openai.com/en/articles/20001756
+https://help.openai.com/ja-jp/articles/20001756
+https://help.openai.com/en/articles/20001494
+https://help.openai.com/ja-jp/articles/20001494
+https://help.openai.com/en/?q=Intel%20Mac
+https://help.openai.com/ja-jp?q=Intel%20Mac
+https://help.openai.com/en/?q=Skydive
+https://help.openai.com/ja-jp?q=Skydive
+https://help.openai.com/en/?q=Alarms%20iPhone
+https://help.openai.com/en/?q=Apple%20Reminders
+https://help.openai.com/ja-jp?q=Apple%20Reminders
+https://claude.com/changelog/rss.xml
+https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes
