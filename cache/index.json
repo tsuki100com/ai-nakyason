@@ -467,18 +467,6 @@
   "truncated": false,
   "file": "cache/f6d3d3c717e284c5.txt"
  },
- "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available": {
-  "url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
-  "fetched": "2026-12-16T19:47:04+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Design and Slides are now generally available in Claude Desktop on 3P | Claude by Anthropic",
-  "kind": "html",
-  "chars": 22636,
-  "truncated": false,
-  "file": "cache/0b532a5aefda0249.txt"
- },
  "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
   "fetched": "2026-12-17T06:47:11+09:00",
@@ -2218,13 +2206,13 @@
  },
  "https://claude.com/changelog/more-voice-and-dictation-languages": {
   "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
-  "fetched": "2026-12-19T12:47:52+09:00",
+  "fetched": "2026-12-19T19:47:15+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/more-voice-and-dictation-languages",
   "content_type": "text/html; charset=utf-8",
   "title": "More voice and dictation languages | Claude by Anthropic",
   "kind": "html",
-  "chars": 23888,
+  "chars": 22456,
   "truncated": false,
   "file": "cache/5e80856b0b76bafa.txt"
  },
@@ -2431,5 +2419,29 @@
   "chars": 14493,
   "truncated": false,
   "file": "cache/7ab67efe45f0a8af.txt"
+ },
+ "https://www.anthropic.com/engineering": {
+  "url": "https://www.anthropic.com/engineering",
+  "fetched": "2026-12-19T19:47:16+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/engineering",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Engineering \\ Anthropic",
+  "kind": "html",
+  "chars": 8438,
+  "truncated": false,
+  "file": "cache/9bba7c6d8f31b815.txt"
+ },
+ "https://www.anthropic.com/news/risk-report-updates": {
+  "url": "https://www.anthropic.com/news/risk-report-updates",
+  "fetched": "2026-12-19T19:47:18+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/news/risk-report-updates",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
+  "kind": "html",
+  "chars": 9035,
+  "truncated": false,
+  "file": "cache/27d1cb96a513b7d6.txt"
  }
 }

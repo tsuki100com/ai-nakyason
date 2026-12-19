@@ -1,0 +1,319 @@
+URL: https://www.anthropic.com/engineering
+FINAL: https://www.anthropic.com/engineering
+STATUS: 200
+FETCHED: 2026-12-19T19:47:16+09:00
+KIND: html
+
+==== BODY ====
+Engineering \ Anthropic
+(meta description: Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.)
+
+(meta og:title: Engineering)
+
+(meta og:description: Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.)
+
+[Skip to main content](https://www.anthropic.com/engineering#main-content)
+
+[News](https://www.anthropic.com/news)ResearchPolicyCommitments
+
+[
+
+](https://www.anthropic.com/)
+
+Company
+
+Try Claude
+
+[](https://www.anthropic.com/search)
+
+# The Engineering team builds the infrastructure that makes Claude reliable and trustworthy. We translate our research into production systems, and share what we learn about building, evaluating, and deploying AI agents at scale.
+
+- [](https://www.anthropic.com/research/migrating-api-to-rust)
+
+- [](https://www.anthropic.com/research/components-of-agent-memory)
+
+- [](https://www.anthropic.com/research/redesigning-source-control)
+
+[Engineering](https://www.anthropic.com/engineering)
+Nov 25, 2026
+[
+## Migrating our Messages API to Rust
+](https://www.anthropic.com/research/migrating-api-to-rust)
+How we migrated our Messages API from Python to Rust.
+
+[Engineering](https://www.anthropic.com/engineering)
+Nov 6, 2026
+[
+## The components of agent memory
+](https://www.anthropic.com/research/components-of-agent-memory)
+For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.
+
+[Engineering](https://www.anthropic.com/engineering)
+Oct 13, 2026
+[
+## Redesigning source control at Anthropic
+](https://www.anthropic.com/research/redesigning-source-control)
+As our merges per day grew more than tenfold, source control became our biggest development bottleneck. Here, we share how we migrated to an in-house version control system in five months.
+[Read more](https://www.anthropic.com/research/redesigning-source-control)
+
+01
+
+/
+
+03
+
+30
+
+ARTICLES
+
+Most recentGrid view
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Nov 25, 2026
+
+### [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+
+Nov 13, 2026
+
+### [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)
+
+Nov 6, 2026
+
+### [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
+
+Oct 13, 2026
+
+### [ Redesigning source control at Anthropic](https://www.anthropic.com/research/redesigning-source-control)
+
+May 25, 2026
+
+### [How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude)
+
+Apr 23, 2026
+
+### [An update on recent Claude Code quality reports](https://www.anthropic.com/research/april-23-postmortem)
+
+Apr 8, 2026
+
+### [Scaling Managed Agents: Decoupling the brain from the hands](https://www.anthropic.com/research/managed-agents)
+
+Mar 25, 2026
+
+### [How we built Claude Code auto mode: a safer way to skip permissions](https://www.anthropic.com/research/claude-code-auto-mode)
+
+Mar 24, 2026
+
+### [Harness design for long-running application development](https://www.anthropic.com/research/harness-design-long-running-apps)
+
+Mar 6, 2026
+
+### [Eval awareness in Claude Opus 4.6’s BrowseComp performance](https://www.anthropic.com/research/eval-awareness-browsecomp)
+
+Feb 5, 2026
+
+### [Building a C compiler with a team of parallel Claudes](https://www.anthropic.com/research/building-c-compiler)
+
+Feb 5, 2026
+
+### [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/research/infrastructure-noise)
+
+Jan 21, 2026
+
+### [Designing AI-resistant technical evaluations](https://www.anthropic.com/research/AI-resistant-technical-evaluations)
+
+Jan 9, 2026
+
+### [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)
+
+Nov 26, 2025
+
+### [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)
+
+Nov 24, 2025
+
+### [Introducing advanced tool use on the Claude Developer Platform](https://www.anthropic.com/research/advanced-tool-use)
+
+Nov 4, 2025
+
+### [Code execution with MCP: Building more efficient agents](https://www.anthropic.com/research/code-execution-with-mcp)
+
+Oct 20, 2025
+
+### [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/research/claude-code-sandboxing)
+
+Oct 16, 2025
+
+### [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills)
+
+Sep 29, 2025
+
+### [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+
+Sep 17, 2025
+
+### [A postmortem of three recent issues](https://www.anthropic.com/research/a-postmortem-of-three-recent-issues)
+
+Sep 11, 2025
+
+### [Writing effective tools for agents — with agents](https://www.anthropic.com/research/writing-tools-for-agents)
+
+Jun 26, 2025
+
+### [Desktop Extensions: One-click MCP server installation for Claude Desktop](https://www.anthropic.com/research/desktop-extensions)
+
+Jun 18, 2025
+
+### [Confidential Inference via Trusted Virtual Machines](https://www.anthropic.com/research/confidential-inference-trusted-vms)
+
+See more
+
+## Explore work from other teams
+
+[
+### Alignment
+](https://www.anthropic.com/research/team/alignment)
+50 posts
+
+Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
+
+[
+### Economics
+](https://www.anthropic.com/research/team/economics)
+32 posts
+
+Studies and monitors the impact of AI systems on individuals, firms, and economies.
+
+[
+### Frontier Red Team
+](https://www.anthropic.com/research/team/frontier-red-team)
+40 posts
+
+Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
+
+[
+### Interpretability
+](https://www.anthropic.com/research/team/interpretability)
+35 posts
+
+Studies how large language models work internally as a foundation for AI safety.
+
+[
+### Societal Impacts
+](https://www.anthropic.com/research/team/societal-impacts)
+26 posts
+
+Studies how AI affects people, both individually and collectively.
+
+[
+### Science
+](https://www.anthropic.com/science)
+23 posts
+
+Explores how AI can increase the pace of scientific progress through both research and collaborations.
+
+[
+### Engineering
+](https://www.anthropic.com/engineering)
+30 posts
+
+Builds the infrastructure and systems that make Claude reliable and trustworthy.
+
+[
+### Alignment
+](https://www.anthropic.com/research/team/alignment)
+50 posts
+
+Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
+
+[
+### Economics
+](https://www.anthropic.com/research/team/economics)
+32 posts
+
+Studies and monitors the impact of AI systems on individuals, firms, and economies.
+
+[
+### Frontier Red Team
+](https://www.anthropic.com/research/team/frontier-red-team)
+40 posts
+
+Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
+
+[
+### Interpretability
+](https://www.anthropic.com/research/team/interpretability)
+35 posts
+
+Studies how large language models work internally as a foundation for AI safety.
+
+[
+### Societal Impacts
+](https://www.anthropic.com/research/team/societal-impacts)
+26 posts
+
+Studies how AI affects people, both individually and collectively.
+
+[
+### Science
+](https://www.anthropic.com/science)
+23 posts
+
+Explores how AI can increase the pace of scientific progress through both research and collaborations.
+
+[
+### Engineering
+](https://www.anthropic.com/engineering)
+30 posts
+
+Builds the infrastructure and systems that make Claude reliable and trustworthy.
+
+01/07
+
+[](https://www.anthropic.com/)
+
+### Research
+
+### Policy
+
+### Commitments
+
+### Company
+
+### Products
+
+### Models
+
+### Solutions
+
+### Help and security
+
+### Terms and policies
+
+### Our mission
+
+Anthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.
+
+### Log in
+
+- [Claude.ai](https://claude.ai/)
+
+- [Claude console](https://platform.claude.com/)
+
+© 2026 Anthropic PBC
+
+- [](https://www.youtube.com/@anthropic-ai)
+
+- [](https://x.com/AnthropicAI)
+
+- [](https://www.linkedin.com/company/anthropicresearch)
