@@ -1122,6 +1122,36 @@
       "date": "2026-12-18",
       "title": "Introducing Gemini Helium",
       "result": "記事にした（google-gemini-helium）"
+    },
+    {
+      "url": "https://claude.com/changelog/personal-finance-privacy-mode",
+      "date": "2026-12-18",
+      "title": "Privacy mode for Personal Finance is now available",
+      "result": "載せない（米国だけの提供）"
+    },
+    {
+      "url": "https://claude.com/changelog/mcp-tool-images-on-the-messages-api",
+      "date": "2026-12-18",
+      "title": "Claude can now see images returned through the MCP connector",
+      "result": "載せない（開発者向け）"
+    },
+    {
+      "url": "https://claude.com/changelog/web-search-on-by-default",
+      "date": "2026-12-18",
+      "title": "Web search turns on by default",
+      "result": "載せない（管理者向け）"
+    },
+    {
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "date": "2026-12-17",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "result": "載せない（研究）"
+    },
+    {
+      "url": "https://x.com/GeminiApp/status/2133623674796392540",
+      "date": "2026-12-17",
+      "title": "The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea",
+      "result": "載せない（日本は対象外）"
     }
   ]
 }
