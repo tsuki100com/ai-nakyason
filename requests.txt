@@ -1,2 +1,15 @@
-id: 20261219T214440-5269dbdf
-sources
+id: 20261219T214644-2eb22755
+https://claude.com/changelog/files-now-work-with-connectors
+https://claude.com/changelog/more-voice-and-dictation-languages
+https://claude.com/changelog/skills-from-mcp-servers-are-generally-available
+https://www.anthropic.com/news/expanding-safeguards-ai-research
+https://help.openai.com/articles/20001756
+https://support.claude.com/en/?q=claude%20profiles
+https://support.claude.com/en/?q=explore%20artifacts
+https://support.claude.com/sitemap.xml
+https://support.claude.com/en/?q=connector%20files
+https://support.claude.com/ja/?q=connector%20files
+https://help.openai.com/en/?q=Intel%20Mac
+https://help.openai.com/ja-jp?q=Intel%20Mac
+https://help.openai.com/ja-jp/articles/20001756
+https://support.claude.com/ja/?q=Claude%20profiles
