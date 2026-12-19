@@ -1,15 +1,8 @@
-id: 20261219T214644-2eb22755
-https://claude.com/changelog/files-now-work-with-connectors
-https://claude.com/changelog/more-voice-and-dictation-languages
-https://claude.com/changelog/skills-from-mcp-servers-are-generally-available
-https://www.anthropic.com/news/expanding-safeguards-ai-research
-https://help.openai.com/articles/20001756
-https://support.claude.com/en/?q=claude%20profiles
-https://support.claude.com/en/?q=explore%20artifacts
-https://support.claude.com/sitemap.xml
-https://support.claude.com/en/?q=connector%20files
-https://support.claude.com/ja/?q=connector%20files
-https://help.openai.com/en/?q=Intel%20Mac
-https://help.openai.com/ja-jp?q=Intel%20Mac
-https://help.openai.com/ja-jp/articles/20001756
-https://support.claude.com/ja/?q=Claude%20profiles
+id: 20261219T214746-61826d74
+https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them
+https://support.claude.com/ja/articles/18534325
+https://support.claude.com/ja/articles/11176164-コネクタを使用してclaudeの機能を拡張する
+https://claude.com/changelog/claude-profiles-on-max-plans
+https://www.anthropic.com/legal/supported-regions
+https://openai.com/chatgpt/desktop/
+https://help.openai.com/en/articles/20001756
