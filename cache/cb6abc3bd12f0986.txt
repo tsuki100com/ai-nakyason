@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 FINAL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 STATUS: 200
-FETCHED: 2026-12-19T06:44:50+09:00
+FETCHED: 2026-12-19T12:41:32+09:00
 KIND: html
 
 ==== BODY ====
@@ -42,6 +42,14 @@ We’re also adding 15 new voices across eligible plans, including Free and Go.
 Turning on video won’t use up your allowance any faster for Plus, Pro, and Business users.
 
 [Learn more about ChatGPT Voice](https://help.openai.com/en/articles/20001274).
+
+## Support for Intel-based Macs ends January 15, 2027
+
+On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. Existing installations will not be disabled.
+
+[Check which processor your Mac uses](https://support.apple.com/en-us/116943) to see how this change affects you. If your Mac already has Apple silicon but runs an Intel version of ChatGPT or Codex, you can install the native version on the same Mac.
+
+Learn more about [the end of Intel Mac support for ChatGPT and Codex](https://help.openai.com/articles/20001756).
 
 # December 17, 2026
 
