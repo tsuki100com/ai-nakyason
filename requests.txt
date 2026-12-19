@@ -1,3 +1,2 @@
-id: 20261219T035455-02193594
-https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/
-https://ai.nakyason.com/articles/anthropic-claude-live-translation/
+id: 20261219T104435-fcb325e2
+sources
