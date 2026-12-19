@@ -1,0 +1,127 @@
+URL: https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/
+FINAL: https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/
+STATUS: 200
+FETCHED: 2026-12-19T12:55:09+09:00
+KIND: html
+
+==== BODY ====
+OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料｜なきゃそん！AIニュース
+
+(meta description: OpenAIは2026年12月18日（米国時間）、パソコンを代わりに操作する「Skydive」をWindows版ChatGPTでも使えるようにしました。Plusの人が週1時間まで無料で試せる期間や条件もまとめます。)
+
+(meta og:title: OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料｜なきゃそん！AIニュース)
+
+(meta og:description: OpenAIは2026年12月18日（米国時間）、パソコンを代わりに操作する「Skydive」をWindows版ChatGPTでも使えるようにしました。Plusの人が週1時間まで無料で試せる期間や条件もまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新機能](https://ai.nakyason.com/category/feature/) › OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料
+
+[新機能](https://ai.nakyason.com/category/feature/)
+
+# OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料
+
+なきゃそん！編集部　(time:2026-12-19T12:52:00+09:00) 2026年12月19日 12:52 公開
+
+発表：2026年12月18日（米国時間）
+
+OpenAIは2026年12月18日（米国時間）、Windows版ChatGPTで「Skydive」の提供を始めました。話すか文字で頼むと、画面を見ながらパソコンを操作する機能です。同じ日に有料プラン「Plus」の人が無料で試せる期間限定の特典も始まりました。
+
+## 要点
+
+- Mac版に続いてWindows版のアプリでも使える
+
+- Plusの人は週1時間まで無料で試せる
+
+- 無料の期間は日本時間の2027年1月3日午前3時まで
+
+- 申し込みはいらず対象の人に順に届く
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。Plusの特典とProの対象外は欧州経済領域・英国・スイス。日本は[ChatGPTの提供国](https://help.openai.com/ja-jp/articles/7947663-chatgpt-supported-countries)に入っている
+
+- 日本語対応：対応言語は発表に記載なし。[日本語のヘルプ](https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows)はある（機械翻訳）
+
+- 料金：PlusとBusinessのStandard席は期間中だけ週1時間まで無料。ProとBusinessのPremium席はプランの利用枠を使う
+
+- 対象のプラン：Pro・BusinessのPremium席。特典の期間はPlusとBusinessのStandard席も対象
+
+- いつから：Windows版は2026年12月18日（米国時間）から。特典は対象の人と地域に順に提供
+
+## 無料で試せる特典の中身
+
+条件は[特典のヘルプ](https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo)にあります（中身は英語）。
+
+- 期間：米国太平洋時間の2027年1月2日午前10時まで（日本時間の1月3日午前3時）
+
+- 使える量：標準の速さで週1時間まで。Codexの利用枠とは別に数える
+
+- 週の数え方：初めて使った日から7日ごとに戻る
+
+- 申し込み：不要。対象の人は自動で使える
+
+終了まで7日を切ってから始めると、2回目の1時間はもらえません。期間が終わると時間が残っていても使えなくなります。Plusの人が続けて使うにはProへの変更が必要です。BusinessのStandard席の人は管理者にPremium席を頼む形になります。
+
+## 始め方
+
+パソコン用のChatGPTアプリを開き、サイドバーの下にあるSkydiveを選びます。見当たらないときはアプリを更新して開き直してください。Macで使うにはmacOS 26以降が必要です。
+
+メッセージの送信など大事な操作の前は画面をよく見ておくようOpenAIは案内しています。作業は停止ボタンでいつでも止められます。
+
+## 情報源
+
+[Skydive holiday promo（OpenAI公式ヘルプ・2026年12月18日）](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)
+
+確認日時：2026年12月19日 12:50（日本時間）
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)#ChatGPT#Skydive
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=OpenAI%E3%80%81Skydive%E3%82%92Windows%E3%81%AB%E3%82%82%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%AEPlus%E3%82%82%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E3%81%A7%E7%84%A1%E6%96%99&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fopenai-chatgpt-skydive-windows-free%2F)
+
+## 会社から探す
+
+[#Google11](https://ai.nakyason.com/company/google/)[#Anthropic10](https://ai.nakyason.com/company/anthropic/)[#OpenAI8](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/anthropic-claude-live-translation/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-19T12:52:00+09:00) 2026年12月19日 12:52
+
+### [Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから](https://ai.nakyason.com/articles/anthropic-claude-live-translation/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/)
+
+[新モデル](https://ai.nakyason.com/category/model/)(time:2026-12-19T06:52:00+09:00) 2026年12月19日 06:52
+
+### [OpenAI、ChatGPTの音声に新モデル　映像の共有は日本の有料版も](https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [Anthropic、Claudeの表計算とホワイトボードを無料版にも　日本も](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も](https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料", "description": "OpenAIは2026年12月18日（米国時間）、パソコンを代わりに操作する「Skydive」をWindows版ChatGPTでも使えるようにしました。Plusの人が週1時間まで無料で試せる期間や条件もまとめます。", "datePublished": "2026-12-19T12:52:00+09:00", "dateModified": "2026-12-19T12:52:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-feature.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/", "isBasedOn": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新機能", "item": "https://ai.nakyason.com/category/feature/"}, {"@type": "ListItem", "position": 3, "name": "OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料", "item": "https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/"}]}]

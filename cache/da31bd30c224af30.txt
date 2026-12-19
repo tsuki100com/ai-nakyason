@@ -1,0 +1,127 @@
+URL: https://ai.nakyason.com/articles/anthropic-claude-live-translation/
+FINAL: https://ai.nakyason.com/articles/anthropic-claude-live-translation/
+STATUS: 200
+FETCHED: 2026-12-19T12:55:10+09:00
+KIND: html
+
+==== BODY ====
+Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから｜なきゃそん！AIニュース
+
+(meta description: Anthropicは2026年12月17日（米国時間）、スマホ版Claudeで対面の会話を声で訳す「ライブ翻訳」の試験提供を始めました。日本語を含む50言語に対応します。対象のプランと使い方をまとめます。)
+
+(meta og:title: Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから｜なきゃそん！AIニュース)
+
+(meta og:description: Anthropicは2026年12月17日（米国時間）、スマホ版Claudeで対面の会話を声で訳す「ライブ翻訳」の試験提供を始めました。日本語を含む50言語に対応します。対象のプランと使い方をまとめます。)
+
+[なきゃそん！AIニュース知らなきゃ損な海外のAI最新情報を公式発表からいち早く](https://ai.nakyason.com/)
+
+[新モデル](https://ai.nakyason.com/category/model/)[新機能](https://ai.nakyason.com/category/feature/)[料金・プラン](https://ai.nakyason.com/category/price/)[日本での提供](https://ai.nakyason.com/category/japan/)[終了・変更](https://ai.nakyason.com/category/change/)[安全・規約](https://ai.nakyason.com/category/safety/)[障害・不具合](https://ai.nakyason.com/category/incident/)
+
+[ホーム](https://ai.nakyason.com/) › [新機能](https://ai.nakyason.com/category/feature/) › Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから
+
+[新機能](https://ai.nakyason.com/category/feature/)
+
+# Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから
+
+なきゃそん！編集部　(time:2026-12-19T12:52:00+09:00) 2026年12月19日 12:52 公開
+
+発表：2026年12月17日（米国時間）
+
+Anthropicは2026年12月17日（米国時間）、スマホ版Claudeで「ライブ翻訳」の試験提供を始めました。別の言語を話す人と1台のスマホをはさんで話すと、Claudeが互いの言葉を訳して読み上げます。
+
+## 要点
+
+- 訳した文を画面に出して声でも読み上げる
+
+- 日本語を含む50言語に対応する
+
+- iPhoneとAndroidのアプリで使える
+
+- 使えるのは有料のPro・Max・Ultra
+
+## 日本の利用者に何が変わるか
+
+- 日本で使えるか：使える。[Claudeの提供国](https://www.anthropic.com/legal/supported-regions)に日本が入っている。発表に国の制限は書かれていない
+
+- 日本語対応：対応。[音声モードと同じ50言語](https://support.claude.com/ja/articles/11101966-use-voice-mode)が対象で日本語も入っている
+
+- 料金：追加料金の記載なし。使った分はふだんの使用量の上限に数えられる
+
+- 対象のプラン：Pro・Max・Ultra
+
+- いつから：2026年12月17日（米国時間）に試験提供を開始
+
+## 使い方
+
+使う前にスマホのClaudeアプリを最新版にします。手順は[日本語のヘルプ](https://support.claude.com/ja/articles/19080023-use-live-translation)にもあります。
+
+- チャットで「フランス語を話す人と話すのを手伝って」のように頼む
+
+- 出てきたカードで2つの言語を確かめる
+
+- AIが訳すことと会話が文字で残ることを相手に伝える
+
+- スマホを2人の間に置いて「開始」を押す
+
+あとは交互に話すだけで、話す人が変わるたびに画面を押す必要はありません。訳を長押しして「読み上げ」を選ぶともう一度聞けます。イヤホンをつないでいても音はスマホのスピーカーから出ます。
+
+## 使うときの注意
+
+Claudeは訳を間違えることがあります。大事な内容は確かめ直してください。医療や法律の話や緊急の場面では頼らないようヘルプに書かれています。
+
+会話の音声は文字にしたあと消される仕様です。文字の記録はチャットの履歴に残りますが、AIの学習には使われません。記録はあとから共有や削除ができます。
+
+## 情報源
+
+[Claude can now translate conversations out loud（Claude公式の更新履歴・2026年12月17日）](https://claude.com/changelog/claude-translates-face-to-face-conversations)
+
+確認日時：2026年12月19日 12:50（日本時間）
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)#Claude#ライブ翻訳
+
+[Xでこの記事を共有する](https://x.com/intent/tweet?text=Anthropic%E3%80%81Claude%E3%81%AB%E5%A3%B0%E3%81%A7%E8%A8%B3%E3%81%99%E3%80%8C%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%80%8D%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%A7%E3%82%82Pro%E3%81%8B%E3%82%89&url=https%3A%2F%2Fai.nakyason.com%2Farticles%2Fanthropic-claude-live-translation%2F)
+
+## 会社から探す
+
+[#Google11](https://ai.nakyason.com/company/google/)[#Anthropic10](https://ai.nakyason.com/company/anthropic/)[#OpenAI8](https://ai.nakyason.com/company/openai/)[#Meta1](https://ai.nakyason.com/company/meta/)
+
+## 関連記事
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-19T12:52:00+09:00) 2026年12月19日 12:52
+
+### [OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料](https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [Anthropic、Claudeの表計算とホワイトボードを無料版にも　日本も](https://ai.nakyason.com/articles/anthropic-claude-sheets-whiteboards/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[](https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T12:52:00+09:00) 2026年12月18日 12:52
+
+### [OpenAI、Apple Watch版ChatGPT公開　「dot」と通話も](https://ai.nakyason.com/articles/openai-chatgpt-dot-apple-watch/)
+
+[#OpenAI](https://ai.nakyason.com/company/openai/)
+
+[](https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/)
+
+[新機能](https://ai.nakyason.com/category/feature/)(time:2026-12-18T06:52:00+09:00) 2026年12月18日 06:52
+
+### [Anthropic、Claudeに複数のGoogleアカウント　日本の無料版も](https://ai.nakyason.com/articles/anthropic-claude-multiple-google-accounts/)
+
+[#Anthropic](https://ai.nakyason.com/company/anthropic/)
+
+[運営者情報](https://ai.nakyason.com/about/)[編集方針](https://ai.nakyason.com/policy/)[プライバシーポリシー](https://ai.nakyason.com/privacy/)[お問い合わせ](https://ai.nakyason.com/contact/)[RSS](https://ai.nakyason.com/feed.xml)
+
+運営：なきゃそん！編集部（[nakyason.com](https://nakyason.com/)）
+
+==== JSON-LD ====
+[{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから", "description": "Anthropicは2026年12月17日（米国時間）、スマホ版Claudeで対面の会話を声で訳す「ライブ翻訳」の試験提供を始めました。日本語を含む50言語に対応します。対象のプランと使い方をまとめます。", "datePublished": "2026-12-19T12:52:00+09:00", "dateModified": "2026-12-19T12:52:00+09:00", "image": ["https://ai.nakyason.com/assets/img/cat-feature.jpg"], "author": {"@type": "Organization", "name": "なきゃそん！編集部", "url": "https://ai.nakyason.com/about/"}, "publisher": {"@type": "Organization", "name": "なきゃそん！AIニュース", "url": "https://ai.nakyason.com/"}, "mainEntityOfPage": "https://ai.nakyason.com/articles/anthropic-claude-live-translation/", "isBasedOn": "https://claude.com/changelog/claude-translates-face-to-face-conversations"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://ai.nakyason.com/"}, {"@type": "ListItem", "position": 2, "name": "新機能", "item": "https://ai.nakyason.com/category/feature/"}, {"@type": "ListItem", "position": 3, "name": "Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから", "item": "https://ai.nakyason.com/articles/anthropic-claude-live-translation/"}]}]
