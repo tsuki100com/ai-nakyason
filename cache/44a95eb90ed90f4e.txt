@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/7947663-chatgpt-supported-countries
 FINAL: https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories
 STATUS: 200
-FETCHED: 2026-12-19T06:48:34+09:00
+FETCHED: 2026-12-19T12:49:52+09:00
 KIND: html
 
 ==== BODY ====

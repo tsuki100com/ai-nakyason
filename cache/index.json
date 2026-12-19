@@ -234,18 +234,6 @@
   "truncated": false,
   "file": "cache/c89a305ded372f40.txt"
  },
- "https://gemini.google/desktop/": {
-  "url": "https://gemini.google/desktop/",
-  "fetched": "2026-12-16T12:49:41+09:00",
-  "status": 200,
-  "final_url": "https://gemini.google/desktop/",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Gemini for desktop: download the AI app for Windows & macOS",
-  "kind": "html",
-  "chars": 26631,
-  "truncated": false,
-  "file": "cache/6b473b87619e462e.txt"
- },
  "https://help.openai.com/en/articles/20001732": {
   "url": "https://help.openai.com/en/articles/20001732",
   "fetched": "2026-12-18T12:48:10+09:00",
@@ -281,30 +269,6 @@
   "truncated": false,
   "file": "cache/1364d2d90ec8c258.txt"
  },
- "https://support.google.com/gemini/answer/17011627?hl=en": {
-  "url": "https://support.google.com/gemini/answer/17011627?hl=en",
-  "fetched": "2026-12-16T12:48:40+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/17011627?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Use the Gemini app on Mac - Gemini Apps Help",
-  "kind": "html",
-  "chars": 12517,
-  "truncated": false,
-  "file": "cache/c4b9ae59dd602c90.txt"
- },
- "https://support.google.com/gemini/answer/17011627?hl=ja": {
-  "url": "https://support.google.com/gemini/answer/17011627?hl=ja",
-  "fetched": "2026-12-16T12:48:42+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/17011627?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Mac で Gemini アプリを使用する - Gemini アプリ ヘルプ",
-  "kind": "html",
-  "chars": 9562,
-  "truncated": false,
-  "file": "cache/663f3e7d48e432b8.txt"
- },
  "https://support.google.com/gemini/answer/16275805?hl=ja": {
   "url": "https://support.google.com/gemini/answer/16275805?hl=ja",
   "fetched": "2026-12-19T06:48:38+09:00",
@@ -316,30 +280,6 @@
   "chars": 13830,
   "truncated": false,
   "file": "cache/aa37e50528059839.txt"
- },
- "https://support.google.com/gemini/answer/17208717?hl=en": {
-  "url": "https://support.google.com/gemini/answer/17208717?hl=en",
-  "fetched": "2026-12-16T12:49:33+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/17208717?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Assign tasks in the Gemini app on Mac - Gemini Apps Help",
-  "kind": "html",
-  "chars": 10831,
-  "truncated": false,
-  "file": "cache/a64e99fa6113c47e.txt"
- },
- "https://support.google.com/gemini/answer/17208717?hl=ja": {
-  "url": "https://support.google.com/gemini/answer/17208717?hl=ja",
-  "fetched": "2026-12-16T12:49:34+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/17208717?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Mac の Gemini アプリでタスクを割り当てる - Gemini アプリ ヘルプ",
-  "kind": "html",
-  "chars": 8390,
-  "truncated": false,
-  "file": "cache/01319d7b36f73539.txt"
  },
  "https://support.google.com/gemini/answer/16275805?hl=en": {
   "url": "https://support.google.com/gemini/answer/16275805?hl=en",
@@ -491,84 +431,6 @@
   "truncated": false,
   "file": "cache/ee600b26fb3ff67d.txt"
  },
- "https://www.flowmusic.app/": {
-  "url": "https://www.flowmusic.app/",
-  "fetched": "2026-12-16T12:48:43+09:00",
-  "status": 0,
-  "error": "許可していないドメイン",
-  "file": "cache/171c2d5c574dd805.txt"
- },
- "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/": {
-  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/",
-  "fetched": "2026-12-16T12:48:44+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/rss/",
-  "content_type": "application/xml; charset=utf-8",
-  "kind": "xml",
-  "chars": 29620,
-  "truncated": false,
-  "file": "cache/7eaf016811ea20c7.txt"
- },
- "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot": {
-  "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-  "fetched": "2026-12-16T12:49:30+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Getting started with your dot | OpenAI Help Center",
-  "kind": "html",
-  "chars": 23611,
-  "truncated": false,
-  "file": "cache/2d8daefe9ce19da6.txt"
- },
- "https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot": {
-  "url": "https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot",
-  "fetched": "2026-12-16T12:49:31+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/ja-jp/articles/20001530-getting-started-with-your-dot",
-  "content_type": "text/html; charset=utf-8",
-  "title": "dot スタートガイド | OpenAI Help Center",
-  "kind": "html",
-  "chars": 14385,
-  "truncated": false,
-  "file": "cache/478d50812fd7d574.txt"
- },
- "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs": {
-  "url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
-  "fetched": "2026-12-16T12:49:32+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Dots privacy, security, and safety FAQs | OpenAI Help Center",
-  "kind": "html",
-  "chars": 17884,
-  "truncated": false,
-  "file": "cache/5275e31f8326aedb.txt"
- },
- "https://support.google.com/gemini/answer/14903178?hl=en": {
-  "url": "https://support.google.com/gemini/answer/14903178?hl=en",
-  "fetched": "2026-12-16T12:49:38+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/14903178?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Attach & analyze files in Gemini Apps - Computer - Gemini Apps Help",
-  "kind": "html",
-  "chars": 14112,
-  "truncated": false,
-  "file": "cache/d3e79257bd95fb70.txt"
- },
- "https://gemini.google/jp/desktop/?hl=ja": {
-  "url": "https://gemini.google/jp/desktop/?hl=ja",
-  "fetched": "2026-12-16T12:49:40+09:00",
-  "status": 200,
-  "final_url": "https://gemini.google/jp/desktop/?hl=ja",
-  "content_type": "text/html; charset=utf-8",
-  "title": "デスクトップ版 Gemini: Windows と macOS 向けの AI アプリをダウンロード",
-  "kind": "html",
-  "chars": 24021,
-  "truncated": false,
-  "file": "cache/1cd30ec0fb55307c.txt"
- },
  "https://support.google.com/gemini/answer/13575153?hl=ja": {
   "url": "https://support.google.com/gemini/answer/13575153?hl=ja",
   "fetched": "2026-12-19T06:49:19+09:00",
@@ -607,7 +469,7 @@
  },
  "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries": {
   "url": "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries",
-  "fetched": "2026-12-19T06:48:34+09:00",
+  "fetched": "2026-12-19T12:49:52+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
   "content_type": "text/html; charset=utf-8",
@@ -2010,13 +1872,13 @@
  },
  "https://support.claude.com/en/articles/11101966-use-voice-mode": {
   "url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
-  "fetched": "2026-12-18T19:49:33+09:00",
+  "fetched": "2026-12-19T12:49:47+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
   "content_type": "text/html; charset=utf-8",
   "title": "Use voice mode | Claude Help Center",
   "kind": "html",
-  "chars": 19691,
+  "chars": 19695,
   "truncated": false,
   "file": "cache/d2c19835790c7cd3.txt"
  },
@@ -2500,7 +2362,7 @@
  },
  "https://support.claude.com/ja/articles/19080023-use-live-translation": {
   "url": "https://support.claude.com/ja/articles/19080023-use-live-translation",
-  "fetched": "2026-12-19T12:48:36+09:00",
+  "fetched": "2026-12-19T12:49:50+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
   "content_type": "text/html; charset=utf-8",
@@ -2509,5 +2371,53 @@
   "chars": 5501,
   "truncated": false,
   "file": "cache/e75d9a1ab7a33322.txt"
+ },
+ "https://support.claude.com/ja/articles/11101966-use-voice-mode": {
+  "url": "https://support.claude.com/ja/articles/11101966-use-voice-mode",
+  "fetched": "2026-12-19T12:49:48+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/11101966-%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "音声モードを使用する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 13572,
+  "truncated": false,
+  "file": "cache/11105c55e038c66a.txt"
+ },
+ "https://claude.com/resources/articles/talk-instead-of-type": {
+  "url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "fetched": "2026-12-19T12:49:49+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/resources/articles/talk-instead-of-type",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Talk instead of type with Claude in more apps and languages | Claude by Anthropic",
+  "kind": "html",
+  "chars": 25333,
+  "truncated": false,
+  "file": "cache/9f49091739d378b0.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/7947663-chatgpt-supported-countries": {
+  "url": "https://help.openai.com/ja-jp/articles/7947663-chatgpt-supported-countries",
+  "fetched": "2026-12-19T12:49:53+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ChatGPT および OpenAI API のサポート対象国・地域 | OpenAI Help Center",
+  "kind": "html",
+  "chars": 3285,
+  "truncated": false,
+  "file": "cache/5f09925eb290b1b7.txt"
+ },
+ "https://help.openai.com/en/articles/20001276": {
+  "url": "https://help.openai.com/en/articles/20001276",
+  "fetched": "2026-12-19T12:49:55+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center",
+  "kind": "html",
+  "chars": 5336,
+  "truncated": false,
+  "file": "cache/4959cad4875807a8.txt"
  }
 }

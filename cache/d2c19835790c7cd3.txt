@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/11101966-use-voice-mode
 FINAL: https://support.claude.com/en/articles/11101966-use-voice-mode
 STATUS: 200
-FETCHED: 2026-12-18T19:49:33+09:00
+FETCHED: 2026-12-19T12:49:47+09:00
 KIND: html
 
 ==== BODY ====
@@ -68,7 +68,7 @@ Search⌘K
 
 # Use voice mode
 
-(time:2026-12-17T20:15:54Z) Updated today
+(time:2026-12-17T20:15:54Z) Updated yesterday
 
 Copy for LLM
 
