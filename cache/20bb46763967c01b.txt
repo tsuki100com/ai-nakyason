@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/?q=live%20translation
 FINAL: https://support.claude.com/en/?q=live%20translation
 STATUS: 200
-FETCHED: 2026-12-18T19:48:53+09:00
+FETCHED: 2026-12-19T12:47:53+09:00
 KIND: html
 
 ==== BODY ====

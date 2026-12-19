@@ -1,18 +1,18 @@
-URL: https://claude.com/changelog/claude-profiles-on-max-plans
-FINAL: https://claude.com/changelog/claude-profiles-on-max-plans
+URL: https://claude.com/changelog/more-voice-and-dictation-languages
+FINAL: https://claude.com/changelog/more-voice-and-dictation-languages
 STATUS: 200
-FETCHED: 2026-12-16T12:47:33+09:00
+FETCHED: 2026-12-19T12:47:52+09:00
 KIND: html
 
 ==== BODY ====
-Claude profiles now available on Max plans | Claude by Anthropic
-(meta description: Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.)
+More voice and dictation languages | Claude by Anthropic
+(meta description: Voice mode and dictation now work in more languages, in beta on all plans.)
 
-(meta og:title: Claude profiles now available on Max plans)
+(meta og:title: More voice and dictation languages)
 
-(meta og:description: Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.)
+(meta og:description: Voice mode and dictation now work in more languages, in beta on all plans.)
 
-[Skip to main content](https://claude.com/changelog/claude-profiles-on-max-plans#main-content)
+[Skip to main content](https://claude.com/changelog/more-voice-and-dictation-languages#main-content)
 
 [](https://claude.com/)
 
@@ -272,7 +272,7 @@ Help choosing
 
 - [Changelog](https://claude.com/changelog)/
 
-- Claude profiles now available on Max plans
+- More voice and dictation languages
 
 Explore here
 
@@ -284,93 +284,91 @@ Ask questions about this page
 
 Copy as markdown
 
-[Beta](https://claude.com/changelog?stage=beta)Dec 15, 2026
+[Beta](https://claude.com/changelog?stage=beta)Dec 17, 2026
 
-# Claude profiles now available on Max plans
+# More voice and dictation languages
 
-Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.
+Voice mode and dictation now work in more languages, in beta on all plans.
 
 Product[Claude](https://claude.com/changelog?product=claude)
 
-Feature[Artifacts](https://claude.com/changelog?feature=artifacts)
+Feature[Voice](https://claude.com/changelog?feature=voice)
 
-Account type[Individual](https://claude.com/changelog?account=individual)
+Account type[Enterprise](https://claude.com/changelog?account=enterprise)[Individual](https://claude.com/changelog?account=individual)[Team](https://claude.com/changelog?account=team)
 
 Related links
 
-- [Create your profile](https://claude.ai/explore?create)
+- [Voice mode Help Center](https://support.claude.com/en/articles/11101966)
 
-- [Help Center](https://support.claude.com/en/articles/18519800)
+- [Dictation Help Center](https://support.claude.com/en/articles/10065434)
 
 ShareCopy link
 
-Max plans now include [Claude profiles and usernames](https://support.claude.com/en/articles/18519800), so you can pick a unique @name and share your artifacts on your own profile, at a link like claude.ai/u/your-username. To start, select your name or initials at the bottom left of claude.ai, then select Create Claude profile.
+[Voice mode](https://support.claude.com/en/articles/11101966-use-voice-mode) and [dictation](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile) now work in more languages, so you can talk with Claude or speak your prompts in more of the languages you use.
 
-Claude profiles and usernames are in beta on Max and Ultra plans.
+Voice mode and dictation in languages other than English are in beta on all plans, including Free, Pro, Max, Ultra, Team, and Enterprise. Voice mode works on Claude for iOS and Android, Claude Desktop, and the web, and dictation works in Claude for iOS and Android.
 
-[Create your profile](https://claude.ai/explore?create).
+To pick your voice mode language on the web or Claude Desktop, go to Settings > Capabilities > Voice > Spoken language (or Settings > General > Voice > Language). In Claude for iOS or Android, go to Settings > Voice and dictation, then Language under Voice mode or Dictation.
 
 ## Earlier updates
 
-Dec 15, 2026
+Dec 16, 2026
 
-Dec 15, 2026
-## [/buddy is back](https://claude.com/changelog/buddy-is-now-available-in-claude-code)
+Dec 16, 2026
+## [Sign in to plugins with your Claude account](https://claude.com/changelog/sign-in-with-claude-is-now-available)
 
-Now hatching on Pro, Max, and Ultra accounts through Jan 3.
+Now in beta: sign up for or sign in to supported plugins with your Claude account, so you have one less login to manage.
 
-[Generally available](https://claude.com/changelog?stage=ga)[Claude Code](https://claude.com/changelog?product=claude-code)[Desktop](https://claude.com/changelog?surface=desktop)+4
+[Beta](https://claude.com/changelog?stage=beta)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+3
 
-Dec 15, 2026
-## [Salesforce in Claude is now generally available](https://claude.com/changelog/salesforce-in-claude-is-generally-available)
+Dec 16, 2026
+## [OpenTelemetry for the Claude Platform is generally available](https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available)
 
-Salesforce in Claude is now generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud, and B2B Commerce.
+OpenTelemetry for the Claude Platform is now generally available, so you can trace Claude requests in the observability platform you already use.
 
-[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+3
+[Generally available](https://claude.com/changelog?stage=ga)[Claude Platform](https://claude.com/changelog?product=claude-developer-platform)[Claude Managed Agents](https://claude.com/changelog?product=claude-managed-agents)+1
 
-Dec 15, 2026
-## [SSH sessions in Claude Desktop are now generally available](https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available)
+Dec 16, 2026
+## [Connect multiple Google accounts](https://claude.com/changelog/connect-multiple-google-accounts)
 
-SSH sessions in Claude Desktop's Code tab are now generally available, so you can run Claude Code on a remote machine you manage.
+You can now connect more than one Gmail, Google Calendar, or Google Drive account, so you can search all your inboxes or find a time that works across your calendars in a single chat.
 
-[Generally available](https://claude.com/changelog?stage=ga)[Claude Code](https://claude.com/changelog?product=claude-code)[Desktop](https://claude.com/changelog?surface=desktop)+4
+[Beta](https://claude.com/changelog?stage=beta)[Claude](https://claude.com/changelog?product=claude)[Individual](https://claude.com/changelog?account=individual)
 
-Dec 15, 2026
-## [MCP events are now in beta in Claude Code](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code)
+Dec 16, 2026
+## [Rust SDK for the Claude API is now available](https://claude.com/changelog/rust-sdk-for-claude-api)
 
-We’re testing a way for Claude Code to react to events from MCP servers, and we’d like your feedback.
+The Rust SDK for the Claude API is now available in public beta, so you can build with Claude in Rust using typed requests and responses.
 
-[Beta](https://claude.com/changelog?stage=beta)[Plugins](https://claude.com/changelog?feature=plugins)[Claude Code](https://claude.com/changelog?product=claude-code)+2
+[Beta](https://claude.com/changelog?stage=beta)[Claude Platform](https://claude.com/changelog?product=claude-developer-platform)[Engineering](https://claude.com/changelog?department=engineering)+1
 
-Dec 14, 2026
+Dec 16, 2026
+## [Claude for PowerPoint now builds slides in parallel](https://claude.com/changelog/claude-for-powerpoint-parallel-slides)
 
-Dec 14, 2026
-## [Claude Design is now built into Claude](https://claude.com/changelog/claude-design-built-into-claude)
+Claude for PowerPoint now builds several slides at once, so you can get a full deck back sooner.
 
-You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.
+[Generally available](https://claude.com/changelog?stage=ga)[Claude](https://claude.com/changelog?product=claude)[Claude for Microsoft 365](https://claude.com/changelog?surface=claude-for-microsoft-365)+3
 
-[Artifacts](https://claude.com/changelog?feature=artifacts)[Design](https://claude.com/changelog?feature=design)[Claude](https://claude.com/changelog?product=claude)+3
+Dec 16, 2026
+## [Security center now covers Claude for Microsoft 365](https://claude.com/changelog/security-center-covers-microsoft-365)
 
-Dec 14, 2026
-## [Home is now available in Organization settings](https://claude.com/changelog/home-in-organization-settings)
+Claude Enterprise admins can now review the security controls for Claude in Excel, Word, PowerPoint, and Outlook in the security center.
 
-Home puts next steps for your organization on one page.
+[Admin controls](https://claude.com/changelog?feature=admin-controls)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)[Claude](https://claude.com/changelog?product=claude)+3
 
-[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)[Team](https://claude.com/changelog?account=team)+1
+Dec 16, 2026
+## [MCP tunnels are now generally available on Claude Enterprise](https://claude.com/changelog/mcp-tunnels-is-generally-available)
 
-Dec 14, 2026
-## [Plugins API is now generally available](https://claude.com/changelog/plugins-api-is-generally-available)
+Connect Claude to MCP servers inside your private network with MCP tunnels, now generally available on Claude Enterprise.
 
-Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.
+[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)+4
 
-[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Plugins](https://claude.com/changelog?feature=plugins)+3
+Dec 16, 2026
+## [Claude for Word now lists its redlines in one place](https://claude.com/changelog/claude-for-word-redlining)
 
-Dec 14, 2026
-## [Move chats into projects](https://claude.com/changelog/move-chats-into-projects)
+Claude for Word now lists its edits to a counterparty's markup as tracked changes in one place, so you can accept or reject each one.
 
-You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.
-
-[Beta](https://claude.com/changelog?stage=beta)[Projects](https://claude.com/changelog?feature=projects)[Claude](https://claude.com/changelog?product=claude)+1
+[Claude](https://claude.com/changelog?product=claude)[Claude for Microsoft 365](https://claude.com/changelog?surface=claude-for-microsoft-365)[Legal](https://claude.com/changelog?department=legal)+3
 
 View more
 [All updates
@@ -812,4 +810,4 @@ English
 
 ==== JSON-LD ====
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Claude profiles now available on Max plans"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"More voice and dictation languages"}]}

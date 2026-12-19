@@ -246,18 +246,6 @@
   "truncated": false,
   "file": "cache/6b473b87619e462e.txt"
  },
- "https://gemini.google/jp/release-notes/?hl=ja": {
-  "url": "https://gemini.google/jp/release-notes/?hl=ja",
-  "fetched": "2026-12-16T12:47:12+09:00",
-  "status": 200,
-  "final_url": "https://gemini.google/jp/release-notes/?hl=ja",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Gemini アプリのリリース最新情報と改善点",
-  "kind": "html",
-  "chars": 98228,
-  "truncated": false,
-  "file": "cache/bfa8c9989d947627.txt"
- },
  "https://help.openai.com/en/articles/20001732": {
   "url": "https://help.openai.com/en/articles/20001732",
   "fetched": "2026-12-18T12:48:10+09:00",
@@ -269,18 +257,6 @@
   "chars": 17442,
   "truncated": false,
   "file": "cache/345b85542cd2f826.txt"
- },
- "https://help.openai.com/ja-jp/articles/20001732": {
-  "url": "https://help.openai.com/ja-jp/articles/20001732",
-  "fetched": "2026-12-16T12:47:22+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/ja-jp/articles/20001732-set-up-and-use-your-dots-email",
-  "content_type": "text/html; charset=utf-8",
-  "title": "dot のメールの設定と使い方 | OpenAI Help Center",
-  "kind": "html",
-  "chars": 8057,
-  "truncated": false,
-  "file": "cache/ac6975b66e888757.txt"
  },
  "https://gemini.google/overview/music-generation/": {
   "url": "https://gemini.google/overview/music-generation/",
@@ -296,12 +272,12 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-18T12:46:43+09:00",
+  "fetched": "2026-12-19T12:47:56+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
   "kind": "sitemap",
-  "chars": 88525,
+  "chars": 89158,
   "truncated": false,
   "file": "cache/1364d2d90ec8c258.txt"
  },
@@ -408,18 +384,6 @@
   "truncated": false,
   "file": "cache/4820f975d59c2a91.txt"
  },
- "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
-  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-  "fetched": "2026-12-16T12:47:07+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Gemini Decision 2: A frontier decision model",
-  "kind": "html",
-  "chars": 28640,
-  "truncated": false,
-  "file": "cache/ff2380d1c0771a9f.txt"
- },
  "https://gemini.google/jp/overview/music-generation/?hl=ja": {
   "url": "https://gemini.google/jp/overview/music-generation/?hl=ja",
   "fetched": "2026-12-17T12:50:09+09:00",
@@ -444,42 +408,6 @@
   "truncated": false,
   "file": "cache/780ebbea62e079aa.txt"
  },
- "https://help.openai.com/articles/20001732": {
-  "url": "https://help.openai.com/articles/20001732",
-  "fetched": "2026-12-16T12:47:19+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Set up and use your dot’s email | OpenAI Help Center",
-  "kind": "html",
-  "chars": 17444,
-  "truncated": false,
-  "file": "cache/48c5f868e2f5ac56.txt"
- },
- "https://help.openai.com/en/?q=dot%20email": {
-  "url": "https://help.openai.com/en/?q=dot%20email",
-  "fetched": "2026-12-16T12:47:23+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/en/?q=dot%20email",
-  "content_type": "text/html; charset=utf-8",
-  "title": "OpenAI Help Center",
-  "kind": "html",
-  "chars": 5125,
-  "truncated": false,
-  "file": "cache/8f8cef5fc3ae08e8.txt"
- },
- "https://help.openai.com/ja-jp?q=dot": {
-  "url": "https://help.openai.com/ja-jp?q=dot",
-  "fetched": "2026-12-16T12:47:27+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/ja-jp?q=dot",
-  "content_type": "text/html; charset=utf-8",
-  "title": "OpenAI Help Center",
-  "kind": "html",
-  "chars": 3946,
-  "truncated": false,
-  "file": "cache/f5865fe7f26b1ae8.txt"
- },
  "https://claude.com/changelog/rss.xml": {
   "url": "https://claude.com/changelog/rss.xml",
   "fetched": "2026-12-19T12:46:54+09:00",
@@ -502,30 +430,6 @@
   "chars": 41503,
   "truncated": false,
   "file": "cache/1c34f84811354415.txt"
- },
- "https://claude.com/changelog/claude-profiles-on-max-plans": {
-  "url": "https://claude.com/changelog/claude-profiles-on-max-plans",
-  "fetched": "2026-12-16T12:47:33+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/claude-profiles-on-max-plans",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude profiles now available on Max plans | Claude by Anthropic",
-  "kind": "html",
-  "chars": 23159,
-  "truncated": false,
-  "file": "cache/f69d6585c24e4ed3.txt"
- },
- "https://claude.com/changelog/voice-conversations-in-claude-code": {
-  "url": "https://claude.com/changelog/voice-conversations-in-claude-code",
-  "fetched": "2026-12-16T12:47:34+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/voice-conversations-in-claude-code",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Voice conversations in Claude Code | Claude by Anthropic",
-  "kind": "html",
-  "chars": 21942,
-  "truncated": false,
-  "file": "cache/a1386048942b91a6.txt"
  },
  "https://support.claude.com/en/?q=Claude%20Science": {
   "url": "https://support.claude.com/en/?q=Claude%20Science",
@@ -550,18 +454,6 @@
   "chars": 5201,
   "truncated": false,
   "file": "cache/e686924b85035fa0.txt"
- },
- "https://www.anthropic.com/news/risk-report-updates": {
-  "url": "https://www.anthropic.com/news/risk-report-updates",
-  "fetched": "2026-12-16T12:47:40+09:00",
-  "status": 200,
-  "final_url": "https://www.anthropic.com/news/risk-report-updates",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
-  "kind": "html",
-  "chars": 9035,
-  "truncated": false,
-  "file": "cache/27d1cb96a513b7d6.txt"
  },
  "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/": {
   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
@@ -2082,7 +1974,7 @@
  },
  "https://support.claude.com/en/?q=live%20translation": {
   "url": "https://support.claude.com/en/?q=live%20translation",
-  "fetched": "2026-12-18T19:48:53+09:00",
+  "fetched": "2026-12-19T12:47:53+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/?q=live%20translation",
   "content_type": "text/html; charset=utf-8",
@@ -2094,7 +1986,7 @@
  },
  "https://support.claude.com/ja/?q=live%20translation": {
   "url": "https://support.claude.com/ja/?q=live%20translation",
-  "fetched": "2026-12-18T19:48:55+09:00",
+  "fetched": "2026-12-19T12:47:55+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/ja/?q=live%20translation",
   "content_type": "text/html; charset=utf-8",
@@ -2509,5 +2401,101 @@
   "chars": 4145,
   "truncated": false,
   "file": "cache/56c7f1b77db1cbaf.txt"
+ },
+ "https://help.openai.com/en/articles/20001745": {
+  "url": "https://help.openai.com/en/articles/20001745",
+  "fetched": "2026-12-19T12:47:46+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Using Skydive on Mac and Windows | OpenAI Help Center",
+  "kind": "html",
+  "chars": 13090,
+  "truncated": false,
+  "file": "cache/3a62174f4466e23b.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001745": {
+  "url": "https://help.openai.com/ja-jp/articles/20001745",
+  "fetched": "2026-12-19T12:47:47+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Mac と Windows での Skydive の使い方 | OpenAI Help Center",
+  "kind": "html",
+  "chars": 9082,
+  "truncated": false,
+  "file": "cache/62eadb8d0f74a1b4.txt"
+ },
+ "https://openai.com/index/meet-skydive": {
+  "url": "https://openai.com/index/meet-skydive",
+  "fetched": "2026-12-19T12:47:49+09:00",
+  "status": 200,
+  "final_url": "https://openai.com/index/meet-skydive/",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Meet Skydive | OpenAI",
+  "kind": "html",
+  "chars": 15241,
+  "truncated": false,
+  "file": "cache/250fe17bbcbb989e.txt"
+ },
+ "https://claude.com/changelog/claude-translates-face-to-face-conversations": {
+  "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+  "fetched": "2026-12-19T12:47:50+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude can now translate conversations out loud | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22126,
+  "truncated": false,
+  "file": "cache/933d091584e99544.txt"
+ },
+ "https://claude.com/changelog/more-voice-and-dictation-languages": {
+  "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
+  "fetched": "2026-12-19T12:47:52+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/more-voice-and-dictation-languages",
+  "content_type": "text/html; charset=utf-8",
+  "title": "More voice and dictation languages | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23888,
+  "truncated": false,
+  "file": "cache/5e80856b0b76bafa.txt"
+ },
+ "https://help.openai.com/en/?q=Skydive%20free%20trial": {
+  "url": "https://help.openai.com/en/?q=Skydive%20free%20trial",
+  "fetched": "2026-12-19T12:47:58+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/?q=Skydive%20free%20trial",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 5408,
+  "truncated": false,
+  "file": "cache/eeb549e2f4cba558.txt"
+ },
+ "https://help.openai.com/en/?q=Skydive%20Windows": {
+  "url": "https://help.openai.com/en/?q=Skydive%20Windows",
+  "fetched": "2026-12-19T12:48:00+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/?q=Skydive%20Windows",
+  "content_type": "text/html; charset=utf-8",
+  "title": "OpenAI Help Center",
+  "kind": "html",
+  "chars": 5119,
+  "truncated": false,
+  "file": "cache/67bc70491b11aca7.txt"
+ },
+ "https://help.openai.com/en/articles/20001275": {
+  "url": "https://help.openai.com/en/articles/20001275",
+  "fetched": "2026-12-19T12:48:02+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Agentic tools in ChatGPT | OpenAI Help Center",
+  "kind": "html",
+  "chars": 30788,
+  "truncated": false,
+  "file": "cache/04c09bf65e54119d.txt"
  }
 }
