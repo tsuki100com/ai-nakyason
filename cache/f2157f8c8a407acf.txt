@@ -1,18 +1,18 @@
-URL: https://claude.com/claude-for-microsoft-365
-FINAL: https://claude.com/claude-for-microsoft-365
+URL: https://claude.com/changelog/skills-from-mcp-servers-are-generally-available
+FINAL: https://claude.com/changelog/skills-from-mcp-servers-are-generally-available
 STATUS: 200
-FETCHED: 2026-12-17T06:47:16+09:00
+FETCHED: 2026-12-20T06:47:00+09:00
 KIND: html
 
 ==== BODY ====
-Claude for Microsoft 365 | Claude by Anthropic
-(meta description: Claude works inside Excel, PowerPoint, Word, and Outlook. Edit your files, carry context across all four apps, and stay in control of every change.)
+Skills from MCP servers are now generally available | Claude by Anthropic
+(meta description: Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.)
 
-(meta og:title: Claude for Microsoft 365)
+(meta og:title: Skills from MCP servers are now generally available)
 
-(meta og:description: Claude works inside Excel, PowerPoint, Word, and Outlook. Edit your files, carry context across all four apps, and stay in control of every change.)
+(meta og:description: Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.)
 
-[Skip to main content](https://claude.com/claude-for-microsoft-365#main-content)
+[Skip to main content](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available#main-content)
 
 [](https://claude.com/)
 
@@ -32,13 +32,23 @@ Products
 
 - [Claude Tag](https://claude.com/product/tag)
 
-Specialized
+More from Claude
+
+- Specialized
+
+- Capabilities
+
+- Extensions
+
+- Models
+
+Product announcement
+
+[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
 
 - [Claude Security](https://claude.com/product/claude-security)
 
 - [Claude Science](https://claude.com/product/claude-science)
-
-Capabilities
 
 - [Artifacts](https://claude.com/features/artifacts)
 
@@ -48,15 +58,11 @@ Capabilities
 
 - [Skills](https://claude.com/skills)
 
-Extensions
-
 - [Claude in Chrome](https://claude.com/claude-in-chrome)
 
 - [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 
 - [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
-
-Models
 
 - [Mythos (including Fable)
 
@@ -96,7 +102,23 @@ Build with
 
 For developers
 
+- Docs and reference
+
+- Learn and community
+
+Featured story
+
+[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
+
 - [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
 
 - [Claude Academy
 
@@ -104,17 +126,9 @@ For developers
 
 - [Community](https://claude.com/community)
 
-- [Cookbooks
-
-](https://platform.claude.com/cookbook/)
-
 - [Developer blog
 
 ](https://claude.dev/)
-
-- [Platform Docs
-
-](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -122,7 +136,7 @@ For developers
 
 Enterprise
 
-Enterprise
+Products
 
 - [Overview](https://claude.com/solutions/enterprise)
 
@@ -132,15 +146,29 @@ Enterprise
 
 - [Claude Ship](https://claude.com/product/claude-ship)
 
-Use Cases
+Solutions
+
+- Use Cases
+
+- Departments
+
+- Industries
+
+More for enterprises
+
+- [Claude Partner Network](https://claude.com/partners)
+
+- [Startup program](https://claude.com/programs/startups)
+
+Featured story
+
+[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
 
 - [AI Agents](https://claude.com/solutions/agents)
 
 - [Coding](https://claude.com/solutions/coding)
 
 - [Commerce](https://claude.com/solutions/commerce)
-
-Departments
 
 - [Customer support](https://claude.com/solutions/customer-support)
 
@@ -149,8 +177,6 @@ Departments
 - [Legal](https://claude.com/solutions/legal)
 
 - [Sales](https://claude.com/solutions/sales)
-
-Industries
 
 - [Financial advisors](https://claude.com/solutions/financial-advisors)
 
@@ -170,15 +196,9 @@ Industries
 
 - [Nonprofits](https://claude.com/solutions/nonprofits)
 
-More for enterprises
-
-- [Claude Partner Network](https://claude.com/partners)
-
-- [Startup program](https://claude.com/programs/startups)
-
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -196,13 +216,25 @@ Insights
 
 - [Customer stories](https://claude.com/customers)
 
-- [Marketplace](https://claude.com/marketplace)
-
 - [Anthropic news
 
 ](https://www.anthropic.com/news)
 
-Learn
+Go further
+
+- Learn
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+- [Marketplace](https://claude.com/marketplace)
+
+Featured article
+
+[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
 
 - [Claude Academy
 
@@ -220,25 +252,27 @@ Learn
 
 ](https://academy.claude.com/use-cases)
 
-Connect
-
-- [Events
-
-](https://www.anthropic.com/events)
-
-- [Community](https://claude.com/community)
-
 Pricing
 
-- [Overview](https://claude.com/pricing)
+Plans
+
+- [Individual](https://claude.com/pricing)
+
+- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
 
 - [API](https://claude.com/pricing#api)
+
+Help choosing
+
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
 
 [Login](https://claude.ai/login)
 
 [Contact sales](https://claude.com/contact-sales)[Try Claude](https://claude.ai)
 
-- Claude for Microsoft 365
+- [Changelog](https://claude.com/changelog)/
+
+- Skills from MCP servers are now generally available
 
 Explore here
 
@@ -250,186 +284,94 @@ Ask questions about this page
 
 Copy as markdown
 
-# Claude for Microsoft 365
+[Generally available](https://claude.com/changelog?stage=ga)Dec 18, 2026
 
-Work without the window shuffle
+# Skills from MCP servers are now generally available
 
-Claude works inside Excel, PowerPoint, Word, and Outlook. Start in your inbox, end in the deck. It remembers everything in between.
+Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.
 
-[Install for Microsoft 365 (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview)[Install for Outlook (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010724?tab=Overview)
+Product[Claude](https://claude.com/changelog?product=claude)[Claude Code](https://claude.com/changelog?product=claude-code)
 
-## Claude for Excel
+Feature[Plugins](https://claude.com/changelog?feature=plugins)
 
-Ask about any cell, update assumptions without breaking formulas, and build models from scratch.
+Department[Engineering](https://claude.com/changelog?department=engineering)
 
-## Claude for PowerPoint
+Account type[Enterprise](https://claude.com/changelog?account=enterprise)[Individual](https://claude.com/changelog?account=individual)[Team](https://claude.com/changelog?account=team)
 
-Build slides in your template, edit what you've selected, and generate native charts and diagrams.
+Related links
 
-## Claude for Word
+- [Docs](https://code.claude.com/docs/en/mcp#use-skills-from-mcp-servers)
 
-Edit with tracked changes, respond to comment threads, and update content using company styles.
+ShareCopy link
 
-## Claude for Outlook
+[Skills over MCP](https://claude.com/changelog/mcp-servers-now-deliver-skills) is out of beta. When you connect an MCP server, it can give Claude skills, the instructions for doing a task well, alongside its tools. The feature is on for Pro, Max, and Ultra plans with no switch to set.
 
-Triage your inbox in one prompt, draft replies that wait for you to send, and find time across calendars.
+On Team and Enterprise plans, it's off by default, and your organization can turn it on. On January 21, 2027, it turns on by default for eligible Team and Enterprise members. Admins can keep it off by [changing two settings](https://code.claude.com/docs/en/mcp#mcp-skills-default-change) before then.
 
-## How teams use Claude for Microsoft 365
+## Earlier updates
 
-### Turn an email into a deliverable
+Dec 17, 2026
 
-Triage email, open the brief in Word, build the model in Excel, make the PowerPoint deck, draft the review invite. Context carries across each step.
+Dec 17, 2026
+## [Claude Sheets is now generally available](https://claude.com/changelog/claude-sheets-is-generally-available)
 
-### Clear your inbox before the meeting
+Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.
 
-Ask Claude what needs your attention, get replies drafted for a few quick wins, and open the brief from your inbox. The context comes with it into Word.
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
 
-### Build a model from a brief
+Dec 17, 2026
+## [Claude Whiteboards is now generally available](https://claude.com/changelog/claude-whiteboards-is-now-generally-available)
 
-Ask Claude to build the model behind your Word brief. It opens Excel, pulls the numbers from the doc, and builds real formulas across multiple tabs.
+Claude Whiteboards, where your team brainstorms with Claude on a shared board, is now generally available.
 
-### Draft in your template
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
 
-Point Claude at a brief, a dataset, or a thread. It drafts sections in your heading styles, populates tables in place, and keeps your numbering intact.
+Dec 17, 2026
+## [Claude Motion is now generally available](https://claude.com/changelog/claude-motion-is-now-generally-available)
 
-## The Claude you trust, inside Microsoft 365
+Claude Motion is now generally available on Team and Enterprise plans: animate your charts, text, shapes, and images, then change any word, number, or timing.
 
-### Every edit is reviewable
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+2
 
-Tracked changes in Word, highlighted cells in Excel, drafts that wait in Outlook. Nothing goes out or gets saved until you say so.
+Dec 17, 2026
+## [Claude Data certified queries and live sharing now generally available](https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga)
 
-### Your templates and formatting
+Certified queries and live sharing in Claude Data are now out of beta.
 
-Claude uses your rules, whether for slide masters, heading styles, formula structures, or numbering so you stay on brand.
+[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
 
-### Enterprise security, built in
+Dec 17, 2026
+## [Smart Reports MCP is now available in beta](https://claude.com/changelog/smart-reports-mcp)
 
-Sign in with a Claude account, or connect through your existing cloud provider. Works within your existing compliance framework.
+Smart Reports MCP lets Claude Enterprise admins ask Claude in a chat how their organization uses Claude.
 
-How can Claude help?
+[Beta](https://claude.com/changelog?stage=beta)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)+4
 
-Open the brief in Word and start the memo from our firm template.
+Dec 17, 2026
+## [Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers](https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta)
 
-[Copy prompt (opens in new tab)](https://claude.ai/new?q=Open+the+brief+in+Word+and+start+the+memo+from+our+firm+template.)
+Companies building products on Claude can now offer their eligible customers zero data retention with Enterprise Frontier Safeguards, now in beta.
 
-How can Claude help?
+[Beta](https://claude.com/changelog?stage=beta)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)[Safeguards](https://claude.com/changelog?feature=safeguards)+3
 
-Turn this updated analysis into the SteerCo deck in the Acme template.
+Dec 17, 2026
+## [Dictate with quick write](https://claude.com/changelog/dictate-with-quick-write)
 
-[Copy prompt (opens in new tab)](https://claude.ai/new?q=Turn+this+updated+analysis+into+the+SteerCo+deck+in+the+Acme+template.)
+Quick write, now rolling out in beta, lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11), and what you say is typed where your cursor is.
 
-How can Claude help?
+[Beta](https://claude.com/changelog?stage=beta)[Voice](https://claude.com/changelog?feature=voice)[Claude](https://claude.com/changelog?product=claude)+2
 
-Find 30 minutes with everyone on this thread next week
+Dec 17, 2026
+## [Claude can now translate conversations out loud](https://claude.com/changelog/claude-translates-face-to-face-conversations)
 
-[Copy prompt (opens in new tab)](https://claude.ai/new?q=Find+30+minutes+with+everyone+on+this+thread+next+week)
+With live translation, now in beta, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you.
 
-1 of 3
+[Beta](https://claude.com/changelog?stage=beta)[Voice](https://claude.com/changelog?feature=voice)[Claude](https://claude.com/changelog?product=claude)+1
 
-Blog post
+View more
+[All updates
 
-Claude for Excel, PowerPoint, Word, and Outlook are generally available on all paid plans.
-[Read blog](https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook)
-
-### What customers are saying
-
-“Claude for M365 is being rapidly adopted by ServiceNow. Claude does the work in Excel itself, instead of asking us to move content between tools, driving step change in productivity.”
-
-Rajeev Sethi, GVP Enterprise Technologies
-
-“We can instruct Claude to build a style guide from an executive's prior written communications so our EAs can draft their emails in their voice. That's high-leverage work the team would never have time to set up by hand.”
-
-Ben Letalik, Sr. Director, Digital Transformation & Innovation
-
-“Our investment professionals live in data and analytical models, and Claude for Excel meets them there. Analysts are using it to build and update coverage models, separate signal from noise, and pressure-test their work — all with a step-change in efficiency.”
-
-Atte Lahtiranta, Head of Core Engineering
-
-“Claude enables a seamless transition from rough ideas to polished, branded deliverables across presentation, document and spreadsheet applications without disrupting the workflow. That end-to-end consistency has been a significant time-saver, especially when quality, formatting, and speed all matter.”
-
-Vivek Kulkarni, US AI Transformation Leader
-
-“Claude in Excel allows my teams to build an initial version of complex models faster, enabling them to focus on refining the model, pressure testing inputs and assumption, and exploring more scenarios and trade-offs. This helps us have richer and deeper discussions with our clients earlier.”
-
-Gene Rapoport, Head of Private Equity AI Practice
-
-“Claude for M365 is being rapidly adopted by ServiceNow. Claude does the work in Excel itself, instead of asking us to move content between tools, driving step change in productivity.”
-
-Rajeev Sethi, GVP Enterprise Technologies
-
-“We can instruct Claude to build a style guide from an executive's prior written communications so our EAs can draft their emails in their voice. That's high-leverage work the team would never have time to set up by hand.”
-
-Ben Letalik, Sr. Director, Digital Transformation & Innovation
-
-“Our investment professionals live in data and analytical models, and Claude for Excel meets them there. Analysts are using it to build and update coverage models, separate signal from noise, and pressure-test their work — all with a step-change in efficiency.”
-
-Atte Lahtiranta, Head of Core Engineering
-
-“Claude enables a seamless transition from rough ideas to polished, branded deliverables across presentation, document and spreadsheet applications without disrupting the workflow. That end-to-end consistency has been a significant time-saver, especially when quality, formatting, and speed all matter.”
-
-Vivek Kulkarni, US AI Transformation Leader
-
-“Claude in Excel allows my teams to build an initial version of complex models faster, enabling them to focus on refining the model, pressure testing inputs and assumption, and exploring more scenarios and trade-offs. This helps us have richer and deeper discussions with our clients earlier.”
-
-Gene Rapoport, Head of Private Equity AI Practice
-
-“Claude for M365 is being rapidly adopted by ServiceNow. Claude does the work in Excel itself, instead of asking us to move content between tools, driving step change in productivity.”
-
-Rajeev Sethi, GVP Enterprise Technologies
-
-1/5
-
-## Core capabilities across the apps you use every day
-
-### One conversation across all your apps
-
-Context carries from Outlook to Word to Excel to PowerPoint. Change one thing, and every open file catches up.
-
-### Deploy through your preferred cloud
-
-Connect through Microsoft Foundry, Amazon Bedrock, or Gemini Enterprise Agent Platform credentials.
-
-### Bring any document into the conversation
-
-Drop a PDF or doc into any sidebar. Claude reads it alongside your open file and references it in other apps.
-
-### Turn workflows into Skills
-
-When a process is right, save it as a skill. The team can use it the same way in all four apps.
-
-[Learn more](https://claude.com/skills)
-
-### Type or talk, whichever is faster
-
-Use dictation to talk to Claude in a sidebar instead of typing.
-
-### Access connectors
-
-Pull context from outside sources directly from the sidebar.
-
-[Learn more](https://claude.com/connectors)
-
-## FAQ
-
-### Where is this available?
-
-Claude for Excel, PowerPoint, Word, and Outlook are generally available on all paid Claude plans.
-
-### Can I connect through my cloud provider?
-
-Yes. Claude for Microsoft 365 is available on Amazon Bedrock, Gemini Enterprise Agent Platform, and Microsoft Foundry.
-
-### Does Claude preserve my formatting and templates?
-
-Yes. Claude inherits your heading styles, slide masters, formula conventions, and numbering. Edit one section without disturbing the rest.
-
-### Can Claude send an email without me seeing it first?
-
-No. Drafts and calendar invites open in Outlook's native compose form and wait for you to click send.
-
-## Get started with Claude for Microsoft 365
-
-[Install for Microsoft 365 (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010725?tab=Overview)[Install for Outlook (opens in new tab)](https://marketplace.microsoft.com/en-us/product/office/WA200010724?tab=Overview)
+](https://claude.com/changelog)
 
 [](https://claude.com/)
 
@@ -542,6 +484,8 @@ No. Drafts and calendar invites open in Outlook's native compose form and wait f
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
@@ -744,6 +688,8 @@ No. Drafts and calendar invites open in Outlook's native compose form and wait f
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
@@ -862,4 +808,4 @@ English
 
 ==== JSON-LD ====
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is this available?","acceptedAnswer":{"@type":"Answer","text":"Claude for Excel, PowerPoint, Word, and Outlook are generally available on all paid Claude plans."}},{"@type":"Question","name":"Can I connect through my cloud provider?","acceptedAnswer":{"@type":"Answer","text":"Yes. Claude for Microsoft 365 is available on Amazon Bedrock, Gemini Enterprise Agent Platform, and Microsoft Foundry."}},{"@type":"Question","name":"Does Claude preserve my formatting and templates?","acceptedAnswer":{"@type":"Answer","text":"Yes. Claude inherits your heading styles, slide masters, formula conventions, and numbering. Edit one section without disturbing the rest."}},{"@type":"Question","name":"Can Claude send an email without me seeing it first?","acceptedAnswer":{"@type":"Answer","text":"No. Drafts and calendar invites open in Outlook's native compose form and wait for you to click send."}}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Skills from MCP servers are now generally available"}]}

@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/files-now-work-with-connectors
 FINAL: https://claude.com/changelog/files-now-work-with-connectors
 STATUS: 200
-FETCHED: 2026-12-19T19:46:38+09:00
+FETCHED: 2026-12-20T06:46:58+09:00
 KIND: html
 
 ==== BODY ====
@@ -319,14 +319,12 @@ Project tags is now generally available for eligible Claude Enterprise organizat
 
 [Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)+5
 
-Dec 17, 2026
+Dec 18, 2026
+## [Skills from MCP servers are now generally available](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available)
 
-Dec 17, 2026
-## [Claude Sheets is now generally available](https://claude.com/changelog/claude-sheets-is-generally-available)
+Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.
 
-Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.
-
-[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
+[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+5
 
 View more
 [All updates

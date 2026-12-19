@@ -1,16 +1,16 @@
 URL: https://help.openai.com/ja-jp/articles/20001756
 FINAL: https://help.openai.com/ja-jp/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex
 STATUS: 200
-FETCHED: 2026-12-19T12:46:36+09:00
+FETCHED: 2026-12-20T06:47:16+09:00
 KIND: html
 
 ==== BODY ====
-End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center
-(meta og:title: End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center)
+ChatGPT と Codex の Intel 搭載 Mac 向けサポート終了 | OpenAI Help Center
+(meta og:title: ChatGPT と Codex の Intel 搭載 Mac 向けサポート終了 | OpenAI Help Center)
 
-(meta description: Check whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.)
+(meta description: お使いの Mac が影響を受けるかどうかと、サポート対象のバージョンの ChatGPT または Codex を引き続き利用する方法をご確認ください。)
 
-(meta og:description: Check whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.)
+(meta og:description: お使いの Mac が影響を受けるかどうかと、サポート対象のバージョンの ChatGPT または Codex を引き続き利用する方法をご確認ください。)
 
 [OpenAI Support](https://help.openai.com/ja-jp)
 
@@ -23,93 +23,95 @@ Language日本語
 
 - [macOSアプリ](https://help.openai.com/ja-jp/collections/9403039-macos-app)
 
-- End of Intel Mac support for ChatGPT and Codex
+- ChatGPT と Codex の Intel 搭載 Mac 向けサポート終了
 
-この記事は、選択された言語ではまだご利用いただけません。代わりに英語版を表示しています。
+このページは機械翻訳されています。[元の英語の記事を表示](https://help.openai.com/resources/translation-view-redirect?articleId=20001756&routeLanguage=ja-jp&redirectTo=%2Fen%2Farticles%2F20001756-end-of-intel-mac-support-for-chatgpt-and-codex)。
 
-# End of Intel Mac support for ChatGPT and Codex
+この翻訳についてフィードバックを送信
 
-Check whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.
+# ChatGPT と Codex の Intel 搭載 Mac 向けサポート終了
 
-更新日: 6 hours ago
+お使いの Mac が影響を受けるかどうかと、サポート対象のバージョンの ChatGPT または Codex を引き続き利用する方法をご確認ください。
 
-# Overview
+更新日: 40 minutes ago
 
-On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs. This is not a breaking change.
+# 概要
 
-Apple [completed its transition](https://developer.apple.com/news/?id=w5ngl9k2) to Apple silicon with macOS 27, the first major macOS release that requires it. We’re making the same transition for ChatGPT and Codex, focusing development and testing on Macs with Apple silicon.
+OpenAI は 2027 年 1 月 15 日をもって、Intel 搭載 Mac 向けの ChatGPT デスクトップアプリ、Codex CLI（codex exec を含む）、Codex IDE 拡張機能の公式サポートを終了します。今回の変更で既存の機能が使えなくなることはありません。
 
-Receiving an email or seeing a notice in the app doesn’t end support early. You can check which version you use without uninstalling anything.
+Apple は、macOS のメジャーリリースとして初めて Apple シリコンを必須とした macOS 27 で、Apple シリコンへの[移行を完了しました](https://developer.apple.com/news/?id=w5ngl9k2)。OpenAI も ChatGPT と Codex で同様の移行を進めており、Apple シリコン搭載 Mac 向けの開発とテストに注力しています。
 
-We don’t plan to disable existing installations. If you’re using an Intel version on a Mac with Apple silicon, you can install the native version on the same Mac. If your Mac has an Intel processor, you’ll need to move to a Mac with Apple silicon to keep using a supported version on macOS.
+メールが届いたり、アプリ内にお知らせが表示されたりしても、サポートが予定より早く終了することはありません。何もアンインストールせずに、お使いのバージョンを確認できます。
 
-This change also applies to Macs managed by your organization, including those in Enterprise and Edu workspaces. If you believe you are affected, contact your IT team.
+すでにインストールされているアプリやツールを無効にする予定はありません。Apple シリコン搭載 Mac で Intel 版をお使いの場合は、そのまま同じ Mac にネイティブ版をインストールできます。Intel プロセッサ搭載 Mac をお使いの場合、macOS でサポート対象のバージョンを引き続き利用するには、Apple シリコン搭載 Mac に移行する必要があります。
 
-You can still use [ChatGPT on the web](https://chatgpt.com/) for regular chats. To reopen a task that ran only on your Mac, use the desktop app on that Mac.
+この変更は、Enterprise や Edu のワークスペースで使用している Mac を含め、組織が管理する Mac にも適用されます。影響を受ける可能性がある場合は、IT 部門にお問い合わせください。
 
-ChatGPT Classic has a separate retirement date. If you use Classic, see: [Moving to the new ChatGPT desktop app](https://help.openai.com/articles/20001276).
+通常のチャットには、引き続き[ウェブ版 ChatGPT](https://chatgpt.com/) をご利用いただけます。お使いの Mac 上でのみ実行されたタスクを再度開くには、その Mac のデスクトップアプリを使用してください。
 
-# Check your Mac
+ChatGPT Classic の提供終了日は別途設定されています。Classic をお使いの場合は、[新しい ChatGPT デスクトップアプリへの移行](https://help.openai.com/articles/20001276)をご覧ください。
 
-Open the Apple menu > About This Mac and [check your processor](https://support.apple.com/en-us/116943).
+# お使いの Mac の確認
 
--
-Chip followed by an Apple chip name means your Mac has Apple silicon. If you already use the native version, you don’t need to do anything.
-
--
-Processor followed by an Intel processor name means your Mac is Intel-based. Updating macOS won’t change the processor.
-
-## Check the ChatGPT desktop app on Apple silicon
-
-Rosetta lets a Mac with Apple silicon run apps built for Intel processors. To [check which version of ChatGPT you have](https://support.apple.com/en-us/102527), follow these steps.
+Apple メニュー >「この Mac について」を開き、[プロセッサを確認してください](https://support.apple.com/en-us/116943)。
 
 -
-In Finder, select the ChatGPT app.
+「チップ」の横に Apple のチップ名が表示されている場合は、Apple シリコン搭載 Mac です。すでにネイティブ版をお使いの場合は、対応は不要です。
 
 -
-Go to File > Get Info.
+「プロセッサ」の横に Intel のプロセッサ名が表示されている場合は、Intel 搭載 Mac です。macOS をアップデートしても、プロセッサは変わりません。
+
+## Apple シリコン搭載 Mac での ChatGPT デスクトップアプリの確認
+
+Rosetta を使うと、Apple シリコン搭載 Mac で Intel プロセッサ向けに開発されたアプリを実行できます。[お使いの ChatGPT のバージョンを確認する](https://support.apple.com/en-us/102527)には、以下の手順に従ってください。
 
 -
-Check Kind. If you see Application (Intel), install the Apple silicon version. If you see Application (Apple silicon), you already have the native version.
-
-# Install the Apple silicon version
-
-On a Mac with Apple silicon, follow the instructions for each product you use. If your organization manages your software, ask your IT team to install the version for Apple silicon.
+Finder で ChatGPT アプリを選択します。
 
 -
-[Download ChatGPT](https://chatgpt.com/download/) and run the installer. After installing, check Kind in Finder again to confirm that the app runs on Apple silicon.
+「ファイル」>「情報を見る」の順に選択します。
 
 -
-For the Codex CLI, use the [standalone installer for macOS](https://learn.chatgpt.com/docs/codex/cli).
+「種類」を確認します。「アプリケーション（Intel）」と表示されている場合は、Apple シリコン版をインストールしてください。「アプリケーション（Apple シリコン）」と表示されている場合は、すでにネイティブ版がインストールされています。
+
+# Apple シリコン版のインストール
+
+Apple シリコン搭載 Mac で、お使いの製品ごとに以下の手順に従ってください。ソフトウェアを組織が管理している場合は、Apple シリコン版のインストールを IT 部門に依頼してください。
 
 -
-For the Codex IDE extension, follow the [installation instructions for your editor](https://learn.chatgpt.com/docs/codex/ide).
+[ChatGPT をダウンロード](https://chatgpt.com/download/)し、インストーラを実行してください。インストール後、Finder で再度「種類」を確認し、アプリが Apple シリコンでネイティブに動作することをご確認ください。
 
-# Move automated Codex jobs
+-
+Codex CLI には、[macOS 用のスタンドアロンインストーラ](https://learn.chatgpt.com/docs/codex/cli)を使用してください。
 
-If you use codex exec in [scripts or continuous integration](https://learn.chatgpt.com/docs/non-interactive-mode), check the machine that runs each job. It may be different from the Mac you use for development.
+-
+Codex IDE 拡張機能については、[お使いのエディタ向けのインストール手順](https://learn.chatgpt.com/docs/codex/ide)に従ってください。
 
-Move jobs that run on Intel-based Macs to an Apple silicon Mac or a compatible Linux runner. Run each job on the new machine and check that it finishes successfully before you switch over.
+# Codex の自動実行ジョブの移行
 
-# Before you switch Macs
+[スクリプトや継続的インテグレーション](https://learn.chatgpt.com/docs/non-interactive-mode)で codex exec を使用している場合は、各ジョブを実行しているマシンをご確認ください。開発に使用している Mac とは別のマシンで実行されている場合があります。
 
-Sign in to the same account and workspace on your new Mac. Your [regular ChatGPT conversations](https://help.openai.com/articles/9268871) stay in your account until you delete them or your workspace’s retention policy removes them.
+Intel 搭載 Mac で実行しているジョブは、Apple シリコン搭載 Mac または互換性のある Linux ランナーに移行してください。切り替える前に、新しいマシンで各ジョブを実行し、正常に完了することをご確認ください。
 
-If you use Work or Codex, open the files, repositories, and projects you need on the new Mac before you give up access to the old one. Seeing a conversation in your history doesn’t mean its files have moved. Learn how [local and cloud tasks](https://help.openai.com/articles/20001275) use your files.
+# 新しい Mac への移行前の確認事項
 
-# If you manage Macs for your organization
+新しい Mac で、これまでと同じアカウントとワークスペースにサインインしてください。[ChatGPT での通常の会話](https://help.openai.com/articles/9268871)は、ご自身で削除するか、ワークスペースの保持ポリシーに従って削除されるまで、アカウントに保存されます。
 
-Check each Mac’s processor and the version of each app installed on it.
+Work または Codex をお使いの場合は、以前の Mac にアクセスできるうちに、新しい Mac で必要なファイル、リポジトリ、プロジェクトを開いておいてください。履歴に会話が表示されていても、その会話で使用したファイルが移行されているとは限りません。[ローカルタスクとクラウドタスク](https://help.openai.com/articles/20001275)でファイルがどのように使用されるかをご確認ください。
 
-Use your [device management tools](https://learn.chatgpt.com/docs/enterprise/manage-app-updates) to test the Apple silicon version of ChatGPT with a small group before deploying it more widely. Check the Codex CLI, IDE extension, and computers that run automated jobs separately. Desktop app update settings don’t cover those tools.
+# 組織の Mac を管理している方へ
 
-Tell users when you’ll install the update and who to contact if they can’t switch by January 15.
+各 Mac のプロセッサと、インストールされている各アプリのバージョンをご確認ください。
 
-# What changes after January 15, 2027
+Apple シリコン版の ChatGPT を広く展開する前に、[デバイス管理ツール](https://learn.chatgpt.com/docs/enterprise/manage-app-updates)を使って少人数のグループでテストしてください。Codex CLI、IDE 拡張機能、自動実行ジョブを処理するコンピュータについては、それぞれ個別にご確認ください。デスクトップアプリの更新設定は、これらのツールには適用されません。
 
-Official support for Intel-based Macs ends on January 15, 2027. After that date, we may still release updated builds, but we can’t guarantee compatibility or fixes.
+アップデートのインストール予定日時と、1 月 15 日までに切り替えられない場合の問い合わせ先をユーザーにお知らせください。
 
-If you need to reinstall, check whether an Intel version is available before removing your current copy. If your organization manages your Mac, check with your IT team first.
+# 2027 年 1 月 15 日以降の変更点
+
+Intel 搭載 Mac の公式サポートは、2027 年 1 月 15 日に終了します。その後も更新版をリリースする場合がありますが、互換性や不具合の修正は保証できません。
+
+再インストールが必要な場合は、現在お使いのバージョンを削除する前に、Intel 版を入手できるかどうかをご確認ください。お使いの Mac を組織が管理している場合は、まず IT 部門にご確認ください。
 
 ## この記事は役に立ちましたか？
 

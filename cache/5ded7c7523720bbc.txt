@@ -1,7 +1,7 @@
 URL: https://help.openai.com/articles/20001756
 FINAL: https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex
 STATUS: 200
-FETCHED: 2026-12-19T19:46:43+09:00
+FETCHED: 2026-12-20T06:47:02+09:00
 KIND: html
 
 ==== BODY ====
@@ -29,7 +29,7 @@ LanguageEnglish
 
 Check whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.
 
-Updated: 13 hours ago
+Updated: 40 minutes ago
 
 # Overview
 

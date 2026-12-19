@@ -1,0 +1,98 @@
+URL: https://support.claude.com/ja/?q=connector%20files
+FINAL: https://support.claude.com/ja/?q=connector%20files
+STATUS: 200
+FETCHED: 2026-12-20T06:47:10+09:00
+KIND: html
+
+==== BODY ====
+検索結果: connector files | Anthropicヘルプセンター
+(meta og:title: 検索結果: connector files | Anthropicヘルプセンター)
+
+(meta og:description: 検索結果)
+
+(meta description: 検索結果)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/?q=connector%20files#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+# connector files の検索結果：10 件
+
+- [OneLogin SSO セットアップ「SAML Custom Connector」 を検索して、「SAML Custom Connector (Advanced)」 を選択してください。](https://support.claude.com/ja/articles/13917899-onelogin-sso-セットアップ)
+
+- [Chrome でのClaude のトラブルシューティングデスクトップ アプリの Connector 設定で Claude in Chrome トグルがアクティブでない場合は、Claude Desktop を再起動または更新してください。](https://support.claude.com/ja/articles/12902405-chrome-でのclaude-のトラブルシューティング)
+
+- [ゼロデータ保持組織内のワークスペースのデータ保持を有効にするBatch API、Files API、Claude Managed Agentセッションなど、動作するためにデータを保存する必要がある機能はカバーしていません。](https://support.claude.com/ja/articles/16824617-ゼロデータ保持組織内のワークスペースのデータ保持を有効にする)
+
+- [コネクタを使用してClaudeの機能を拡張するコネクタは Claude、Claude Desktop、Claude Code、および API（MCP Connector経由）全体で機能します。… 承認すると「That connector is already installed.」というエラーで失敗します。](https://support.claude.com/ja/articles/11176164-コネクタを使用してclaudeの機能を拡張する)
+
+- [ファイルを接続されたアプリに送信し、アプリからファイルを保存するコンピュータの Claude Code で保存したファイル
+ファイルは ~/.claude/projects の connector-downloads フォルダに保存され、Claude Code](https://support.claude.com/ja/articles/18534325-ファイルを接続されたアプリに送信し-アプリからファイルを保存する)
+
+- [Claude Compliance APIインテグレーションを始めるこれには、conversation promptおよびresponse data（chats、uploaded files、およびprojectsなど）が含まれます。… Sentra: projects、chats、prompts、およびfiles全体のsensitive dataを発見し、data exposure risksを特定し、data securityおよび… Teleskope: TeleskopはCompliance APIを使用してClaude Enterprise conversationsおよびfilesをsensitive dataについてスキャン](https://support.claude.com/ja/articles/15167101-claude-compliance-apiインテグレーションを始める)
+
+- [エンタープライズサーチを使用する「Select another MCP」を選択してコネクタディレクトリを開くか、「+ Add custom connector」を選択します。](https://support.claude.com/ja/articles/12489464-エンタープライズサーチを使用する)
+
+- [Team プランと Enterprise プランで Claude Cowork を使用するコネクタツール承認
+組織設定 Allow 「Always allow」 for connector tools（Organization settings > Cowork の Permissions](https://support.claude.com/ja/articles/13455879-team-プランと-enterprise-プランで-claude-cowork-を使用する)
+
+- [カスタムスキルの作成方法sharing - Marketing materials - Reports for clients ## Resources See the resources folder for logo files](https://support.claude.com/ja/articles/12512198-カスタムスキルの作成方法)
+
+- [Office エージェント用のカスタム OpenTelemetry コレクターを構成するfile.upload.size_bytes
+ファイルサイズ
+file.upload.mime_type
+MIMEタイプ
+file.upload.file_id
+Anthropic Files](https://support.claude.com/ja/articles/14447276-office-エージェント用のカスタム-opentelemetry-コレクターを構成する)
+
+[](https://support.claude.com/ja/)

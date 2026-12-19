@@ -1,7 +1,7 @@
 URL: https://help.openai.com/ja-jp?q=Intel%20Mac
 FINAL: https://help.openai.com/ja-jp?q=Intel%20Mac
 STATUS: 200
-FETCHED: 2026-12-19T12:46:42+09:00
+FETCHED: 2026-12-20T06:47:14+09:00
 KIND: html
 
 ==== BODY ====
@@ -25,7 +25,7 @@ Language日本語
 
 ## 検索結果: Intel Mac
 
-- [End of Intel Mac support for ChatGPT and CodexCheck whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.](https://help.openai.com/ja-jp/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
+- [ChatGPT と Codex の Intel 搭載 Mac 向けサポート終了お使いの Mac が影響を受けるかどうかと、サポート対象のバージョンの ChatGPT または Codex を引き続き利用する方法をご確認ください。](https://help.openai.com/ja-jp/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
 
 - [ChatGPT macOS アプリのダウンロードmacOS 版 ChatGPT デスクトップアプリをダウンロードし、対応する Mac のハードウェアとソフトウェア要件をご確認ください。](https://help.openai.com/ja-jp/articles/9275200-downloading-the-chatgpt-macos-app)
 
@@ -41,9 +41,9 @@ Language日本語
 
 - [Mac と Windows での Skydive の使い方思考のスピードでコンピューターを操作できます。](https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows)
 
-- [Mac 版 ChatGPT Classic でのチャットバー、ファイル、スクリーンショットの使い方チャットバーを開く方法や、チャットにファイルや写真を添付したり、スクリーンショットを共有したりする方法を紹介します。](https://help.openai.com/ja-jp/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac)
-
 - [ChatGPT macOS アプリのリリースノートChatGPT macOS アプリのアップデート情報](https://help.openai.com/ja-jp/articles/9703738-chatgpt-macos-app-release-notes)
+
+- [Mac 版 ChatGPT Classic でのチャットバー、ファイル、スクリーンショットの使い方チャットバーを開く方法や、チャットにファイルや写真を添付したり、スクリーンショットを共有したりする方法を紹介します。](https://help.openai.com/ja-jp/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac)
 
 - [MDM による ChatGPT デスクトップアプリのブラウザポリシー管理Windows、macOS、Linux の ChatGPT デスクトップアプリに Chromium の企業向けブラウザポリシーを展開し、確認する方法を説明します。](https://help.openai.com/ja-jp/articles/20001535-managing-chatgpt-desktop-browser-policies-with-mdm)
 
@@ -55,9 +55,9 @@ Language日本語
 
 - [ChatGPT for Intune のセットアップ管理者が iOS および iPadOS 上で ChatGPT for Intune を準備し、検証する方法。](https://help.openai.com/ja-jp/articles/20001232-setting-up-chatgpt-for-intune)
 
-- [Skydive holiday promoLearn who’s eligible, when your free hour resets, and how long the offer lasts.](https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo)
-
 - [Web とアプリの ChatGPT エラーに関するネットワーク推奨事項Web 上の ChatGPT で見られるエラーに関連するネットワーク設定の問題に対処するための一般的なヒントのガイダンス。](https://help.openai.com/ja-jp/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)
+
+- [Skydive ホリデーキャンペーンキャンペーンの対象者、1 時間の無料利用枠がリセットされるタイミング、キャンペーン期間についてご案内します。](https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo)
 
 - [Apple の連携機能を通じて ChatGPT を使用する際のデータの取り扱いについてApple の連携機能を通じて、連携済みの ChatGPT アカウントの有無にかかわらず、ChatGPT がデータをどのように処理するかをご確認ください。](https://help.openai.com/ja-jp/articles/9737562-how-your-data-is-handled-when-you-use-chatgpt-through-apples-integrations)
 
