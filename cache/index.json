@@ -260,7 +260,7 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-19T12:47:56+09:00",
+  "fetched": "2026-12-19T19:46:41+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
@@ -338,12 +338,12 @@
  },
  "https://claude.com/changelog/rss.xml": {
   "url": "https://claude.com/changelog/rss.xml",
-  "fetched": "2026-12-19T12:46:54+09:00",
+  "fetched": "2026-12-19T19:46:39+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/rss.xml",
   "content_type": "application/rss+xml; charset=utf-8",
   "kind": "xml",
-  "chars": 13825,
+  "chars": 16585,
   "truncated": false,
   "file": "cache/d88fd9b20cb5a64c.txt"
  },
@@ -1188,13 +1188,13 @@
  },
  "https://claude.com/changelog": {
   "url": "https://claude.com/changelog",
-  "fetched": "2026-12-18T19:47:09+09:00",
+  "fetched": "2026-12-19T19:46:44+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog",
   "content_type": "text/html; charset=utf-8",
   "title": "Changelog | Claude by Anthropic",
   "kind": "html",
-  "chars": 26571,
+  "chars": 26405,
   "truncated": false,
   "file": "cache/c9f9f4414357c08d.txt"
  },
@@ -2371,5 +2371,65 @@
   "chars": 5819,
   "truncated": false,
   "file": "cache/da31bd30c224af30.txt"
+ },
+ "https://claude.com/changelog/personal-finance-privacy-mode": {
+  "url": "https://claude.com/changelog/personal-finance-privacy-mode",
+  "fetched": "2026-12-19T19:46:37+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/personal-finance-privacy-mode",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Privacy mode for Personal Finance is now available | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23682,
+  "truncated": false,
+  "file": "cache/93cc5a8701c84f09.txt"
+ },
+ "https://claude.com/changelog/files-now-work-with-connectors": {
+  "url": "https://claude.com/changelog/files-now-work-with-connectors",
+  "fetched": "2026-12-19T19:46:38+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/files-now-work-with-connectors",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Transfer files with connectors | Claude by Anthropic",
+  "kind": "html",
+  "chars": 22397,
+  "truncated": false,
+  "file": "cache/aa16d50feadf7e0e.txt"
+ },
+ "https://support.claude.com/en/?q=profiles": {
+  "url": "https://support.claude.com/en/?q=profiles",
+  "fetched": "2026-12-19T19:46:40+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=profiles",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: profiles | Claude Help Center",
+  "kind": "html",
+  "chars": 5883,
+  "truncated": false,
+  "file": "cache/8a10b31cb5254850.txt"
+ },
+ "https://help.openai.com/articles/20001756": {
+  "url": "https://help.openai.com/articles/20001756",
+  "fetched": "2026-12-19T19:46:43+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
+  "content_type": "text/html; charset=utf-8",
+  "title": "End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center",
+  "kind": "html",
+  "chars": 6018,
+  "truncated": false,
+  "file": "cache/5ded7c7523720bbc.txt"
+ },
+ "https://www.anthropic.com/research": {
+  "url": "https://www.anthropic.com/research",
+  "fetched": "2026-12-19T19:46:45+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/research",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Research \\ Anthropic",
+  "kind": "html",
+  "chars": 14493,
+  "truncated": false,
+  "file": "cache/7ab67efe45f0a8af.txt"
  }
 }

@@ -1,0 +1,404 @@
+URL: https://www.anthropic.com/research
+FINAL: https://www.anthropic.com/research
+STATUS: 200
+FETCHED: 2026-12-19T19:46:45+09:00
+KIND: html
+
+==== BODY ====
+Research \ Anthropic
+(meta description: Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.)
+
+(meta og:title: Research)
+
+(meta og:description: Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.)
+
+[Skip to main content](https://www.anthropic.com/research#main-content)
+
+[News](https://www.anthropic.com/news)ResearchPolicyCommitments
+
+[
+
+](https://www.anthropic.com/)
+
+Company
+
+Try Claude
+
+[](https://www.anthropic.com/search)
+
+#
+Our research teams study the inner workings of AI models, stress-test their limits, and track their effects in the real world.
+
+[
+## Alignment
+](https://www.anthropic.com/research/team/alignment)
+50 posts
+
+Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
+
+[
+## Economics
+](https://www.anthropic.com/research/team/economics)
+32 posts
+
+Studies and monitors the impact of AI systems on individuals, firms, and economies.
+
+[
+## Engineering
+](https://www.anthropic.com/engineering)
+30 posts
+
+Builds the infrastructure and systems that make Claude reliable and trustworthy.
+
+[
+## Frontier Red Team
+](https://www.anthropic.com/research/team/frontier-red-team)
+40 posts
+
+Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
+
+[
+## Interpretability
+](https://www.anthropic.com/research/team/interpretability)
+35 posts
+
+Studies how large language models work internally as a foundation for AI safety.
+
+[
+## Societal Impacts
+](https://www.anthropic.com/research/team/societal-impacts)
+26 posts
+
+Studies how AI affects people, both individually and collectively.
+
+[
+## Science
+](https://www.anthropic.com/science)
+23 posts
+
+Explores how AI can increase the pace of scientific progress through both research and collaborations.
+
+[
+## Alignment
+](https://www.anthropic.com/research/team/alignment)
+50 posts
+
+Works to understand the risks of AI models and develops ways to ensure future ones remain helpful, honest, and harmless.
+
+[
+## Economics
+](https://www.anthropic.com/research/team/economics)
+32 posts
+
+Studies and monitors the impact of AI systems on individuals, firms, and economies.
+
+[
+## Engineering
+](https://www.anthropic.com/engineering)
+30 posts
+
+Builds the infrastructure and systems that make Claude reliable and trustworthy.
+
+[
+## Frontier Red Team
+](https://www.anthropic.com/research/team/frontier-red-team)
+40 posts
+
+Stress-tests AI systems to understand the full extent of their current capabilities and anticipate what comes next.
+
+[
+## Interpretability
+](https://www.anthropic.com/research/team/interpretability)
+35 posts
+
+Studies how large language models work internally as a foundation for AI safety.
+
+[
+## Societal Impacts
+](https://www.anthropic.com/research/team/societal-impacts)
+26 posts
+
+Studies how AI affects people, both individually and collectively.
+
+[
+## Science
+](https://www.anthropic.com/science)
+23 posts
+
+Explores how AI can increase the pace of scientific progress through both research and collaborations.
+
+01/07
+
+- [](https://www.anthropic.com/conjectures)
+
+- [](https://www.anthropic.com/institute/scaling-agents)
+
+- [](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+
+- [](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+- [](https://institute.anthropic.com/your-thoughts-on-ai)
+
+[Science](https://www.anthropic.com/science)
+Dec 17, 2026
+[
+## Introducing Claude Conjectures
+](https://www.anthropic.com/conjectures)
+Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
+
+[Agents](https://www.anthropic.com/search?topic=agents)
+Dec 15, 2026
+[
+## Evidence from scaling agents at Anthropic
+](https://www.anthropic.com/institute/scaling-agents)
+Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.
+
+[Science](https://www.anthropic.com/science)
+Dec 8, 2026
+[
+## A new dwarf planet, hidden in public data
+](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Dec 15, 2026
+[
+## Anthropic Economic Index report: Undercurrents
+](https://www.anthropic.com/research/economic-index-december-2026-report)
+Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+Dec 10, 2026
+[
+## Your thoughts on AI, 2026
+](https://institute.anthropic.com/your-thoughts-on-ai)
+In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.
+
+01
+
+/
+
+05
+
+226
+
+ARTICLES
+
+Filter
+
+Most recentGallery view
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+[Science](https://www.anthropic.com/science)
+Dec 17, 2026
+
+### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+
+Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.
+
+Dec 17, 2026
+
+### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
+
+FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs.
+
+Dec 15, 2026
+
+### [Evidence from scaling agents at Anthropic](https://www.anthropic.com/institute/scaling-agents)
+
+Agents now outnumber employees at Anthropic—and do longer, more open-ended work in larger teams. We test how much sooner larger teams reach results in AI R&D and science.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Dec 15, 2026
+
+### [Anthropic Economic Index data release: December 2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)
+
+We’re now publishing Anthropic Economic Index data monthly, so researchers, policymakers, and the public can track how AI use changes over time. This release covers data through October 2026.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Dec 15, 2026
+
+### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+Labor productivity is growing faster in US industries that are more exposed to AI, although AI is likely not the only cause. So far, AI hasn’t visibly affected unemployment or wages, but career plans and job tasks are changing.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Dec 10, 2026
+
+### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
+
+Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does?
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+Dec 10, 2026
+
+### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+
+In October 2026, we interviewed nearly 500,000 people about what they wanted from AI.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+Dec 9, 2026
+
+### [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
+
+How well-known problems in political economy map to the problems that arise when large groups of AI agents work together.
+
+[Science](https://www.anthropic.com/science)
+Dec 8, 2026
+
+### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+
+Nolan Koblischke, a PhD student in astrophysics at the University of Toronto, explains how he used Claude to find a bright new dwarf planet candidate in public telescope archives, in parallel with a team at MIT.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Dec 7, 2026
+
+### [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
+
+We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.
+
+Dec 4, 2026
+
+### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+
+Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
+
+Dec 3, 2026
+
+### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
+
+We look at how people used Claude during the 2026 US midterms. On Election Day, about 10% of US Claude.ai conversations touched on politics, and most election conversations involved users seeking information.
+
+[Societal Impacts](https://www.anthropic.com/research/team/societal-impacts)
+Dec 2, 2026
+
+### [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
+
+We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.
+
+[Engineering](https://www.anthropic.com/engineering)
+Nov 25, 2026
+
+### [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust)
+
+How we migrated our Messages API from Python to Rust.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Nov 23, 2026
+
+### [Working with AI](https://www.anthropic.com/research/working-with-ai)
+
+We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.
+
+[Science](https://www.anthropic.com/science)
+Nov 17, 2026
+
+### [Claude solves two open problems in the physics of black holes](https://www.anthropic.com/research/claude-black-hole-physics)
+
+Claude has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.
+
+[Frontier Red Team](https://www.anthropic.com/research/team/frontier-red-team)
+Nov 16, 2026
+
+### [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
+
+We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.
+
+[Engineering](https://www.anthropic.com/engineering)
+Nov 13, 2026
+
+### [Building strong safety evaluations](https://www.anthropic.com/research/building-strong-safety-evaluations)
+
+Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.
+
+[Science](https://www.anthropic.com/science)
+Nov 9, 2026
+
+### [Testing Claude on real-world electronics design](https://www.anthropic.com/research/claude-electronics-design)
+
+We asked Claude Fable 5.2 to design three electronic devices from short prompts: a speakerphone, a voice-assistant hub, and a handheld virtual pet. Diode Computers built working prototypes from its files.
+
+[Science](https://www.anthropic.com/science)
+Nov 6, 2026
+
+### [Teaching AI to build scientific models](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models)
+
+In this guest post, Jakob Macke, Daniel Gedon, and Stefan Wahl discuss how AI is starting to change the scientific modeling process, from construction to interpretation.
+
+[Engineering](https://www.anthropic.com/engineering)
+Nov 6, 2026
+
+### [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
+
+For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.
+
+[Economics](https://www.anthropic.com/research/team/economics)
+Nov 5, 2026
+
+### [AI for scientific discovery: How researchers use Claude](https://www.anthropic.com/research/how-researchers-use-claude)
+
+We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.
+
+[Science](https://www.anthropic.com/science)
+Nov 4, 2026
+
+### [Investigating vault particles with Claude](https://www.anthropic.com/research/investigating-vault-particles-with-claude)
+
+We’re sharing another finding from Anthropic’s biology research lab: the first 3D structure of a vault particle found in prokaryotic cells. Here, we describe how Claude helped at each step of this research.
+
+Nov 2, 2026
+
+### [Progress on provable inference for large language models](https://www.anthropic.com/research/provable-inference)
+
+We have made progress on a type of cryptographic proof known as a “zkSNARK.” In this post, we share some of that progress, primarily through a system we call FlashProve.
+
+See more
+
+[](https://www.anthropic.com/)
+
+### Research
+
+### Policy
+
+### Commitments
+
+### Company
+
+### Products
+
+### Models
+
+### Solutions
+
+### Help and security
+
+### Terms and policies
+
+### Our mission
+
+Anthropic is a Public Benefit Corporation. Our mission is the responsible development and maintenance of advanced AI for the long-term benefit of humanity.
+
+### Log in
+
+- [Claude.ai](https://claude.ai/)
+
+- [Claude console](https://platform.claude.com/)
+
+© 2026 Anthropic PBC
+
+- [](https://www.youtube.com/@anthropic-ai)
+
+- [](https://x.com/AnthropicAI)
+
+- [](https://www.linkedin.com/company/anthropicresearch)

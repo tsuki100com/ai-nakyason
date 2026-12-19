@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/rss.xml
 FINAL: https://claude.com/changelog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-19T12:46:54+09:00
+FETCHED: 2026-12-19T19:46:39+09:00
 KIND: xml
 
 ==== BODY ====
@@ -12,8 +12,70 @@ KIND: xml
     <link>https://claude.com/changelog</link>
     <description>New features, improvements and fixes across Claude.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:29:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:13:12 GMT</lastBuildDate>
     <atom:link href="https://claude.com/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>The self-hosted Agent Proxy for Claude Code is now available in beta</title>
+      <link>https://claude.com/changelog/proxy-for-self-hosted-claude-code</link>
+      <guid>https://claude.com/changelog/proxy-for-self-hosted-claude-code</guid>
+      <pubDate>Fri, 18 Dec 2026 21:13:12 GMT</pubDate>
+    </item>
+    <item>
+      <title>Saved logins for Claude&apos;s browser tasks</title>
+      <link>https://claude.com/changelog/saved-logins-for-browser-tasks</link>
+      <guid>https://claude.com/changelog/saved-logins-for-browser-tasks</guid>
+      <pubDate>Fri, 18 Dec 2026 20:51:21 GMT</pubDate>
+      <media:content url="https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Give Claude tasks in voice mode</title>
+      <link>https://claude.com/changelog/request-work-in-voice-mode</link>
+      <guid>https://claude.com/changelog/request-work-in-voice-mode</guid>
+      <pubDate>Fri, 18 Dec 2026 18:59:17 GMT</pubDate>
+    </item>
+    <item>
+      <title>Auto mode changes on February 16, 2027</title>
+      <link>https://claude.com/changelog/auto-mode-changes-february-16</link>
+      <guid>https://claude.com/changelog/auto-mode-changes-february-16</guid>
+      <pubDate>Fri, 18 Dec 2026 18:54:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Web search turns on by default</title>
+      <link>https://claude.com/changelog/web-search-on-by-default</link>
+      <guid>https://claude.com/changelog/web-search-on-by-default</guid>
+      <pubDate>Fri, 18 Dec 2026 17:58:56 GMT</pubDate>
+    </item>
+    <item>
+      <title>Usage and estimated spend views are now available in Claude for Government</title>
+      <link>https://claude.com/changelog/government-usage-and-spend-views</link>
+      <guid>https://claude.com/changelog/government-usage-and-spend-views</guid>
+      <pubDate>Fri, 18 Dec 2026 17:58:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>Your library is now available</title>
+      <link>https://claude.com/changelog/your-library</link>
+      <guid>https://claude.com/changelog/your-library</guid>
+      <pubDate>Fri, 18 Dec 2026 17:44:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Have Claude find verification codes on Team plans</title>
+      <link>https://claude.com/changelog/claude-finds-verification-codes</link>
+      <guid>https://claude.com/changelog/claude-finds-verification-codes</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <media:content url="https://assets.claude.com/d9cdba30c5d563c5edd11c20aa1e4311b4181515.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Project tags is now generally available</title>
+      <link>https://claude.com/changelog/project-tags-is-now-generally-available</link>
+      <guid>https://claude.com/changelog/project-tags-is-now-generally-available</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>You can now enter PINs and API keys in a secure form</title>
+      <link>https://claude.com/changelog/secure-form-pins-and-api-keys</link>
+      <guid>https://claude.com/changelog/secure-form-pins-and-api-keys</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Claude Data certified queries and live sharing now generally available</title>
       <link>https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga</link>
@@ -43,6 +105,18 @@ KIND: xml
       <link>https://claude.com/changelog/connect-multiple-google-accounts</link>
       <guid>https://claude.com/changelog/connect-multiple-google-accounts</guid>
       <pubDate>Thu, 17 Dec 2026 19:20:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>More voice and dictation languages</title>
+      <link>https://claude.com/changelog/more-voice-and-dictation-languages</link>
+      <guid>https://claude.com/changelog/more-voice-and-dictation-languages</guid>
+      <pubDate>Thu, 17 Dec 2026 18:40:01 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude can now translate conversations out loud</title>
+      <link>https://claude.com/changelog/claude-translates-face-to-face-conversations</link>
+      <guid>https://claude.com/changelog/claude-translates-face-to-face-conversations</guid>
+      <pubDate>Thu, 17 Dec 2026 18:11:10 GMT</pubDate>
     </item>
     <item>
       <title>Dictate with quick write</title>
@@ -230,26 +304,6 @@ KIND: xml
       <guid>https://claude.com/changelog/auto-model-router-beta</guid>
       <pubDate>Mon, 14 Dec 2026 16:19:29 GMT</pubDate>
       <media:content url="https://assets.claude.com/7532f93e9988f2244464b5c7cadfbe8d7e67633c.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
-    </item>
-    <item>
-      <title>Ask Claude for a Home Screen widget</title>
-      <link>https://claude.com/changelog/home-screen-widgets-from-claude</link>
-      <guid>https://claude.com/changelog/home-screen-widgets-from-claude</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
-      <media:content url="https://assets.claude.com/93434662a47d12f8b6b07c07d7fc98f1f927b103.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
-    </item>
-    <item>
-      <title>Ask about your VS Code terminal</title>
-      <link>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</link>
-      <guid>https://claude.com/changelog/vs-code-reads-terminal-and-tabs</guid>
-      <pubDate>Mon, 14 Dec 2026 02:59:29 GMT</pubDate>
-      <media:content url="https://assets.claude.com/de521a73817aa092ac7eed5e1c55b39c40cb39ef.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
-    </item>
-    <item>
-      <title>Also shipped this week: December 7–11</title>
-      <link>https://claude.com/changelog/also-shipped-december-7-2026</link>
-      <guid>https://claude.com/changelog/also-shipped-december-7-2026</guid>
-      <pubDate>Sun, 13 Dec 2026 21:43:47 GMT</pubDate>
     </item>
   </channel>
 </rss>
