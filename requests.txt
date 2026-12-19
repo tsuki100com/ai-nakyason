@@ -1,5 +1,2 @@
-id: 20261219T104741-d4cd9992
-https://claude.com/changelog/request-work-in-voice-mode
-https://claude.com/changelog/web-search-on-by-default
-https://claude.com/changelog/your-library
-https://claude.com/changelog/more-voice-and-dictation-languages
+id: 20261219T214440-5269dbdf
+sources
