@@ -1,9 +1,4 @@
-id: 20261219T104619-49ed5f7a
-https://claude.com/changelog/personal-finance-privacy-mode
-https://claude.com/changelog/files-now-work-with-connectors
-https://claude.com/changelog/rss.xml
-https://support.claude.com/en/?q=profiles
-https://support.claude.com/sitemap.xml
-https://help.openai.com/articles/20001756
-https://claude.com/changelog
-https://www.anthropic.com/research
+id: 20261219T104700-9f5f5fcb
+https://claude.com/changelog/more-voice-and-dictation-languages
+https://www.anthropic.com/engineering
+https://www.anthropic.com/news/risk-report-updates
