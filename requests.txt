@@ -1,3 +1,2 @@
-id: 20261218T215445-5bc457c9
-https://ai.nakyason.com/articles/google-gemini-helium/
-https://ai.nakyason.com/articles/openai-chatgpt-gpt-live-1-2-video/
+id: 20261219T034427-d546341a
+sources
