@@ -1,8 +1,6 @@
-id: 20261219T214746-61826d74
-https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them
-https://support.claude.com/ja/articles/18534325
-https://support.claude.com/ja/articles/11176164-コネクタを使用してclaudeの機能を拡張する
-https://claude.com/changelog/claude-profiles-on-max-plans
-https://www.anthropic.com/legal/supported-regions
-https://openai.com/chatgpt/desktop/
-https://help.openai.com/en/articles/20001756
+id: 20261219T214843-75a3ae81
+https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
+https://support.claude.com/ja/articles/18519800
+https://help.openai.com/articles/20001276
+https://chatgpt.com/download/
+https://help.openai.com/en/collections/9403039-macos-app
