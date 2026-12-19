@@ -1,0 +1,68 @@
+URL: https://help.openai.com/ja-jp?q=Skydive
+FINAL: https://help.openai.com/ja-jp?q=Skydive
+STATUS: 200
+FETCHED: 2026-12-19T12:46:47+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI ヘルプセンター)
+
+(meta og:description: OpenAI ヘルプセンター)
+
+(meta description: OpenAI ヘルプセンター)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+Language日本語
+[ログイン](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fja-jp%253Fq%253DSkydive)
+
+## 検索結果: Skydive
+
+- [Skydive holiday promoLearn who’s eligible, when your free hour resets, and how long the offer lasts.](https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo)
+
+- [Mac と Windows での Skydive の使い方思考のスピードでコンピューターを操作できます。](https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows)
+
+- [OpenAI Daybreak Trusted Access の利用要件Daybreak Blue と Red の利用資格とセキュリティ要件を確認できます。個人と組織の申請に必要な事項も紹介します。](https://help.openai.com/ja-jp/articles/20001734-openai-daybreak-trusted-access-requirements)
+
+- [クイックスタート - Amazon Bedrock 上の Daybreak BlueAmazon Bedrock で Daybreak Blue をセットアップし、Codex Security で初めてのスキャンを実行します。](https://help.openai.com/ja-jp/articles/20001755-quickstart-daybreak-blue-on-amazon-bedrock)
+
+- [Amazon Bedrock 上の Daybreak Blue単一の AWS アカウントで Daybreak Blue の利用を申請・登録し、アクセスを確認する方法を説明します。](https://help.openai.com/ja-jp/articles/20001738-daybreak-blue-on-amazon-bedrock)
+
+- [OpenAI Daybreak — Trusted AccessDaybreak の概要、対応する機能、アクセスの申請方法をご紹介します。](https://help.openai.com/ja-jp/articles/20001258-openai-daybreak-trusted-access)
+
+- [エンタープライズ Daybreak オンボーディング企業向け Daybreak オンボーディングの完了、API プロジェクトでの対象 Daybreak モデルの有効化、アクセス検証、設定問題の修正、範囲を限定した初回ワークフローの準備方法。](https://help.openai.com/ja-jp/articles/20001261-enterprise-daybreak-onboarding)
+
+- [Apps SDK を使った開発Apps SDK とモデルコンテキストプロトコルを使用して、ChatGPT アプリを開発、テストし、公開に備えます。](https://help.openai.com/ja-jp/articles/12515353-building-with-the-apps-sdk)
+
+- [OpenAI Daybreak：チームのアクセス設定承認済みの ChatGPT・Codex ユーザーと API プロジェクトで、Daybreak Blue または Red を有効にします。](https://help.openai.com/ja-jp/articles/20001531-openai-daybreak-set-up-access-for-your-team)
+
+- [OpenAI Daybreak 移行・組織統合ガイドDaybreak の移行に向けて準備し、メインの API 組織と ChatGPT または Codex ワークスペースでアクセス制御を設定します。](https://help.openai.com/ja-jp/articles/20001532-openai-daybreak-migration-org-consolidation-guide)
+
+- [Sora の提供終了について知っておくべきことSora の提供終了について、コンテンツのエクスポート、データ削除、返金、クレジットなどの情報をご確認ください。](https://help.openai.com/ja-jp/articles/20001152-what-to-know-about-the-sora-discontinuation)
+
+- [高度なアカウントセキュリティ高度なアカウントセキュリティへの登録方法、追加される保護、利用対象者について説明します。](https://help.openai.com/ja-jp/articles/20001221-advanced-account-security)
+
+- [Daybreak Trusted Access - トラブルシューティングDaybreak Trusted Access の個人向けアカウントセキュリティ要件、確認手続き、API プロジェクト設定、モデルへのアクセス、サイバーセキュリティに関する安全性メッセージの問題に対処する方法を説明します。](https://help.openai.com/ja-jp/articles/20001259-daybreak-trusted-access-troubleshooting)
+
+- [Codex でのスクリーンショット撮影と動画録画Capture プラグインを使うと、動作中のアプリの変更点をスクリーンショットや短い動画で示せます。](https://help.openai.com/ja-jp/articles/20001731-capturing-screenshots-and-videos-in-codex)
+
+- [ChatGPT Space 入門ページを作成・整理し、ChatGPT を活用しながらドキュメントを共同編集できます。](https://help.openai.com/ja-jp/articles/20001549-getting-started-with-space-in-chatgpt)
+
+- [OpenAI API の探索を始めるには？OpenAI API での開発を始めるためのリソース](https://help.openai.com/ja-jp/articles/4936851-how-do-i-start-exploring-the-openai-api)
+
+- [OpenAI アカウントを保護するパスキーパスキーの仕組みと、OpenAI アカウントにパスキーを追加・管理する方法について説明します。](https://help.openai.com/ja-jp/articles/20001039-passkeys-to-secure-your-openai-account)
+
+- [Codex CLI での Daybreak の利用このガイドでは、Codex CLI で Daybreak を有効にする方法、自動化ワークフローや SDK 連携向けの設定方法、アクセスや応答拒否に関する問題の解決方法を説明します。](https://help.openai.com/ja-jp/articles/20001607-using-daybreak-in-codex-cli)
+
+- [OpenAI 製品向けシングルサインオン（SSO）の設定対象となる OpenAI 製品について、ID プロバイダーを接続し、ドメインを確認して、シングルサインオンを設定します。](https://help.openai.com/ja-jp/articles/9534785-single-sign-on-sso-setup-for-openai-products)
+
+- [広告マネージャーでのキャンペーン配信開始広告マネージャーでキャンペーンを作成し、広告グループや広告を追加して、配信開始前に設定を確認する方法をご紹介します。](https://help.openai.com/ja-jp/articles/20001209-launching-campaigns-in-ads-manager)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定

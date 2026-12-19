@@ -1,0 +1,68 @@
+URL: https://help.openai.com/en/?q=Apple%20Reminders
+FINAL: https://help.openai.com/en/?q=Apple%20Reminders
+STATUS: 200
+FETCHED: 2026-12-19T12:46:50+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%253Fq%253DApple%252BReminders)
+
+## Search results for: Apple Reminders
+
+- [Using your dot on Apple WatchLearn how to sign in with your iPhone, switch workspaces, and manage ChatGPT notifications on your Apple Watch.](https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch)
+
+- [Setting up ChatGPT with Apple IntelligenceConnect ChatGPT to Apple Intelligence features, customize your experience, and manage your settings anytime.](https://help.openai.com/en/articles/10269382-setting-up-chatgpt-with-apple-intelligence)
+
+- [The Meetings plugin in ChatGPTLearn how to set up the Meetings plugin, have notes taken for you, and turn those notes into action.](https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt)
+
+- [Scheduled tasks in ChatGPTAutomate your work with tasks in ChatGPT.](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+
+- [Work with Apps on macOSChatGPT for macOS can now work with your apps, starting with coding tools like IDEs, terminals, and Notes.](https://help.openai.com/en/articles/10119604-work-with-apps-on-macos)
+
+- [ChatGPT macOS app release notesNotes on updates to the ChatGPT macOS app](https://help.openai.com/en/articles/9703738-chatgpt-macos-app-release-notes)
+
+- [How to add OpenAI apps to your macOS application allowlistAdd OpenAI's macOS applications to an enterprise allowlist using the current developer Team ID and signing certificate details.](https://help.openai.com/en/articles/20001159-how-to-add-openai-apps-to-your-macos-application-allowlist)
+
+- [Using the ChatGPT mobile app (classic experience)Find your chats and projects in the sidebar and manage your settings in the classic ChatGPT experience on iPhone, iPad, and Android.](https://help.openai.com/en/articles/8142208-using-the-chatgpt-mobile-app-classic-experience)
+
+- [How your data is handled when you use ChatGPT through Apple’s integrationsLearn how ChatGPT processes your data through Apple's integrations, with or without a connected ChatGPT account.](https://help.openai.com/en/articles/9737562-how-your-data-is-handled-when-you-use-chatgpt-through-apples-integrations)
+
+- [Moving to the new ChatGPT desktop appLearn how to move from the Codex app or the previous ChatGPT desktop app.](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app)
+
+- [Memory in ChatGPTLearn how ChatGPT uses memory to personalize responses and how to review, change, or remove remembered information.](https://help.openai.com/en/articles/8590148-memory-in-chatgpt)
+
+- [Outlook Email and Calendar apps in ChatGPTLearn how to use the Outlook Email and Calendar apps with ChatGPT, including shared and delegated mailboxes and calendars, people lookup, and contact management actions.](https://help.openai.com/en/articles/12512241-outlook-email-and-calendar-apps-in-chatgpt)
+
+- [Connected apps in ChatGPTUse connected apps to bring information and actions into ChatGPT.](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)
+
+- [End of Intel Mac support for ChatGPT and CodexCheck whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
+
+- [ChatGPT RecordCapture and summarize meetings and voice notes with ChatGPT Record.](https://help.openai.com/en/articles/11487532-chatgpt-record)
+
+- [Using the new experience in the ChatGPT mobile appLearn how to use Home and More in the new ChatGPT mobile experience on iPhone and Android to find chats, open projects, and pin shortcuts.](https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app)
+
+- [Plugin use cases and promptsUse these example prompts for writing, coding, and analysis.](https://help.openai.com/en/articles/12084614-plugin-use-cases-and-prompts)
+
+- [Connecting and managing app accounts in ChatGPTLearn how to connect the right provider account, review requested access, manage multiple accounts, and disconnect an app.](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt)
+
+- [Using Skydive on Mac and WindowsUse your computer at the speed of thought.](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)
+
+- [Using College Planner in ChatGPTOrganize college application requirements, deadlines, and financial-aid steps in a plan you can return to.](https://help.openai.com/en/articles/20001603-using-college-planner-in-chatgpt)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

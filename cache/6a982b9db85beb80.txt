@@ -1,0 +1,68 @@
+URL: https://help.openai.com/en/?q=Alarms%20iPhone
+FINAL: https://help.openai.com/en/?q=Alarms%20iPhone
+STATUS: 200
+FETCHED: 2026-12-19T12:46:49+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%253Fq%253DAlarms%252BiPhone)
+
+## Search results for: Alarms iPhone
+
+- [Using your dot on Apple WatchLearn how to sign in with your iPhone, switch workspaces, and manage ChatGPT notifications on your Apple Watch.](https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch)
+
+- [Using the ChatGPT mobile app (classic experience)Find your chats and projects in the sidebar and manage your settings in the classic ChatGPT experience on iPhone, iPad, and Android.](https://help.openai.com/en/articles/8142208-using-the-chatgpt-mobile-app-classic-experience)
+
+- [Using ChatGPT in CarPlayUse ChatGPT in Apple CarPlay to start or resume voice conversations while you drive.](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay)
+
+- [Setting up ChatGPT with Apple IntelligenceConnect ChatGPT to Apple Intelligence features, customize your experience, and manage your settings anytime.](https://help.openai.com/en/articles/10269382-setting-up-chatgpt-with-apple-intelligence)
+
+- [Using the new experience in the ChatGPT mobile appLearn how to use Home and More in the new ChatGPT mobile experience on iPhone and Android to find chats, open projects, and pin shortcuts.](https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app)
+
+- [Using locked chats in ChatGPTLearn how to protect saved chats with an account PIN and manage access, memory, files, and related privacy settings.](https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt)
+
+- [Resolving access issues for ChatGPT Mac or iOS Apps with Cloudflare Zero TrustResolve access issues with the ChatGPT macOS or iOS apps when your organization uses Cloudflare Zero Trust.](https://help.openai.com/en/articles/10496569-resolving-access-issues-for-chatgpt-mac-or-ios-apps-with-cloudflare-zero-trust)
+
+- [ChatGPT iOS app: Upgrading to a paid subscriptionUpgrade to a paid ChatGPT plan on the web or in the iOS app and understand Apple subscription requirements.](https://help.openai.com/en/articles/7905739-chatgpt-ios-app-upgrading-to-a-paid-subscription)
+
+- [How to add OpenAI apps to your macOS application allowlistAdd OpenAI's macOS applications to an enterprise allowlist using the current developer Team ID and signing certificate details.](https://help.openai.com/en/articles/20001159-how-to-add-openai-apps-to-your-macos-application-allowlist)
+
+- [How your data is handled when you use ChatGPT through Apple’s integrationsLearn how ChatGPT processes your data through Apple's integrations, with or without a connected ChatGPT account.](https://help.openai.com/en/articles/9737562-how-your-data-is-handled-when-you-use-chatgpt-through-apples-integrations)
+
+- [The Meetings plugin in ChatGPTLearn how to set up the Meetings plugin, have notes taken for you, and turn those notes into action.](https://help.openai.com/en/articles/20001546-the-meetings-plugin-in-chatgpt)
+
+- [ChatGPT VoiceTalk with ChatGPT in real time, and share your camera or screen in eligible mobile Voice conversations.](https://help.openai.com/en/articles/20001274-chatgpt-voice)
+
+- [How do I avoid being charged twice if I subscribe to ChatGPT on iOS, Android, and the web?Prevent duplicate ChatGPT subscription charges across the Apple App Store, Google Play, and chatgpt.com.](https://help.openai.com/en/articles/20001043-how-do-i-avoid-being-charged-twice-if-i-subscribe-to-chatgpt-on-ios-android-and-the-web)
+
+- [Troubleshooting the ChatGPT mobile appTroubleshoot crashes, sign-in failures, and device-check errors in the ChatGPT iOS and Android apps.](https://help.openai.com/en/articles/7910461-troubleshooting-the-chatgpt-mobile-app)
+
+- [Why am I receiving a ‘Suspicious Activity Alert’?Understand suspicious activity alerts and take steps to secure your OpenAI account.](https://help.openai.com/en/articles/10471992-why-am-i-receiving-a-suspicious-activity-alert)
+
+- [Passkeys to secure your OpenAI accountLearn how passkeys work and how to add or manage passkeys for your OpenAI account.](https://help.openai.com/en/articles/20001039-passkeys-to-secure-your-openai-account)
+
+- [Scheduled tasks in ChatGPTAutomate your work with tasks in ChatGPT.](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+
+- [Troubleshooting ChatGPT subscription access and account changesFind the ChatGPT account linked to your subscription and resolve account-related purchase errors.](https://help.openai.com/en/articles/20001056-troubleshooting-chatgpt-subscription-access-and-account-changes)
+
+- [Connecting and managing app accounts in ChatGPTLearn how to connect the right provider account, review requested access, manage multiple accounts, and disconnect an app.](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt)
+
+- [Elevated Risk labelsUnderstand Elevated Risk labels and the additional security considerations for connected apps and web access.](https://help.openai.com/en/articles/20001062-elevated-risk-labels)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences

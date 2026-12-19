@@ -1,0 +1,68 @@
+URL: https://help.openai.com/ja-jp?q=Intel%20Mac
+FINAL: https://help.openai.com/ja-jp?q=Intel%20Mac
+STATUS: 200
+FETCHED: 2026-12-19T12:46:42+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI ヘルプセンター)
+
+(meta og:description: OpenAI ヘルプセンター)
+
+(meta description: OpenAI ヘルプセンター)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+Language日本語
+[ログイン](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fja-jp%253Fq%253DIntel%252BMac)
+
+## 検索結果: Intel Mac
+
+- [End of Intel Mac support for ChatGPT and CodexCheck whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.](https://help.openai.com/ja-jp/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
+
+- [ChatGPT macOS アプリのダウンロードmacOS 版 ChatGPT デスクトップアプリをダウンロードし、対応する Mac のハードウェアとソフトウェア要件をご確認ください。](https://help.openai.com/ja-jp/articles/9275200-downloading-the-chatgpt-macos-app)
+
+- [Mac 版 ChatGPT Classic 用アプリ連携拡張機能のインストールVisual Studio Code または互換性のあるエディターを ChatGPT Classic のアプリ連携機能に接続します。](https://help.openai.com/ja-jp/articles/10128592-installing-the-work-with-apps-extension-for-chatgpt-classic-on-mac)
+
+- [OpenAIアプリをmacOSのアプリケーション許可リストに追加する方法現在の開発元 Team ID と署名証明書の詳細を使って、OpenAI の macOS アプリを企業の許可リストに追加します。](https://help.openai.com/ja-jp/articles/20001159-how-to-add-openai-apps-to-your-macos-application-allowlist)
+
+- [新しい ChatGPT デスクトップアプリへの移行Codex アプリまたは従来の ChatGPT デスクトップアプリからの移行方法をご案内します。](https://help.openai.com/ja-jp/articles/20001276-moving-to-the-new-chatgpt-desktop-app)
+
+- [macOSでアプリと連携するChatGPT for macOS がアプリと連携できるようになりました。まずは IDE、ターミナル、メモなどのコーディングツールから対応します。](https://help.openai.com/ja-jp/articles/10119604-work-with-apps-on-macos)
+
+- [Apple Intelligence での ChatGPT 設定ChatGPT を Apple Intelligence 機能に接続し、体験をカスタマイズして、いつでも設定を管理できます。](https://help.openai.com/ja-jp/articles/10269382-setting-up-chatgpt-with-apple-intelligence)
+
+- [Mac と Windows での Skydive の使い方思考のスピードでコンピューターを操作できます。](https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows)
+
+- [Mac 版 ChatGPT Classic でのチャットバー、ファイル、スクリーンショットの使い方チャットバーを開く方法や、チャットにファイルや写真を添付したり、スクリーンショットを共有したりする方法を紹介します。](https://help.openai.com/ja-jp/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac)
+
+- [ChatGPT macOS アプリのリリースノートChatGPT macOS アプリのアップデート情報](https://help.openai.com/ja-jp/articles/9703738-chatgpt-macos-app-release-notes)
+
+- [MDM による ChatGPT デスクトップアプリのブラウザポリシー管理Windows、macOS、Linux の ChatGPT デスクトップアプリに Chromium の企業向けブラウザポリシーを展開し、確認する方法を説明します。](https://help.openai.com/ja-jp/articles/20001535-managing-chatgpt-desktop-browser-policies-with-mdm)
+
+- [Cloudflare Zero Trust 環境での ChatGPT の Mac 版・iOS 版アプリのアクセス問題の解決方法組織で Cloudflare Zero Trust を使用している場合に、ChatGPT の macOS／iOS アプリへのアクセスに関する問題を解決します。](https://help.openai.com/ja-jp/articles/10496569-resolving-access-issues-for-chatgpt-mac-or-ios-apps-with-cloudflare-zero-trust)
+
+- [ChatGPT の Meetings プラグインMeetings プラグインの設定から、メモの自動作成、そのメモを具体的な行動につなげる方法までをご紹介します。](https://help.openai.com/ja-jp/articles/20001546-the-meetings-plugin-in-chatgpt)
+
+- [ChatGPT デスクトップアプリの内蔵ブラウザーの使用ChatGPT から離れずに、閲覧、サインイン、ファイルのダウンロード、ページのレビューを行えます。](https://help.openai.com/ja-jp/articles/20001277-using-the-built-in-browser-in-the-chatgpt-desktop-app)
+
+- [ChatGPT for Intune のセットアップ管理者が iOS および iPadOS 上で ChatGPT for Intune を準備し、検証する方法。](https://help.openai.com/ja-jp/articles/20001232-setting-up-chatgpt-for-intune)
+
+- [Skydive holiday promoLearn who’s eligible, when your free hour resets, and how long the offer lasts.](https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo)
+
+- [Web とアプリの ChatGPT エラーに関するネットワーク推奨事項Web 上の ChatGPT で見られるエラーに関連するネットワーク設定の問題に対処するための一般的なヒントのガイダンス。](https://help.openai.com/ja-jp/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)
+
+- [Apple の連携機能を通じて ChatGPT を使用する際のデータの取り扱いについてApple の連携機能を通じて、連携済みの ChatGPT アカウントの有無にかかわらず、ChatGPT がデータをどのように処理するかをご確認ください。](https://help.openai.com/ja-jp/articles/9737562-how-your-data-is-handled-when-you-use-chatgpt-through-apples-integrations)
+
+- [ChatGPT リリースノートChatGPT の最新の更新情報とリリースノートをご確認ください。](https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes)
+
+- [Enterprise ワークスペースでのブラウザ操作とコンピューター操作の管理Codex 管理者は、アプリ内ブラウザへのアクセスを管理し、Codex によるウェブサイトやデスクトップアプリの操作を制御できます。ポリシーは、ワークスペース全体または選択したグループに適用できます。](https://help.openai.com/ja-jp/articles/20001510-manage-browser-and-computer-use-in-your-enterprise-workspace)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定

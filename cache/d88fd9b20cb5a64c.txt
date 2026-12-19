@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/rss.xml
 FINAL: https://claude.com/changelog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-18T19:47:07+09:00
+FETCHED: 2026-12-19T12:46:54+09:00
 KIND: xml
 
 ==== BODY ====
@@ -19,6 +19,12 @@ KIND: xml
       <link>https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga</link>
       <guid>https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga</guid>
       <pubDate>Thu, 17 Dec 2026 20:29:59 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude Whiteboards is now generally available</title>
+      <link>https://claude.com/changelog/claude-whiteboards-is-now-generally-available</link>
+      <guid>https://claude.com/changelog/claude-whiteboards-is-now-generally-available</guid>
+      <pubDate>Thu, 17 Dec 2026 20:29:46 GMT</pubDate>
     </item>
     <item>
       <title>Smart Reports MCP is now available in beta</title>
@@ -44,6 +50,19 @@ KIND: xml
       <guid>https://claude.com/changelog/dictate-with-quick-write</guid>
       <pubDate>Thu, 17 Dec 2026 14:45:45 GMT</pubDate>
       <media:content url="https://assets.claude.com/87d3809941efed2ffb9db6cd34dd8b32cbfbf965.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Claude Sheets is now generally available</title>
+      <link>https://claude.com/changelog/claude-sheets-is-generally-available</link>
+      <guid>https://claude.com/changelog/claude-sheets-is-generally-available</guid>
+      <pubDate>Thu, 17 Dec 2026 13:56:24 GMT</pubDate>
+      <media:content url="https://assets.claude.com/8ebe0d9b855259bc06981428976162a843695189.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Claude Motion is now generally available</title>
+      <link>https://claude.com/changelog/claude-motion-is-now-generally-available</link>
+      <guid>https://claude.com/changelog/claude-motion-is-now-generally-available</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Sign in to plugins with your Claude account</title>
@@ -231,80 +250,6 @@ KIND: xml
       <link>https://claude.com/changelog/also-shipped-december-7-2026</link>
       <guid>https://claude.com/changelog/also-shipped-december-7-2026</guid>
       <pubDate>Sun, 13 Dec 2026 21:43:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>Claude status page uptime now measured by successful requests</title>
-      <link>https://claude.com/changelog/status-page-uptime-from-requests</link>
-      <guid>https://claude.com/changelog/status-page-uptime-from-requests</guid>
-      <pubDate>Fri, 11 Dec 2026 16:26:48 GMT</pubDate>
-      <media:content url="https://assets.claude.com/7ff38b3e4d4aa919520d768c287391983636aa54.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
-    </item>
-    <item>
-      <title>Dispatch in Claude Cowork is now retired</title>
-      <link>https://claude.com/changelog/dispatch-is-now-retired</link>
-      <guid>https://claude.com/changelog/dispatch-is-now-retired</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Request full Microsoft 365 files</title>
-      <link>https://claude.com/changelog/request-full-microsoft-365-files</link>
-      <guid>https://claude.com/changelog/request-full-microsoft-365-files</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bringing QuickBooks Financial Platform into Claude</title>
-      <link>https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude</link>
-      <guid>https://claude.com/changelog/bringing-quickbooks-financial-platform-into-claude</guid>
-      <pubDate>Fri, 11 Dec 2026 03:18:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Computer use in Claude Code is now in beta on Team and Enterprise</title>
-      <link>https://claude.com/changelog/computer-use-in-claude-code-team-enterprise</link>
-      <guid>https://claude.com/changelog/computer-use-in-claude-code-team-enterprise</guid>
-      <pubDate>Thu, 10 Dec 2026 21:21:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Admin API for project tags is now available</title>
-      <link>https://claude.com/changelog/project-tags-admin-api-beta</link>
-      <guid>https://claude.com/changelog/project-tags-admin-api-beta</guid>
-      <pubDate>Thu, 10 Dec 2026 21:21:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Enterprise organizations can now delete Claude Tag sessions</title>
-      <link>https://claude.com/changelog/delete-claude-tag-sessions</link>
-      <guid>https://claude.com/changelog/delete-claude-tag-sessions</guid>
-      <pubDate>Thu, 10 Dec 2026 21:20:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>Custom data retention now covers most Cowork scheduled task runs</title>
-      <link>https://claude.com/changelog/retention-covers-scheduled-task-runs</link>
-      <guid>https://claude.com/changelog/retention-covers-scheduled-task-runs</guid>
-      <pubDate>Thu, 10 Dec 2026 21:20:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>People you share Claude Docs with can now export them</title>
-      <link>https://claude.com/changelog/docs-export-any-access</link>
-      <guid>https://claude.com/changelog/docs-export-any-access</guid>
-      <pubDate>Thu, 10 Dec 2026 21:20:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>Claude Duet is out of research preview</title>
-      <link>https://claude.com/changelog/claude-duet-out-of-research-preview</link>
-      <guid>https://claude.com/changelog/claude-duet-out-of-research-preview</guid>
-      <pubDate>Thu, 10 Dec 2026 18:47:29 GMT</pubDate>
-      <media:content url="https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
-    </item>
-    <item>
-      <title>Accept artifact invites with your existing Claude account</title>
-      <link>https://claude.com/changelog/accept-artifact-invites-existing-account</link>
-      <guid>https://claude.com/changelog/accept-artifact-invites-existing-account</guid>
-      <pubDate>Thu, 10 Dec 2026 18:41:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Claude Mythos 5.2 is now available in AWS GovCloud (US)</title>
-      <link>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</link>
-      <guid>https://claude.com/changelog/claude-mythos-5-2-in-aws-govcloud</guid>
-      <pubDate>Thu, 10 Dec 2026 17:25:42 GMT</pubDate>
     </item>
   </channel>
 </rss>

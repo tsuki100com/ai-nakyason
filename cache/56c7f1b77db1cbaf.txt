@@ -1,0 +1,68 @@
+URL: https://help.openai.com/ja-jp?q=Apple%20Reminders
+FINAL: https://help.openai.com/ja-jp?q=Apple%20Reminders
+STATUS: 200
+FETCHED: 2026-12-19T12:46:52+09:00
+KIND: html
+
+==== BODY ====
+OpenAI Help Center
+(meta og:title: OpenAI Help Center)
+
+(meta description: OpenAI Help Center)
+
+(meta og:description: OpenAI Help Center)
+
+(meta og:title: OpenAI ヘルプセンター)
+
+(meta og:description: OpenAI ヘルプセンター)
+
+(meta description: OpenAI ヘルプセンター)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+Language日本語
+[ログイン](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fja-jp%253Fq%253DApple%252BReminders)
+
+## 検索結果: Apple Reminders
+
+- [Apple Watch での dot の使い方Apple Watch で iPhone を使ってサインインする方法、ワークスペースを切り替える方法、ChatGPT の通知を管理する方法をご紹介します。](https://help.openai.com/ja-jp/articles/20001746-using-your-dot-on-apple-watch)
+
+- [Apple Intelligence での ChatGPT 設定ChatGPT を Apple Intelligence 機能に接続し、体験をカスタマイズして、いつでも設定を管理できます。](https://help.openai.com/ja-jp/articles/10269382-setting-up-chatgpt-with-apple-intelligence)
+
+- [ChatGPT の Meetings プラグインMeetings プラグインの設定から、メモの自動作成、そのメモを具体的な行動につなげる方法までをご紹介します。](https://help.openai.com/ja-jp/articles/20001546-the-meetings-plugin-in-chatgpt)
+
+- [ChatGPT のスケジュール済みタスクChatGPT のタスクで作業を自動化します。](https://help.openai.com/ja-jp/articles/10291617-scheduled-tasks-in-chatgpt)
+
+- [macOSでアプリと連携するChatGPT for macOS がアプリと連携できるようになりました。まずは IDE、ターミナル、メモなどのコーディングツールから対応します。](https://help.openai.com/ja-jp/articles/10119604-work-with-apps-on-macos)
+
+- [ChatGPT macOS アプリのリリースノートChatGPT macOS アプリのアップデート情報](https://help.openai.com/ja-jp/articles/9703738-chatgpt-macos-app-release-notes)
+
+- [OpenAIアプリをmacOSのアプリケーション許可リストに追加する方法現在の開発元 Team ID と署名証明書の詳細を使って、OpenAI の macOS アプリを企業の許可リストに追加します。](https://help.openai.com/ja-jp/articles/20001159-how-to-add-openai-apps-to-your-macos-application-allowlist)
+
+- [ChatGPT モバイルアプリの使い方（従来のデザイン）iPhone、iPad、Android 向け ChatGPT の従来のデザインで、サイドバーからチャットやプロジェクトを探し、設定を管理する方法をご案内します。](https://help.openai.com/ja-jp/articles/8142208-using-the-chatgpt-mobile-app-classic-experience)
+
+- [Apple の連携機能を通じて ChatGPT を使用する際のデータの取り扱いについてApple の連携機能を通じて、連携済みの ChatGPT アカウントの有無にかかわらず、ChatGPT がデータをどのように処理するかをご確認ください。](https://help.openai.com/ja-jp/articles/9737562-how-your-data-is-handled-when-you-use-chatgpt-through-apples-integrations)
+
+- [新しい ChatGPT デスクトップアプリへの移行Codex アプリまたは従来の ChatGPT デスクトップアプリからの移行方法をご案内します。](https://help.openai.com/ja-jp/articles/20001276-moving-to-the-new-chatgpt-desktop-app)
+
+- [ChatGPT のメモリChatGPT がメモリを使って応答をパーソナライズする仕組みと、記憶された情報を確認、変更、削除する方法をご紹介します。](https://help.openai.com/ja-jp/articles/8590148-memory-in-chatgpt)
+
+- [ChatGPT の Outlook メール／カレンダーアプリChatGPT で Outlook Email アプリと Outlook Calendar アプリを使用する方法を説明します。共有メールボックスや委任メールボックス、共有カレンダーや委任カレンダー、ユーザー検索、連絡先管理アクションについても扱います。](https://help.openai.com/ja-jp/articles/12512241-outlook-email-and-calendar-apps-in-chatgpt)
+
+- [ChatGPT の接続済みアプリ接続済みアプリを使って、ChatGPT で情報を取得したり、アクションを実行したりできます。](https://help.openai.com/ja-jp/articles/11487775-connected-apps-in-chatgpt)
+
+- [End of Intel Mac support for ChatGPT and CodexCheck whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.](https://help.openai.com/ja-jp/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
+
+- [ChatGPT Record録音モードで、会議や音声メモを録音・要約できます。](https://help.openai.com/ja-jp/articles/11487532-chatgpt-record)
+
+- [ChatGPT モバイルアプリの新しいインターフェースの使い方iPhone と Android 向けの新しい ChatGPT アプリで、「ホーム」と「その他」からチャットを探す方法や、プロジェクトを開く方法、ショートカットを固定する方法をご紹介します。](https://help.openai.com/ja-jp/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app)
+
+- [プラグインのユースケースとプロンプト文章作成、コーディング、分析には、以下のプロンプト例をお使いください。](https://help.openai.com/ja-jp/articles/12084614-plugin-use-cases-and-prompts)
+
+- [ChatGPT でのアプリアカウントの接続と管理適切なプロバイダーのアカウントの接続、要求されたアクセス権限の確認、複数アカウントの管理、アプリの接続解除の方法を説明します。](https://help.openai.com/ja-jp/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt)
+
+- [Mac と Windows での Skydive の使い方思考のスピードでコンピューターを操作できます。](https://help.openai.com/ja-jp/articles/20001745-using-skydive-on-mac-and-windows)
+
+- [ChatGPT での College Planner の使い方大学の出願要件や期限、学資援助の申請手順を、いつでも確認できるプランに整理できます。](https://help.openai.com/ja-jp/articles/20001603-using-college-planner-in-chatgpt)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定
