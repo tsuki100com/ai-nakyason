@@ -281,18 +281,6 @@
   "truncated": false,
   "file": "cache/6d774fb398060e90.txt"
  },
- "https://www.anthropic.com/supported-countries": {
-  "url": "https://www.anthropic.com/supported-countries",
-  "fetched": "2026-12-17T06:48:30+09:00",
-  "status": 200,
-  "final_url": "https://www.anthropic.com/legal/supported-regions",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Supported Regions Policy \\ Anthropic",
-  "kind": "html",
-  "chars": 5094,
-  "truncated": false,
-  "file": "cache/ee541eb58836f886.txt"
- },
  "https://flowmusic.google/": {
   "url": "https://flowmusic.google/",
   "fetched": "2026-12-17T12:49:18+09:00",
@@ -467,66 +455,6 @@
   "truncated": false,
   "file": "cache/1b0d3f6ab7d7354b.txt"
  },
- "https://support.google.com/gemininotebook/answer/17670842?hl=en": {
-  "url": "https://support.google.com/gemininotebook/answer/17670842?hl=en",
-  "fetched": "2026-12-17T06:48:15+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/17670842?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Manage your Gemini Notebook usage limits - Computer - Gemini Notebook Help",
-  "kind": "html",
-  "chars": 8441,
-  "truncated": false,
-  "file": "cache/96f593d96a89f94a.txt"
- },
- "https://support.google.com/gemininotebook/answer/17670842?hl=ja": {
-  "url": "https://support.google.com/gemininotebook/answer/17670842?hl=ja",
-  "fetched": "2026-12-17T06:48:16+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/17670842?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Gemini Notebook の使用量上限を管理する - パソコン - NotebookLM ヘルプ",
-  "kind": "html",
-  "chars": 6965,
-  "truncated": false,
-  "file": "cache/640df3088cbecb3d.txt"
- },
- "https://support.google.com/gemininotebook/answer/16213268?hl=en": {
-  "url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-  "fetched": "2026-12-17T06:48:18+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/16213268?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Learn about Gemini Notebook’s plans - Gemini Notebook Help",
-  "kind": "html",
-  "chars": 11870,
-  "truncated": false,
-  "file": "cache/ff36b5ae04d029c3.txt"
- },
- "https://support.google.com/gemininotebook/answer/16213268?hl=ja": {
-  "url": "https://support.google.com/gemininotebook/answer/16213268?hl=ja",
-  "fetched": "2026-12-17T06:48:19+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/16213268?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Gemini Notebook のプランに関する詳細 - NotebookLM ヘルプ",
-  "kind": "html",
-  "chars": 9265,
-  "truncated": false,
-  "file": "cache/a5b444673efc4b47.txt"
- },
- "https://support.google.com/gemininotebook/answer/16296687?hl=en": {
-  "url": "https://support.google.com/gemininotebook/answer/16296687?hl=en",
-  "fetched": "2026-12-17T06:48:21+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/16296687?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Get started with the Gemini Notebook mobile app - Android phone & tablet - Gemini Notebook Help",
-  "kind": "html",
-  "chars": 20241,
-  "truncated": false,
-  "file": "cache/f07427fdc10b7023.txt"
- },
  "https://support.claude.com/en/articles/16563838-get-started-with-claude-science": {
   "url": "https://support.claude.com/en/articles/16563838-get-started-with-claude-science",
   "fetched": "2026-12-17T12:49:24+09:00",
@@ -538,78 +466,6 @@
   "chars": 5911,
   "truncated": false,
   "file": "cache/95b4f85fd2dd026d.txt"
- },
- "https://support.claude.com/ja/articles/16563838-get-started-with-claude-science": {
-  "url": "https://support.claude.com/ja/articles/16563838-get-started-with-claude-science",
-  "fetched": "2026-12-17T06:48:24+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/ja/articles/16563838-claude-science%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude Scienceを始める | Anthropicヘルプセンター",
-  "kind": "html",
-  "chars": 4021,
-  "truncated": false,
-  "file": "cache/ad0c2addf07fc147.txt"
- },
- "https://claude.com/docs/claude-science/migration-faq": {
-  "url": "https://claude.com/docs/claude-science/migration-faq",
-  "fetched": "2026-12-17T06:48:25+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/docs/claude-science/migration-faq",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude Science migration FAQ - Claude.ai Documentation",
-  "kind": "html",
-  "chars": 44981,
-  "truncated": false,
-  "file": "cache/2b9a5d02ad10326d.txt"
- },
- "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook": {
-  "url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
-  "fetched": "2026-12-17T06:48:26+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Collaborate with Claude across Excel, PowerPoint, Word and Outlook | Claude by Anthropic",
-  "kind": "html",
-  "chars": 29464,
-  "truncated": false,
-  "file": "cache/4ffc6d3d36cf5603.txt"
- },
- "https://claude.com/changelog/claude-for-word-redlining": {
-  "url": "https://claude.com/changelog/claude-for-word-redlining",
-  "fetched": "2026-12-17T06:48:28+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/claude-for-word-redlining",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude for Word now lists its redlines in one place | Claude by Anthropic",
-  "kind": "html",
-  "chars": 22311,
-  "truncated": false,
-  "file": "cache/c837f7b2d68c5c6f.txt"
- },
- "https://claude.com/pricing": {
-  "url": "https://claude.com/pricing",
-  "fetched": "2026-12-17T06:48:32+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/pricing",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Plans & pricing | Claude by Anthropic",
-  "kind": "html",
-  "chars": 50368,
-  "truncated": false,
-  "file": "cache/eb3bbaf1174cb257.txt"
- },
- "https://gemini.google/overview/gemini-live/": {
-  "url": "https://gemini.google/overview/gemini-live/",
-  "fetched": "2026-12-17T06:48:44+09:00",
-  "status": 200,
-  "final_url": "https://gemini.google/overview/gemini-live/",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Gemini Live – Ask AI a question in any mode you choose",
-  "kind": "html",
-  "chars": 25338,
-  "truncated": false,
-  "file": "cache/9130818ed438c280.txt"
  },
  "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise": {
   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
@@ -2488,5 +2344,60 @@
   "content_type": "text/html; charset=utf-8",
   "error": "許可していないドメインへ転送された",
   "file": "cache/c535fe5479c0ea83.txt"
+ },
+ "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username": {
+  "url": "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username",
+  "fetched": "2026-12-20T06:48:57+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Create a Claude profile and choose a username | Claude Help Center",
+  "kind": "html",
+  "chars": 28617,
+  "truncated": false,
+  "file": "cache/78363552ab935571.txt"
+ },
+ "https://support.claude.com/ja/articles/18519800": {
+  "url": "https://support.claude.com/ja/articles/18519800",
+  "fetched": "2026-12-20T06:48:59+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/18519800-claude%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E5%90%8D%E3%82%92%E9%81%B8%E6%8A%9E%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claudeプロフィールを作成してユーザー名を選択する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 20767,
+  "truncated": false,
+  "file": "cache/04a176b52354e87f.txt"
+ },
+ "https://help.openai.com/articles/20001276": {
+  "url": "https://help.openai.com/articles/20001276",
+  "fetched": "2026-12-20T06:49:01+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Moving to the new ChatGPT desktop app | OpenAI Help Center",
+  "kind": "html",
+  "chars": 5337,
+  "truncated": false,
+  "file": "cache/9725c4647f586651.txt"
+ },
+ "https://chatgpt.com/download/": {
+  "url": "https://chatgpt.com/download/",
+  "fetched": "2026-12-20T06:49:03+09:00",
+  "status": 0,
+  "error": "許可していないドメイン",
+  "file": "cache/073d1442b5a15737.txt"
+ },
+ "https://help.openai.com/en/collections/9403039-macos-app": {
+  "url": "https://help.openai.com/en/collections/9403039-macos-app",
+  "fetched": "2026-12-20T06:49:04+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/collections/9403039-macos-app",
+  "content_type": "text/html; charset=utf-8",
+  "title": "macOS app | OpenAI Help Center",
+  "kind": "html",
+  "chars": 1949,
+  "truncated": false,
+  "file": "cache/99b3a5b53ccdece5.txt"
  }
 }

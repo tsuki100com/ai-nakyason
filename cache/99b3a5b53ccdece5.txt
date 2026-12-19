@@ -1,0 +1,36 @@
+URL: https://help.openai.com/en/collections/9403039-macos-app
+FINAL: https://help.openai.com/en/collections/9403039-macos-app
+STATUS: 200
+FETCHED: 2026-12-20T06:49:04+09:00
+KIND: html
+
+==== BODY ====
+macOS app | OpenAI Help Center
+(meta og:title: macOS app | OpenAI Help Center)
+
+[OpenAI Support](https://help.openai.com/en)
+
+LanguageEnglish
+[Login](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fen%252Fcollections%252F9403039-macos-app)
+
+- [All collections](https://help.openai.com/en)
+
+- [ChatGPT](https://help.openai.com/en/collections/3742473-chatgpt)
+
+- macOS app
+
+# macOS app
+
+- [ChatGPT macOS app release notesNotes on updates to the ChatGPT macOS app](https://help.openai.com/en/articles/9703738-chatgpt-macos-app-release-notes)
+
+- [Data retention in the ChatGPT macOS appLearn what ChatGPT stores on your Mac, what it saves to your account, and what happens when you delete a chat.](https://help.openai.com/en/articles/9268871-data-retention-in-the-chatgpt-macos-app)
+
+- [Downloading the ChatGPT macOS appDownload the ChatGPT desktop app for macOS and check compatible Mac hardware and software requirements.](https://help.openai.com/en/articles/9275200-downloading-the-chatgpt-macos-app)
+
+- [End of Intel Mac support for ChatGPT and CodexCheck whether your Mac is affected and how to keep using a supported version of ChatGPT or Codex.](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex)
+
+- [Installing the Work with Apps extension for ChatGPT Classic on MacConnect Visual Studio Code or a compatible editor to Work with Apps in ChatGPT Classic.](https://help.openai.com/en/articles/10128592-installing-the-work-with-apps-extension-for-chatgpt-classic-on-mac)
+
+- [Using the chat bar, files, and screenshots in ChatGPT Classic for MacOpen the chat bar, attach a file or photo, or share a screenshot in a chat.](https://help.openai.com/en/articles/9295234-using-the-chat-bar-files-and-screenshots-in-chatgpt-classic-for-mac)
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[Service Status](https://status.openai.com)Cookie Preferences
