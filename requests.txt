@@ -1,6 +1,8 @@
-id: 20261219T034817-8230ad00
-https://help.openai.com/en/articles/20001753-skydive-holiday-promo
-https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo
-https://support.claude.com/en/articles/19080023-use-live-translation
+id: 20261219T034924-a89deec4
+https://support.claude.com/en/articles/11101966-use-voice-mode
+https://support.claude.com/ja/articles/11101966-use-voice-mode
+https://claude.com/resources/articles/talk-instead-of-type
 https://support.claude.com/ja/articles/19080023-use-live-translation
-https://www.anthropic.com/legal/supported-regions
+https://help.openai.com/en/articles/7947663-chatgpt-supported-countries
+https://help.openai.com/ja-jp/articles/7947663-chatgpt-supported-countries
+https://help.openai.com/en/articles/20001276
