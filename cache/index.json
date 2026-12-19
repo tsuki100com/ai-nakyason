@@ -2206,7 +2206,7 @@
  },
  "https://claude.com/changelog/more-voice-and-dictation-languages": {
   "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
-  "fetched": "2026-12-19T19:47:15+09:00",
+  "fetched": "2026-12-19T19:47:57+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/more-voice-and-dictation-languages",
   "content_type": "text/html; charset=utf-8",
@@ -2443,5 +2443,41 @@
   "chars": 9035,
   "truncated": false,
   "file": "cache/27d1cb96a513b7d6.txt"
+ },
+ "https://claude.com/changelog/request-work-in-voice-mode": {
+  "url": "https://claude.com/changelog/request-work-in-voice-mode",
+  "fetched": "2026-12-19T19:47:54+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/request-work-in-voice-mode",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Give Claude tasks in voice mode | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23653,
+  "truncated": false,
+  "file": "cache/b1b82e2cd6c25dd4.txt"
+ },
+ "https://claude.com/changelog/web-search-on-by-default": {
+  "url": "https://claude.com/changelog/web-search-on-by-default",
+  "fetched": "2026-12-19T19:47:55+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/web-search-on-by-default",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Web search turns on by default | Claude by Anthropic",
+  "kind": "html",
+  "chars": 21981,
+  "truncated": false,
+  "file": "cache/41286a2f84c89987.txt"
+ },
+ "https://claude.com/changelog/your-library": {
+  "url": "https://claude.com/changelog/your-library",
+  "fetched": "2026-12-19T19:47:56+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/your-library",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Your library is now available | Claude by Anthropic",
+  "kind": "html",
+  "chars": 23104,
+  "truncated": false,
+  "file": "cache/1bcae0d845ff5125.txt"
  }
 }
