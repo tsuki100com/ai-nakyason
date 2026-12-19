@@ -491,30 +491,6 @@
   "truncated": false,
   "file": "cache/ee600b26fb3ff67d.txt"
  },
- "https://support.google.com/gemini/answer/18263854?hl=ja": {
-  "url": "https://support.google.com/gemini/answer/18263854?hl=ja",
-  "fetched": "2026-12-16T12:48:37+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/18263854?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Windows 向け Gemini アプリを使用する - Gemini アプリ ヘルプ",
-  "kind": "html",
-  "chars": 6707,
-  "truncated": false,
-  "file": "cache/c977a9d42f72d96e.txt"
- },
- "https://support.google.com/gemini/answer/18263854?hl=en": {
-  "url": "https://support.google.com/gemini/answer/18263854?hl=en",
-  "fetched": "2026-12-16T12:48:38+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/18263854?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Use the Gemini app for Windows - Gemini Apps Help",
-  "kind": "html",
-  "chars": 7891,
-  "truncated": false,
-  "file": "cache/ddb2422e71af08fe.txt"
- },
  "https://www.flowmusic.app/": {
   "url": "https://www.flowmusic.app/",
   "fetched": "2026-12-16T12:48:43+09:00",
@@ -1638,7 +1614,7 @@
  },
  "https://www.anthropic.com/legal/supported-regions": {
   "url": "https://www.anthropic.com/legal/supported-regions",
-  "fetched": "2026-12-18T12:48:12+09:00",
+  "fetched": "2026-12-19T12:48:37+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/legal/supported-regions",
   "content_type": "text/html; charset=utf-8",
@@ -2022,7 +1998,7 @@
  },
  "https://support.claude.com/en/articles/19080023-use-live-translation": {
   "url": "https://support.claude.com/en/articles/19080023-use-live-translation",
-  "fetched": "2026-12-18T19:49:32+09:00",
+  "fetched": "2026-12-19T12:48:34+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/articles/19080023-use-live-translation",
   "content_type": "text/html; charset=utf-8",
@@ -2497,5 +2473,41 @@
   "chars": 30788,
   "truncated": false,
   "file": "cache/04c09bf65e54119d.txt"
+ },
+ "https://help.openai.com/en/articles/20001753-skydive-holiday-promo": {
+  "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+  "fetched": "2026-12-19T12:48:32+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Skydive holiday promo | OpenAI Help Center",
+  "kind": "html",
+  "chars": 3114,
+  "truncated": false,
+  "file": "cache/b6c9d3e41cc0b4ba.txt"
+ },
+ "https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo": {
+  "url": "https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo",
+  "fetched": "2026-12-19T12:48:33+09:00",
+  "status": 200,
+  "final_url": "https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Skydive holiday promo | OpenAI Help Center",
+  "kind": "html",
+  "chars": 3128,
+  "truncated": false,
+  "file": "cache/eab8f862639de41e.txt"
+ },
+ "https://support.claude.com/ja/articles/19080023-use-live-translation": {
+  "url": "https://support.claude.com/ja/articles/19080023-use-live-translation",
+  "fetched": "2026-12-19T12:48:36+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ライブ翻訳を使用する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 5501,
+  "truncated": false,
+  "file": "cache/e75d9a1ab7a33322.txt"
  }
 }

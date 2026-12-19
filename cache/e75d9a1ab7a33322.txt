@@ -1,0 +1,172 @@
+URL: https://support.claude.com/ja/articles/19080023-use-live-translation
+FINAL: https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B
+STATUS: 200
+FETCHED: 2026-12-19T12:48:36+09:00
+KIND: html
+
+==== BODY ====
+ライブ翻訳を使用する | Anthropicヘルプセンター
+(meta og:title: ライブ翻訳を使用する | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)[一般的な使用](https://support.claude.com/ja/collections/10788716-一般的な使用)ライブ翻訳を使用する
+
+# ライブ翻訳を使用する
+
+(time:2026-12-16T21:48:59Z) 今週アップデートされました
+
+LLM 用コピー
+
+ライブ翻訳を使うと、別の言語を話す人と直接会って話すことができます。1台の電話を共有し、Claudeが各翻訳を画面に表示して音声で読み上げます。この記事では、ライブ翻訳を開始する方法、翻訳中にできること、会話後に何が起こるかについて説明します。
+
+ライブ翻訳はPro、Max、Ultraプランでベータ版として利用可能で、Claude for iOS（iPhoneのみ）およびClaude for Androidで使用できます。
+
+## ライブ翻訳を開始する
+
+-
+
+スマートフォンでClaudeを開き、チャットを開始します。
+
+-
+
+Claudeに翻訳を依頼します。例えば、「フランス語を話す人と話すのを手伝ってください。」
+
+-
+
+表示されるカードの2つの言語を確認します。変更するには、タップします。
+
+-
+
+相手にAIが翻訳していること、および会話がチャットにテキストとして保存されることを知らせます。その後、電話を2人の間に置きます。
+
+-
+
+「開始」をタップします。
+
+Claudeが会話を翻訳しているAIであることを示す短い通知が、各自の言語で表示されます。その後、交互に話します。ターン間でタップする必要はありません。
+
+あなたの言語は、音声モードに設定した言語として開始されます。[音声モード](https://support.claude.com/en/articles/11101966-use-voice-mode)の詳細をご覧ください。
+
+注：ライブ翻訳は通常の使用制限にカウントされます。
+
+## 会話中
+
+相手の言語は画面の上部に、あなたの言語は下部に表示されます。ライブ翻訳はヘッドフォンが接続されている場合でも、スマートフォンのスピーカーとマイクを使用します。
+
+-
+
+翻訳を再度聞く：長押しして、「読み上げ」をタップします。
+
+-
+
+ミュート：マイクボタンをタップします。
+
+-
+
+終了：閉じるボタンをタップします。アプリを終了するか、スマートフォンをロックすると、会話も終了します。
+
+重要：Claudeは翻訳時にエラーを犯す可能性があります。医療、法律、または緊急の状況ではライブ翻訳に頼らないでください。
+
+## 会話後
+
+会話はチャットに表示され、「英語とフランス語」など2つの言語の名前が付けられます。共有、読み取り、名前変更、または削除できますが、新しいメッセージを送信することはできません。
+
+他の人の電話で会話を行い、コピーが必要な場合は、その人に共有してもらうよう依頼してください。
+
+## 対応言語
+
+ライブ翻訳は音声モードと同じ言語に対応しています。完全なリストについては、[音声モードを使用する](https://support.claude.com/en/articles/11101966-use-voice-mode)を参照してください。
+
+## データプライバシー
+
+あなたと相手の両方の発言をテキストに変換した後、音声録音の共有を選択している場合でも、オーディオを削除します。会話はチャット履歴にテキストとして保存されます。
+
+ライブ翻訳チャットはトレーニングに使用されません。
+
+プライバシー慣行の詳細については、[プライバシーポリシー](https://www.anthropic.com/legal/privacy)および[プライバシーセンター](https://privacy.anthropic.com/en/)をご覧ください。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claudeで何ができますか？](https://support.claude.com/ja/articles/7996845-claudeで何ができますか)
+
+- [Claude Mobileで音声入力を使用する](https://support.claude.com/ja/articles/10065434-claude-mobileで音声入力を使用する)
+
+- [Google Workspace コネクタを使用する](https://support.claude.com/ja/articles/10166901-google-workspace-コネクタを使用する)
+
+- [好みの言語でClaudeを使用する方法](https://support.claude.com/ja/articles/10769299-好みの言語でclaudeを使用する方法)
+
+- [音声モードを使用する](https://support.claude.com/ja/articles/11101966-音声モードを使用する)
+
+このページ
+
+- [ライブ翻訳を開始する](https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_5bc4ed5a3a)
+
+- [会話中](https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_418f3999da)
+
+- [会話後](https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_bd15d4ed0d)
+
+- [対応言語](https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_d79245ea77)
+
+- [データプライバシー](https://support.claude.com/ja/articles/19080023-%E3%83%A9%E3%82%A4%E3%83%96%E7%BF%BB%E8%A8%B3%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B#h_9a74fc3a06)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ","name":"Claudeモバイルアプリ","position":2},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/10788716-一般的な使用","name":"一般的な使用","position":3},{"@type":"ListItem","name":"ライブ翻訳を使用する","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"ライブ翻訳を使用する","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/19080023-ライブ翻訳を使用する","dateModified":"2026-12-16T21:48:59Z"}

@@ -1,0 +1,68 @@
+URL: https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo
+FINAL: https://help.openai.com/ja-jp/articles/20001753-skydive-holiday-promo
+STATUS: 200
+FETCHED: 2026-12-19T12:48:33+09:00
+KIND: html
+
+==== BODY ====
+Skydive holiday promo | OpenAI Help Center
+(meta og:title: Skydive holiday promo | OpenAI Help Center)
+
+(meta description: Learn who’s eligible, when your free hour resets, and how long the offer lasts.)
+
+(meta og:description: Learn who’s eligible, when your free hour resets, and how long the offer lasts.)
+
+[OpenAI Support](https://help.openai.com/ja-jp)
+
+Language日本語
+[ログイン](https://help.openai.com/auth/login?redirectTo=%2Fauth%2Flogin-success%3FreturnTo%3D%252Fja-jp%252Farticles%252F20001753-skydive-holiday-promo)
+
+- [All Collections](https://help.openai.com/ja-jp)
+
+- Skydive holiday promo
+
+この記事は、選択された言語ではまだご利用いただけません。代わりに英語版を表示しています。
+
+# Skydive holiday promo
+
+Learn who’s eligible, when your free hour resets, and how long the offer lasts.
+
+更新日: 3 hours ago
+
+With your permission, Skydive can guide you through a task on your computer or do it for you. If you’re eligible, you can try Skydive for free for up to one hour each week at Default speed until January 2, 2027, at 10 a.m. PT. This promo will be rolling out gradually to eligible users and regions.
+
+## Who can try Skydive for free?
+
+If you have ChatGPT Plus, you can try Skydive outside the European Economic Area (EEA), the United Kingdom, and Switzerland.
+
+If you have a Standard seat in ChatGPT Business, you can try Skydive anywhere ChatGPT Business is available.
+
+If you’re eligible, you get access automatically. You don’t need to sign up, make a purchase, or click the offer to use your free hour.
+
+## How to get started
+
+On Mac, you’ll need macOS 26 or later. For help with permissions, see the [Skydive setup guide for Mac](https://help.openai.com/articles/20001745).
+
+Open the ChatGPT desktop app and make sure you’re signed in to the account or workspace that has the offer. Select Skydive in the sidebar and follow the setup prompts. Then type or say what you’d like Skydive to do.
+
+If you don’t see Skydive in the sidebar, install any available updates for ChatGPT. Quit and reopen the app even if it’s already up to date.
+
+## How your free hour works
+
+Your free hour is separate from your regular Codex usage and doesn’t count toward your Codex limits.
+
+Your first week starts when you first use Skydive. Your free hour resets every seven days until the promo ends. For example, if you first use Skydive on December 24, you get another free hour on December 31. If you start less than seven days before the promo ends, you won’t get a second free hour.
+
+If you use your full hour, you may see “Out of usage.” You can wait for your next reset if it falls before the promo ends, or upgrade to keep using Skydive.
+
+## What happens when the promo ends?
+
+The promo ends on January 2, 2027, at 10 a.m. PT for everyone. If you don’t upgrade, you’ll stay on your current plan and lose access to Skydive, even if you have minutes left.
+
+To keep using Skydive, you can upgrade from ChatGPT Plus to Pro where Skydive is available. If you use ChatGPT Business, you can request a Premium seat from your workspace admin.
+
+## この記事は役に立ちましたか？
+
+送信
+
+[ChatGPT](https://chatgpt.com)[API](https://platform.openai.com/docs/)[サービスステータス](https://status.openai.com)クッキー設定
