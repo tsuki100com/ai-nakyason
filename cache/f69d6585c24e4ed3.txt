@@ -1,18 +1,18 @@
-URL: https://claude.com/changelog/claude-for-powerpoint-parallel-slides
-FINAL: https://claude.com/changelog/claude-for-powerpoint-parallel-slides
+URL: https://claude.com/changelog/claude-profiles-on-max-plans
+FINAL: https://claude.com/changelog/claude-profiles-on-max-plans
 STATUS: 200
-FETCHED: 2026-12-17T06:47:35+09:00
+FETCHED: 2026-12-20T06:48:06+09:00
 KIND: html
 
 ==== BODY ====
-Claude for PowerPoint now builds slides in parallel | Claude by Anthropic
-(meta description: Claude for PowerPoint now builds several slides at once, so you can get a full deck back sooner.)
+Claude profiles now available on Max plans | Claude by Anthropic
+(meta description: Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.)
 
-(meta og:title: Claude for PowerPoint now builds slides in parallel)
+(meta og:title: Claude profiles now available on Max plans)
 
-(meta og:description: Claude for PowerPoint now builds several slides at once, so you can get a full deck back sooner.)
+(meta og:description: Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.)
 
-[Skip to main content](https://claude.com/changelog/claude-for-powerpoint-parallel-slides#main-content)
+[Skip to main content](https://claude.com/changelog/claude-profiles-on-max-plans#main-content)
 
 [](https://claude.com/)
 
@@ -32,37 +32,29 @@ Products
 
 - [Claude Tag](https://claude.com/product/tag)
 
-More from Claude
-
-- Specialized
-
-- Capabilities
-
-- Extensions
-
-- Models
-
-Product announcement
-
-[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
+Specialized
 
 - [Claude Security](https://claude.com/product/claude-security)
 
 - [Claude Science](https://claude.com/product/claude-science)
 
-- [Artifacts](https://claude.com/features/artifacts)
+Capabilities
 
-- [Connectors](https://claude.com/marketplace/connectors-plugins)
+- [Artifacts](https://claude.com/features/artifacts)
 
 - [Plugins](https://claude.com/marketplace/plugins)
 
 - [Skills](https://claude.com/skills)
+
+Extensions
 
 - [Claude in Chrome](https://claude.com/claude-in-chrome)
 
 - [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 
 - [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+Models
 
 - [Mythos (including Fable)
 
@@ -102,23 +94,7 @@ Build with
 
 For developers
 
-- Docs and reference
-
-- Learn and community
-
-Featured story
-
-[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
-
 - [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
-
-- [Cookbooks
-
-](https://platform.claude.com/cookbook/)
-
-- [Platform Docs
-
-](https://platform.claude.com/docs/en/home)
 
 - [Claude Academy
 
@@ -126,9 +102,17 @@ Featured story
 
 - [Community](https://claude.com/community)
 
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
 - [Developer blog
 
 ](https://claude.dev/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -136,7 +120,7 @@ Featured story
 
 Enterprise
 
-Products
+Enterprise
 
 - [Overview](https://claude.com/solutions/enterprise)
 
@@ -146,29 +130,15 @@ Products
 
 - [Claude Ship](https://claude.com/product/claude-ship)
 
-Solutions
-
-- Use Cases
-
-- Departments
-
-- Industries
-
-More for enterprises
-
-- [Claude Partner Network](https://claude.com/partners)
-
-- [Startup program](https://claude.com/programs/startups)
-
-Featured story
-
-[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
+Use Cases
 
 - [AI Agents](https://claude.com/solutions/agents)
 
 - [Coding](https://claude.com/solutions/coding)
 
 - [Commerce](https://claude.com/solutions/commerce)
+
+Departments
 
 - [Customer support](https://claude.com/solutions/customer-support)
 
@@ -177,6 +147,8 @@ Featured story
 - [Legal](https://claude.com/solutions/legal)
 
 - [Sales](https://claude.com/solutions/sales)
+
+Industries
 
 - [Financial advisors](https://claude.com/solutions/financial-advisors)
 
@@ -198,7 +170,7 @@ Featured story
 
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -216,25 +188,13 @@ Insights
 
 - [Customer stories](https://claude.com/customers)
 
+- [Marketplace](https://claude.com/marketplace)
+
 - [Anthropic news
 
 ](https://www.anthropic.com/news)
 
-Go further
-
-- Learn
-
-- [Events
-
-](https://www.anthropic.com/events)
-
-- [Community](https://claude.com/community)
-
-- [Marketplace](https://claude.com/marketplace)
-
-Featured article
-
-[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
+Learn
 
 - [Claude Academy
 
@@ -252,19 +212,19 @@ Featured article
 
 ](https://academy.claude.com/use-cases)
 
+Connect
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
 Pricing
 
-Plans
-
-- [Individual](https://claude.com/pricing)
-
-- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
+- [Overview](https://claude.com/pricing)
 
 - [API](https://claude.com/pricing#api)
-
-Help choosing
-
-[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
 
 [Login](https://claude.ai/login)
 
@@ -272,7 +232,7 @@ Help choosing
 
 - [Changelog](https://claude.com/changelog)/
 
-- Claude for PowerPoint now builds slides in parallel
+- Claude profiles now available on Max plans
 
 Explore here
 
@@ -284,84 +244,35 @@ Ask questions about this page
 
 Copy as markdown
 
-[Generally available](https://claude.com/changelog?stage=ga)Dec 16, 2026
+[Beta](https://claude.com/changelog?stage=beta)Dec 15, 2026
 
-# Claude for PowerPoint now builds slides in parallel
-
-Claude for PowerPoint now builds several slides at once, so you can get a full deck back sooner.
-
-Product[Claude](https://claude.com/changelog?product=claude)
-
-Surface[Claude for Microsoft 365](https://claude.com/changelog?surface=claude-for-microsoft-365)
-
-Account type[Individual](https://claude.com/changelog?account=individual)[Team](https://claude.com/changelog?account=team)[Enterprise](https://claude.com/changelog?account=enterprise)
-
-Related links
-
-- [Use Claude for PowerPoint](https://claude.com/docs/office-agents/powerpoint)
-
-ShareCopy link
-
-[Claude for PowerPoint](https://claude.com/docs/office-agents/powerpoint) now builds several slides at once, for faster decks.
-
-Claude also follows the look and conventions of the deck or template you add to, starts from your templates, and picks a chart that fits your data.
-
-Claude for PowerPoint is generally available on Pro, Max, Team, and Enterprise plans, on the web, Windows, and Mac in [supported versions of PowerPoint](https://claude.com/docs/office-agents/powerpoint). It uses your existing Claude account and its usage limits.
-
-## Earlier updates
-
-Dec 16, 2026
-
-Dec 16, 2026
-## [Security center now covers Claude for Microsoft 365](https://claude.com/changelog/security-center-covers-microsoft-365)
-
-Claude Enterprise admins can now review the security controls for Claude in Excel, Word, PowerPoint, and Outlook in the security center.
-
-[Admin controls](https://claude.com/changelog?feature=admin-controls)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)[Claude](https://claude.com/changelog?product=claude)+3
-
-Dec 16, 2026
-## [MCP tunnels are now generally available on Claude Enterprise](https://claude.com/changelog/mcp-tunnels-is-generally-available)
-
-Connect Claude to MCP servers inside your private network with MCP tunnels, now generally available on Claude Enterprise.
-
-[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Security and compliance](https://claude.com/changelog?feature=security-and-compliance)+4
-
-Dec 16, 2026
-## [Claude for Word now lists its redlines in one place](https://claude.com/changelog/claude-for-word-redlining)
-
-Claude for Word now lists its edits to a counterparty's markup as tracked changes in one place, so you can accept or reject each one.
-
-[Claude](https://claude.com/changelog?product=claude)[Claude for Microsoft 365](https://claude.com/changelog?surface=claude-for-microsoft-365)[Legal](https://claude.com/changelog?department=legal)+3
-
-Dec 16, 2026
-## [You can now send and save files with managed MCP servers](https://claude.com/changelog/desktop-3p-mcp-file-transfers)
-
-In Claude Desktop on third-party (3P), you can now send files to the HTTP servers among your managed Model Context Protocol (MCP) servers and save the files they return.
-
-[Claude](https://claude.com/changelog?product=claude)[Desktop](https://claude.com/changelog?surface=desktop)[IT and admins](https://claude.com/changelog?department=it-and-admins)
-
-Dec 15, 2026
-
-Dec 15, 2026
-## [Design and Slides are now generally available in Claude Desktop on 3P](https://claude.com/changelog/design-and-slides-desktop-3p-generally-available)
-
-Design and Slides, for making designs and slide decks with Claude, are now generally available in Claude Desktop on third-party (3P).
-
-[Generally available](https://claude.com/changelog?stage=ga)[Design](https://claude.com/changelog?feature=design)[Claude](https://claude.com/changelog?product=claude)+2
-
-Dec 15, 2026
-## [Voice conversations in Claude Code](https://claude.com/changelog/voice-conversations-in-claude-code)
-
-You can now have a voice conversation with Claude in Claude Code on web and desktop, in beta on Pro, Max, Ultra, and Team plans.
-
-[Beta](https://claude.com/changelog?stage=beta)[Voice](https://claude.com/changelog?feature=voice)[Claude Code](https://claude.com/changelog?product=claude-code)+2
-
-Dec 15, 2026
-## [Claude profiles now available on Max plans](https://claude.com/changelog/claude-profiles-on-max-plans)
+# Claude profiles now available on Max plans
 
 Claude profiles and usernames, in beta, now come with Max plans as well as Ultra, so Max subscribers can set up their own profile.
 
-[Beta](https://claude.com/changelog?stage=beta)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+1
+Product[Claude](https://claude.com/changelog?product=claude)
+
+Feature[Artifacts](https://claude.com/changelog?feature=artifacts)
+
+Account type[Individual](https://claude.com/changelog?account=individual)
+
+Related links
+
+- [Create your profile](https://claude.ai/explore?create)
+
+- [Help Center](https://support.claude.com/en/articles/18519800)
+
+ShareCopy link
+
+Max plans now include [Claude profiles and usernames](https://support.claude.com/en/articles/18519800), so you can pick a unique @name and share your artifacts on your own profile, at a link like claude.ai/u/your-username. To start, select your name or initials at the bottom left of claude.ai, then select Create Claude profile.
+
+Claude profiles and usernames are in beta on Max and Ultra plans.
+
+[Create your profile](https://claude.ai/explore?create).
+
+## Earlier updates
+
+Dec 15, 2026
 
 Dec 15, 2026
 ## [/buddy is back](https://claude.com/changelog/buddy-is-now-available-in-claude-code)
@@ -369,6 +280,57 @@ Dec 15, 2026
 Now hatching on Pro, Max, and Ultra accounts through Jan 3.
 
 [Generally available](https://claude.com/changelog?stage=ga)[Claude Code](https://claude.com/changelog?product=claude-code)[Desktop](https://claude.com/changelog?surface=desktop)+4
+
+Dec 15, 2026
+## [Salesforce in Claude is now generally available](https://claude.com/changelog/salesforce-in-claude-is-generally-available)
+
+Salesforce in Claude is now generally available on Team and Enterprise plans, with new skills for Marketing, Revenue Cloud, and B2B Commerce.
+
+[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+3
+
+Dec 15, 2026
+## [SSH sessions in Claude Desktop are now generally available](https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available)
+
+SSH sessions in Claude Desktop's Code tab are now generally available, so you can run Claude Code on a remote machine you manage.
+
+[Generally available](https://claude.com/changelog?stage=ga)[Claude Code](https://claude.com/changelog?product=claude-code)[Desktop](https://claude.com/changelog?surface=desktop)+4
+
+Dec 15, 2026
+## [MCP events are now in beta in Claude Code](https://claude.com/changelog/mcp-event-subscriptions-in-claude-code)
+
+We’re testing a way for Claude Code to react to events from MCP servers, and we’d like your feedback.
+
+[Beta](https://claude.com/changelog?stage=beta)[Plugins](https://claude.com/changelog?feature=plugins)[Claude Code](https://claude.com/changelog?product=claude-code)+2
+
+Dec 14, 2026
+
+Dec 14, 2026
+## [Claude Design is now built into Claude](https://claude.com/changelog/claude-design-built-into-claude)
+
+You can now go from an idea to a design in the same Claude conversation, so we closed the separate site at claude.ai/design on December 14, 2026.
+
+[Artifacts](https://claude.com/changelog?feature=artifacts)[Design](https://claude.com/changelog?feature=design)[Claude](https://claude.com/changelog?product=claude)+3
+
+Dec 14, 2026
+## [Home is now available in Organization settings](https://claude.com/changelog/home-in-organization-settings)
+
+Home puts next steps for your organization on one page.
+
+[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)[Team](https://claude.com/changelog?account=team)+1
+
+Dec 14, 2026
+## [Plugins API is now generally available](https://claude.com/changelog/plugins-api-is-generally-available)
+
+Claude Enterprise admins can now manage their organization's plugins from their own tools and release pipelines with the generally available Plugins API.
+
+[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Plugins](https://claude.com/changelog?feature=plugins)+3
+
+Dec 14, 2026
+## [Move chats into projects](https://claude.com/changelog/move-chats-into-projects)
+
+You can now move your own chats into your private projects, in beta on Pro, Max, and Ultra plans.
+
+[Beta](https://claude.com/changelog?stage=beta)[Projects](https://claude.com/changelog?feature=projects)[Claude](https://claude.com/changelog?product=claude)+1
 
 View more
 [All updates
@@ -408,8 +370,6 @@ View more
 ## Capabilities
 
 - [Artifacts](https://claude.com/features/artifacts)
-
-- [Connectors](https://claude.com/marketplace/connectors-plugins)
 
 - [Plugins](https://claude.com/marketplace/plugins)
 
@@ -486,8 +446,6 @@ View more
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
-
-- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
@@ -613,8 +571,6 @@ View more
 
 - [Artifacts](https://claude.com/features/artifacts)
 
-- [Connectors](https://claude.com/marketplace/connectors-plugins)
-
 - [Plugins](https://claude.com/marketplace/plugins)
 
 - [Skills](https://claude.com/skills)
@@ -690,8 +646,6 @@ View more
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
-
-- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
@@ -810,4 +764,4 @@ English
 
 ==== JSON-LD ====
 {"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://claude.com/#website","name":"Claude","url":"https://claude.com","publisher":{"@id":"https://www.anthropic.com/#organization"}},{"@type":"Organization","@id":"https://www.anthropic.com/#organization","name":"Anthropic","legalName":"Anthropic PBC","url":"https://www.anthropic.com","logo":"https://claude.com/icon.png","sameAs":["https://www.anthropic.com","https://en.wikipedia.org/wiki/Anthropic","https://www.linkedin.com/company/anthropicresearch","https://x.com/AnthropicAI","https://github.com/anthropics","https://www.youtube.com/@anthropic-ai"]},{"@type":"Brand","@id":"https://claude.com/#brand","name":"Claude","url":"https://claude.com","sameAs":["https://x.com/claudeai","https://www.linkedin.com/showcase/claude/","https://www.instagram.com/claudeai","https://www.youtube.com/@claude"]}]}
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Claude for PowerPoint now builds slides in parallel"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Changelog","item":"https://claude.com/changelog"},{"@type":"ListItem","position":2,"name":"Claude profiles now available on Max plans"}]}

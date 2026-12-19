@@ -1,0 +1,312 @@
+URL: https://support.claude.com/ja/articles/18534325
+FINAL: https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B
+STATUS: 200
+FETCHED: 2026-12-20T06:48:03+09:00
+KIND: html
+
+==== BODY ====
+ファイルを接続されたアプリに送信し、アプリからファイルを保存する | Anthropicヘルプセンター
+(meta og:title: ファイルを接続されたアプリに送信し、アプリからファイルを保存する | Anthropicヘルプセンター)
+
+[メインコンテンツにスキップ](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#docs-main)
+
+[](https://support.claude.com/ja/)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+日本語
+
+検索⌘K
+
+-
+[Claude](https://support.claude.com/ja/collections/4078531-claude)
+
+-
+[Claudeの有料プラン](https://support.claude.com/ja/collections/5953830-claudeの有料プラン)
+
+-
+[チームとエンタプライズのプラン](https://support.claude.com/ja/collections/9387370-チームとエンタプライズのプラン)
+
+-
+[アイデンティティ管理 (SSO, JIT, SCIM)](https://support.claude.com/ja/collections/17270717-アイデンティティ管理-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/ja/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/ja/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/ja/collections/16163169-claude-desktop)
+
+-
+[Claudeモバイルアプリ](https://support.claude.com/ja/collections/9387080-claudeモバイルアプリ)
+
+-
+[Claude APIとコンソール](https://support.claude.com/ja/collections/5370014-claude-apiとコンソール)
+
+-
+[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)
+
+-
+[ChromeのClaude](https://support.claude.com/ja/collections/18031491-chromeのclaude)
+
+-
+[Claude教育版](https://support.claude.com/ja/collections/12630177-claude教育版)
+
+-
+[プライバシーと法務](https://support.claude.com/ja/collections/4078534-プライバシーと法務)
+
+-
+[セキュリティ対策](https://support.claude.com/ja/collections/4078535-セキュリティ対策)
+
+-
+[Amazon Bedrock](https://support.claude.com/ja/collections/4078537-amazon-bedrock)
+
+[すべてのコレクション](https://support.claude.com/ja/)[コネクタ](https://support.claude.com/ja/collections/15399129-コネクタ)[一般](https://support.claude.com/ja/collections/17879426-一般)ファイルを接続されたアプリに送信し、アプリからファイルを保存する
+
+# ファイルを接続されたアプリに送信し、アプリからファイルを保存する
+
+(time:2026-12-19T01:56:56Z) 今日アップデートされました
+
+LLM 用コピー
+
+Claude は接続したアプリにファイルを送信でき、アプリが提供するファイルを保存できます。たとえば、Claude が作成したプレゼンテーションをクラウドストレージにアップロードしたり、契約書を取得して一緒に確認したりできます。この記事では、ファイル転送がどこで機能するか、使用方法、ファイルの処理方法について説明します。
+
+コネクタを使用したファイル転送は Pro、Max、Ultra プランで利用でき、Team および Enterprise プランではオーナーが有効にするまでオフになっています。Claude ウェブ、Claude Desktop、Claude for iOS、Claude for Android、Claude Code で機能します。Free プランでは、チャットのみで機能し、すべてのアカウントではまだ利用できません。
+
+## ファイル転送が機能する場所
+
+ファイル転送は以下で機能します：
+
+-
+
+ウェブ上の新しい Claude エクスペリエンス、Claude Desktop、Claude for iOS および Android のチャット
+
+-
+
+ターミナルおよび VS Code の Claude Code
+
+-
+
+Claude Desktop のコードタブ（有料プラン）
+
+-
+
+ウェブ上の Claude Code（保存のみ、ベータ版）
+
+ファイル転送は以下では機能しません：
+
+-
+
+シークレットチャット
+
+-
+
+プロジェクトの新しいバージョン（ベータ版）
+
+-
+
+クラウド内のほとんどのスケジュール済みタスク
+
+-
+
+リモートコントロールで開始された Claude Code セッション
+
+信頼できるデバイスが必須になっている場合を含め、コンピュータにリンクされた一部のチャットでは保存は利用できません。
+
+### 使用できるアプリ
+
+アプリは[コネクタディレクトリ](https://claude.ai/directory)に登録されている必要があり、開発者がファイルサポートを追加している必要があります。自分で追加したカスタムコネクタと MCP サーバーはファイル転送では機能しません。
+
+## アプリにファイルを送信する
+
+ファイルを送信するには：
+
+-
+
+[コネクタディレクトリ](https://claude.ai/directory)からアプリを接続します。
+
+-
+
+ファイルをドラッグインまたは添付するか、Claude に送信するファイルを指定します。Claude が作成したファイルでもかまいません。
+
+-
+
+Claude にファイルの送信先を指定します。たとえば、「これを自分の領収書フォルダに入れてください。」
+
+-
+
+Claude が承認を求めた場合は、許可する前にファイルとアプリを確認してください。
+
+### Claude が送信前に確認する場合
+
+Claude は、Auto モードでも、コネクタのツールが「常に許可」に設定されていても、各アプリへの最初のファイル送信前に確認を求めます。その後、Claude は権限設定に応じてファイルを確認なしで送信する場合があります。チャットでは、Claude は一部のファイルについてはまだ確認を求めます。
+
+## アプリからファイルを保存する
+
+ファイルを保存するには、Claude に要求します。たとえば、「自分の Finance フォルダから Q3 レポートを取得してください。」Claude は通常、Auto モードでも、コネクタのツールが「常に許可」に設定されていても、各アプリからの最初のファイル保存前に確認を求めます。その後、保存はそのツールに設定した権限に従います。スケジュール済みタスクと古いバージョンの Claude Code は最初からその権限に従います。
+
+### チャットで保存したファイル
+
+ファイルはそのチャットに保存され、Claude はそれを開くことができます。チャットからファイルを開くまたはダウンロードできます。
+
+### コンピュータの Claude Code で保存したファイル
+
+ファイルは ~/.claude/projects の connector-downloads フォルダに保存され、Claude Code がパスを表示します。プロジェクトでファイルを使用するには、Claude にそこにコピーするよう要求します。
+
+デフォルトでは、Claude Code は保存されたファイルを 30 日後に削除するため、保持したいものはコピーしてください。プランモードでは何も保存されません。
+
+## ファイル制限
+
+### 送信するファイル
+
+-
+
+コンピュータの Claude Code：最大 500 MB のファイルを最大 8 個まで送信できます。
+
+-
+
+チャット：最大 10 個のファイルを一度に送信でき、合計最大 500 MB です。添付できるファイルは最大 400 MB です。Free プランでは、添付できるファイルは最大 30 MB です。
+
+複数のファイルが一緒に大きすぎる場合は、Claude に 1 つずつ送信するよう要求します。Claude はファイルを送信できますがフォルダは送信できません。添付した写真はより小さいコピーとして送信される場合があります。
+
+### 保存するファイル
+
+最大 500 MB のファイルを最大 10 個まで保存できます。Free プランでは、保存できるファイルは最大 30 MB です。ほとんどのファイルはダウンロードに 5 分の時間があります。
+
+Claude Code は .html などの一部のファイルタイプに .bin または .txt を追加します。ファイルを開くには、名前を変更します。
+
+### アプリによって設定された制限
+
+アプリはより低いサイズ制限を設定するか、特定のファイルタイプのみを受け入れることができます。
+
+### Claude Code が送信前に確認するファイル
+
+-
+
+認証情報のような名前のファイル：Claude Code は、自分で添付した場合を除き、.env や .pem などのほとんどのファイルを拒否します。
+
+-
+
+作業フォルダの外のファイル：Claude Code は、権限をバイパスしない限り、Auto モードでも、ツールが常に許可に設定されていても、送信前に確認を求めます。ホームまたは一時フォルダの外からファイルを送信するには、まず /add-dir でそのフォルダを追加します。
+
+## ファイルの処理方法
+
+チャットまたはクラウドセッションで添付または保存したファイルは、そのチャットまたはセッションに留まります。これらは[コンシューマープラン](https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data)または[Team および Enterprise プラン](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data)のデータ保持慣行に従って保持および削除されます。Claude Code がコンピュータに保存したファイルはコンピュータに保存されます。
+
+写真とビデオには、撮影場所などの他のメタデータが含まれる場合があることに注意してください。接続されたアプリは、独自の利用規約とプライバシーポリシー、またはアプリとの組織の契約に基づいてファイルを処理します。Claude からチャットまたはセッションを削除しても、接続されたアプリからファイルは削除されません。
+
+ファイルは Anthropic のサーバーを通過し、送信したファイルの一時的に暗号化されたコピーを保持します。安全性スキャンのために、一部の画像とビデオの一時的なコピーも保持する場合があります。チャットまたはセッションを削除しても、スキャンコピーは削除されません。通常は 2 週間以内に削除されますが、安全性または法的な理由で保持する必要がある場合はより長く保持される場合があります。
+
+重要：アプリからのファイルには、Claude を誤解させるために書かれたテキストが含まれる場合があります。信頼できるアプリのみを接続してください。
+
+## ファイル転送のトラブルシューティング
+
+### Claude がファイルを送信または保存できない
+
+-
+
+Claude Code または Claude アプリを最新バージョンに更新してから、新しいセッションまたはチャットを開始します。多くの古いチャットを含む一部のチャットはファイルを送信または保存できません。
+
+-
+
+Claude Code では、Claude アカウントでサインインします。ファイル転送は API キーまたはクラウドプロバイダーを通じては機能しません。
+
+-
+
+Claude Code で、DISABLE_TELEMETRY、DO_NOT_TRACK、CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC が設定されていないことを確認します。それぞれが Claude Code のファイル転送をオフにします。
+
+### Claude がコネクタがカスタムであるか確認できないと言う
+
+コネクタを削除して[コネクタディレクトリ](https://claude.ai/directory)から再度追加するか、組織の Owner または Primary Owner に依頼します。
+
+### 送信が失敗するか停止する
+
+もう一度試す前にアプリを確認します。ファイルが到着している可能性があります。
+
+### ファイルが電話からアップロードされない
+
+ファイルのアップロードが完了するまで、Claude を画面に開いたままにして、画面がオフにならないようにします。
+
+## Team および Enterprise プランでファイル転送を管理する
+
+### ファイル転送を有効にする
+
+送信と保存はデフォルトではオフになっています。Owner と Primary Owner は一方または両方を有効にできます：
+
+-
+
+Organization settings > Connectors に移動します。
+
+-
+
+File transfers の下で、File uploads to connectors、File downloads from connectors、またはその両方を有効にします。
+
+-
+
+ユーザーに新しいチャットまたは Claude Code セッションを開始するよう依頼します。
+
+各設定は組織全体に適用されます。これらの設定は、Google Drive、Gmail、Microsoft 365 などのコネクタが独自のツールで移動するファイルをカバーしていません。ブロックしたコネクタツールはブロックされたままです。チャットでは、メンバーは Organization settings > Capabilities で Chat and Cowork unified も必要です。
+
+## コンプライアンスレコード
+
+Compliance API が有効になっている Enterprise プランでは、送信および保存されたファイルは通常、アクティビティフィードに記録されます。[Compliance API へのアクセス](https://support.claude.com/en/articles/13015708-access-the-compliance-api)について詳しく学びます。
+
+### ファイル転送を使用できない組織
+
+一部の組織はファイル転送を使用できません。以下を含みます：
+
+-
+
+HIPAA 設定、ゼロデータ保持、顧客管理暗号化キー、またはアクセス透明性を使用する組織
+
+-
+
+デフォルトワークスペースがデータを US 外に保持する組織
+
+-
+
+FERPA 用に設定された組織、および Claude for Teachers アカウント
+
+### コネクタがファイルを受信できない場合
+
+コネクタを削除して[コネクタディレクトリ](https://claude.ai/directory)から再度追加します。削除するとリセットされる可能性があるため、その後のアクセス権を確認します。
+
+こちらの回答で解決しましたか？
+がっかりしたリアクション中立的なリアクション笑顔のリアクション
+
+## 関連記事
+
+- [Claude が接続されたアプリを提案する方法](https://support.claude.com/ja/articles/14730684-claude-が接続されたアプリを提案する方法)
+
+- [Microsoft 365 に接続](https://support.claude.com/ja/articles/15183774-microsoft-365-に接続)
+
+- [組織のアプリをClaudeに自動接続する](https://support.claude.com/ja/articles/15537633-組織のアプリをclaudeに自動接続する)
+
+- [保護された思考：メッセージAPIが思考ブロックを処理する方法を変更して蒸留から保護](https://support.claude.com/ja/articles/16761192-保護された思考-メッセージapiが思考ブロックを処理する方法を変更して蒸留から保護)
+
+- [ログインを保存して Claude にサインインしてもらう](https://support.claude.com/ja/articles/19073289-ログインを保存して-claude-にサインインしてもらう)
+
+このページ
+
+- [ファイル転送が機能する場所](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_c0e62911e4)
+
+- [アプリにファイルを送信する](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_6d8d228713)
+
+- [アプリからファイルを保存する](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_ce1743ea6c)
+
+- [ファイル制限](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_4304d247ba)
+
+- [ファイルの処理方法](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_371160f97b)
+
+- [ファイル転送のトラブルシューティング](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_c4dd3475cc)
+
+- [Team および Enterprise プランでファイル転送を管理する](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_72d8bef7e4)
+
+- [コンプライアンスレコード](https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B#h_88a031c2ae)
+
+[](https://support.claude.com/ja/)
+
+==== JSON-LD ====
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://support.claude.com/ja/","name":"すべてのコレクション","position":1},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/15399129-コネクタ","name":"コネクタ","position":2},{"@type":"ListItem","item":"https://support.claude.com/ja/collections/17879426-一般","name":"一般","position":3},{"@type":"ListItem","name":"ファイルを接続されたアプリに送信し、アプリからファイルを保存する","position":4}]}
+{"@context":"https://schema.org","@type":"Article","description":"","headline":"ファイルを接続されたアプリに送信し、アプリからファイルを保存する","inLanguage":"ja","publisher":{"@type":"Organization","name":"Anthropicヘルプセンター"},"url":"https://support.claude.com/ja/articles/18534325-ファイルを接続されたアプリに送信し-アプリからファイルを保存する","dateModified":"2026-12-19T01:56:56Z"}

@@ -174,18 +174,6 @@
   "truncated": false,
   "file": "cache/d16313281c402849.txt"
  },
- "https://support.google.com/notebooklm/?hl=en": {
-  "url": "https://support.google.com/notebooklm/?hl=en",
-  "fetched": "2026-12-17T06:47:30+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Gemini Notebook Help",
-  "kind": "html",
-  "chars": 5611,
-  "truncated": false,
-  "file": "cache/fa3e50427c84c647.txt"
- },
  "https://blog.google/intl/ja-jp/": {
   "url": "https://blog.google/intl/ja-jp/",
   "fetched": "2026-12-17T12:49:23+09:00",
@@ -478,66 +466,6 @@
   "chars": 36648,
   "truncated": false,
   "file": "cache/1b0d3f6ab7d7354b.txt"
- },
- "https://support.google.com/gemininotebook/?hl=ja": {
-  "url": "https://support.google.com/gemininotebook/?hl=ja",
-  "fetched": "2026-12-17T06:47:27+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "NotebookLM ヘルプ",
-  "kind": "html",
-  "chars": 4960,
-  "truncated": false,
-  "file": "cache/e058dfd8fc4001fa.txt"
- },
- "https://support.google.com/notebooklm/?hl=ja": {
-  "url": "https://support.google.com/notebooklm/?hl=ja",
-  "fetched": "2026-12-17T06:47:28+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "NotebookLM ヘルプ",
-  "kind": "html",
-  "chars": 4959,
-  "truncated": false,
-  "file": "cache/63aaf6b0a5f80d77.txt"
- },
- "https://support.google.com/notebooklm/answer/16212820?hl=en": {
-  "url": "https://support.google.com/notebooklm/answer/16212820?hl=en",
-  "fetched": "2026-12-17T06:47:32+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/16212820?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Generate Audio Overviews in Gemini Notebook - Gemini Notebook Help",
-  "kind": "html",
-  "chars": 12836,
-  "truncated": false,
-  "file": "cache/532308e2abde7ca0.txt"
- },
- "https://support.google.com/notebooklm/answer/16212820?hl=ja": {
-  "url": "https://support.google.com/notebooklm/answer/16212820?hl=ja",
-  "fetched": "2026-12-17T06:47:33+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemininotebook/answer/16212820?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Gemini Notebook で音声解説を生成する - NotebookLM ヘルプ",
-  "kind": "html",
-  "chars": 8772,
-  "truncated": false,
-  "file": "cache/790a301d3f4b17b1.txt"
- },
- "https://claude.com/changelog/claude-for-powerpoint-parallel-slides": {
-  "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
-  "fetched": "2026-12-17T06:47:35+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude for PowerPoint now builds slides in parallel | Claude by Anthropic",
-  "kind": "html",
-  "chars": 23567,
-  "truncated": false,
-  "file": "cache/f90d83c2681c5dad.txt"
  },
  "https://support.google.com/gemininotebook/answer/17670842?hl=en": {
   "url": "https://support.google.com/gemininotebook/answer/17670842?hl=en",
@@ -1332,7 +1260,7 @@
  },
  "https://www.anthropic.com/legal/supported-regions": {
   "url": "https://www.anthropic.com/legal/supported-regions",
-  "fetched": "2026-12-19T12:48:37+09:00",
+  "fetched": "2026-12-20T06:48:08+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/legal/supported-regions",
   "content_type": "text/html; charset=utf-8",
@@ -1966,13 +1894,13 @@
  },
  "https://help.openai.com/en/articles/20001756": {
   "url": "https://help.openai.com/en/articles/20001756",
-  "fetched": "2026-12-19T12:46:34+09:00",
+  "fetched": "2026-12-20T06:48:10+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex",
   "content_type": "text/html; charset=utf-8",
   "title": "End of Intel Mac support for ChatGPT and Codex | OpenAI Help Center",
   "kind": "html",
-  "chars": 6017,
+  "chars": 6020,
   "truncated": false,
   "file": "cache/6acfcf955b9cd505.txt"
  },
@@ -2503,5 +2431,62 @@
   "chars": 4717,
   "truncated": false,
   "file": "cache/95cc461d7f0ae465.txt"
+ },
+ "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them": {
+  "url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them",
+  "fetched": "2026-12-20T06:48:02+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Send files to connected apps and save files from them | Claude Help Center",
+  "kind": "html",
+  "chars": 14060,
+  "truncated": false,
+  "file": "cache/2dce448b27442ead.txt"
+ },
+ "https://support.claude.com/ja/articles/18534325": {
+  "url": "https://support.claude.com/ja/articles/18534325",
+  "fetched": "2026-12-20T06:48:03+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/18534325-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%97-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%8B%E3%82%89%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "ファイルを接続されたアプリに送信し、アプリからファイルを保存する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 11695,
+  "truncated": false,
+  "file": "cache/b3d30142db623766.txt"
+ },
+ "https://support.claude.com/ja/articles/11176164-コネクタを使用してclaudeの機能を拡張する": {
+  "url": "https://support.claude.com/ja/articles/11176164-コネクタを使用してclaudeの機能を拡張する",
+  "fetched": "2026-12-20T06:48:05+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/11176164-コネクタを使用してclaudeの機能を拡張する",
+  "content_type": "text/html; charset=utf-8",
+  "title": "コネクタを使用してClaudeの機能を拡張する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 15287,
+  "truncated": false,
+  "file": "cache/81a6f6ff43f22cec.txt"
+ },
+ "https://claude.com/changelog/claude-profiles-on-max-plans": {
+  "url": "https://claude.com/changelog/claude-profiles-on-max-plans",
+  "fetched": "2026-12-20T06:48:06+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/claude-profiles-on-max-plans",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Claude profiles now available on Max plans | Claude by Anthropic",
+  "kind": "html",
+  "chars": 21727,
+  "truncated": false,
+  "file": "cache/f69d6585c24e4ed3.txt"
+ },
+ "https://openai.com/chatgpt/desktop/": {
+  "url": "https://openai.com/chatgpt/desktop/",
+  "fetched": "2026-12-20T06:48:09+09:00",
+  "status": 0,
+  "final_url": "https://chatgpt.com/download/",
+  "content_type": "text/html; charset=utf-8",
+  "error": "許可していないドメインへ転送された",
+  "file": "cache/c535fe5479c0ea83.txt"
  }
 }
