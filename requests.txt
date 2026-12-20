@@ -1,2 +1,6 @@
-id: 20261220T104434-7a655afc
-sources
+id: 20261220T104624-573a1cce
+https://claude.com/changelog/also-shipped-december-14-2026
+https://support.claude.com/en/?q=Claude%20profiles
+https://support.claude.com/ja/?q=Claude%20profiles
+https://support.claude.com/en/?q=Explore%20artifacts
+https://support.claude.com/sitemap.xml
