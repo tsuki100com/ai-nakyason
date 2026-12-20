@@ -1,2 +1,8 @@
-id: 20261220T034711-b2096043
-https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
+id: 20261220T034735-1d2f94d8
+https://claude.com/changelog/request-work-in-voice-mode
+https://claude.com/changelog/your-library
+https://support.claude.com/en/articles/11101966-use-voice-mode
+https://support.claude.com/ja/articles/11101966-use-voice-mode
+https://support.claude.com/en/?q=library
+https://support.claude.com/ja/?q=library
+https://support.claude.com/en/?q=your%20library
