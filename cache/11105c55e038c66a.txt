@@ -1,7 +1,7 @@
 URL: https://support.claude.com/ja/articles/11101966-use-voice-mode
 FINAL: https://support.claude.com/ja/articles/11101966-%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B
 STATUS: 200
-FETCHED: 2026-12-19T12:49:48+09:00
+FETCHED: 2026-12-20T12:47:52+09:00
 KIND: html
 
 ==== BODY ====
@@ -66,7 +66,7 @@ EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPус
 
 # 音声モードを使用する
 
-(time:2026-12-17T20:18:39Z) 昨日アップデートされました
+(time:2026-12-17T20:18:39Z) 今週アップデートされました
 
 LLM 用コピー
 

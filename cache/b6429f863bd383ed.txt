@@ -1,0 +1,125 @@
+URL: https://support.claude.com/en/?q=library
+FINAL: https://support.claude.com/en/?q=library
+STATUS: 200
+FETCHED: 2026-12-20T12:47:53+09:00
+KIND: html
+
+==== BODY ====
+Search results: library | Claude Help Center
+(meta og:title: Search results: library | Claude Help Center)
+
+(meta og:description: Search results)
+
+(meta description: Search results)
+
+[Skip to main content](https://support.claude.com/en/?q=library#docs-main)
+
+[](https://support.claude.com/en/)
+
+[API docs](https://docs.claude.com/en/docs/intro)[Release notes](https://support.claude.com/en/articles/12138966-release-notes)[How to get support](https://support.claude.com/en/articles/9015913-how-to-get-support)
+
+EnglishFrançaisDeutschBahasa IndonesiaItaliano日本語한국어PortuguêsPусский简体中文Español繁體中文
+English
+
+Search⌘K
+
+-
+[Claude](https://support.claude.com/en/collections/4078531-claude)
+
+-
+[Pro, Max, and Ultra plans](https://support.claude.com/en/collections/5953830-pro-max-and-ultra-plans)
+
+-
+[Team and Enterprise plans](https://support.claude.com/en/collections/9387370-team-and-enterprise-plans)
+
+-
+[Identity management (SSO, JIT, SCIM)](https://support.claude.com/en/collections/17270717-identity-management-sso-jit-scim)
+
+-
+[Claude Cowork](https://support.claude.com/en/collections/19667525-claude-cowork)
+
+-
+[Claude Code](https://support.claude.com/en/collections/14445694-claude-code)
+
+-
+[Claude Desktop](https://support.claude.com/en/collections/16163169-claude-desktop)
+
+-
+[Claude Mobile apps](https://support.claude.com/en/collections/9387080-claude-mobile-apps)
+
+-
+[Claude API and Console](https://support.claude.com/en/collections/5370014-claude-api-and-console)
+
+-
+[Connectors](https://support.claude.com/en/collections/15399129-connectors)
+
+-
+[Claude in Chrome](https://support.claude.com/en/collections/18031491-claude-in-chrome)
+
+-
+[Claude for Education](https://support.claude.com/en/collections/12630177-claude-for-education)
+
+-
+[Privacy and legal](https://support.claude.com/en/collections/4078534-privacy-and-legal)
+
+-
+[Safeguards](https://support.claude.com/en/collections/4078535-safeguards)
+
+-
+[Amazon Bedrock](https://support.claude.com/en/collections/4078537-amazon-bedrock)
+
+# 10 results for library
+
+- [Get started with the new look in ClaudeWith tabs: Your library > Recents
+Artifacts
+Your library > Type > Artifacts > All types… With tabs: Your library > Artifacts
+Templates
+Create under New chat, or New in your library… With tabs: Your library > Recents > Active > Archived
+Delete several chats
+Your library >](https://support.claude.com/en/articles/18694317-get-started-with-the-new-look-in-claude)
+
+- [Delete or rename a conversationIn your library, select the "Chats" tab, or set Type to "Chats" (on Recents if you see tabs), so that… If your library has a Chats tab, hover over a chat, click "···," then "Select."… If your library has tabs but no Chats tab, hover over a chat in Recents and select its checkbox](https://support.claude.com/en/articles/8230524-delete-or-rename-a-conversation)
+
+- [What happened to Dispatch in Claude CoworkA note over 100 KB goes to the Library only… Chat history: Your chat history is added to the project's Library as a file that Claude can read, so… To find them, open ~/Library/Application Support/Claude on macOS or ~/.config/Claude on Linux, and then](https://support.claude.com/en/articles/13947068-what-happened-to-dispatch-in-claude-cowork)
+
+- [Provision and manage skills for your organizationPublished items stay in the library until an owner removes them… If the author leaves, the published item stays in the library… To let users add skills and plugins to the organization library, use the Publishing setting](https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization)
+
+- [Find your way around Organization settingsThe menu groups pages into sections: Organization, Spend, People, Products, and Library (Plugins or Libraries](https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings)
+
+- [What are some things I can use Claude for?You can ask Claude to teach you how to make Pasta Carbonara, use a new library in Python, learn about](https://support.claude.com/en/articles/7996845-what-are-some-things-i-can-use-claude-for)
+
+- [Use interactive connectors in ClaudeIf you see your library in the sidebar, follow these steps:
+To open an interactive connector:… Open your library… To pin an interactive connector:
+Hover over your library in the sidebar and click "+."](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude)
+
+- [Use plugins in ClaudeClaude includes a growing library of plugins for common knowledge work—including sales, finance, legal… To let users publish plugins to the organization library, use the Publishing setting on the same "Policy… If your organization doesn't require review, the plugin is published to the library and available to](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+
+- [Set up your design system in Claude Designleast one of the following as source material:
+A codebase with your design system or component library… To move a design system you own:
+Open the Artifacts page (called "Your library" for some accounts](https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design)
+
+- [Move from standalone Claude Design to Claudecan start a design in any conversation, in Claude Code, or from the Artifacts page (called "Your library… If you see your library instead, open it, and select "Artifacts" if you see tabs… If you see your library instead, open it, and select "Artifacts" if you see tabs](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude)
+
+[](https://support.claude.com/en/)
+
+- [Product](https://www.anthropic.com/product)
+
+- [Research](https://www.anthropic.com/research)
+
+- [Company](https://www.anthropic.com/company)
+
+- [News](https://www.anthropic.com/news)
+
+- [Careers](https://www.anthropic.com/careers)
+
+- [Terms of Service - Consumer](https://www.anthropic.com/terms)
+
+- [Terms of Service - Commercial](https://www.anthropic.com/legal/commercial-terms)
+
+- [Privacy Policy](https://www.anthropic.com/privacy)
+
+- [Usage Policy](https://www.anthropic.com/aup)
+
+- [Responsible Disclosure Policy](https://www.anthropic.com/responsible-disclosure-policy)
+
+- [Compliance](https://trust.anthropic.com/)

@@ -1201,7 +1201,7 @@
  },
  "https://support.claude.com/en/articles/11101966-use-voice-mode": {
   "url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
-  "fetched": "2026-12-19T12:49:47+09:00",
+  "fetched": "2026-12-20T12:47:50+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
   "content_type": "text/html; charset=utf-8",
@@ -1703,7 +1703,7 @@
  },
  "https://support.claude.com/ja/articles/11101966-use-voice-mode": {
   "url": "https://support.claude.com/ja/articles/11101966-use-voice-mode",
-  "fetched": "2026-12-19T12:49:48+09:00",
+  "fetched": "2026-12-20T12:47:52+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/ja/articles/11101966-%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
   "content_type": "text/html; charset=utf-8",
@@ -1859,13 +1859,13 @@
  },
  "https://claude.com/changelog/request-work-in-voice-mode": {
   "url": "https://claude.com/changelog/request-work-in-voice-mode",
-  "fetched": "2026-12-19T19:47:54+09:00",
+  "fetched": "2026-12-20T12:47:47+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/request-work-in-voice-mode",
   "content_type": "text/html; charset=utf-8",
   "title": "Give Claude tasks in voice mode | Claude by Anthropic",
   "kind": "html",
-  "chars": 23653,
+  "chars": 22221,
   "truncated": false,
   "file": "cache/b1b82e2cd6c25dd4.txt"
  },
@@ -1883,13 +1883,13 @@
  },
  "https://claude.com/changelog/your-library": {
   "url": "https://claude.com/changelog/your-library",
-  "fetched": "2026-12-19T19:47:56+09:00",
+  "fetched": "2026-12-20T12:47:49+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog/your-library",
   "content_type": "text/html; charset=utf-8",
   "title": "Your library is now available | Claude by Anthropic",
   "kind": "html",
-  "chars": 23104,
+  "chars": 21672,
   "truncated": false,
   "file": "cache/1bcae0d845ff5125.txt"
  },
@@ -2148,5 +2148,41 @@
   "chars": 6143,
   "truncated": false,
   "file": "cache/6b95dafd4433fe46.txt"
+ },
+ "https://support.claude.com/en/?q=library": {
+  "url": "https://support.claude.com/en/?q=library",
+  "fetched": "2026-12-20T12:47:53+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=library",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: library | Claude Help Center",
+  "kind": "html",
+  "chars": 6229,
+  "truncated": false,
+  "file": "cache/b6429f863bd383ed.txt"
+ },
+ "https://support.claude.com/ja/?q=library": {
+  "url": "https://support.claude.com/ja/?q=library",
+  "fetched": "2026-12-20T12:47:55+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/?q=library",
+  "content_type": "text/html; charset=utf-8",
+  "title": "検索結果: library | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 3020,
+  "truncated": false,
+  "file": "cache/981451f2298839f6.txt"
+ },
+ "https://support.claude.com/en/?q=your%20library": {
+  "url": "https://support.claude.com/en/?q=your%20library",
+  "fetched": "2026-12-20T12:47:56+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=your%20library",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: your library | Claude Help Center",
+  "kind": "html",
+  "chars": 6251,
+  "truncated": false,
+  "file": "cache/c8216593c6ec0740.txt"
  }
 }
