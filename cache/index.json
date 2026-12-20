@@ -1,7 +1,7 @@
 {
  "https://openai.com/news/rss.xml": {
   "url": "https://openai.com/news/rss.xml",
-  "fetched": "2026-12-20T19:44:49+09:00",
+  "fetched": "2026-12-21T06:48:28+09:00",
   "status": 200,
   "final_url": "https://openai.com/news/rss.xml",
   "content_type": "text/xml; charset=utf-8",
@@ -12,19 +12,19 @@
  },
  "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-  "fetched": "2026-12-20T19:44:50+09:00",
+  "fetched": "2026-12-21T06:48:29+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "content_type": "text/html; charset=utf-8",
   "title": "ChatGPT release notes | OpenAI Help Center",
   "kind": "html",
-  "chars": 277682,
+  "chars": 277683,
   "truncated": false,
   "file": "cache/cb6abc3bd12f0986.txt"
  },
  "https://www.anthropic.com/news": {
   "url": "https://www.anthropic.com/news",
-  "fetched": "2026-12-20T19:44:52+09:00",
+  "fetched": "2026-12-21T06:48:31+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/news",
   "content_type": "text/html; charset=utf-8",
@@ -36,19 +36,19 @@
  },
  "https://support.claude.com/en/articles/12138966-release-notes": {
   "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "fetched": "2026-12-20T19:44:53+09:00",
+  "fetched": "2026-12-21T06:48:32+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog",
   "content_type": "text/html; charset=utf-8",
   "title": "Changelog | Claude by Anthropic",
   "kind": "html",
-  "chars": 26490,
+  "chars": 27922,
   "truncated": false,
   "file": "cache/f0a205f33a8114da.txt"
  },
  "https://gemini.google/release-notes/": {
   "url": "https://gemini.google/release-notes/",
-  "fetched": "2026-12-20T19:44:54+09:00",
+  "fetched": "2026-12-21T06:48:33+09:00",
   "status": 200,
   "final_url": "https://gemini.google/release-notes/",
   "content_type": "text/html; charset=utf-8",
@@ -60,7 +60,7 @@
  },
  "https://deepmind.google/blog/rss.xml": {
   "url": "https://deepmind.google/blog/rss.xml",
-  "fetched": "2026-12-20T19:44:58+09:00",
+  "fetched": "2026-12-21T06:48:39+09:00",
   "status": 200,
   "final_url": "https://deepmind.google/blog/rss.xml",
   "content_type": "application/xml",
@@ -71,7 +71,7 @@
  },
  "https://workspace.google.com/blog/product-announcements": {
   "url": "https://workspace.google.com/blog/product-announcements",
-  "fetched": "2026-12-20T19:44:59+09:00",
+  "fetched": "2026-12-21T06:48:41+09:00",
   "status": 200,
   "final_url": "https://workspace.google.com/blog/product-announcements",
   "content_type": "text/html; charset=utf-8",
@@ -83,7 +83,7 @@
  },
  "https://news.microsoft.com/source/tag/ai/": {
   "url": "https://news.microsoft.com/source/tag/ai/",
-  "fetched": "2026-12-20T19:45:01+09:00",
+  "fetched": "2026-12-21T06:48:42+09:00",
   "status": 200,
   "final_url": "https://news.microsoft.com/source/tag/ai/",
   "content_type": "text/html; charset=UTF-8",
@@ -95,7 +95,7 @@
  },
  "https://ai.meta.com/blog/": {
   "url": "https://ai.meta.com/blog/",
-  "fetched": "2026-12-20T19:45:02+09:00",
+  "fetched": "2026-12-21T06:48:43+09:00",
   "status": 200,
   "final_url": "https://ai.meta.com/blog/",
   "content_type": "text/html; charset=\"utf-8\"",
@@ -107,7 +107,7 @@
  },
  "https://x.ai/news": {
   "url": "https://x.ai/news",
-  "fetched": "2026-12-20T19:45:05+09:00",
+  "fetched": "2026-12-21T06:48:46+09:00",
   "status": 200,
   "final_url": "https://spacexsi.com/news",
   "content_type": "text/html; charset=utf-8",
@@ -119,7 +119,7 @@
  },
  "https://blog.google/innovation-and-ai/products/gemini-app/rss/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
-  "fetched": "2026-12-20T19:44:56+09:00",
+  "fetched": "2026-12-21T06:48:37+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
   "content_type": "application/xml; charset=utf-8",
@@ -165,7 +165,7 @@
  },
  "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
-  "fetched": "2026-12-20T19:44:57+09:00",
+  "fetched": "2026-12-21T06:48:38+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
   "content_type": "application/xml; charset=utf-8",
@@ -232,18 +232,6 @@
   "truncated": false,
   "file": "cache/d88fd9b20cb5a64c.txt"
  },
- "https://claude.com/product/claude-science": {
-  "url": "https://claude.com/product/claude-science",
-  "fetched": "2026-12-17T19:47:07+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/product/claude-science",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Claude Science (beta) | Claude by Anthropic",
-  "kind": "html",
-  "chars": 41503,
-  "truncated": false,
-  "file": "cache/1c34f84811354415.txt"
- },
  "https://support.google.com/gemini/answer/13575153?hl=ja": {
   "url": "https://support.google.com/gemini/answer/13575153?hl=ja",
   "fetched": "2026-12-19T06:49:19+09:00",
@@ -268,18 +256,6 @@
   "truncated": false,
   "file": "cache/44a95eb90ed90f4e.txt"
  },
- "https://help.openai.com/en/?q=Read%20Aloud": {
-  "url": "https://help.openai.com/en/?q=Read%20Aloud",
-  "fetched": "2026-12-18T06:47:31+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/en/?q=Read%20Aloud",
-  "content_type": "text/html; charset=utf-8",
-  "title": "OpenAI Help Center",
-  "kind": "html",
-  "chars": 4744,
-  "truncated": false,
-  "file": "cache/c7bd28c65b758f0a.txt"
- },
  "https://claude.com/changelog": {
   "url": "https://claude.com/changelog",
   "fetched": "2026-12-19T19:46:44+09:00",
@@ -291,18 +267,6 @@
   "chars": 26405,
   "truncated": false,
   "file": "cache/c9f9f4414357c08d.txt"
- },
- "https://www.anthropic.com/news/claude-conjectures": {
-  "url": "https://www.anthropic.com/news/claude-conjectures",
-  "fetched": "2026-12-18T06:46:42+09:00",
-  "status": 404,
-  "final_url": "https://www.anthropic.com/news/claude-conjectures",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Not Found \\ Anthropic",
-  "kind": "html-raw",
-  "chars": 80531,
-  "truncated": false,
-  "file": "cache/3d04903fbdead954.txt"
  },
  "https://support.claude.com/en/?q=dictation": {
   "url": "https://support.claude.com/en/?q=dictation",
@@ -316,90 +280,6 @@
   "truncated": false,
   "file": "cache/c5b3f52eb137e724.txt"
  },
- "https://claude.com/changelog/dictate-with-quick-write": {
-  "url": "https://claude.com/changelog/dictate-with-quick-write",
-  "fetched": "2026-12-18T06:47:24+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/dictate-with-quick-write",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Dictate with quick write | Claude by Anthropic",
-  "kind": "html",
-  "chars": 22877,
-  "truncated": false,
-  "file": "cache/f0e63b54fd37efe5.txt"
- },
- "https://claude.com/changelog/connect-multiple-google-accounts": {
-  "url": "https://claude.com/changelog/connect-multiple-google-accounts",
-  "fetched": "2026-12-18T06:47:25+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/connect-multiple-google-accounts",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Connect multiple Google accounts | Claude by Anthropic",
-  "kind": "html",
-  "chars": 23374,
-  "truncated": false,
-  "file": "cache/68031381e9f2274b.txt"
- },
- "https://support.claude.com/en/?q=quick%20write": {
-  "url": "https://support.claude.com/en/?q=quick%20write",
-  "fetched": "2026-12-18T06:47:26+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/en/?q=quick%20write",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Search results: quick write | Claude Help Center",
-  "kind": "html",
-  "chars": 5686,
-  "truncated": false,
-  "file": "cache/d20fc95208862c26.txt"
- },
- "https://support.claude.com/ja/?q=quick%20write": {
-  "url": "https://support.claude.com/ja/?q=quick%20write",
-  "fetched": "2026-12-18T06:47:27+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/ja/?q=quick%20write",
-  "content_type": "text/html; charset=utf-8",
-  "title": "検索結果: quick write | Anthropicヘルプセンター",
-  "kind": "html",
-  "chars": 3476,
-  "truncated": false,
-  "file": "cache/2e7a79437fa43158.txt"
- },
- "https://support.claude.com/en/?q=multiple%20Google%20accounts": {
-  "url": "https://support.claude.com/en/?q=multiple%20Google%20accounts",
-  "fetched": "2026-12-18T06:47:28+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/en/?q=multiple%20Google%20accounts",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Search results: multiple Google accounts | Claude Help Center",
-  "kind": "html",
-  "chars": 6181,
-  "truncated": false,
-  "file": "cache/1b66c1a665e3e471.txt"
- },
- "https://support.claude.com/ja/?q=multiple%20Google%20accounts": {
-  "url": "https://support.claude.com/ja/?q=multiple%20Google%20accounts",
-  "fetched": "2026-12-18T06:47:30+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/ja/?q=multiple%20Google%20accounts",
-  "content_type": "text/html; charset=utf-8",
-  "title": "検索結果: multiple Google accounts | Anthropicヘルプセンター",
-  "kind": "html",
-  "chars": 4859,
-  "truncated": false,
-  "file": "cache/59e83fd9ecf4705a.txt"
- },
- "https://help.openai.com/ja-jp?q=Read%20Aloud": {
-  "url": "https://help.openai.com/ja-jp?q=Read%20Aloud",
-  "fetched": "2026-12-18T06:47:39+09:00",
-  "status": 200,
-  "final_url": "https://help.openai.com/ja-jp?q=Read%20Aloud",
-  "content_type": "text/html; charset=utf-8",
-  "title": "OpenAI Help Center",
-  "kind": "html",
-  "chars": 3832,
-  "truncated": false,
-  "file": "cache/1c6ef99a64f8da89.txt"
- },
  "https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes": {
   "url": "https://help.openai.com/ja-jp/articles/6825453-chatgpt-release-notes",
   "fetched": "2026-12-19T12:46:55+09:00",
@@ -411,18 +291,6 @@
   "chars": 156834,
   "truncated": false,
   "file": "cache/40282c6139f762f4.txt"
- },
- "https://www.anthropic.com/conjectures": {
-  "url": "https://www.anthropic.com/conjectures",
-  "fetched": "2026-12-18T06:47:46+09:00",
-  "status": 200,
-  "final_url": "https://www.anthropic.com/conjectures",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Introducing Claude Conjectures \\ Anthropic",
-  "kind": "html",
-  "chars": 26457,
-  "truncated": false,
-  "file": "cache/98485e87b11cdb2c.txt"
  },
  "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop": {
   "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
