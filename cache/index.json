@@ -186,42 +186,6 @@
   "truncated": false,
   "file": "cache/168a9e5f1766b015.txt"
  },
- "https://support.google.com/gemini/answer/15274899?hl=ja": {
-  "url": "https://support.google.com/gemini/answer/15274899?hl=ja",
-  "fetched": "2026-12-17T12:46:47+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/15274899?hl=ja",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Gemini Live で自然に会話する - Android スマートフォン、Android タブレット - Gemini アプリ ヘルプ",
-  "kind": "html",
-  "chars": 14808,
-  "truncated": false,
-  "file": "cache/dd8e3c1964d24ded.txt"
- },
- "https://support.google.com/gemini/answer/15274899?hl=en": {
-  "url": "https://support.google.com/gemini/answer/15274899?hl=en",
-  "fetched": "2026-12-17T12:46:48+09:00",
-  "status": 200,
-  "final_url": "https://support.google.com/gemini/answer/15274899?hl=en",
-  "content_type": "text/html; charset=UTF-8",
-  "title": "Talk naturally with Gemini Live - Android phone & tablet - Gemini Apps Help",
-  "kind": "html",
-  "chars": 19543,
-  "truncated": false,
-  "file": "cache/a8bfcd268d9726b5.txt"
- },
- "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
-  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-  "fetched": "2026-12-17T12:46:41+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Lyria 4: AI music generation and co-production",
-  "kind": "html",
-  "chars": 31463,
-  "truncated": false,
-  "file": "cache/c89a305ded372f40.txt"
- },
  "https://help.openai.com/en/articles/20001732": {
   "url": "https://help.openai.com/en/articles/20001732",
   "fetched": "2026-12-18T12:48:10+09:00",
@@ -233,18 +197,6 @@
   "chars": 17442,
   "truncated": false,
   "file": "cache/345b85542cd2f826.txt"
- },
- "https://gemini.google/overview/music-generation/": {
-  "url": "https://gemini.google/overview/music-generation/",
-  "fetched": "2026-12-17T12:46:49+09:00",
-  "status": 200,
-  "final_url": "https://gemini.google/overview/music-generation/",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Lyria — Gemini AI music & song generator",
-  "kind": "html",
-  "chars": 27203,
-  "truncated": false,
-  "file": "cache/f4c89a4818217938.txt"
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
@@ -335,30 +287,6 @@
   "truncated": false,
   "file": "cache/1c34f84811354415.txt"
  },
- "https://support.claude.com/en/?q=Claude%20Science": {
-  "url": "https://support.claude.com/en/?q=Claude%20Science",
-  "fetched": "2026-12-17T12:46:54+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/en/?q=Claude%20Science",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Search results: Claude Science | Claude Help Center",
-  "kind": "html",
-  "chars": 6808,
-  "truncated": false,
-  "file": "cache/c1de7b873201586e.txt"
- },
- "https://support.claude.com/ja/?q=Claude%20Science": {
-  "url": "https://support.claude.com/ja/?q=Claude%20Science",
-  "fetched": "2026-12-17T12:46:55+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/ja/?q=Claude%20Science",
-  "content_type": "text/html; charset=utf-8",
-  "title": "検索結果: Claude Science | Anthropicヘルプセンター",
-  "kind": "html",
-  "chars": 5201,
-  "truncated": false,
-  "file": "cache/e686924b85035fa0.txt"
- },
  "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/": {
   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
   "fetched": "2026-12-17T12:49:16+09:00",
@@ -443,18 +371,6 @@
   "truncated": false,
   "file": "cache/f6d3d3c717e284c5.txt"
  },
- "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
-  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-  "fetched": "2026-12-17T12:46:40+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Gemini Live 1 and Gemini Live Duplex 1",
-  "kind": "html",
-  "chars": 36648,
-  "truncated": false,
-  "file": "cache/1b0d3f6ab7d7354b.txt"
- },
  "https://support.claude.com/en/articles/16563838-get-started-with-claude-science": {
   "url": "https://support.claude.com/en/articles/16563838-get-started-with-claude-science",
   "fetched": "2026-12-17T12:49:24+09:00",
@@ -467,18 +383,6 @@
   "truncated": false,
   "file": "cache/95b4f85fd2dd026d.txt"
  },
- "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace": {
-  "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
-  "fetched": "2026-12-17T12:46:42+09:00",
-  "status": 200,
-  "final_url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Easier agentic building with Antigravity for Workspace users | Google Workspace Blog",
-  "kind": "html",
-  "chars": 19968,
-  "truncated": false,
-  "file": "cache/46249991485dcd07.txt"
- },
  "https://help.openai.com/en/?q=Read%20Aloud": {
   "url": "https://help.openai.com/en/?q=Read%20Aloud",
   "fetched": "2026-12-18T06:47:31+09:00",
@@ -490,17 +394,6 @@
   "chars": 4744,
   "truncated": false,
   "file": "cache/c7bd28c65b758f0a.txt"
- },
- "https://blog.google/innovation-and-ai/models-and-research/rss/": {
-  "url": "https://blog.google/innovation-and-ai/models-and-research/rss/",
-  "fetched": "2026-12-17T12:47:01+09:00",
-  "status": 200,
-  "final_url": "https://blog.google/innovation-and-ai/models-and-research/rss/",
-  "content_type": "application/xml; charset=utf-8",
-  "kind": "xml",
-  "chars": 34067,
-  "truncated": false,
-  "file": "cache/34b4e7e63490da8d.txt"
  },
  "https://support.google.com/gemini/answer/19051762?hl=ja": {
   "url": "https://support.google.com/gemini/answer/19051762?hl=ja",
@@ -2143,7 +2036,7 @@
  },
  "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username": {
   "url": "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username",
-  "fetched": "2026-12-20T06:48:57+09:00",
+  "fetched": "2026-12-20T12:47:25+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username",
   "content_type": "text/html; charset=utf-8",

@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
 FINAL: https://support.claude.com/en/articles/18519800-create-a-claude-profile-and-choose-a-username
 STATUS: 200
-FETCHED: 2026-12-20T06:48:57+09:00
+FETCHED: 2026-12-20T12:47:25+09:00
 KIND: html
 
 ==== BODY ====
