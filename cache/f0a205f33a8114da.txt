@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-20T12:44:44+09:00
+FETCHED: 2026-12-20T19:35:31+09:00
 KIND: html
 
 ==== BODY ====
@@ -316,6 +316,15 @@ Get updates by RSS](https://claude.com/changelog/rss.xml)
 
 Copy link
 
+Dec 19, 2026
+
+Dec 19, 2026
+## [Also shipped this week: December 14–18](https://claude.com/changelog/also-shipped-december-14-2026)
+
+Developers can now use the keyboard to select text and open links in Claude Code's fullscreen mode and bring back older messages in VS Code, and admins can set up company sign-in for Claude Code through their LLM gateway.
+
+[Claude](https://claude.com/changelog?product=claude)
+
 Dec 18, 2026
 
 Dec 18, 2026
@@ -452,13 +461,6 @@ Dec 17, 2026
 Organization Owners in Claude for Government can now see usage and estimated spend, and pull the same figures through the Analytics API, both in beta.
 
 [Beta](https://claude.com/changelog?stage=beta)[Claude](https://claude.com/changelog?product=claude)
-
-Dec 17, 2026
-## [More voice and dictation languages](https://claude.com/changelog/more-voice-and-dictation-languages)
-
-Voice mode and dictation now work in more languages, in beta on all plans.
-
-[Beta](https://claude.com/changelog?stage=beta)[Voice](https://claude.com/changelog?feature=voice)[Claude](https://claude.com/changelog?product=claude)+3
 
 [View more](https://claude.com/changelog?page=2)
 
