@@ -1,7 +1,7 @@
 URL: https://support.claude.com/ja/?q=Claude%20profiles
 FINAL: https://support.claude.com/ja/?q=Claude%20profiles
 STATUS: 200
-FETCHED: 2026-12-20T06:47:18+09:00
+FETCHED: 2026-12-20T12:46:29+09:00
 KIND: html
 
 ==== BODY ====

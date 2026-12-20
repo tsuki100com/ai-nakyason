@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/more-voice-and-dictation-languages
 FINAL: https://claude.com/changelog/more-voice-and-dictation-languages
 STATUS: 200
-FETCHED: 2026-12-20T06:46:59+09:00
+FETCHED: 2026-12-20T12:46:21+09:00
 KIND: html
 
 ==== BODY ====

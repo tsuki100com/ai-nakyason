@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/?q=dictation
 FINAL: https://support.claude.com/en/?q=dictation
 STATUS: 200
-FETCHED: 2026-12-18T06:46:43+09:00
+FETCHED: 2026-12-20T12:46:37+09:00
 KIND: html
 
 ==== BODY ====
@@ -75,11 +75,11 @@ Search⌘K
 - [Use quick entry with Claude Desktop on MacTo enable voice dictation:
 Check the box for Turn on shortcut in the voice dictation prompt… Is my voice recorded when I use dictation?… Voice dictation transcribes your speech to text in real-time](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac)
 
+- [Use quick write in Claude DesktopYour words are typed as you said them, or tidied up by Claude first if Clean up dictation is on… If Claude is cleaning up your dictation, Esc types your words as you said them… Dictation stops by itself after two minutes](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)
+
 - [Use the Claude widget on AndroidVoice dictation
 Tap the microphone button to start a new chat and begin voice dictation… features directly from your home screen, allowing you to start new chats, capture images, and use voice dictation… A camera button for capturing and sharing images with Claude
 A microphone button for voice dictation](https://support.claude.com/en/articles/10534883-use-the-claude-widget-on-android)
-
-- [Use quick write in Claude DesktopYour words are typed as you said them, or tidied up by Claude first if Clean up dictation is on… If Claude is cleaning up your dictation, Esc types your words as you said them… Dictation stops by itself after two minutes](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)
 
 - [Share your voice recordings with AnthropicSharing voice recordings is available on Free, Pro, Max, and Ultra plans, for voice mode and dictation… doesn't appear on the web or in Claude Desktop, and we don't keep recordings from voice mode or dictation… If you'd like to help us improve voice mode and dictation, you can choose to share your voice recordings](https://support.claude.com/en/articles/17644704-share-your-voice-recordings-with-anthropic)
 

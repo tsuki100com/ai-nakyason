@@ -1,7 +1,7 @@
 URL: https://claude.com/changelog/rss.xml
 FINAL: https://claude.com/changelog/rss.xml
 STATUS: 200
-FETCHED: 2026-12-19T19:46:39+09:00
+FETCHED: 2026-12-20T12:46:22+09:00
 KIND: xml
 
 ==== BODY ====
@@ -12,8 +12,15 @@ KIND: xml
     <link>https://claude.com/changelog</link>
     <description>New features, improvements and fixes across Claude.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:13:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:19:40 GMT</lastBuildDate>
     <atom:link href="https://claude.com/changelog/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Privacy mode for Personal Finance is now available</title>
+      <link>https://claude.com/changelog/personal-finance-privacy-mode</link>
+      <guid>https://claude.com/changelog/personal-finance-privacy-mode</guid>
+      <pubDate>Sat, 19 Dec 2026 05:19:40 GMT</pubDate>
+      <media:content url="https://assets.claude.com/409aae9a01fd1c1bea3aa041845f095cbb9f2d6f.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
     <item>
       <title>The self-hosted Agent Proxy for Claude Code is now available in beta</title>
       <link>https://claude.com/changelog/proxy-for-self-hosted-claude-code</link>
@@ -63,6 +70,18 @@ KIND: xml
       <guid>https://claude.com/changelog/claude-finds-verification-codes</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
       <media:content url="https://assets.claude.com/d9cdba30c5d563c5edd11c20aa1e4311b4181515.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
+    </item>
+    <item>
+      <title>Transfer files with connectors</title>
+      <link>https://claude.com/changelog/files-now-work-with-connectors</link>
+      <guid>https://claude.com/changelog/files-now-work-with-connectors</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Claude can now see images returned through the MCP connector</title>
+      <link>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</link>
+      <guid>https://claude.com/changelog/mcp-tool-images-on-the-messages-api</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Project tags is now generally available</title>
@@ -297,13 +316,6 @@ KIND: xml
       <link>https://claude.com/changelog/mcp-tasks-on-claude-managed-agents</link>
       <guid>https://claude.com/changelog/mcp-tasks-on-claude-managed-agents</guid>
       <pubDate>Mon, 14 Dec 2026 18:55:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Model router now available in beta</title>
-      <link>https://claude.com/changelog/auto-model-router-beta</link>
-      <guid>https://claude.com/changelog/auto-model-router-beta</guid>
-      <pubDate>Mon, 14 Dec 2026 16:19:29 GMT</pubDate>
-      <media:content url="https://assets.claude.com/7532f93e9988f2244464b5c7cadfbe8d7e67633c.png?w=1200&amp;q=75&amp;fm=jpeg&amp;fit=max" medium="image"/>
     </item>
   </channel>
 </rss>
