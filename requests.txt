@@ -1,2 +1,10 @@
-id: 20261220T034425-2749fc17
-sources
+id: 20261220T034607-a7d4d8b8
+https://claude.com/changelog/more-voice-and-dictation-languages
+https://claude.com/changelog/rss.xml
+https://claude.com/changelog/claude-profiles-on-max-plans
+https://support.claude.com/en/?q=voice%20mode
+https://support.claude.com/ja/?q=voice%20mode
+https://support.claude.com/en/?q=Claude%20profiles
+https://support.claude.com/ja/?q=Claude%20profiles
+https://support.claude.com/sitemap.xml
+https://support.claude.com/en/?q=dictation
