@@ -188,7 +188,7 @@
  },
  "https://support.claude.com/sitemap.xml": {
   "url": "https://support.claude.com/sitemap.xml",
-  "fetched": "2026-12-20T12:46:31+09:00",
+  "fetched": "2026-12-20T19:46:43+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/sitemap.xml",
   "content_type": "application/xml; charset=utf-8",
@@ -1660,7 +1660,7 @@
  },
  "https://support.claude.com/ja/?q=Claude%20profiles": {
   "url": "https://support.claude.com/ja/?q=Claude%20profiles",
-  "fetched": "2026-12-20T12:46:29+09:00",
+  "fetched": "2026-12-20T19:46:41+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/ja/?q=Claude%20profiles",
   "content_type": "text/html; charset=utf-8",
@@ -1832,7 +1832,7 @@
  },
  "https://support.claude.com/en/?q=Claude%20profiles": {
   "url": "https://support.claude.com/en/?q=Claude%20profiles",
-  "fetched": "2026-12-20T12:46:28+09:00",
+  "fetched": "2026-12-20T19:46:39+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/en/?q=Claude%20profiles",
   "content_type": "text/html; charset=utf-8",
@@ -1937,5 +1937,29 @@
   "chars": 10220,
   "truncated": false,
   "file": "cache/0414da05ede849b4.txt"
+ },
+ "https://claude.com/changelog/also-shipped-december-14-2026": {
+  "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+  "fetched": "2026-12-20T19:46:38+09:00",
+  "status": 200,
+  "final_url": "https://claude.com/changelog/also-shipped-december-14-2026",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Also shipped this week: December 14–18 | Claude by Anthropic",
+  "kind": "html",
+  "chars": 26170,
+  "truncated": false,
+  "file": "cache/a073f26adafb3b91.txt"
+ },
+ "https://support.claude.com/en/?q=Explore%20artifacts": {
+  "url": "https://support.claude.com/en/?q=Explore%20artifacts",
+  "fetched": "2026-12-20T19:46:42+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=Explore%20artifacts",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: Explore artifacts | Claude Help Center",
+  "kind": "html",
+  "chars": 5938,
+  "truncated": false,
+  "file": "cache/611227c57ae39afe.txt"
  }
 }
