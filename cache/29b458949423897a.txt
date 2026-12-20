@@ -1,7 +1,7 @@
 URL: https://support.claude.com/ja/?q=voice%20mode
 FINAL: https://support.claude.com/ja/?q=voice%20mode
 STATUS: 200
-FETCHED: 2026-12-20T12:46:26+09:00
+FETCHED: 2026-12-20T12:48:32+09:00
 KIND: html
 
 ==== BODY ====

@@ -2127,7 +2127,7 @@
  },
  "https://support.claude.com/ja/?q=voice%20mode": {
   "url": "https://support.claude.com/ja/?q=voice%20mode",
-  "fetched": "2026-12-20T12:46:26+09:00",
+  "fetched": "2026-12-20T12:48:32+09:00",
   "status": 200,
   "final_url": "https://support.claude.com/ja/?q=voice%20mode",
   "content_type": "text/html; charset=utf-8",
@@ -2184,5 +2184,65 @@
   "chars": 6251,
   "truncated": false,
   "file": "cache/c8216593c6ec0740.txt"
+ },
+ "https://support.claude.com/en/?q=voice%20mode%20tasks": {
+  "url": "https://support.claude.com/en/?q=voice%20mode%20tasks",
+  "fetched": "2026-12-20T12:48:33+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=voice%20mode%20tasks",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: voice mode tasks | Claude Help Center",
+  "kind": "html",
+  "chars": 6139,
+  "truncated": false,
+  "file": "cache/46994d5a58bd3d04.txt"
+ },
+ "https://support.claude.com/ja/articles/11101966": {
+  "url": "https://support.claude.com/ja/articles/11101966",
+  "fetched": "2026-12-20T12:48:35+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/ja/articles/11101966-%E9%9F%B3%E5%A3%B0%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B",
+  "content_type": "text/html; charset=utf-8",
+  "title": "音声モードを使用する | Anthropicヘルプセンター",
+  "kind": "html",
+  "chars": 13572,
+  "truncated": false,
+  "file": "cache/54f7c993a1d9fa66.txt"
+ },
+ "https://support.claude.com/en/?q=carplay": {
+  "url": "https://support.claude.com/en/?q=carplay",
+  "fetched": "2026-12-20T12:48:36+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/?q=carplay",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Search results: carplay | Claude Help Center",
+  "kind": "html",
+  "chars": 3172,
+  "truncated": false,
+  "file": "cache/4e428b880123151f.txt"
+ },
+ "https://www.anthropic.com/supported-countries": {
+  "url": "https://www.anthropic.com/supported-countries",
+  "fetched": "2026-12-20T12:48:37+09:00",
+  "status": 200,
+  "final_url": "https://www.anthropic.com/legal/supported-regions",
+  "content_type": "text/html; charset=utf-8",
+  "title": "Supported Regions Policy \\ Anthropic",
+  "kind": "html",
+  "chars": 5094,
+  "truncated": false,
+  "file": "cache/ee541eb58836f886.txt"
+ },
+ "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan": {
+  "url": "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan",
+  "fetched": "2026-12-20T12:48:39+09:00",
+  "status": 200,
+  "final_url": "https://support.claude.com/en/articles/8325606-what-is-the-pro-plan",
+  "content_type": "text/html; charset=utf-8",
+  "title": "What is the Pro plan? | Claude Help Center",
+  "kind": "html",
+  "chars": 10220,
+  "truncated": false,
+  "file": "cache/0414da05ede849b4.txt"
  }
 }
