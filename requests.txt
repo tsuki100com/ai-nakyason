@@ -1,3 +1,2 @@
-id: 20261219T215412-80cc47dd
-https://ai.nakyason.com/articles/openai-chatgpt-intel-mac-support-end/
-https://ai.nakyason.com/articles/anthropic-claude-connector-file-transfer/
+id: 20261220T034425-2749fc17
+sources
