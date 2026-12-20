@@ -1,8 +1,7 @@
-id: 20261220T034735-1d2f94d8
-https://claude.com/changelog/request-work-in-voice-mode
-https://claude.com/changelog/your-library
-https://support.claude.com/en/articles/11101966-use-voice-mode
-https://support.claude.com/ja/articles/11101966-use-voice-mode
-https://support.claude.com/en/?q=library
-https://support.claude.com/ja/?q=library
-https://support.claude.com/en/?q=your%20library
+id: 20261220T034819-29bb6ecf
+https://support.claude.com/ja/?q=voice%20mode
+https://support.claude.com/en/?q=voice%20mode%20tasks
+https://support.claude.com/ja/articles/11101966
+https://support.claude.com/en/?q=carplay
+https://www.anthropic.com/supported-countries
+https://support.claude.com/en/articles/8325606-what-is-the-pro-plan
