@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 FINAL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 STATUS: 200
-FETCHED: 2026-12-21T06:48:29+09:00
+FETCHED: 2026-12-21T12:55:46+09:00
 KIND: html
 
 ==== BODY ====
