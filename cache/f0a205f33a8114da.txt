@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-22T19:49:50+09:00
+FETCHED: 2026-12-23T06:38:16+09:00
 KIND: html
 
 ==== BODY ====
@@ -32,13 +32,23 @@ Products
 
 - [Claude Tag](https://claude.com/product/tag)
 
-Specialized
+More from Claude
+
+- Specialized
+
+- Capabilities
+
+- Extensions
+
+- Models
+
+Product announcement
+
+[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
 
 - [Claude Security](https://claude.com/product/claude-security)
 
 - [Claude Science](https://claude.com/product/claude-science)
-
-Capabilities
 
 - [Artifacts](https://claude.com/features/artifacts)
 
@@ -46,15 +56,11 @@ Capabilities
 
 - [Skills](https://claude.com/skills)
 
-Extensions
-
 - [Claude in Chrome](https://claude.com/claude-in-chrome)
 
 - [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 
 - [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
-
-Models
 
 - [Mythos (including Fable)
 
@@ -94,7 +100,23 @@ Build with
 
 For developers
 
+- Docs and reference
+
+- Learn and community
+
+Featured story
+
+[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
+
 - [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
+
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
 
 - [Claude Academy
 
@@ -102,17 +124,9 @@ For developers
 
 - [Community](https://claude.com/community)
 
-- [Cookbooks
-
-](https://platform.claude.com/cookbook/)
-
 - [Developer blog
 
 ](https://claude.dev/)
-
-- [Platform Docs
-
-](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -120,7 +134,7 @@ For developers
 
 Enterprise
 
-Enterprise
+Products
 
 - [Overview](https://claude.com/solutions/enterprise)
 
@@ -130,15 +144,29 @@ Enterprise
 
 - [Claude Ship](https://claude.com/product/claude-ship)
 
-Use Cases
+Solutions
+
+- Use Cases
+
+- Departments
+
+- Industries
+
+More for enterprises
+
+- [Claude Partner Network](https://claude.com/partners)
+
+- [Startup program](https://claude.com/programs/startups)
+
+Featured story
+
+[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
 
 - [AI Agents](https://claude.com/solutions/agents)
 
 - [Coding](https://claude.com/solutions/coding)
 
 - [Commerce](https://claude.com/solutions/commerce)
-
-Departments
 
 - [Customer support](https://claude.com/solutions/customer-support)
 
@@ -147,8 +175,6 @@ Departments
 - [Legal](https://claude.com/solutions/legal)
 
 - [Sales](https://claude.com/solutions/sales)
-
-Industries
 
 - [Financial advisors](https://claude.com/solutions/financial-advisors)
 
@@ -168,15 +194,9 @@ Industries
 
 - [Nonprofits](https://claude.com/solutions/nonprofits)
 
-More for enterprises
-
-- [Claude Partner Network](https://claude.com/partners)
-
-- [Startup program](https://claude.com/programs/startups)
-
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -194,13 +214,25 @@ Insights
 
 - [Customer stories](https://claude.com/customers)
 
-- [Marketplace](https://claude.com/marketplace)
-
 - [Anthropic news
 
 ](https://www.anthropic.com/news)
 
-Learn
+Go further
+
+- Learn
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
+- [Marketplace](https://claude.com/marketplace)
+
+Featured article
+
+[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
 
 - [Claude Academy
 
@@ -218,19 +250,19 @@ Learn
 
 ](https://academy.claude.com/use-cases)
 
-Connect
-
-- [Events
-
-](https://www.anthropic.com/events)
-
-- [Community](https://claude.com/community)
-
 Pricing
 
-- [Overview](https://claude.com/pricing)
+Plans
+
+- [Individual](https://claude.com/pricing)
+
+- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
 
 - [API](https://claude.com/pricing#api)
+
+Help choosing
+
+[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
 
 [Login](https://claude.ai/login)
 
@@ -282,6 +314,15 @@ Get updates by RSS](https://claude.com/changelog/rss.xml)
 
 Copy link
 
+Dec 22, 2026
+
+Dec 22, 2026
+## [Projects can now message each other](https://claude.com/changelog/projects-can-message-each-other)
+
+You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.
+
+[Beta](https://claude.com/changelog?stage=beta)[Projects](https://claude.com/changelog?feature=projects)[Claude](https://claude.com/changelog?product=claude)+2
+
 Dec 21, 2026
 
 Dec 21, 2026
@@ -299,9 +340,9 @@ Claude Opus 5.6 and Claude Sonnet 5.6 now give more realistic estimates of how l
 [Claude Platform](https://claude.com/changelog?product=claude-developer-platform)[Claude Opus](https://claude.com/changelog?model=opus)[Claude Sonnet](https://claude.com/changelog?model=sonnet)+2
 
 Dec 21, 2026
-## [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention)
+## [Claude Opus 5.6 and data retention](https://claude.com/changelog/claude-opus-5-6-data-retention)
 
-If you have zero data retention (ZDR), check whether you're eligible to keep it before switching.
+How data retention works with Opus 5.6 for businesses. Consumer plans don't change.
 
 [Claude Platform](https://claude.com/changelog?product=claude-developer-platform)[Claude Opus](https://claude.com/changelog?model=opus)[Engineering](https://claude.com/changelog?department=engineering)+1
 
@@ -346,6 +387,13 @@ Dec 21, 2026
 Through the Admin API, [eligible Claude Enterprise organizations](https://platform.claude.com/docs/en/manage-claude/academy-enrollments) can now read their current members' Claude Academy enrollments, status, and completion dates for courses that count toward the organization.
 
 [Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Claude](https://claude.com/changelog?product=claude)+2
+
+Dec 21, 2026
+## [The experimental advisor in Claude Code turns off in January](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)
+
+Starting January 5, 2027, the experimental advisor feature turns off when you use Claude Code through Anthropic's own API and apps, and for now you can turn it back on with an environment variable.
+
+[Deprecated](https://claude.com/changelog?stage=deprecated)[Claude Code](https://claude.com/changelog?product=claude-code)[Individual](https://claude.com/changelog?account=individual)+3
 
 Dec 19, 2026
 
@@ -413,20 +461,6 @@ Dec 18, 2026
 On Team plans, Claude can now find a two-step verification code during a browser task and fill it once you give your OK.
 
 [Browser and computer use](https://claude.com/changelog?feature=browser-and-computer-use)[Claude](https://claude.com/changelog?product=claude)[Individual](https://claude.com/changelog?account=individual)+1
-
-Dec 18, 2026
-## [Project tags is now generally available](https://claude.com/changelog/project-tags-is-now-generally-available)
-
-Project tags is now generally available for eligible Claude Enterprise organizations, so you can tag projects, chats, and sessions with codes your organization already uses and see most of their spend by tag.
-
-[Generally available](https://claude.com/changelog?stage=ga)[Admin controls](https://claude.com/changelog?feature=admin-controls)[Usage and billing](https://claude.com/changelog?feature=usage-and-billing)+5
-
-Dec 18, 2026
-## [Skills from MCP servers are now generally available](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available)
-
-Skills that MCP servers deliver alongside their tools are now generally available, on by default for Pro, Max, and Ultra plans.
-
-[Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+5
 
 [View more](https://claude.com/changelog?page=2)
 
@@ -539,6 +573,8 @@ Skills that MCP servers deliver alongside their tools are now generally availabl
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
@@ -739,6 +775,8 @@ Skills that MCP servers deliver alongside their tools are now generally availabl
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
+
+- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
