@@ -1,7 +1,7 @@
 {
  "https://openai.com/news/rss.xml": {
   "url": "https://openai.com/news/rss.xml",
-  "fetched": "2026-12-22T12:51:01+09:00",
+  "fetched": "2026-12-22T19:49:45+09:00",
   "status": 200,
   "final_url": "https://openai.com/news/rss.xml",
   "content_type": "text/xml; charset=utf-8",
@@ -12,7 +12,7 @@
  },
  "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": {
   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-  "fetched": "2026-12-22T12:51:02+09:00",
+  "fetched": "2026-12-22T19:49:47+09:00",
   "status": 200,
   "final_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
   "content_type": "text/html; charset=utf-8",
@@ -24,7 +24,7 @@
  },
  "https://www.anthropic.com/news": {
   "url": "https://www.anthropic.com/news",
-  "fetched": "2026-12-22T12:51:04+09:00",
+  "fetched": "2026-12-22T19:49:48+09:00",
   "status": 200,
   "final_url": "https://www.anthropic.com/news",
   "content_type": "text/html; charset=utf-8",
@@ -36,7 +36,7 @@
  },
  "https://support.claude.com/en/articles/12138966-release-notes": {
   "url": "https://support.claude.com/en/articles/12138966-release-notes",
-  "fetched": "2026-12-22T12:51:05+09:00",
+  "fetched": "2026-12-22T19:49:50+09:00",
   "status": 200,
   "final_url": "https://claude.com/changelog",
   "content_type": "text/html; charset=utf-8",
@@ -48,7 +48,7 @@
  },
  "https://gemini.google/release-notes/": {
   "url": "https://gemini.google/release-notes/",
-  "fetched": "2026-12-22T12:51:06+09:00",
+  "fetched": "2026-12-22T19:49:51+09:00",
   "status": 200,
   "final_url": "https://gemini.google/release-notes/",
   "content_type": "text/html; charset=utf-8",
@@ -60,7 +60,7 @@
  },
  "https://deepmind.google/blog/rss.xml": {
   "url": "https://deepmind.google/blog/rss.xml",
-  "fetched": "2026-12-22T12:51:10+09:00",
+  "fetched": "2026-12-22T19:49:54+09:00",
   "status": 200,
   "final_url": "https://deepmind.google/blog/rss.xml",
   "content_type": "application/xml",
@@ -71,7 +71,7 @@
  },
  "https://workspace.google.com/blog/product-announcements": {
   "url": "https://workspace.google.com/blog/product-announcements",
-  "fetched": "2026-12-22T12:51:11+09:00",
+  "fetched": "2026-12-22T19:49:55+09:00",
   "status": 200,
   "final_url": "https://workspace.google.com/blog/product-announcements",
   "content_type": "text/html; charset=utf-8",
@@ -83,7 +83,7 @@
  },
  "https://news.microsoft.com/source/tag/ai/": {
   "url": "https://news.microsoft.com/source/tag/ai/",
-  "fetched": "2026-12-22T12:51:13+09:00",
+  "fetched": "2026-12-22T19:49:57+09:00",
   "status": 200,
   "final_url": "https://news.microsoft.com/source/tag/ai/",
   "content_type": "text/html; charset=UTF-8",
@@ -95,7 +95,7 @@
  },
  "https://ai.meta.com/blog/": {
   "url": "https://ai.meta.com/blog/",
-  "fetched": "2026-12-22T12:51:14+09:00",
+  "fetched": "2026-12-22T19:49:58+09:00",
   "status": 200,
   "final_url": "https://ai.meta.com/blog/",
   "content_type": "text/html; charset=\"utf-8\"",
@@ -107,7 +107,7 @@
  },
  "https://x.ai/news": {
   "url": "https://x.ai/news",
-  "fetched": "2026-12-22T12:51:16+09:00",
+  "fetched": "2026-12-22T19:50:00+09:00",
   "status": 200,
   "final_url": "https://spacexsi.com/news",
   "content_type": "text/html; charset=utf-8",
@@ -119,7 +119,7 @@
  },
  "https://blog.google/innovation-and-ai/products/gemini-app/rss/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
-  "fetched": "2026-12-22T12:51:08+09:00",
+  "fetched": "2026-12-22T19:49:52+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/rss/",
   "content_type": "application/xml; charset=utf-8",
@@ -130,7 +130,7 @@
  },
  "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/": {
   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
-  "fetched": "2026-12-22T12:51:09+09:00",
+  "fetched": "2026-12-22T19:49:53+09:00",
   "status": 200,
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/rss/",
   "content_type": "application/xml; charset=utf-8",
@@ -160,18 +160,6 @@
   "chars": 17231,
   "truncated": false,
   "file": "cache/d88fd9b20cb5a64c.txt"
- },
- "https://claude.com/changelog": {
-  "url": "https://claude.com/changelog",
-  "fetched": "2026-12-19T19:46:44+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Changelog | Claude by Anthropic",
-  "kind": "html",
-  "chars": 26405,
-  "truncated": false,
-  "file": "cache/c9f9f4414357c08d.txt"
  },
  "https://support.claude.com/en/?q=dictation": {
   "url": "https://support.claude.com/en/?q=dictation",
@@ -281,42 +269,6 @@
   "truncated": false,
   "file": "cache/11105c55e038c66a.txt"
  },
- "https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/": {
-  "url": "https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/",
-  "fetched": "2026-12-19T12:55:09+09:00",
-  "status": 200,
-  "final_url": "https://ai.nakyason.com/articles/openai-chatgpt-skydive-windows-free/",
-  "content_type": "text/html",
-  "title": "OpenAI、SkydiveをWindowsにも　日本のPlusも期間限定で無料｜なきゃそん！AIニュース",
-  "kind": "html",
-  "chars": 6001,
-  "truncated": false,
-  "file": "cache/d21a2b0f67d77ee2.txt"
- },
- "https://ai.nakyason.com/articles/anthropic-claude-live-translation/": {
-  "url": "https://ai.nakyason.com/articles/anthropic-claude-live-translation/",
-  "fetched": "2026-12-19T12:55:10+09:00",
-  "status": 200,
-  "final_url": "https://ai.nakyason.com/articles/anthropic-claude-live-translation/",
-  "content_type": "text/html",
-  "title": "Anthropic、Claudeに声で訳す「ライブ翻訳」　日本でもProから｜なきゃそん！AIニュース",
-  "kind": "html",
-  "chars": 5819,
-  "truncated": false,
-  "file": "cache/da31bd30c224af30.txt"
- },
- "https://claude.com/changelog/personal-finance-privacy-mode": {
-  "url": "https://claude.com/changelog/personal-finance-privacy-mode",
-  "fetched": "2026-12-19T19:46:37+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/personal-finance-privacy-mode",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Privacy mode for Personal Finance is now available | Claude by Anthropic",
-  "kind": "html",
-  "chars": 23682,
-  "truncated": false,
-  "file": "cache/93cc5a8701c84f09.txt"
- },
  "https://claude.com/changelog/files-now-work-with-connectors": {
   "url": "https://claude.com/changelog/files-now-work-with-connectors",
   "fetched": "2026-12-20T06:46:58+09:00",
@@ -328,18 +280,6 @@
   "chars": 22397,
   "truncated": false,
   "file": "cache/aa16d50feadf7e0e.txt"
- },
- "https://support.claude.com/en/?q=profiles": {
-  "url": "https://support.claude.com/en/?q=profiles",
-  "fetched": "2026-12-19T19:46:40+09:00",
-  "status": 200,
-  "final_url": "https://support.claude.com/en/?q=profiles",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Search results: profiles | Claude Help Center",
-  "kind": "html",
-  "chars": 5883,
-  "truncated": false,
-  "file": "cache/8a10b31cb5254850.txt"
  },
  "https://help.openai.com/articles/20001756": {
   "url": "https://help.openai.com/articles/20001756",
@@ -353,42 +293,6 @@
   "truncated": false,
   "file": "cache/5ded7c7523720bbc.txt"
  },
- "https://www.anthropic.com/research": {
-  "url": "https://www.anthropic.com/research",
-  "fetched": "2026-12-19T19:46:45+09:00",
-  "status": 200,
-  "final_url": "https://www.anthropic.com/research",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Research \\ Anthropic",
-  "kind": "html",
-  "chars": 14493,
-  "truncated": false,
-  "file": "cache/7ab67efe45f0a8af.txt"
- },
- "https://www.anthropic.com/engineering": {
-  "url": "https://www.anthropic.com/engineering",
-  "fetched": "2026-12-19T19:47:16+09:00",
-  "status": 200,
-  "final_url": "https://www.anthropic.com/engineering",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Engineering \\ Anthropic",
-  "kind": "html",
-  "chars": 8438,
-  "truncated": false,
-  "file": "cache/9bba7c6d8f31b815.txt"
- },
- "https://www.anthropic.com/news/risk-report-updates": {
-  "url": "https://www.anthropic.com/news/risk-report-updates",
-  "fetched": "2026-12-19T19:47:18+09:00",
-  "status": 200,
-  "final_url": "https://www.anthropic.com/news/risk-report-updates",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report \\ Anthropic",
-  "kind": "html",
-  "chars": 9035,
-  "truncated": false,
-  "file": "cache/27d1cb96a513b7d6.txt"
- },
  "https://claude.com/changelog/request-work-in-voice-mode": {
   "url": "https://claude.com/changelog/request-work-in-voice-mode",
   "fetched": "2026-12-20T12:47:47+09:00",
@@ -400,18 +304,6 @@
   "chars": 22221,
   "truncated": false,
   "file": "cache/b1b82e2cd6c25dd4.txt"
- },
- "https://claude.com/changelog/web-search-on-by-default": {
-  "url": "https://claude.com/changelog/web-search-on-by-default",
-  "fetched": "2026-12-19T19:47:55+09:00",
-  "status": 200,
-  "final_url": "https://claude.com/changelog/web-search-on-by-default",
-  "content_type": "text/html; charset=utf-8",
-  "title": "Web search turns on by default | Claude by Anthropic",
-  "kind": "html",
-  "chars": 21981,
-  "truncated": false,
-  "file": "cache/41286a2f84c89987.txt"
  },
  "https://claude.com/changelog/your-library": {
   "url": "https://claude.com/changelog/your-library",
