@@ -1,7 +1,7 @@
 URL: https://www.anthropic.com/news
 FINAL: https://www.anthropic.com/news
 STATUS: 200
-FETCHED: 2026-12-22T06:41:39+09:00
+FETCHED: 2026-12-22T12:51:04+09:00
 KIND: html
 
 ==== BODY ====
@@ -29,7 +29,7 @@ Try Claude
 # News
 
 Latest news
-December 21, 2026
+December 22, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 Dec 21, 2026
@@ -135,7 +135,7 @@ The first AI-assisted drive on another planet. Claude helped NASA's Perseverance
 
 AllProductCompany
 
-296
+297
 
 ARTICLES
 
@@ -162,6 +162,30 @@ Description
 Category
 
 Date
+
+-
+
+[
+### Piloting a speed limit on AI self-improvement
+](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+[
+What we learned from holding a new frontier model back from capabilities research for 14 days.
+](https://www.anthropic.com/news/piloting-a-speed-limit)
+
+[Policy](https://www.anthropic.com/news/policy)
+
+Dec 21, 2026
+
+Dec 21, 2026
+
+[Policy](https://www.anthropic.com/news/policy)
+
+[
+### Piloting a speed limit on AI self-improvement
+](https://www.anthropic.com/news/piloting-a-speed-limit)[
+What we learned from holding a new frontier model back from capabilities research for 14 days.
+](https://www.anthropic.com/news/piloting-a-speed-limit)
 
 -
 
@@ -708,30 +732,6 @@ Oct 14, 2026
 ](https://www.anthropic.com/news/2026-us-midterms)[
 Earlier this year, we shared an update on our election safeguards. Here, we outline how we’ve continued to strengthen these safeguards ahead of this year’s US midterms.
 ](https://www.anthropic.com/news/2026-us-midterms)
-
--
-
-[
-### Anthropic opens Singapore office and signs MOU with the Government of Singapore
-](https://www.anthropic.com/news/singapore-office-opening)
-
-[
-Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.
-](https://www.anthropic.com/news/singapore-office-opening)
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-Oct 14, 2026
-
-Oct 14, 2026
-
-[Announcements](https://www.anthropic.com/news/announcements)
-
-[
-### Anthropic opens Singapore office and signs MOU with the Government of Singapore
-](https://www.anthropic.com/news/singapore-office-opening)[
-Anthropic has opened an office in Singapore and signed an MOU with the country’s government to advance safe, responsible AI adoption.
-](https://www.anthropic.com/news/singapore-office-opening)
 
 See more
 

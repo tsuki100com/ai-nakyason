@@ -1,7 +1,7 @@
 URL: https://support.claude.com/en/articles/12138966-release-notes
 FINAL: https://claude.com/changelog
 STATUS: 200
-FETCHED: 2026-12-22T06:41:40+09:00
+FETCHED: 2026-12-22T12:51:05+09:00
 KIND: html
 
 ==== BODY ====
@@ -32,23 +32,13 @@ Products
 
 - [Claude Tag](https://claude.com/product/tag)
 
-More from Claude
-
-- Specialized
-
-- Capabilities
-
-- Extensions
-
-- Models
-
-Product announcement
-
-[Introducing Claude DuetClaude Duet is now available on Pro, Max, Ultra, and Team plans in supported countries, with no waitlist.](https://claude.com/resources/articles/claude-duet)
+Specialized
 
 - [Claude Security](https://claude.com/product/claude-security)
 
 - [Claude Science](https://claude.com/product/claude-science)
+
+Capabilities
 
 - [Artifacts](https://claude.com/features/artifacts)
 
@@ -56,11 +46,15 @@ Product announcement
 
 - [Skills](https://claude.com/skills)
 
+Extensions
+
 - [Claude in Chrome](https://claude.com/claude-in-chrome)
 
 - [Claude for Google Workspace](https://claude.com/claude-for-google-workspace)
 
 - [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365)
+
+Models
 
 - [Mythos (including Fable)
 
@@ -100,23 +94,7 @@ Build with
 
 For developers
 
-- Docs and reference
-
-- Learn and community
-
-Featured story
-
-[StripeStripe deploys Claude Code to 1,370 engineers with zero-configuration enterprise rollout](https://claude.com/customers/stripe)
-
 - [Changelog](https://claude.com/changelog?product=claude-code&product=claude-managed-agents&product=claude-developer-platform)
-
-- [Cookbooks
-
-](https://platform.claude.com/cookbook/)
-
-- [Platform Docs
-
-](https://platform.claude.com/docs/en/home)
 
 - [Claude Academy
 
@@ -124,9 +102,17 @@ Featured story
 
 - [Community](https://claude.com/community)
 
+- [Cookbooks
+
+](https://platform.claude.com/cookbook/)
+
 - [Developer blog
 
 ](https://claude.dev/)
+
+- [Platform Docs
+
+](https://platform.claude.com/docs/en/home)
 
 [Developer docs](https://code.claude.com/docs/en/overview)
 
@@ -134,7 +120,7 @@ Featured story
 
 Enterprise
 
-Products
+Enterprise
 
 - [Overview](https://claude.com/solutions/enterprise)
 
@@ -144,29 +130,15 @@ Products
 
 - [Claude Ship](https://claude.com/product/claude-ship)
 
-Solutions
-
-- Use Cases
-
-- Departments
-
-- Industries
-
-More for enterprises
-
-- [Claude Partner Network](https://claude.com/partners)
-
-- [Startup program](https://claude.com/programs/startups)
-
-Featured story
-
-[Palo Alto NetworksPalo Alto Networks accelerates secure software development with Claude and Google Cloud](https://claude.com/customers/palo-alto-networks)
+Use Cases
 
 - [AI Agents](https://claude.com/solutions/agents)
 
 - [Coding](https://claude.com/solutions/coding)
 
 - [Commerce](https://claude.com/solutions/commerce)
+
+Departments
 
 - [Customer support](https://claude.com/solutions/customer-support)
 
@@ -175,6 +147,8 @@ Featured story
 - [Legal](https://claude.com/solutions/legal)
 
 - [Sales](https://claude.com/solutions/sales)
+
+Industries
 
 - [Financial advisors](https://claude.com/solutions/financial-advisors)
 
@@ -194,9 +168,15 @@ Featured story
 
 - [Nonprofits](https://claude.com/solutions/nonprofits)
 
+More for enterprises
+
+- [Claude Partner Network](https://claude.com/partners)
+
+- [Startup program](https://claude.com/programs/startups)
+
 [Browse marketplace](https://claude.com/marketplace)
 
-[Customer stories](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
+[Customers](https://claude.com/customers?fcdaa149_sort_date=desc&38d7aa68_sort_date=desc)
 
 [Contact sales](https://claude.com/contact-sales)
 
@@ -214,25 +194,13 @@ Insights
 
 - [Customer stories](https://claude.com/customers)
 
+- [Marketplace](https://claude.com/marketplace)
+
 - [Anthropic news
 
 ](https://www.anthropic.com/news)
 
-Go further
-
-- Learn
-
-- [Events
-
-](https://www.anthropic.com/events)
-
-- [Community](https://claude.com/community)
-
-- [Marketplace](https://claude.com/marketplace)
-
-Featured article
-
-[The AI-native SDLC playbookHow to transform your software development lifecycle with AI—stage by stage.](https://claude.com/resources/articles/the-ai-native-sdlc-playbook)
+Learn
 
 - [Claude Academy
 
@@ -250,19 +218,19 @@ Featured article
 
 ](https://academy.claude.com/use-cases)
 
+Connect
+
+- [Events
+
+](https://www.anthropic.com/events)
+
+- [Community](https://claude.com/community)
+
 Pricing
 
-Plans
-
-- [Individual](https://claude.com/pricing)
-
-- [Team & Enterprise](https://claude.com/pricing#team-&-enterprise)
+- [Overview](https://claude.com/pricing)
 
 - [API](https://claude.com/pricing#api)
-
-Help choosing
-
-[Not sure which plan fits?Chat with a buying specialist](https://claude.ai/buying-agent)
 
 [Login](https://claude.ai/login)
 
@@ -315,6 +283,13 @@ Get updates by RSS](https://claude.com/changelog/rss.xml)
 Copy link
 
 Dec 21, 2026
+
+Dec 21, 2026
+## [You can now choose a model and effort level in Claude Duet](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)
+
+Pick a model and effort level for Claude Duet on Pro, Max, and Ultra plans and, where your organization allows it, on Team plans.
+
+[Claude](https://claude.com/changelog?product=claude)[Claude Duet](https://claude.com/changelog?product=claude-duet)[Individual](https://claude.com/changelog?account=individual)+1
 
 Dec 21, 2026
 ## [Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6](https://claude.com/changelog/better-time-estimates)
@@ -453,15 +428,6 @@ Skills that MCP servers deliver alongside their tools are now generally availabl
 
 [Generally available](https://claude.com/changelog?stage=ga)[Plugins](https://claude.com/changelog?feature=plugins)[Claude](https://claude.com/changelog?product=claude)+5
 
-Dec 17, 2026
-
-Dec 17, 2026
-## [Claude Sheets is now generally available](https://claude.com/changelog/claude-sheets-is-generally-available)
-
-Ask for a tracker, budget, or financial model, and Claude builds a working sheet that you, your team, and Claude can edit together.
-
-[Generally available](https://claude.com/changelog?stage=ga)[Artifacts](https://claude.com/changelog?feature=artifacts)[Claude](https://claude.com/changelog?product=claude)+3
-
 [View more](https://claude.com/changelog?page=2)
 
 [](https://claude.com/)
@@ -573,8 +539,6 @@ Ask for a tracker, budget, or financial model, and Claude builds a working sheet
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
-
-- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
@@ -775,8 +739,6 @@ Ask for a tracker, budget, or financial model, and Claude builds a working sheet
 - [Developer docs](https://code.claude.com/docs/en/overview)
 
 - [Developer blog](https://claude.dev)
-
-- [Changelog](https://claude.com/changelog)
 
 - [Community](https://claude.com/community)
 
