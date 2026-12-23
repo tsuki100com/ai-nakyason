@@ -1,7 +1,0 @@
-URL: https://chatgpt.com/download/
-FINAL: 
-STATUS: 0
-FETCHED: 2026-12-20T06:49:03+09:00
-KIND: 
-ERROR: 許可していないドメイン
-==== BODY ====

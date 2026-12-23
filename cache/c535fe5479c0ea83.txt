@@ -1,7 +1,0 @@
-URL: https://openai.com/chatgpt/desktop/
-FINAL: https://chatgpt.com/download/
-STATUS: 0
-FETCHED: 2026-12-20T06:48:09+09:00
-KIND: 
-ERROR: 許可していないドメインへ転送された
-==== BODY ====

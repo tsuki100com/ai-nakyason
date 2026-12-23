@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 FINAL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 STATUS: 200
-FETCHED: 2026-12-23T06:38:13+09:00
+FETCHED: 2026-12-23T12:51:51+09:00
 KIND: html
 
 ==== BODY ====
@@ -27,7 +27,7 @@ LanguageEnglish
 
 Review the latest updates and release notes for ChatGPT.
 
-Updated: 2 hours ago
+Updated: 8 hours ago
 
 # December 22, 2026
 
