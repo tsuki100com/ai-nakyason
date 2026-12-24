@@ -1,7 +1,7 @@
 URL: https://www.anthropic.com/news
 FINAL: https://www.anthropic.com/news
 STATUS: 200
-FETCHED: 2026-12-24T12:51:43+09:00
+FETCHED: 2026-12-24T19:53:56+09:00
 KIND: html
 
 ==== BODY ====
