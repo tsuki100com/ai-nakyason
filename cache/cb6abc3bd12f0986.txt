@@ -1,7 +1,7 @@
 URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 FINAL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
 STATUS: 200
-FETCHED: 2026-12-24T06:39:48+09:00
+FETCHED: 2026-12-24T12:51:40+09:00
 KIND: html
 
 ==== BODY ====
@@ -27,7 +27,19 @@ LanguageEnglish
 
 Review the latest updates and release notes for ChatGPT.
 
-Updated: yesterday
+Updated: 3 hours ago
+
+# December 23, 2026
+
+## Add sound to your projects in ChatGPT and Codex
+
+You can now use text prompts to generate and layer realistic sound effects, ambience, instrumental music, and speech in Codex and Work in ChatGPT.
+
+Add sound to an existing project or create something new. Try asking “Add quiet rain throughout the scene and a creak when the door opens.”
+
+Sound generation is rolling out globally to all paid ChatGPT plans on web and desktop. In ChatGPT, higher reasoning is required. This feature isn’t currently available through the API.
+
+[Learn more about generating sound in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex).
 
 # December 22, 2026
 
