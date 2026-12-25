@@ -1,7 +1,7 @@
 URL: https://www.anthropic.com/news
 FINAL: https://www.anthropic.com/news
 STATUS: 200
-FETCHED: 2026-12-25T06:38:45+09:00
+FETCHED: 2026-12-25T12:52:58+09:00
 KIND: html
 
 ==== BODY ====
@@ -29,7 +29,7 @@ Try Claude
 # News
 
 Latest news
-December 24, 2026
+December 25, 2026
 
 [Announcements](https://www.anthropic.com/news/announcements)
 Dec 21, 2026
