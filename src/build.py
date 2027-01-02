@@ -26,6 +26,10 @@ BASE = SITE["base_url"].rstrip("/")
 CATS = SITE["categories"]          # slug -> {name, description}
 COMPANIES = SITE["companies"]      # name -> slug
 CAT_BY_NAME = {v["name"]: k for k, v in CATS.items()}
+# 休止中（site.json の "paused": true）は、記事・分野・会社のページを書き出さず、
+# 残すページ（トップ・固定ページ・404）に noindex を付ける。記事の元ファイルは消さない。
+# 再開するときは site.json の "paused" を false に戻して build する。
+PAUSED = bool(SITE.get("paused"))
 
 GENERATED_DIRS = ["articles", "category", "company", "about", "policy", "privacy", "contact"]
 
@@ -133,9 +137,10 @@ def page(depth, title, description, canonical_path, body, og_image=None, og_type
     full_title = title if title == SITE["name"] else "%s｜%s" % (title, SITE["name"])
     canonical = BASE + canonical_path
     og_img = BASE + "/" + (og_image or "assets/img/ogp.jpg")
-    nav = "".join(
+    nav = "" if PAUSED else "".join(
         '<a href="%scategory/%s/">%s</a>' % (r, slug, esc(c["name"])) for slug, c in CATS.items()
     )
+    robots = '<meta name="robots" content="noindex">\n' if PAUSED else ""
     ld = ""
     if jsonld:
         ld = '<script type="application/ld+json">%s</script>' % json.dumps(jsonld, ensure_ascii=False)
@@ -151,7 +156,7 @@ def page(depth, title, description, canonical_path, body, og_image=None, og_type
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>%(full_title)s</title>
 <meta name="description" content="%(desc)s">
-<link rel="canonical" href="%(canonical)s">
+%(robots)s<link rel="canonical" href="%(canonical)s">
 <meta property="og:title" content="%(full_title)s">
 <meta property="og:description" content="%(desc)s">
 <meta property="og:type" content="%(og_type)s">
@@ -169,8 +174,7 @@ def page(depth, title, description, canonical_path, body, og_image=None, og_type
   <div class="wrap header-inner">
     <a class="brand" href="%(r)s"><span class="brand-name">なきゃそん！<b>AIニュース</b></span><span class="brand-catch">%(catch)s</span></a>
   </div>
-  <nav class="cat-nav"><div class="wrap">%(nav)s</div></nav>
-</header>
+%(navbar)s</header>
 <main class="wrap">
 %(body)s
 </main>
@@ -187,7 +191,8 @@ def page(depth, title, description, canonical_path, body, og_image=None, og_type
 """ % {
         "gtm": gtm, "full_title": esc(full_title), "desc": esc(description), "canonical": canonical,
         "og_type": og_type, "og_img": og_img, "site": esc(SITE["name"]), "r": r, "base": BASE,
-        "ld": ld, "catch": esc(SITE["catch"]), "nav": nav, "body": body,
+        "ld": ld, "catch": esc(SITE["catch"]), "body": body, "robots": robots,
+        "navbar": ('  <nav class="cat-nav"><div class="wrap">%s</div></nav>\n' % nav) if nav else "",
     }
 
 
@@ -356,6 +361,9 @@ def main():
     articles = [parse_article(os.path.join(art_dir, n)) for n in sorted(os.listdir(art_dir)) if n.endswith(".md")]
     include_drafts = "--drafts" in sys.argv
     articles = [a for a in articles if include_drafts or not a["draft"]]
+    total = len(articles)
+    if PAUSED:
+        articles = []
     slugs = [a["slug"] for a in articles]
     if len(slugs) != len(set(slugs)):
         sys.exit("slug が重なっています")
@@ -368,7 +376,11 @@ def main():
     top = articles[:30]
     body = '<div class="cols"><section class="main-col"><h1 class="list-h1">新着記事</h1>'
     body += '<p class="list-lead">%s</p>' % esc(SITE["top_lead"])
-    body += ('<div class="cards">%s</div>' % "".join(card(a, 0) for a in top)) if top else '<p class="empty">まだ記事はありません。</p>'
+    if PAUSED:
+        body = ('<div class="cols"><section class="main-col"><h1 class="list-h1">記事の公開を休止しています</h1>'
+                '<p class="list-lead">%s</p>' % esc(SITE.get("paused_note", "現在、記事の公開を休止しています。")))
+    else:
+        body += ('<div class="cards">%s</div>' % "".join(card(a, 0) for a in top)) if top else '<p class="empty">まだ記事はありません。</p>'
     body += "</section>%s</div>" % company_box(articles, 0)
     jsonld = {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": BASE + "/",
               "description": SITE["description"], "inLanguage": "ja"}
@@ -380,6 +392,8 @@ def main():
 
     # 分野
     for slug, c in CATS.items():
+        if PAUSED:
+            break
         items = [a for a in articles if a["cat_slug"] == slug]
         write("category/%s/index.html" % slug, list_page(
             2, c["name"], c["description"], items, articles, "/category/%s/" % slug,
@@ -421,10 +435,15 @@ def main():
     urls += [("/category/%s/" % s, None) for s, _ in CATS.items() if any(a["cat_slug"] == s for a in articles)]
     urls += [("/company/%s/" % COMPANIES[c], None) for c in COMPANIES if any(c in a["companies"] for a in articles)]
     urls += [("/%s/" % s, None) for s in ["about", "policy", "privacy", "contact"]]
+    if PAUSED:
+        urls = []
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>\n' % "".join(
         "<url><loc>%s%s</loc>%s</url>" % (BASE, u, ("<lastmod>%s</lastmod>" % d.date().isoformat()) if d else "") for u, d in urls))
 
-    print("記事 %d 本を書き出しました" % len(articles))
+    if PAUSED:
+        print("休止中：記事 %d 本は書き出していません（元ファイルは残っています）" % total)
+    else:
+        print("記事 %d 本を書き出しました" % len(articles))
 
 
 if __name__ == "__main__":
